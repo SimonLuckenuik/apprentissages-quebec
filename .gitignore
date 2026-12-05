@@ -1,1 +1,5 @@
 dist/
+# Documents officiels : seuls les sommaires réécrits sont versionnés.
+documents-officiels/pdf/
+documents-officiels/texte/
+documents-officiels/inventaire.json

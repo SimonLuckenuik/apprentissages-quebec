@@ -8,12 +8,17 @@ Les règles de contenu, de ton et de mise à jour sont dans
 
 1. Chaque outil est un **skill** au format ouvert Agent Skills : un dossier
    avec un fichier `SKILL.md` (en-tête YAML `name` et `description`, puis les
-   instructions). Claude, ChatGPT et Microsoft 365 Copilot lisent ce format.
-2. Les skills sont regroupés dans un **plugin**. Le dépôt est un
-   **marketplace** Claude Code qui liste les plugins.
+   instructions). Claude, ChatGPT, Microsoft 365 Copilot et Google Gemini
+   lisent ce format.
+2. Les skills sont regroupés dans un **plugin** par ordre d'enseignement :
+   `apprentissages-scolaires-quebec` (primaire et secondaire) et
+   `apprentissages-collegiaux-quebec` (collégial). Le dépôt est un
+   **marketplace** Claude Code, `apprentissages-quebec`, qui liste les
+   plugins.
 3. Les **références communes** (niveau de langage, ressources québécoises,
-   documents du PFEQ) sont écrites une seule fois, au niveau du plugin, dans
-   `partage/`. Les skills les citent par un chemin relatif
+   documents officiels) sont écrites une seule fois, au niveau du plugin, dans
+   `partage/`. Un plugin ne lit pas le `partage/` d'un autre : Claude Code
+   copie chaque plugin seul dans son cache. Les skills les citent par un chemin relatif
    (`../../partage/<fichier>.md`).
 4. Le script `scripts/build.ps1` vérifie les skills et produit des
    **paquets autonomes** : un skill, avec une copie des références communes et
@@ -29,33 +34,51 @@ CLAUDE.md                  renvoie à AGENTS.md pour Claude Code
 VERSION                    début du numéro de version (X.Y)
 .claude-plugin/
   marketplace.json         catalogue des plugins
+.claude/skills/            skills de dépôt pour Claude Code (non distribués)
+.agents/skills/            les mêmes skills, pour Codex
 .github/workflows/
   construire.yml           vérifications, paquets et publication des versions
 docs/
   organisation-site-quebec-ca.md   où trouver les documents du PFEQ
+  procedure-documents-officiels.md téléchargement et sommaires des PDF officiels
 plateformes/
   anthropic-claude.md      installation dans Claude (grand public)
-  chatgpt.md               installation dans ChatGPT (grand public)
+  google-gemini.md         installation dans Google Gemini (grand public)
   microsoft-copilot.md     installation dans Microsoft Copilot (grand public)
+  openai-chatgpt.md        installation dans ChatGPT (grand public)
 plugins/
-  apprentissages-scolaires-quebec/
+  apprentissages-scolaires-quebec/     primaire et secondaire, préfixe scolaire-
     .claude-plugin/
       plugin.json          manifeste du plugin
-    partage/               références communes à tous les skills
+    partage/               références communes à tous les skills du plugin
       niveau-de-langage.md
       ressources-quebecoises.md
       pfeq/
         index.md           mode d'emploi des documents du PFEQ
         <discipline>.md    liens par discipline
     skills/
-      <skill>/
+      scolaire-<skill>/
         SKILL.md           instructions de l'agent
         README.md          guide d'utilisation (grand public)
         references/        fichiers propres au skill (facultatif)
+  apprentissages-collegiaux-quebec/    collégial, préfixe collegial-
+    .claude-plugin/plugin.json
+    partage/
+      niveau-de-langage.md
+      ressources-quebecoises.md
+      programmes/
+        index.md           mode d'emploi des devis ministériels
+        <programme>.md     liens par programme ou composante
+    skills/
+      collegial-<skill>/
 scripts/
   build.ps1                vérifications et paquets
-  instructions-courtes.md  modèle d'instructions pour GPT et agents Copilot
+  documents-officiels.py   téléchargement, extraction et vérification des sommaires
+  instructions-courtes/
+    scolaire.md            modèle d'instructions pour GPT et agents Copilot
+    collegial.md
 dist/                      paquets générés (ignorés par git)
+documents-officiels/       sommaires réécrits (versionnés); PDF et texte locaux (ignorés)
 ```
 
 ## 3. Construire les paquets
@@ -73,22 +96,34 @@ Le script refuse la construction si :
 3. le corps de `SKILL.md` dépasse 20 000 caractères (limite de Microsoft
    Copilot);
 4. un fichier cité (`../../partage/...` ou `references/...`) n'existe pas;
-5. un skill ne cite pas `niveau-de-langage.md` ou n'a pas sa section « Avant
-   de commencer : le niveau scolaire »;
-6. un skill n'a pas de `README.md`;
-7. le catalogue de `guide-demarrage` ne correspond pas aux skills présents;
-8. un texte contient un tiret cadratin ou demi-cadratin;
-9. un texte contient une adresse web nue, hors du code : utilise
-   `[texte](adresse)`, et un lien relatif entre fichiers du dépôt;
-10. les instructions courtes dépassent 8 000 caractères.
+5. un skill ne cite pas `niveau-de-langage.md` ou n'a pas la section
+   d'ouverture de son plugin (« Avant de commencer : le niveau scolaire » ou
+   « Avant de commencer : le programme et le cours »);
+6. un skill n'a pas de `README.md`, ou le `README.md` principal n'y renvoie
+   pas;
+7. le catalogue du guide de démarrage d'un plugin ne correspond pas à ses
+   skills;
+8. le nom d'un skill ne commence pas par le préfixe de son plugin, dépasse
+   64 caractères ou existe déjà dans un autre plugin;
+9. un plugin est absent du tableau `$PLUGINS` de `build.ps1`, ou son modèle
+   `scripts/instructions-courtes/<préfixe>.md` manque;
+10. un texte contient un tiret cadratin ou demi-cadratin;
+11. un texte contient une adresse web nue, hors du code : utilise
+    `[texte](adresse)`, et un lien relatif entre fichiers du dépôt;
+12. les instructions courtes dépassent 8 000 caractères;
+13. un sommaire de `documents-officiels/sommaires/` contient un tiret
+    cadratin ou demi-cadratin, ou une adresse nue;
+14. un skill de dépôt n'a pas la même copie de `SKILL.md` dans
+    `.claude/skills/` et dans `.agents/skills/`.
 
-Il crée trois paquets par skill dans `dist/` :
+Il crée quatre paquets par skill dans `dist/` :
 
 | Fichier | Contenu | Usage |
 | --- | --- | --- |
 | `<skill>.zip` | dossier du skill, références dans `references/` | Claude.ai, ChatGPT (Skills) |
 | `<skill>-microsoft-copilot.zip` | même contenu, `SKILL.md` à la racine | Microsoft 365 Copilot (Agent Builder, Skills) |
-| `<skill>-connaissances.zip` | instructions à coller et fichiers à plat; documents du PFEQ réunis dans `pfeq.md` | GPT personnalisé, agent Copilot sans skills |
+| `<skill>-google-gemini.zip` | même contenu, `SKILL.md` à la racine | Google Gemini (page Compétences) |
+| `<skill>-connaissances.zip` | instructions à coller et fichiers à plat; chaque sous-dossier de `partage/` qui a un `index.md` est réuni en un fichier (`pfeq.md`, `programmes.md`) | GPT personnalisé, agent Copilot sans skills |
 
 Le `README.md` d'un skill n'est pas inclus dans les paquets : il s'adresse aux
 personnes qui consultent le dépôt.
@@ -99,7 +134,8 @@ Depuis GitHub :
 
 ```
 /plugin marketplace add SimonLuckenuik/apprentissages-scolaires-quebec
-/plugin install apprentissages-scolaires-quebec@apprentissages-scolaires-quebec
+/plugin install apprentissages-scolaires-quebec@apprentissages-quebec
+/plugin install apprentissages-collegiaux-quebec@apprentissages-quebec
 ```
 
 Pour tester une copie locale, remplacer le dépôt GitHub par le chemin du
@@ -115,15 +151,19 @@ claude plugin validate .
 claude plugin validate plugins/apprentissages-scolaires-quebec
 ```
 
+```powershell
+claude plugin validate plugins/apprentissages-collegiaux-quebec
+```
+
 ## 5. Ajouter ou modifier un skill
 
 1. Créer `plugins/<plugin>/skills/<nom>/SKILL.md`, avec `name: <nom>`
-   identique au nom du dossier. Le nom est unique dans tout le dépôt.
+   identique au nom du dossier. Le nom suit la convention de
+   [AGENTS.md](AGENTS.md) : `<préfixe>-<discipline ou fonction>[-<activité>]`.
 2. Écrire la `description` avec les phrases qui déclenchent le skill, en
    français.
-3. Commencer le corps par la section « Avant de commencer : le niveau
-   scolaire » (copier celle d'un autre skill) et citer
-   `../../partage/niveau-de-langage.md`.
+3. Commencer le corps par la section d'ouverture du plugin (copier celle d'un
+   autre skill du même plugin) et citer `../../partage/niveau-de-langage.md`.
 4. Placer le contenu long propre au skill dans `references/`, et le contenu
    utile à plusieurs skills dans `partage/`.
 5. Écrire le `README.md` du skill (modèle : un skill existant).
@@ -133,18 +173,51 @@ claude plugin validate plugins/apprentissages-scolaires-quebec
 
 ## 6. Ajouter un plugin au marketplace
 
-1. Créer `plugins/<plugin>/.claude-plugin/plugin.json`.
-2. Ajouter ses skills dans `plugins/<plugin>/skills/`, dont un
-   `guide-demarrage` propre au plugin.
-3. Ajouter ses références communes dans `plugins/<plugin>/partage/`.
-4. Ajouter une entrée dans `.claude-plugin/marketplace.json` avec
+1. Choisir le nom `apprentissages-<ordre>-quebec` et un préfixe de skill
+   court (voir [AGENTS.md](AGENTS.md)).
+2. Créer `plugins/<plugin>/.claude-plugin/plugin.json`, sans champ `version`.
+3. Ajouter le plugin au tableau `$PLUGINS` de `scripts/build.ps1`, avec son
+   préfixe et le titre de sa section d'ouverture.
+4. Créer `scripts/instructions-courtes/<préfixe>.md`.
+5. Ajouter ses références communes dans `plugins/<plugin>/partage/`, dont
+   `niveau-de-langage.md` et `ressources-quebecoises.md`.
+6. Ajouter ses skills dans `plugins/<plugin>/skills/`, dont un
+   `<préfixe>-guide-demarrage` avec un catalogue.
+7. Ajouter une entrée dans `.claude-plugin/marketplace.json` avec
    `"source": "./plugins/<plugin>"`, sans champ `version` (section 9).
+8. Ajouter ses skills au tableau des outils de `README.md` et les nouvelles
+   phrases aux guides de `plateformes/`.
 
-## 7. Mettre à jour les documents du PFEQ
+## 7. Mettre à jour les documents officiels
 
-Les fichiers de `partage/pfeq/` sont maintenus à la main. La marche à suivre
-et l'organisation du site Québec.ca sont décrites dans
-[docs/organisation-site-quebec-ca.md](docs/organisation-site-quebec-ca.md).
+1. Primaire et secondaire : les fichiers de `partage/pfeq/` sont maintenus à
+   la main. La marche à suivre et l'organisation du site Québec.ca sont
+   décrites dans
+   [docs/organisation-site-quebec-ca.md](docs/organisation-site-quebec-ca.md).
+2. Collégial : les fichiers de `partage/programmes/` donnent les liens vers
+   les devis du ministère de l'Enseignement supérieur et vers l'épreuve
+   uniforme de français. Les devis sont listés sur la page
+   [Programmes d'études préuniversitaires](https://www.quebec.ca/education/cegeps-colleges-prives/services/programmes/programmes-etudes-preuniversitaires).
+   Vérifie la version du devis et change la date « Liens vérifiés le ».
+3. Pour lire le contenu des documents et vérifier les fichiers `partage/`,
+   suis [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md) :
+   téléchargement des PDF, extraction du texte, sommaire par type de
+   document, vérification qu'aucun passage n'est recopié. Dans Claude Code et
+   Codex, le skill de dépôt `sommaires-documents-officiels` lance cette
+   procédure. Les PDF et leur texte restent locaux, ignorés par git. Seuls
+   les sommaires réécrits de `documents-officiels/sommaires/` sont versionnés.
+
+### 7.1 Skills de dépôt
+
+Un skill de dépôt aide les contributeurs. Il n'est dans aucun plugin et n'est
+pas distribué.
+
+1. Claude Code lit `.claude/skills/<nom>/SKILL.md`; Codex lit
+   `.agents/skills/<nom>/SKILL.md`. Mets la même copie aux deux endroits :
+   `build.ps1` le vérifie.
+2. Garde le `SKILL.md` court. Mets la procédure dans `docs/` et renvoie à
+   elle.
+3. Le nom ne prend pas de préfixe `scolaire-` ni `collegial-`.
 
 ## 8. Intégration continue
 

@@ -47,7 +47,7 @@ brièvement avec leur source, mais ne les reproduis pas.
   parents ou le personnel enseignant, documents sur l'élaboration d'un
   nouveau programme, versions dans une autre langue.
 - Utilité : au besoin seulement. Le feuillet pour les parents est utile au
-  skill `aide-parents`. Une « Précision des apprentissages » remplace ou
+  skill `scolaire-aide-parents`. Une « Précision des apprentissages » remplace ou
   complète la PDA dans sa discipline : consulte-la au même moment.
 
 ## 2. Quoi consulter, et quand

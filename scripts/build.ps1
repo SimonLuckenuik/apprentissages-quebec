@@ -1,5 +1,5 @@
 # Vérifie chaque skill de chaque plugin et construit les paquets autonomes pour
-# Claude.ai, ChatGPT et Microsoft 365 Copilot. Voir CONTRIBUER.md.
+# Claude.ai, ChatGPT, Microsoft 365 Copilot et Google Gemini. Voir CONTRIBUER.md.
 #
 # Dans le dépôt (et dans Claude Code), les références communes restent au
 # niveau du plugin, dans partage/, et les skills les citent par
@@ -14,15 +14,24 @@ $ErrorActionPreference = 'Stop'
 $racine = Split-Path -Parent $PSScriptRoot
 $dist = Join-Path $racine 'dist'
 $travail = Join-Path $dist '.travail'
-$modele = Join-Path $PSScriptRoot 'instructions-courtes.md'
+$dossierModeles = Join-Path $PSScriptRoot 'instructions-courtes'
 $readmePrincipal = Get-Content -Raw -Encoding utf8 (Join-Path $racine 'README.md')
 $utf8 = [System.Text.UTF8Encoding]::new($false)
 
 $LIMITE_SKILL = 20000        # Microsoft 365 Copilot : corps de SKILL.md
 $LIMITE_INSTRUCTIONS = 8000  # GPT personnalisé et agent Copilot : instructions
-$GUIDE = 'guide-demarrage'   # skill qui présente tous les autres
+$LIMITE_NOM = 64             # format Agent Skills : longueur du nom
 $PREFIXE_PARTAGE = '../../partage/'
-$SECTION_NIVEAU = '## Avant de commencer : le niveau scolaire'
+
+# Un plugin par ordre d'enseignement. Préfixe : début obligatoire du nom de
+# chaque skill (voir AGENTS.md). Section : titre obligatoire dans chaque SKILL.md.
+# Le guide de démarrage s'appelle <préfixe>-guide-demarrage. Le modèle
+# d'instructions courtes est scripts/instructions-courtes/<préfixe>.md.
+$PLUGINS = @{
+    'apprentissages-scolaires-quebec'  = @{ Prefixe = 'scolaire';  Section = '## Avant de commencer : le niveau scolaire' }
+    'apprentissages-collegiaux-quebec' = @{ Prefixe = 'collegial'; Section = '## Avant de commencer : le programme et le cours' }
+}
+$nomsVus = @{}
 
 # Tiret demi-cadratin (U+2013) et tiret cadratin (U+2014), interdits dans les textes
 $tirets = '[' + [char]0x2013 + [char]0x2014 + ']'
@@ -67,7 +76,50 @@ foreach ($dossierDoc in 'docs', 'plateformes') {
     }
 }
 
+# Sommaires réécrits des documents officiels (les PDF et le texte sont ignorés par git)
+$sommaires = Join-Path $racine 'documents-officiels/sommaires'
+if (Test-Path $sommaires) {
+    foreach ($f in Get-ChildItem -Recurse -File $sommaires -Filter *.md) {
+        Test-Texte $f.FullName "documents-officiels/sommaires/$($f.Name)"
+    }
+}
+
+# Skills de dépôt (non distribués) : la même copie pour Claude Code
+# (.claude/skills) et pour Codex (.agents/skills). Voir AGENTS.md.
+$skillsClaude = Join-Path $racine '.claude/skills'
+$skillsCodex = Join-Path $racine '.agents/skills'
+$nomsDepot = @(
+    foreach ($d in $skillsClaude, $skillsCodex) {
+        if (Test-Path $d) { Get-ChildItem -Directory $d | ForEach-Object Name }
+    }
+) | Sort-Object -Unique
+foreach ($nom in $nomsDepot) {
+    $copies = @($skillsClaude, $skillsCodex | ForEach-Object { Join-Path $_ "$nom/SKILL.md" })
+    $absentes = @($copies | Where-Object { -not (Test-Path $_) })
+    if ($absentes.Count -gt 0) {
+        $erreurs += "skill de dépôt ${nom} : SKILL.md absent de $($absentes -join ', ')"
+        continue
+    }
+    Test-Texte $copies[0] ".claude/skills/$nom/SKILL.md"
+    if ((Get-Content -Raw -Encoding utf8 $copies[0]) -cne (Get-Content -Raw -Encoding utf8 $copies[1])) {
+        $erreurs += "skill de dépôt ${nom} : les copies de .claude/skills et de .agents/skills diffèrent"
+    }
+}
+
 foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
+    $config = $PLUGINS[$plugin.Name]
+    if (-not $config) {
+        $erreurs += "$($plugin.Name) : plugin absent du tableau `$PLUGINS de build.ps1"
+        continue
+    }
+    $prefixe = $config.Prefixe
+    $GUIDE = "$prefixe-guide-demarrage"
+    $modele = Join-Path $dossierModeles "$prefixe.md"
+    if (-not (Test-Path $modele)) {
+        $erreurs += "$($plugin.Name) : modèle scripts/instructions-courtes/$prefixe.md introuvable"
+        continue
+    }
+    Test-Texte $modele "scripts/instructions-courtes/$prefixe.md"
     $skills = @(Get-ChildItem -Directory (Join-Path $plugin.FullName 'skills'))
     $partage = Join-Path $plugin.FullName 'partage'
     $aPartage = Test-Path $partage
@@ -78,26 +130,31 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         }
     }
 
-    # Documents du PFEQ réunis en un seul fichier pour les paquets de
-    # connaissances (les GPT personnalisés limitent le nombre de fichiers).
-    $pfeqReuni = $null
-    $dossierPfeq = Join-Path $partage 'pfeq'
-    if (Test-Path $dossierPfeq) {
-        $index = Join-Path $dossierPfeq 'index.md'
-        $morceaux = @(Get-Content -Raw -Encoding utf8 $index)
-        foreach ($f in Get-ChildItem -File $dossierPfeq -Filter *.md | Where-Object Name -ne 'index.md' | Sort-Object Name) {
-            $morceaux += (Get-Content -Raw -Encoding utf8 $f.FullName) -replace '(?m)^(#+) ', '#$1 '
-        }
-        # Dans le fichier réuni, les liens relatifs entre fichiers du dossier
-        # n'existent plus : on les remplace par un renvoi dans le même fichier.
-        # Ordre important : ressources-quebecoises.md garde son lien, car il
-        # est un fichier distinct dans le paquet.
-        $pfeqReuni = ($morceaux -join "`n").
-            Replace("lis`nd'abord [index.md](index.md), dans le même dossier.", "lis`nd'abord le début de ce fichier.")
-        $pfeqReuni = [regex]::Replace($pfeqReuni, '\[([a-z0-9-]+)\.md\]\(\1\.md\)', 'plus bas dans ce fichier').
-            Replace('../ressources-quebecoises.md', 'ressources-quebecoises.md')
-        if ($pfeqReuni -match '\]\((?!https?://|ressources-quebecoises\.md)[^)]*\)') {
-            $erreurs += "pfeq.md réuni : lien relatif non converti ($($Matches[0]))"
+    # Documents officiels (pfeq/, programmes/) : chaque sous-dossier de partage/
+    # qui a un index.md est réuni en un seul fichier <dossier>.md pour les
+    # paquets de connaissances (les GPT personnalisés limitent le nombre de
+    # fichiers).
+    $reunis = @{}
+    if ($aPartage) {
+        foreach ($dossierDocs in Get-ChildItem -Directory $partage) {
+            $index = Join-Path $dossierDocs.FullName 'index.md'
+            if (-not (Test-Path $index)) { continue }
+            $morceaux = @(Get-Content -Raw -Encoding utf8 $index)
+            foreach ($f in Get-ChildItem -File $dossierDocs.FullName -Filter *.md | Where-Object Name -ne 'index.md' | Sort-Object Name) {
+                $morceaux += (Get-Content -Raw -Encoding utf8 $f.FullName) -replace '(?m)^(#+) ', '#$1 '
+            }
+            # Dans le fichier réuni, les liens relatifs entre fichiers du dossier
+            # n'existent plus : on les remplace par un renvoi dans le même fichier.
+            # Ordre important : les fichiers de partage/ (../x.md) gardent leur
+            # lien, car ils sont des fichiers distincts dans le paquet.
+            $reuni = ($morceaux -join "`n").
+                Replace("lis`nd'abord [index.md](index.md), dans le même dossier.", "lis`nd'abord le début de ce fichier.")
+            $reuni = [regex]::Replace($reuni, '\[([a-z0-9-]+)\.md\]\(\1\.md\)', 'plus bas dans ce fichier')
+            $reuni = [regex]::Replace($reuni, '\]\(\.\./([a-z0-9-]+\.md)\)', '](${1})')
+            if ($reuni -match '\]\((?!https?://)(?![a-z0-9-]+\.md\))[^)]*\)') {
+                $erreurs += "$($dossierDocs.Name).md réuni : lien relatif non converti ($($Matches[0]))"
+            }
+            $reunis[$dossierDocs.Name] = $reuni
         }
     }
 
@@ -129,6 +186,18 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         $texte = Get-Content -Raw -Encoding utf8 $fichier
 
         # 2. Vérifications du skill
+        if (-not $nom.StartsWith("$prefixe-")) {
+            $erreurs += "${nom} : le nom doit commencer par « $prefixe- » (plugin $($plugin.Name))"
+        }
+        if ($nom.Length -gt $LIMITE_NOM -or $nom -notmatch '^[a-z0-9]+(-[a-z0-9]+)*$') {
+            $erreurs += "${nom} : nom invalide (minuscules, chiffres et tirets, $LIMITE_NOM caractères au plus)"
+        }
+        if ($nomsVus.ContainsKey($nom)) {
+            # Pas de paquet : il écraserait celui de l'autre plugin dans dist/
+            $erreurs += "${nom} : nom déjà utilisé dans le plugin $($nomsVus[$nom])"
+            continue
+        }
+        $nomsVus[$nom] = $plugin.Name
         if ((Get-Champ $texte 'name') -ne $nom) {
             $erreurs += "${nom} : le champ name ne correspond pas au nom du dossier"
         }
@@ -150,8 +219,8 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         if (-not $texte.Contains("${PREFIXE_PARTAGE}niveau-de-langage.md")) {
             $erreurs += "${nom} : doit citer ${PREFIXE_PARTAGE}niveau-de-langage.md"
         }
-        if (-not $texte.Contains($SECTION_NIVEAU)) {
-            $erreurs += "${nom} : section « Avant de commencer : le niveau scolaire » manquante"
+        if (-not $texte.Contains($config.Section)) {
+            $erreurs += "${nom} : section « $($config.Section.Substring(3)) » manquante"
         }
         if (-not (Test-Path (Join-Path $dossier.FullName 'README.md'))) {
             $erreurs += "${nom} : README.md manquant"
@@ -182,6 +251,11 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         Compress-Archive -Path (Join-Path $autonome '*') `
             -DestinationPath (Join-Path $dist "$nom-microsoft-copilot.zip")
 
+        # 5.1 Paquet Google Gemini (page Compétences) : même structure, SKILL.md
+        # à la racine du ZIP, nom distinct pour guider le grand public
+        Compress-Archive -Path (Join-Path $autonome '*') `
+            -DestinationPath (Join-Path $dist "$nom-google-gemini.zip")
+
         # 6. Paquet de connaissances : GPT personnalisé ou agent Copilot sans skills
         $texteInstr = (Get-Content -Raw -Encoding utf8 $modele).
             Replace('{{NOM}}', $nom).Replace('{{DESCRIPTION}}', $description)
@@ -190,15 +264,18 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         }
         $connaissances = Join-Path $dist "$nom-connaissances"
         New-Item -ItemType Directory -Force $connaissances | Out-Null
-        $texteConnaissances = [regex]::Replace($texteAutonome, 'references/pfeq/[a-z0-9-]+\.md', 'pfeq.md').
-            Replace('references/', '')
+        $texteConnaissances = $texteAutonome
+        foreach ($d in $reunis.Keys) {
+            $texteConnaissances = [regex]::Replace($texteConnaissances, "references/$d/[a-z0-9-]+\.md", "$d.md")
+        }
+        $texteConnaissances = $texteConnaissances.Replace('references/', '')
         Write-Texte (Join-Path $connaissances 'SKILL.md') $texteConnaissances
         if (Test-Path $refsAutonome) {
             Get-ChildItem -File $refsAutonome | Copy-Item -Destination $connaissances
             $refsPropres = Join-Path $dossier.FullName 'references'
             if (Test-Path $refsPropres) { Get-ChildItem -Recurse -File $refsPropres | Copy-Item -Destination $connaissances }
         }
-        if ($pfeqReuni) { Write-Texte (Join-Path $connaissances 'pfeq.md') $pfeqReuni }
+        foreach ($d in $reunis.Keys) { Write-Texte (Join-Path $connaissances "$d.md") $reunis[$d] }
         Write-Texte (Join-Path $connaissances 'INSTRUCTIONS-a-coller.md') $texteInstr
         Compress-Archive -Path (Join-Path $connaissances '*') `
             -DestinationPath (Join-Path $dist "$nom-connaissances.zip")
@@ -208,7 +285,6 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
     }
 }
 
-Test-Texte $modele 'scripts/instructions-courtes.md'
 Remove-Item -Recurse -Force $travail -Confirm:$false
 
 if ($erreurs.Count -gt 0) {

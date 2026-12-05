@@ -1,6 +1,7 @@
 # Installer les outils dans Claude
 
 Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
+(primaire et secondaire) et d'Apprentissages Collégiaux Québec (cégep)
 à Claude, l'assistant d'Anthropic. Aucune connaissance technique n'est
 nécessaire. Comptez environ 10 minutes.
 
@@ -17,14 +18,17 @@ nécessaire. Comptez environ 10 minutes.
 2. Choisissez la version la plus récente, marquée **Latest**. Dans sa
    section « Assets », téléchargez les
    fichiers dont le nom n'a pas de suffixe, par exemple :
-   1. `guide-demarrage.zip` (à installer en premier);
-   2. `tuteur-socratique.zip`;
+   1. le guide de démarrage, à installer en premier :
+      `scolaire-guide-demarrage.zip` (primaire et secondaire) ou
+      `collegial-guide-demarrage.zip` (cégep);
+   2. `scolaire-tuteur-socratique.zip` ou `collegial-tuteur-socratique.zip`;
    3. les autres selon vos besoins (voir la liste dans le
       [README](../README.md)).
 3. Ne décompressez pas les fichiers. Claude les veut en format ZIP.
 
-Les fichiers qui finissent par `-microsoft-copilot.zip` ou
-`-connaissances.zip` servent à d'autres plateformes. Ignorez-les ici.
+Les fichiers qui finissent par `-microsoft-copilot.zip`,
+`-google-gemini.zip` ou `-connaissances.zip` servent à d'autres plateformes.
+Ignorez-les ici.
 
 ## Étape 2 : activer la création de fichiers
 
@@ -54,6 +58,9 @@ Les noms des menus peuvent changer un peu selon la version de Claude.
 Ouvrez une nouvelle conversation et écrivez :
 
 > Comment utiliser Apprentissages Scolaires Québec?
+
+Pour le cégep, écrivez plutôt « Comment utiliser Apprentissages Collégiaux
+Québec? ».
 
 Claude présente les outils et demande le niveau scolaire de l'élève. Votre
 enfant peut ensuite envoyer une photo de ses pages et commencer à étudier.

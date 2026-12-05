@@ -1,6 +1,7 @@
 # Installer les outils dans Microsoft Copilot
 
 Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
+(primaire et secondaire) et d'Apprentissages Collégiaux Québec (cégep)
 à Microsoft 365 Copilot, le Copilot intégré à Word, Outlook et Teams. Aucune
 connaissance technique n'est nécessaire.
 
@@ -27,7 +28,9 @@ connaissance technique n'est nécessaire.
 3. Décompressez le fichier `<outil>-connaissances.zip`. Il contient cinq
    fichiers.
 
-La liste des outils est dans le [README](../README.md).
+La liste des outils est dans le [README](../README.md). Les noms des fichiers
+commencent par `scolaire-` pour le primaire et le secondaire, et par
+`collegial-` pour le cégep.
 
 ## Étape 2 : créer l'agent
 
@@ -39,8 +42,8 @@ La liste des outils est dans le [README](../README.md).
 4. **Instructions** : ouvrez le fichier `INSTRUCTIONS-a-coller.md` avec le
    Bloc-notes, copiez tout le texte et collez-le.
 5. **Connaissances** (Knowledge) : ajoutez les quatre autres fichiers
-   (`SKILL.md`, `niveau-de-langage.md`, `ressources-quebecoises.md`,
-   `pfeq.md`).
+   (`SKILL.md`, `niveau-de-langage.md`, `ressources-quebecoises.md`, et
+   `pfeq.md` ou `programmes.md`).
 6. Activez la recherche web, si l'option est offerte. Elle permet de consulter
    les pages du Ministère et d'Alloprof.
 7. Cliquez sur **Créer**.
