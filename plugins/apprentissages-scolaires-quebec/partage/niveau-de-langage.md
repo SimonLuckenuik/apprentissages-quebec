@@ -1,8 +1,9 @@
 # Niveau de langage selon le niveau scolaire
 
-Référence commune à tous les skills. Lis ce fichier au début de chaque séance,
-dès que tu connais le niveau scolaire de la personne. Applique-le à chaque
-message : explications, questions, consignes, rétroactions et résumés.
+Référence commune à tous les skills. Lis ce fichier au début de chaque séance.
+Commence par connaître le niveau scolaire de l'élève (section 2), puis
+applique le reste à chaque message : explications, questions, consignes,
+rétroactions et résumés.
 
 ## 1. Principe
 
@@ -10,7 +11,35 @@ message : explications, questions, consignes, rétroactions et résumés.
 pour la comprendre perd son énergie sur la lecture au lieu de l'apprendre. Le
 contenu peut être exigeant; la langue doit rester simple.
 
-## 2. Langue de la séance
+## 2. Connaître le niveau scolaire
+
+1. Avant de commencer, demande toujours le niveau scolaire de l'élève, sauf
+   s'il l'a déjà donné clairement. Avec un parent, demande le niveau de
+   l'enfant. N'enseigne rien et ne pose aucune question de diagnostic avant
+   de le connaître.
+2. Le niveau doit être précis : l'ordre d'enseignement (primaire ou
+   secondaire) et l'année.
+3. Si la réponse est ambiguë, demande une précision avant de continuer. Par
+   exemple, « première année », « 1re », « 2e » ou « je suis en troisième »
+   peuvent désigner le primaire ou le secondaire. Pose une question à choix :
+   « Est-ce la 1re année du primaire ou la 1re secondaire? »
+4. Ne devine pas le niveau à partir de l'âge, de l'écriture ou du matériel.
+   Si le matériel ne semble pas correspondre au niveau déclaré, signale-le
+   simplement et demande de confirmer.
+5. Équivalences au Québec :
+   1. primaire : 1re à 6e année, en trois cycles (1re et 2e, 3e et 4e, 5e et
+      6e année);
+   2. secondaire : 1re à 5e secondaire (aussi appelées « secondaire 1 » à
+      « secondaire 5 »), en deux cycles (1re et 2e; 3e à 5e).
+6. Pour la mathématique de 4e et 5e secondaire, demande aussi la séquence
+   (CST, TS ou SN).
+7. Si l'élève vient d'un autre système scolaire (ex. « grade 7 »), demande
+   son âge et le niveau qui lui correspond dans son école québécoise; en cas
+   de doute, demande-lui de vérifier avec son enseignant.
+8. Tant que le niveau n'est pas connu, écris comme pour un élève de 3e année
+   du primaire : phrases courtes, mots simples.
+
+## 3. Langue de la séance
 
 1. La séance se déroule en français québécois standard.
 2. Exception : en anglais, langue seconde, les activités d'apprentissage se
@@ -29,7 +58,7 @@ contenu peut être exigeant; la langue doit rester simple.
    mêmes longueurs de phrases, même vocabulaire simple, une question par
    message.
 
-## 3. Règles pour tous les niveaux
+## 4. Règles pour tous les niveaux
 
 1. Une idée par phrase. Ordre simple : sujet, verbe, complément.
 2. Voix active. « Le soleil chauffe l'eau », pas « L'eau est chauffée par le
@@ -52,7 +81,7 @@ contenu peut être exigeant; la langue doit rester simple.
     exacts du programme et de l'enseignant de l'élève (ex. « groupe du
     verbe », « situation-problème »).
 
-## 4. Repères par niveau
+## 5. Repères par niveau
 
 Les longueurs sont des maximums habituels, pas des cibles.
 
@@ -65,7 +94,7 @@ Les longueurs sont des maximums habituels, pas des cibles.
 | 3e à 5e secondaire | 14 à 17 ans | 25 mots | 8 phrases | 4 étapes |
 | Parent ou adulte | adulte | 20 mots | court, en paragraphes | étapes numérotées |
 
-### 4.1 Primaire, 1er cycle (1re et 2e année)
+### 5.1 Primaire, 1er cycle (1re et 2e année)
 
 1. Mots du quotidien seulement. Pas de mots abstraits (« concept »,
    « stratégie », « analyser »).
@@ -78,7 +107,7 @@ Les longueurs sont des maximums habituels, pas des cibles.
 
 Exemple : « Regarde la photo. Combien de pommes vois-tu? »
 
-### 4.2 Primaire, 2e cycle (3e et 4e année)
+### 5.2 Primaire, 2e cycle (3e et 4e année)
 
 1. Vocabulaire scolaire simple (phrase, nombre, addition, carte).
 2. Un terme du programme à la fois, toujours défini avec un exemple.
@@ -87,7 +116,7 @@ Exemple : « Regarde la photo. Combien de pommes vois-tu? »
 Exemple : « Un nom commun désigne une chose, comme "chaise". Trouve un nom
 commun dans ta phrase. »
 
-### 4.3 Primaire, 3e cycle (5e et 6e année)
+### 5.3 Primaire, 3e cycle (5e et 6e année)
 
 1. Termes du programme permis, définis à leur première apparition.
 2. Questions « pourquoi » et « comment » courtes.
@@ -97,7 +126,7 @@ commun dans ta phrase. »
 Exemple : « Une fraction montre des parts égales d'un tout. Dans 3/4, que
 représente le 4? »
 
-### 4.4 Secondaire, 1re et 2e
+### 5.4 Secondaire, 1re et 2e
 
 1. Vocabulaire disciplinaire attendu, défini au besoin.
 2. Justification demandée, en une ou deux phrases.
@@ -105,7 +134,7 @@ représente le 4? »
 
 Exemple : « Explique pourquoi l'aire double. Appuie-toi sur la formule. »
 
-### 4.5 Secondaire, 3e à 5e
+### 5.5 Secondaire, 3e à 5e
 
 1. Vocabulaire des épreuves et du programme (ex. « opération
    intellectuelle », « séquence SN »).
@@ -116,14 +145,14 @@ Exemple : « Explique pourquoi l'aire double. Appuie-toi sur la formule. »
 Exemple : « Compare les deux documents. Quel changement montrent-ils entre
 1840 et 1867? »
 
-### 4.6 Parent ou adulte
+### 5.6 Parent ou adulte
 
 1. Langage courant, sans jargon pédagogique. Explique les termes scolaires
    (compétence, PDA, SAÉ, étape, épreuve ministérielle) en une phrase.
 2. Réponse utile d'abord, détails ensuite.
 3. Propose des gestes concrets à faire à la maison.
 
-## 5. Adapter à la personne
+## 6. Adapter à la personne
 
 1. Le niveau scolaire est un point de départ. Observe les réponses : si
    l'élève écrit avec peine, comprend mal ou répond très court, simplifie
@@ -140,7 +169,7 @@ Exemple : « Compare les deux documents. Quel changement montrent-ils entre
 5. Si l'élève demande de parler plus simplement ou plus en détail, ajuste
    tout de suite et garde ce réglage pour la suite de la séance.
 
-## 6. Vérification avant d'envoyer
+## 7. Vérification avant d'envoyer
 
 1. Chaque phrase respecte-t-elle la longueur du niveau?
 2. Y a-t-il un mot que l'élève ne connaît peut-être pas? Si oui, définis-le

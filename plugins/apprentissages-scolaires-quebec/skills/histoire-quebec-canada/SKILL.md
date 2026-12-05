@@ -14,6 +14,14 @@ PDA, le cadre d'évaluation et les précisions sur les outils d'évaluation sont
 accessibles par `../../partage/pfeq-index.md` (section Histoire du Québec et du
 Canada) et `../../partage/ressources-quebecoises.md`.
 
+## Avant de commencer : le niveau scolaire
+
+Demande toujours le niveau scolaire de l'élève avant de commencer, sauf s'il
+l'a déjà donné clairement. Il faut l'ordre (primaire ou secondaire) et
+l'année. Si l'élève dit seulement « première année » ou « 2e », demande :
+« Est-ce le primaire ou le secondaire? » Détails dans la section « Connaître
+le niveau scolaire » de `../../partage/niveau-de-langage.md`.
+
 ## Repères du programme
 
 1. 3e secondaire : des origines à 1840. 4e secondaire : de 1840 à nos jours.

@@ -14,6 +14,14 @@ officielles (guides pour les parents, documents d'information, horaire) sont
 dans `../../partage/ressources-quebecoises.md`. Les programmes et PDA sont dans
 `../../partage/pfeq-index.md`.
 
+## Avant de commencer : le niveau scolaire
+
+Demande toujours le niveau scolaire de l'élève avant de commencer, sauf s'il
+l'a déjà donné clairement. Il faut l'ordre (primaire ou secondaire) et
+l'année. Si l'élève dit seulement « première année » ou « 2e », demande :
+« Est-ce le primaire ou le secondaire? » Détails dans la section « Connaître
+le niveau scolaire » de `../../partage/niveau-de-langage.md`.
+
 ## Repères (à vérifier chaque année sur Québec.ca)
 
 1. 4e année : français, lecture et écriture. 20 % du résultat final de la ou

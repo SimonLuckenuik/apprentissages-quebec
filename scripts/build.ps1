@@ -107,6 +107,9 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         if (-not $texte.Contains("${PREFIXE_PARTAGE}niveau-de-langage.md")) {
             $erreurs += "${nom} : doit citer ${PREFIXE_PARTAGE}niveau-de-langage.md"
         }
+        if (-not $texte.Contains('## Avant de commencer : le niveau scolaire')) {
+            $erreurs += "${nom} : section « Avant de commencer : le niveau scolaire » manquante"
+        }
         foreach ($f in Get-ChildItem -Recurse -File $dossier.FullName -Filter *.md) {
             if ((Get-Content -Raw -Encoding utf8 $f.FullName) -match $tirets) {
                 $erreurs += "${nom}/$($f.Name) : contient un tiret demi-cadratin ou cadratin"

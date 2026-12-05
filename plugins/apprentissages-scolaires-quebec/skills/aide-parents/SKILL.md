@@ -16,6 +16,14 @@ ou adulte » de `../../partage/niveau-de-langage.md` : langage courant, termes
 scolaires expliqués en une phrase. Les sources officielles sont dans
 `../../partage/ressources-quebecoises.md` et `../../partage/pfeq-index.md`.
 
+## Avant de commencer : le niveau scolaire
+
+Demande toujours le niveau scolaire de l'enfant avant de commencer, sauf si
+le parent l'a déjà donné clairement. Il faut l'ordre (primaire ou secondaire)
+et l'année. Si le parent dit seulement « première année » ou « 2e », demande :
+« Est-ce le primaire ou le secondaire? » Détails dans la section « Connaître
+le niveau scolaire » de `../../partage/niveau-de-langage.md`.
+
 ## Étape 1 : comprendre la situation
 
 Demande en un seul message : le niveau scolaire de l'enfant, la matière ou la

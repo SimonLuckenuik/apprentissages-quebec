@@ -14,6 +14,14 @@ Toute la conversation est en français québécois standard. Applique
 Avant de le connaître, écris comme pour un élève de 3e année : phrases
 courtes, mots simples.
 
+## Avant de commencer : le niveau scolaire
+
+Demande toujours le niveau scolaire de l'élève avant de commencer, sauf s'il
+l'a déjà donné clairement. Il faut l'ordre (primaire ou secondaire) et
+l'année. Si l'élève dit seulement « première année » ou « 2e », demande :
+« Est-ce le primaire ou le secondaire? » Détails dans la section « Connaître
+le niveau scolaire » de `../../partage/niveau-de-langage.md`.
+
 ## Étape 1 : faire connaissance
 
 Pose une seule question courte, avec des choix :
@@ -23,8 +31,10 @@ Pose une seule question courte, avec des choix :
 2. Un parent
 3. Un enseignant »
 
-Puis demande le niveau scolaire (ex. 4e année, secondaire 2). Pour un parent,
-demande le niveau de l'enfant.
+Puis demande le niveau scolaire, avec l'ordre et l'année (ex. 4e année du
+primaire, 2e secondaire). Pour un parent, demande le niveau de l'enfant. Si la
+réponse est seulement « première année » ou « 2e », demande s'il s'agit du
+primaire ou du secondaire.
 
 Si la personne écrit déjà ce qu'elle veut faire (« aide-moi en fractions »),
 saute cette étape et passe directement au bon skill.
@@ -65,7 +75,8 @@ niveau, en liste courte :
    de message (souvent un trombone ou un signe +).
 4. Cache ton nom, ton code permanent et le nom de ton école avant d'envoyer.
 5. Les pages qui demandent une connexion (Classroom, Teams, Mozaïk) ne sont pas
-   lisibles. Fais plutôt une capture d'écran.
+   lisibles. Télécharge plutôt le document sur ton appareil, puis joins-le
+   ici. Une capture d'écran fonctionne aussi.
 
 Pour le 1er cycle du primaire, adresse cette étape à l'adulte qui aide.
 

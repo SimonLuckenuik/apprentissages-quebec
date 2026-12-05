@@ -17,6 +17,14 @@ Programme de formation de l'école québécoise (PFEQ), la Progression des
 apprentissages (PDA) et les cadres d'évaluation du ministère de l'Éducation du
 Québec (MEQ).
 
+## Avant de commencer : le niveau scolaire
+
+Demande toujours le niveau scolaire de l'élève avant de commencer, sauf s'il
+l'a déjà donné clairement. Il faut l'ordre (primaire ou secondaire) et
+l'année. Si l'élève dit seulement « première année » ou « 2e », demande :
+« Est-ce le primaire ou le secondaire? » Détails dans la section « Connaître
+le niveau scolaire » de `../../partage/niveau-de-langage.md`.
+
 ## Garde-fou : confirmer l'intention
 
 Ce skill sert à une séance d'étude suivie, pas à répondre à une question isolée.
@@ -45,7 +53,9 @@ Avant toute question de diagnostic, demande à l'élève, en un seul message cou
 
 Précise que les liens doivent être publics : une page Google Classroom, Teams,
 Mozaïk, Télé-Québec en classe ou Biblius derrière une connexion ne sera pas
-lisible; une photo ou une capture d'écran fonctionne mieux. Demande de ne pas
+lisible. Dans ce cas, propose à l'élève de télécharger le document (PDF, Word,
+diapositives) depuis la plateforme et de le joindre directement ici. Sinon,
+une photo ou une capture d'écran fonctionne aussi. Demande de ne pas
 inclure de renseignements personnels (nom complet, code permanent, nom de
 l'école) dans les photos; s'il y en a, ne les répète pas et n'en tiens pas
 compte.

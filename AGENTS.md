@@ -148,15 +148,20 @@ phrases et des messages, le vocabulaire et le nombre d'étapes par consigne.
 1. Chaque skill cite `../../partage/niveau-de-langage.md` et demande de
    l'appliquer dès que le niveau scolaire est connu. Le script de
    construction refuse un skill qui ne le cite pas.
-2. Langue : français québécois standard, sauf en anglais, langue seconde, où
+2. Niveau scolaire : chaque skill commence par la section « Avant de
+   commencer : le niveau scolaire ». L'agent demande toujours le niveau avant
+   de commencer, avec l'ordre (primaire ou secondaire) et l'année, et fait
+   préciser une réponse ambiguë comme « première année ». Le script de
+   construction refuse un skill sans cette section.
+3. Langue : français québécois standard, sauf en anglais, langue seconde, où
    les activités se font en anglais. Avec un parent qui ne comprend ni le
    français ni l'anglais, la langue de son choix. Les règles de niveau de
    langage s'appliquent peu importe la langue.
-3. Les phrases des skills eux-mêmes restent simples : un agent imite le style
+4. Les phrases des skills eux-mêmes restent simples : un agent imite le style
    de ses instructions.
-4. Les exemples de questions dans un skill respectent les longueurs du niveau
+5. Les exemples de questions dans un skill respectent les longueurs du niveau
    visé.
-5. Toute modification de ce fichier touche tous les skills : la relire avec
+6. Toute modification de ce fichier touche tous les skills : la relire avec
    des exemples de chaque niveau.
 
 ## 8. Règles de rédaction
