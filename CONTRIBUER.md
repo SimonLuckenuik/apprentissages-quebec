@@ -153,7 +153,10 @@ Le workflow `.github/workflows/construire.yml` s'exécute à chaque poussée sur
 1. valide le marketplace et chaque plugin avec `claude plugin validate`;
 2. lance `scripts/build.ps1`;
 3. conserve les paquets comme artefact « paquets » de l'exécution;
-4. sur une étiquette `vX.Y.Z`, vérifie les versions, puis publie une version
+4. sur une poussée sur `main`, remplace la préversion GitHub « Dernière
+   construction » (étiquette `derniere-construction`) par une nouvelle, avec
+   les paquets. Elle n'est jamais marquée « Latest »;
+5. sur une étiquette `vX.Y.Z`, vérifie les versions, puis publie une version
    GitHub avec les paquets.
 
 ## 9. Publier une version
@@ -172,5 +175,7 @@ Le workflow `.github/workflows/construire.yml` s'exécute à chaque poussée sur
    git push origin v0.2.0
    ```
 
-Les guides d'installation du grand public renvoient à la page des versions :
-une nouvelle version y rend les paquets disponibles.
+Les guides d'installation du grand public renvoient à la page des versions.
+Ils demandent la version marquée « Latest », sinon « Dernière construction ».
+N'utilise pas l'étiquette `derniere-construction` pour autre chose : le
+workflow la supprime et la recrée à chaque poussée.

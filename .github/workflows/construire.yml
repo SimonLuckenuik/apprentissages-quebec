@@ -1,5 +1,6 @@
 # Vérifie le marketplace, les plugins et les skills, puis construit les paquets
-# pour Claude, ChatGPT et Microsoft 365 Copilot. Sur une étiquette vX.Y.Z,
+# pour Claude, ChatGPT et Microsoft 365 Copilot. À chaque poussée sur main,
+# remplace la préversion « Dernière construction ». Sur une étiquette vX.Y.Z,
 # publie une version GitHub avec les paquets en pièces jointes.
 
 name: Construire les paquets
@@ -88,3 +89,42 @@ jobs:
           gh release create "$GITHUB_REF_NAME" dist/*.zip \
             --title "Apprentissages Scolaires Québec $GITHUB_REF_NAME" \
             --generate-notes
+
+  publier-continu:
+    name: Publier la dernière construction
+    needs: construire
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: derniere-construction
+      cancel-in-progress: false
+    steps:
+      - name: Récupérer les paquets
+        uses: actions/download-artifact@v8
+        with:
+          name: paquets
+          path: dist
+
+      - name: Remplacer la préversion « Dernière construction »
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          gh release delete derniere-construction --cleanup-tag --yes || true
+          {
+            echo "Paquets construits automatiquement à partir de la branche main."
+            echo "Pour une version stable, prenez plutôt une version numérotée (vX.Y.Z)."
+            echo
+            echo "Commit : $GITHUB_SHA"
+            echo
+            echo "$MESSAGE"
+          } > notes.md
+          gh release create derniere-construction dist/*.zip \
+            --target "$GITHUB_SHA" \
+            --title "Dernière construction" \
+            --notes-file notes.md \
+            --prerelease \
+            --latest=false
