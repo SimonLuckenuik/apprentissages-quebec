@@ -1,0 +1,20 @@
+{
+  "name": "apprentissages-scolaires-quebec",
+  "owner": {
+    "name": "Simon Luckenuik"
+  },
+  "metadata": {
+    "description": "Plugins d'apprentissage en français pour les élèves du Québec, du primaire au secondaire.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "apprentissages-scolaires-quebec",
+      "source": "./plugins/apprentissages-scolaires-quebec",
+      "description": "Outils d'apprentissage en français pour les élèves du primaire et du secondaire au Québec, alignés sur le PFEQ et la Progression des apprentissages.",
+      "version": "0.1.0",
+      "category": "education",
+      "keywords": ["quebec", "education", "pfeq", "tutorat", "francais"]
+    }
+  ]
+}

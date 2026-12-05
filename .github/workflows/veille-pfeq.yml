@@ -1,0 +1,56 @@
+# Chaque mois, régénère l'index des documents du PFEQ à partir de Québec.ca.
+# Si des liens ont changé, ouvre une demande de tirage (pull request) à réviser.
+# Prérequis (activé) : Paramètres du dépôt, Actions, General,
+# « Allow GitHub Actions to create and approve pull requests ».
+
+name: Veille des documents du PFEQ
+
+on:
+  schedule:
+    - cron: "0 11 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  veille:
+    name: Régénérer l'index du PFEQ
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v7
+
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Régénérer l'index
+        run: |
+          pip install -r scripts/requirements.txt
+          python scripts/inventaire_pfeq.py
+
+      - name: Vérifier les skills
+        shell: pwsh
+        run: ./scripts/build.ps1
+
+      - name: Ouvrir une demande de tirage si l'index a changé
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- plugins; then
+            echo "Aucun changement dans les documents du PFEQ."
+            exit 0
+          fi
+          branche="veille-pfeq/$(date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branche"
+          git add plugins
+          git commit -m "Mise à jour de l'index des documents du PFEQ"
+          git push origin "$branche"
+          gh pr create \
+            --title "Mise à jour de l'index des documents du PFEQ" \
+            --body "Index régénéré automatiquement à partir de Québec.ca. Vérifier les liens ajoutés ou retirés avant de fusionner."
