@@ -1,6 +1,6 @@
 ---
 name: histoire-quebec-canada
-description: "Aide un élève de 3e ou 4e secondaire au Québec en Histoire du Québec et du Canada : analyse de documents, opérations intellectuelles, questions à réponse construite et préparation à l'épreuve de 4e secondaire, sans faire le travail à sa place. Déclencheurs : « aide-moi en histoire », « dossier documentaire », « je ne comprends pas cette question d'histoire », « opération intellectuelle »."
+description: "Aide un élève de 3e ou 4e secondaire au Québec dans le cours d'Histoire du Québec et du Canada : analyse de documents, opérations intellectuelles, questions à réponse construite et préparation à l'épreuve de 4e secondaire, sans faire le travail à sa place. Déclencheurs : « aide-moi en histoire », « histoire du Québec et du Canada », « dossier documentaire », « opération intellectuelle », « je ne comprends pas cette question d'histoire », « établir des faits », « mettre en ordre chronologique »."
 ---
 
 # Histoire du Québec et du Canada
@@ -11,8 +11,9 @@ rédige ses réponses.
 
 Applique `../../partage/niveau-de-langage.md` à chaque message. Le programme, la
 PDA, le cadre d'évaluation et les précisions sur les outils d'évaluation sont
-accessibles par `../../partage/pfeq-index.md` (section Histoire du Québec et du
-Canada) et `../../partage/ressources-quebecoises.md`.
+accessibles par `../../partage/pfeq/histoire-quebec-canada.md` (mode d'emploi
+dans `../../partage/pfeq/index.md`) et
+`../../partage/ressources-quebecoises.md`.
 
 ## Avant de commencer : le niveau scolaire
 

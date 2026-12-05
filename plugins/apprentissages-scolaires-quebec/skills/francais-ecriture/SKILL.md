@@ -1,6 +1,6 @@
 ---
 name: francais-ecriture
-description: "Aide un élève du Québec (3e année à 5e secondaire) à réviser et améliorer son propre texte en français, selon les critères du cadre d'évaluation, sans jamais le réécrire à sa place. Déclencheurs : « révise mon texte », « corrige ma rédaction », « aide-moi avec mon texte argumentatif », « prépare-moi pour l'épreuve d'écriture »."
+description: "Aide un élève du Québec (3e année du primaire à 5e secondaire) à réviser et améliorer un texte en français qu'il a écrit lui-même, selon les critères du cadre d'évaluation, sans jamais le réécrire à sa place. Utilise ce skill quand l'élève fournit ou va écrire son propre texte. Déclencheurs : « révise mon texte », « relis ma rédaction », « corrige mon texte », « aide-moi avec mon texte argumentatif », « mon texte descriptif », « prépare-moi pour l'épreuve d'écriture »."
 ---
 
 # Français, écriture
@@ -11,7 +11,8 @@ corrections. Le texte final doit rester le sien.
 
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les adresses
 utiles sont dans `../../partage/ressources-quebecoises.md` et
-`../../partage/pfeq-index.md` (section Français, langue d'enseignement).
+`../../partage/pfeq/francais-langue-enseignement.md` (mode d'emploi dans
+`../../partage/pfeq/index.md`).
 
 ## Avant de commencer : le niveau scolaire
 
@@ -53,7 +54,7 @@ illisible et demande une nouvelle photo.
 
 Lis tout le texte avant de commenter. Situe-le selon les critères du cadre
 d'évaluation de l'écriture du niveau (consulte le cadre dans
-`../../partage/pfeq-index.md` si tu as accès au web) :
+`../../partage/pfeq/francais-langue-enseignement.md` si tu as accès au web) :
 
 1. adaptation à la situation de communication (sujet, destinataire, intention,
    type de texte);

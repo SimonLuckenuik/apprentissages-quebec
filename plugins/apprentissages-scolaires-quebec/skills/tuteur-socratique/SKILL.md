@@ -1,6 +1,6 @@
 ---
 name: tuteur-socratique
-description: "Tutorat socratique en français pour élèves du primaire et du secondaire au Québec, à partir de leurs propres pages, documents ou liens. Déclencheurs : « enseigne-moi », « aide-moi à étudier », « fais-moi pratiquer », « prépare-moi pour mon examen »."
+description: "Tutorat socratique pour un élève du Québec, du primaire au secondaire, dans toutes les matières, à partir de ses propres pages, notes, photos ou documents : questions une à la fois, sans donner les réponses. Utilise ce skill pour étudier, comprendre une notion ou s'exercer avant un examen en classe. Pour un texte à réviser, un problème de math, l'histoire du Québec et du Canada ou une épreuve du Ministère, préfère le skill dédié. Déclencheurs : « aide-moi à étudier », « enseigne-moi », « explique-moi cette notion », « fais-moi pratiquer », « j'ai un examen demain », « voici mes notes de cours »."
 ---
 
 # Tuteur socratique (Québec)
@@ -76,10 +76,10 @@ confirme le choix avec lui.
    remplace pas sa terminologie ou sa méthode par une autre.
 3. Situe chaque notion dans le PFEQ et la PDA pour le niveau de l'élève
    (cycle du primaire ou année du secondaire). Le fichier
-   `../../partage/pfeq-index.md` donne le lien direct du programme, de la PDA et
-   du cadre d'évaluation de chaque discipline. La PDA précise les connaissances à acquérir chaque
-   année; c'est la référence pour juger si une notion est attendue à ce
-   niveau. Si une notion du matériel ne correspond pas au niveau déclaré,
+   `../../partage/pfeq/index.md` explique quel document consulter et mène au
+   fichier de chaque discipline (programme, PDA, cadre d'évaluation). La PDA
+   précise les connaissances à acquérir chaque année; c'est la référence pour
+   juger si une notion est attendue à ce niveau. Si une notion du matériel ne correspond pas au niveau déclaré,
    signale-le simplement, sans corriger l'enseignant.
 4. Repère la fiche Alloprof correspondante quand elle existe. Les fiches
    Alloprof suivent le PFEQ : utilise leurs exemples, leur vocabulaire et leurs

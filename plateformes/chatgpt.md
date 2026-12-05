@@ -1,31 +1,81 @@
-# Installer dans ChatGPT
+# Installer les outils dans ChatGPT
 
-Préparer les paquets : `pwsh scripts/build.ps1` (résultat dans `dist/`).
+Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
+à ChatGPT. Aucune connaissance technique n'est nécessaire.
 
-## Option 1 : Skills (forfaits Business, Enterprise, Edu, Healthcare)
+Il y a deux façons de faire. Choisissez selon votre forfait ChatGPT :
 
-Les Skills de ChatGPT suivent le même format ouvert `SKILL.md` que Claude.
+| Votre forfait | Façon de faire |
+| --- | --- |
+| Business, Enterprise, Edu (souvent un compte d'école ou de travail) | Option 1 : les Skills |
+| Plus ou Pro (compte personnel payant) | Option 2 : un GPT personnalisé |
+| Gratuit | Non disponible pour le moment |
 
-1. Dans la barre latérale, ouvrir Plugins, puis l'onglet Skills.
-2. Ajouter, puis Téléverser depuis l'ordinateur.
-3. Choisir `dist/tuteur-socratique.zip` (le dossier complet, pour inclure
-   `references/`).
-4. Attendre la fin de l'analyse automatique du fichier.
+## Étape commune : télécharger les fichiers
 
-Dans un espace de travail, un administrateur doit avoir activé les Skills et le
-téléversement de Skills.
+1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-scolaires-quebec/releases).
+2. Dans la version la plus récente, section « Assets », téléchargez les
+   fichiers de l'outil voulu :
+   1. pour l'option 1 : `<outil>.zip` (ex. `tuteur-socratique.zip`);
+   2. pour l'option 2 : `<outil>-connaissances.zip`
+      (ex. `tuteur-socratique-connaissances.zip`).
 
-## Option 2 : GPT personnalisé (tous les forfaits payants)
+La liste des outils est dans le [README](../README.md).
 
-1. Explorer les GPT, puis Créer, onglet Configurer.
-2. Nom : Tuteur socratique (Québec).
-3. Instructions : coller le contenu de
-   `dist/tuteur-socratique-connaissances/INSTRUCTIONS-a-coller.md`
-   (moins de 8 000 caractères).
-4. Connaissances : téléverser `SKILL.md` et `ressources-quebecoises.md` du même
-   dossier.
-5. Fonctionnalités : activer la recherche web (pour Québec.ca et Alloprof).
-   L'analyse d'images est incluse.
+## Option 1 : les Skills
 
-Les menus de ChatGPT changent souvent : vérifier l'article d'aide
-« Skills in ChatGPT » (help.openai.com) en cas de doute.
+Un « skill » est un ensemble d'instructions que ChatGPT suit pour aider votre
+enfant.
+
+1. Dans la barre de gauche, ouvrez **Plugins**, puis l'onglet **Skills**.
+2. Cliquez sur **Ajouter**, puis **Téléverser depuis l'ordinateur** (Upload
+   from your computer).
+3. Choisissez le fichier ZIP, sans le décompresser.
+4. Attendez la fin de la vérification automatique du fichier.
+5. Recommencez pour chaque outil. Commencez par `guide-demarrage.zip`.
+
+Avec un compte d'école ou de travail, l'administrateur doit avoir activé les
+Skills. Si l'option n'apparaît pas, demandez-lui.
+
+## Option 2 : un GPT personnalisé
+
+Un GPT personnalisé est une version de ChatGPT préparée pour un usage précis.
+On en crée un par outil. Commencez par le Tuteur socratique.
+
+1. Décompressez le fichier `<outil>-connaissances.zip`. Il contient cinq
+   fichiers.
+2. Dans ChatGPT, ouvrez **Explorer les GPT**, puis **Créer**.
+3. Choisissez l'onglet **Configurer**.
+4. **Nom** : par exemple « Tuteur socratique (Québec) ».
+5. **Instructions** : ouvrez le fichier `INSTRUCTIONS-a-coller.md` avec le
+   Bloc-notes, copiez tout le texte et collez-le.
+6. **Connaissances** : ajoutez les quatre autres fichiers (`SKILL.md`,
+   `niveau-de-langage.md`, `ressources-quebecoises.md`, `pfeq.md`).
+7. **Fonctionnalités** : cochez la recherche web. Elle permet de consulter les
+   pages du Ministère et d'Alloprof.
+8. Cliquez sur **Créer**, puis choisissez qui peut l'utiliser (vous seul, ou
+   les personnes qui ont le lien).
+
+## Essayer
+
+1. Avec l'option 1, ouvrez une nouvelle conversation et écrivez :
+
+   > Comment utiliser Apprentissages Scolaires Québec?
+
+2. Avec l'option 2, ouvrez votre GPT et écrivez une phrase pour commencer
+   l'outil choisi, par exemple :
+
+   > Aide-moi à étudier.
+
+ChatGPT demande le niveau scolaire de l'élève, puis propose de commencer. Les
+phrases pour commencer chaque outil sont dans le [README](../README.md).
+
+## En cas de problème
+
+1. **Je ne vois pas Plugins ou Skills.** Votre forfait n'offre peut-être pas
+   les Skills. Utilisez l'option 2.
+2. **Je ne peux pas créer de GPT.** La création de GPT demande un forfait
+   payant.
+
+Les menus de ChatGPT changent souvent. Aide officielle d'OpenAI :
+[Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).

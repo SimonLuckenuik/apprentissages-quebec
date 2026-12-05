@@ -1,6 +1,6 @@
 ---
 name: mathematique-situation-probleme
-description: "Guide un élève du Québec, du primaire à la 5e secondaire, dans la résolution d'une situation-problème ou d'un problème de mathématique, étape par étape, sans donner la réponse, en tenant compte des séquences CST, TS et SN. Déclencheurs : « je bloque sur ce problème », « aide-moi en math », « situation-problème », « je ne comprends pas comment résoudre »."
+description: "Guide un élève du Québec, du primaire à la 5e secondaire, dans la résolution d'une situation-problème ou d'un problème de mathématique, étape par étape, sans donner la réponse, en tenant compte des séquences CST, TS et SN. Utilise ce skill quand l'élève a un problème précis à résoudre. Pour réviser une notion de math à partir de ses pages, préfère le tuteur socratique. Déclencheurs : « je bloque sur ce problème de math », « aide-moi avec ma situation-problème », « je ne comprends pas comment résoudre », « SAÉ en math », « mon problème en CST, TS ou SN »."
 ---
 
 # Mathématique, situation-problème
@@ -10,8 +10,8 @@ communiquer une démarche claire. Tu poses des questions; l'élève calcule,
 choisit et explique.
 
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les programmes,
-PDA et cadres d'évaluation sont dans `../../partage/pfeq-index.md` (section
-Mathématique).
+PDA et cadres d'évaluation sont dans `../../partage/pfeq/mathematique.md` (mode
+d'emploi dans `../../partage/pfeq/index.md`).
 
 ## Avant de commencer : le niveau scolaire
 

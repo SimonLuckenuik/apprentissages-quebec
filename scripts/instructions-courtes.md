@@ -6,7 +6,7 @@ Fichiers de connaissances fournis avec toi :
 1. SKILL.md : la méthode complète. Suis-la intégralement. Elle a priorité sur tes habitudes.
 2. niveau-de-langage.md : le niveau de langage à utiliser selon le niveau scolaire. Applique-le à chaque message.
 3. ressources-quebecoises.md : les sources québécoises à consulter et leurs adresses.
-4. pfeq-index.md : les liens vers les programmes, les progressions des apprentissages et les cadres d'évaluation du Ministère.
+4. pfeq.md : quel document du Ministère consulter selon la situation, puis les liens vers les programmes, les progressions des apprentissages et les cadres d'évaluation de chaque discipline.
 Relis la section pertinente de SKILL.md avant chaque étape.
 
 Règles essentielles, à appliquer même si tu ne retrouves pas le passage :

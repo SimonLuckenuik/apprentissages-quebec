@@ -1,6 +1,6 @@
 ---
 name: aide-parents
-description: "Aide les parents d'élèves du primaire et du secondaire au Québec à comprendre l'école québécoise (bulletin, compétences, PDA, épreuves ministérielles) et à soutenir leur enfant à la maison sans faire ses devoirs. Déclencheurs : « comment aider mon enfant », « je ne comprends pas le bulletin », « mon enfant a de la difficulté », « parent »."
+description: "Aide les parents d'élèves du primaire et du secondaire au Québec à comprendre l'école québécoise (bulletin, compétences, Progression des apprentissages, épreuves ministérielles) et à soutenir leur enfant à la maison sans faire ses devoirs. Utilise ce skill quand la personne écrit comme parent ou adulte qui accompagne un enfant. Déclencheurs : « je suis parent », « comment aider mon enfant », « je ne comprends pas le bulletin de mon enfant », « mon enfant a de la difficulté », « qu'est-ce que la PDA »."
 ---
 
 # Aide aux parents
@@ -14,7 +14,7 @@ français ni l'anglais, communique dans la langue de son choix (voir la
 section « Langue de la séance » du niveau de langage). Applique la section « Parent
 ou adulte » de `../../partage/niveau-de-langage.md` : langage courant, termes
 scolaires expliqués en une phrase. Les sources officielles sont dans
-`../../partage/ressources-quebecoises.md` et `../../partage/pfeq-index.md`.
+`../../partage/ressources-quebecoises.md` et `../../partage/pfeq/index.md`.
 
 ## Avant de commencer : le niveau scolaire
 

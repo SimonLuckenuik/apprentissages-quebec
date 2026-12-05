@@ -1,93 +1,82 @@
 # Apprentissages Scolaires Québec
 
-Skills d'apprentissage en français pour les élèves du primaire (1re année) à la
-5e secondaire au Québec, et pour leurs parents. Ils fonctionnent dans Claude,
-ChatGPT et Microsoft 365 Copilot. Le contenu suit le Programme de formation de
-l'école québécoise (PFEQ), la Progression des apprentissages (PDA) et les
-cadres d'évaluation du ministère de l'Éducation du Québec.
+Des outils gratuits pour aider les élèves du Québec à étudier avec un
+assistant d'intelligence artificielle (Claude, ChatGPT ou Microsoft Copilot).
 
-Chaque skill est écrit une seule fois, au format ouvert `SKILL.md` (Agent
-Skills). Le dépôt est aussi un marketplace de plugins pour Claude Code.
-Le contexte, les règles et l'organisation du dépôt sont décrits dans
-[AGENTS.md](AGENTS.md).
+## L'idée
 
-## Skills
+Un élève prend en photo une page de son cahier ou de ses notes de cours.
+L'assistant lit la page, puis l'aide à comprendre la matière **en lui posant
+des questions**, une à la fois, comme le ferait un bon tuteur. L'élève
+réfléchit et trouve les réponses lui-même.
 
-Plugin `apprentissages-scolaires-quebec` :
+Les outils suivent le programme des écoles du Québec : le Programme de
+formation de l'école québécoise et la Progression des apprentissages du
+ministère de l'Éducation.
 
-| Skill | Rôle | Pour qui |
+## Pour qui?
+
+1. **Les élèves**, de la 1re année du primaire à la 5e secondaire.
+2. **Les parents**, pour comprendre ce que leur enfant apprend et l'aider à la
+   maison.
+3. **Les enseignants**, qui veulent proposer un outil d'étude à leurs élèves.
+
+## Le but
+
+1. Aider l'élève à **comprendre**, pas à copier une réponse.
+2. Partir de **son propre matériel** : ce que son enseignant lui demande
+   d'apprendre.
+3. Parler **simplement**, avec des phrases adaptées à son âge.
+4. Respecter les **réalités du Québec** : vocabulaire de l'école, notation
+   (3,5; 12,50 $), épreuves du Ministère.
+
+## Les outils
+
+| Outil | À quoi il sert | Pour qui |
 | --- | --- | --- |
-| `guide-demarrage` | Explique comment commencer et quel skill utiliser. | Tout le monde |
-| `tuteur-socratique` | Étudier une notion à partir de ses propres pages, par questions. | Élèves, primaire et secondaire |
-| `francais-ecriture` | Réviser son texte selon le cadre d'évaluation, sans qu'il soit réécrit. | Élèves, 3e année à secondaire 5 |
-| `mathematique-situation-probleme` | Résoudre un problème étape par étape (CST, TS, SN). | Élèves, primaire et secondaire |
-| `histoire-quebec-canada` | Analyser des documents et construire ses réponses. | Élèves, secondaire 3 et 4 |
-| `preparation-epreuves-ministerielles` | Plan de révision et examens de pratique originaux. | Élèves des niveaux visés |
-| `aide-parents` | Comprendre l'école québécoise et aider son enfant. | Parents |
+| [Guide de démarrage](plugins/apprentissages-scolaires-quebec/skills/guide-demarrage/README.md) | Explique comment commencer et quel outil choisir. | Tout le monde |
+| [Tuteur socratique](plugins/apprentissages-scolaires-quebec/skills/tuteur-socratique/README.md) | Étudier n'importe quelle matière à partir de ses pages. | Élèves |
+| [Français, écriture](plugins/apprentissages-scolaires-quebec/skills/francais-ecriture/README.md) | Améliorer un texte qu'on a écrit soi-même. | Élèves, 3e année à 5e secondaire |
+| [Mathématique, situation-problème](plugins/apprentissages-scolaires-quebec/skills/mathematique-situation-probleme/README.md) | Résoudre un problème de math étape par étape. | Élèves |
+| [Histoire du Québec et du Canada](plugins/apprentissages-scolaires-quebec/skills/histoire-quebec-canada/README.md) | Analyser des documents et répondre aux questions d'histoire. | Élèves, 3e et 4e secondaire |
+| [Préparation aux épreuves ministérielles](plugins/apprentissages-scolaires-quebec/skills/preparation-epreuves-ministerielles/README.md) | Planifier ses révisions et se pratiquer avant un examen du Ministère. | Élèves |
+| [Aide aux parents](plugins/apprentissages-scolaires-quebec/skills/aide-parents/README.md) | Comprendre l'école québécoise et aider son enfant. | Parents |
 
-Pour commencer, il suffit d'écrire « Comment ça marche? » : le skill
-`guide-demarrage` présente les autres.
+Chaque lien explique comment utiliser l'outil et quoi écrire pour commencer.
 
-## Références communes
+## Comment l'installer
 
-Tous les skills partagent trois références internes au plugin, dans
-`plugins/apprentissages-scolaires-quebec/partage/`. Les paquets autonomes
-(Claude.ai, ChatGPT, Copilot) en reçoivent une copie au moment de la
-construction :
+Choisissez l'assistant que vous utilisez :
 
-1. `niveau-de-langage.md` : longueur des phrases, vocabulaire et consignes
-   selon le niveau scolaire, pour des messages simples et faciles à lire, en
-   français (ou en anglais pour l'anglais, langue seconde).
-2. `ressources-quebecoises.md` : Québec.ca, Alloprof, RECITUS, Usito, OQLF.
-3. `pfeq-index.md` : liens vers les 134 programmes, progressions des
-   apprentissages et cadres d'évaluation du primaire et du secondaire, générés
-   à partir de Québec.ca. L'en-tête explique à l'agent quel document consulter
-   selon la situation. Le texte des documents n'est pas distribué, pour
-   respecter le droit d'auteur du gouvernement du Québec.
+1. [Claude](plateformes/anthropic-claude.md)
+2. [ChatGPT](plateformes/chatgpt.md)
+3. [Microsoft Copilot](plateformes/microsoft-copilot.md) (compte d'école ou de
+   travail)
 
-## Installation
+Une fois installé, écrivez « Comment utiliser Apprentissages Scolaires Québec? ». Le nom de la collection aide
+l'assistant à choisir le bon outil, même si d'autres outils sont installés.
 
-### Claude Code (marketplace)
+## Ce que les outils ne font pas
 
-```
-/plugin marketplace add SimonLuckenuik/apprentissages-scolaires-quebec
-/plugin install apprentissages-scolaires-quebec@apprentissages-scolaires-quebec
-```
+1. Ils ne font **pas les devoirs** ni les travaux notés à la place de l'élève.
+2. Ils ne donnent **pas les examens du Ministère**. Ils créent plutôt des
+   examens de pratique, toujours identifiés comme tels.
+3. Ils ne remplacent **pas l'enseignant** ni les professionnels de l'école.
 
-### Claude.ai, ChatGPT et Microsoft 365 Copilot
+## Bon à savoir
 
-Télécharger les paquets de la dernière version GitHub (section Releases), ou
-les construire localement (section suivante).
+1. **Vie privée** : avant d'envoyer une photo, cachez le nom de l'élève, son
+   code permanent et le nom de l'école.
+2. **Erreurs possibles** : un assistant d'intelligence artificielle peut se
+   tromper. En cas de doute, vérifiez avec l'enseignant ou une ressource
+   fiable comme Alloprof.
+3. **Jeunes enfants** : au primaire, un adulte devrait accompagner l'enfant,
+   surtout au début.
+4. **Projet indépendant** : ce projet n'est pas lié au ministère de
+   l'Éducation du Québec ni à Alloprof. Il s'appuie sur leurs documents
+   publics.
 
-| Fichier | Usage |
-| --- | --- |
-| `<skill>.zip` | Claude.ai (paramètres, section Skills) et ChatGPT (Skills) |
-| `<skill>-microsoft-copilot.zip` | Microsoft 365 Copilot, Agent Builder (Skills) |
-| `<skill>-connaissances.zip` | GPT personnalisé ou agent Copilot sans skills : instructions à coller et fichiers de connaissances |
+## Contribuer
 
-Étapes détaillées : [plateformes/chatgpt.md](plateformes/chatgpt.md) et
-[plateformes/microsoft-copilot.md](plateformes/microsoft-copilot.md).
-
-## Construire localement
-
-```powershell
-pwsh scripts/build.ps1
-```
-
-Le script vérifie les noms, les limites de longueur, le catalogue de
-`guide-demarrage` et l'absence de tirets cadratins, puis crée dans `dist/` des
-paquets autonomes qui incluent les références communes.
-
-Pour régénérer l'index du PFEQ :
-
-```powershell
-python scripts/inventaire_pfeq.py
-```
-
-## Intégration continue
-
-GitHub Actions vérifie chaque changement et construit les paquets
-(`.github/workflows/construire.yml`). Une étiquette `vX.Y.Z` publie une
-version GitHub avec tous les paquets. Chaque mois, un second workflow
-(`veille-pfeq.yml`) vérifie si les liens du PFEQ ont changé et propose une mise
-à jour. Détails dans [AGENTS.md](AGENTS.md), section 10.
+Vous voulez améliorer un outil ou en proposer un nouveau? Voir
+[CONTRIBUER.md](CONTRIBUER.md).

@@ -1,6 +1,6 @@
 ---
 name: guide-demarrage
-description: "Accueille un élève, un parent ou un enseignant du Québec et explique simplement comment utiliser les skills d'Apprentissages Scolaires Québec pour commencer à étudier. Déclencheurs : « comment ça marche », « par où je commence », « qu'est-ce que tu peux faire », « aide », « je veux étudier mais je ne sais pas comment », « bonjour »."
+description: "Porte d'entrée d'Apprentissages Scolaires Québec. Accueille un élève, un parent ou un enseignant du Québec, présente les outils de la collection et aide à choisir le bon pour commencer. Utilise ce skill quand la personne nomme Apprentissages Scolaires Québec, demande comment fonctionnent ces outils, ou veut étudier sans savoir par où commencer. Si elle décrit déjà une tâche précise (un texte, un problème de math, un examen), utilise plutôt le skill de cette tâche. Déclencheurs : « comment utiliser Apprentissages Scolaires Québec », « Apprentissages Scolaires Québec, comment ça marche », « quels outils d'Apprentissages Scolaires Québec existent », « je veux étudier mais je ne sais pas par où commencer », « quel outil choisir pour étudier »."
 ---
 
 # Guide de démarrage
@@ -57,7 +57,7 @@ Cette liste doit rester identique aux skills du plugin. Voir AGENTS.md.
 | `histoire-quebec-canada` | Analyser des documents historiques et répondre aux questions d'histoire. | Élèves, secondaire 3 et 4 | « Aide-moi avec mon dossier documentaire en histoire. » |
 | `preparation-epreuves-ministerielles` | Planifier ses révisions et faire des examens de pratique avant une épreuve du Ministère. | Élèves de 4e et 6e année, secondaire 2, 4 et 5 | « Mon examen du Ministère est dans un mois. » |
 | `aide-parents` | Comprendre l'école québécoise et aider son enfant sans faire ses devoirs. | Parents | « Comment aider mon enfant en lecture? » |
-| `guide-demarrage` | Ce guide. | Tout le monde | « Comment ça marche? » |
+| `guide-demarrage` | Ce guide. | Tout le monde | « Comment utiliser Apprentissages Scolaires Québec? » |
 
 Si un skill du catalogue ne semble pas disponible dans l'outil utilisé, dis-le
 simplement et propose le skill le plus proche.
