@@ -112,7 +112,7 @@ Avant de terminer un changement, vérifie cette liste.
 | les paquets produits ou leur nom | `plateformes/*.md` et `CONTRIBUER.md` |
 | les menus d'une plateforme | le guide correspondant dans `plateformes/` |
 | la structure du dépôt ou le script de construction | `CONTRIBUER.md` et, au besoin, ce fichier |
-| ce qui est publié aux utilisateurs | la `version` dans `plugin.json` et `marketplace.json`, puis une étiquette (voir `CONTRIBUER.md`) |
+| la série de versions (ex. passer à 0.2) | le fichier `VERSION`. Chaque poussée sur `main` publie une version numérotée. N'ajoute pas de `version` dans `plugin.json` ni `marketplace.json` (voir `CONTRIBUER.md`) |
 
 `scripts/build.ps1` vérifie automatiquement une partie de ces règles : skill
 absent du catalogue de `guide-demarrage`, `README.md` de skill manquant, skill

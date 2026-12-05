@@ -14,8 +14,8 @@ Il y a deux façons de faire. Choisissez selon votre forfait ChatGPT :
 ## Étape commune : télécharger les fichiers
 
 1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-scolaires-quebec/releases).
-2. Choisissez la version marquée **Latest**. S'il n'y en a pas, prenez
-   « Dernière construction ». Dans sa section « Assets », téléchargez les
+2. Choisissez la version la plus récente, marquée **Latest**. Dans sa
+   section « Assets », téléchargez les
    fichiers de l'outil voulu :
    1. pour l'option 1 : `<outil>.zip` (ex. `tuteur-socratique.zip`);
    2. pour l'option 2 : `<outil>-connaissances.zip`

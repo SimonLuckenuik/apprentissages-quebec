@@ -26,6 +26,7 @@ README.md                  présentation pour le grand public
 CONTRIBUER.md              ce guide
 AGENTS.md                  contexte et règles de travail (agents et personnes)
 CLAUDE.md                  renvoie à AGENTS.md pour Claude Code
+VERSION                    début du numéro de version (X.Y)
 .claude-plugin/
   marketplace.json         catalogue des plugins
 .github/workflows/
@@ -137,7 +138,7 @@ claude plugin validate plugins/apprentissages-scolaires-quebec
    `guide-demarrage` propre au plugin.
 3. Ajouter ses références communes dans `plugins/<plugin>/partage/`.
 4. Ajouter une entrée dans `.claude-plugin/marketplace.json` avec
-   `"source": "./plugins/<plugin>"` et la même `version`.
+   `"source": "./plugins/<plugin>"`, sans champ `version` (section 9).
 
 ## 7. Mettre à jour les documents du PFEQ
 
@@ -148,34 +149,30 @@ et l'organisation du site Québec.ca sont décrites dans
 ## 8. Intégration continue
 
 Le workflow `.github/workflows/construire.yml` s'exécute à chaque poussée sur
-`main`, à chaque demande de tirage, à chaque étiquette `v*` et à la demande :
+`main`, à chaque demande de tirage et à la demande :
 
 1. valide le marketplace et chaque plugin avec `claude plugin validate`;
 2. lance `scripts/build.ps1`;
 3. conserve les paquets comme artefact « paquets » de l'exécution;
-4. sur une poussée sur `main`, remplace la préversion GitHub « Dernière
-   construction » (étiquette `derniere-construction`) par une nouvelle, avec
-   les paquets. Elle n'est jamais marquée « Latest »;
-5. sur une étiquette `vX.Y.Z`, vérifie les versions, puis publie une version
-   GitHub avec les paquets.
+4. sur une poussée sur `main`, publie une version GitHub numérotée avec les
+   paquets en pièces jointes (section 9).
 
-## 9. Publier une version
+Sur `main`, une construction en cours n'est jamais annulée : chaque poussée
+produit sa version.
 
-1. Augmenter `version` dans `plugins/<plugin>/.claude-plugin/plugin.json` et
-   dans l'entrée du plugin de `.claude-plugin/marketplace.json`. Sans ce
-   changement, les installations existantes ne voient pas la mise à jour.
-2. Valider les changements sur `main`.
-3. Créer et pousser l'étiquette :
+## 9. Versions
 
-   ```powershell
-   git tag v0.2.0
-   ```
+1. Chaque poussée sur `main` dont la construction réussit crée une version
+   GitHub `vX.Y.N`, marquée « Latest », avec une étiquette du même nom.
+   1.1. `X.Y` vient du fichier `VERSION` à la racine (ex. `0.1`).
+   1.2. `N` part de 0 et augmente de 1 à chaque version de la série `X.Y`.
+2. Pour changer de série (ex. de `0.1` à `0.2` ou `1.0`), modifie `VERSION`.
+   La prochaine poussée crée `v0.2.0`.
+3. Ne crée pas d'étiquette `v*` à la main : le workflow les numérote.
+4. `plugin.json` et `marketplace.json` n'ont pas de champ `version`. Claude
+   Code suit alors les commits : les installations voient chaque mise à jour,
+   sans qu'on change un numéro. N'ajoute pas ce champ, sinon les utilisateurs
+   restent sur l'ancienne copie tant que le numéro ne change pas.
 
-   ```powershell
-   git push origin v0.2.0
-   ```
-
-Les guides d'installation du grand public renvoient à la page des versions.
-Ils demandent la version marquée « Latest », sinon « Dernière construction ».
-N'utilise pas l'étiquette `derniere-construction` pour autre chose : le
-workflow la supprime et la recrée à chaque poussée.
+Les guides d'installation du grand public renvoient à la page des versions et
+demandent la version marquée « Latest ».

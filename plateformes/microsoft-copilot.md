@@ -18,8 +18,8 @@ connaissance technique n'est nécessaire.
 ## Étape 1 : télécharger les fichiers
 
 1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-scolaires-quebec/releases).
-2. Choisissez la version marquée **Latest**. S'il n'y en a pas, prenez
-   « Dernière construction ». Dans sa section « Assets », téléchargez pour
+2. Choisissez la version la plus récente, marquée **Latest**. Dans sa
+   section « Assets », téléchargez pour
    l'outil voulu :
    1. `<outil>-connaissances.zip` (toujours);
    2. `<outil>-microsoft-copilot.zip` (seulement pour l'option avec skill,

@@ -1,14 +1,13 @@
 # Vérifie le marketplace, les plugins et les skills, puis construit les paquets
 # pour Claude, ChatGPT et Microsoft 365 Copilot. À chaque poussée sur main,
-# remplace la préversion « Dernière construction ». Sur une étiquette vX.Y.Z,
-# publie une version GitHub avec les paquets en pièces jointes.
+# publie une version GitHub numérotée vX.Y.N avec les paquets en pièces
+# jointes : X.Y vient du fichier VERSION, N augmente de 1 à chaque version.
 
 name: Construire les paquets
 
 on:
   push:
     branches: [main]
-    tags: ["v*"]
   pull_request:
   workflow_dispatch:
 
@@ -17,7 +16,8 @@ permissions:
 
 concurrency:
   group: construire-${{ github.ref }}
-  cancel-in-progress: true
+  # Sur main, chaque poussée doit produire sa version : on n'annule rien.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   construire:
@@ -44,20 +44,6 @@ jobs:
         shell: pwsh
         run: ./scripts/build.ps1
 
-      - name: Vérifier la version de l'étiquette
-        if: startsWith(github.ref, 'refs/tags/v')
-        run: |
-          attendu="${GITHUB_REF_NAME#v}"
-          for f in plugins/*/.claude-plugin/plugin.json; do
-            version=$(jq -r .version "$f")
-            if [ "$version" != "$attendu" ]; then
-              echo "::error file=$f::version $version différente de l'étiquette $GITHUB_REF_NAME"
-              exit 1
-            fi
-          done
-          jq -e --arg v "$attendu" 'all(.plugins[]; .version == $v)' .claude-plugin/marketplace.json > /dev/null \
-            || { echo "::error file=.claude-plugin/marketplace.json::versions différentes de l'étiquette"; exit 1; }
-
       - name: Conserver les paquets
         uses: actions/upload-artifact@v7
         with:
@@ -66,65 +52,46 @@ jobs:
           if-no-files-found: error
 
   publier:
-    name: Publier la version
-    needs: construire
-    if: startsWith(github.ref, 'refs/tags/v')
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - name: Récupérer le dépôt
-        uses: actions/checkout@v7
-
-      - name: Récupérer les paquets
-        uses: actions/download-artifact@v8
-        with:
-          name: paquets
-          path: dist
-
-      - name: Créer la version GitHub
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create "$GITHUB_REF_NAME" dist/*.zip \
-            --title "Apprentissages Scolaires Québec $GITHUB_REF_NAME" \
-            --generate-notes
-
-  publier-continu:
-    name: Publier la dernière construction
+    name: Publier une version numérotée
     needs: construire
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: write
     concurrency:
-      group: derniere-construction
+      group: publier-version
       cancel-in-progress: false
     steps:
+      - name: Récupérer le dépôt et ses étiquettes
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
       - name: Récupérer les paquets
         uses: actions/download-artifact@v8
         with:
           name: paquets
           path: dist
 
-      - name: Remplacer la préversion « Dernière construction »
+      - name: Calculer le numéro de version
+        id: numero
+        run: |
+          base=$(tr -d '[:space:]' < VERSION)
+          if ! [[ "$base" =~ ^[0-9]+\.[0-9]+$ ]]; then
+            echo "::error file=VERSION::le fichier VERSION doit contenir X.Y (ex. 0.1), et non « $base »"
+            exit 1
+          fi
+          dernier=$(git tag --list "v$base.*" | sed "s/^v$base\.//" | { grep -E '^[0-9]+$' || true; } | sort -n | tail -1)
+          if [ -z "$dernier" ]; then suivant=0; else suivant=$((dernier + 1)); fi
+          echo "etiquette=v$base.$suivant" >> "$GITHUB_OUTPUT"
+
+      - name: Créer la version GitHub
         env:
           GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          MESSAGE: ${{ github.event.head_commit.message }}
+          ETIQUETTE: ${{ steps.numero.outputs.etiquette }}
         run: |
-          gh release delete derniere-construction --cleanup-tag --yes || true
-          {
-            echo "Paquets construits automatiquement à partir de la branche main."
-            echo "Pour une version stable, prenez plutôt une version numérotée (vX.Y.Z)."
-            echo
-            echo "Commit : $GITHUB_SHA"
-            echo
-            echo "$MESSAGE"
-          } > notes.md
-          gh release create derniere-construction dist/*.zip \
+          gh release create "$ETIQUETTE" dist/*.zip \
             --target "$GITHUB_SHA" \
-            --title "Dernière construction" \
-            --notes-file notes.md \
-            --prerelease \
-            --latest=false
+            --title "Apprentissages Scolaires Québec $ETIQUETTE" \
+            --generate-notes \
+            --latest
