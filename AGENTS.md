@@ -261,7 +261,9 @@ Chaque plugin a son `partage/niveau-de-langage.md`.
 5. Pour lire ces documents et vérifier les fichiers `partage/`, suis
    [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md).
    Les PDF et leur texte restent locaux, ignorés par git. Le dépôt reçoit
-   seulement les sommaires réécrits en ses mots
+   seulement les sommaires réécrits en ses mots, assez complets pour ne pas
+   avoir à lire l'original, avec une fiche détaillée par question ou sujet
+   d'exemple pour en créer des équivalents originaux
    (`documents-officiels/sommaires/`, vérifiés par
    `scripts/documents-officiels.py verifier`) et des faits courts dans
    `partage/`, toujours avec le lien vers la source.

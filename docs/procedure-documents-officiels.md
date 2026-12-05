@@ -4,6 +4,8 @@ Procédure commune à Claude Code et à Codex, appelée par le skill de dépôt
 `sommaires-documents-officiels` (section 9). Elle explique comment télécharger
 les PDF officiels cités par les plugins, puis comment en tirer un sommaire
 détaillé qui sert à améliorer les skills, sans reproduire les documents.
+Un sommaire doit être assez complet pour qu'on n'ait jamais besoin de lire
+l'original.
 
 ## 1. But et limites
 
@@ -13,7 +15,14 @@ détaillé qui sert à améliorer les skills, sans reproduire les documents.
 2. Un sommaire est un texte réécrit en tes mots. Ce n'est pas une copie,
    une traduction ni une adaptation du document. Les sommaires sont
    versionnés dans le dépôt, dans `documents-officiels/sommaires/`.
-3. Le gouvernement du Québec détient les droits sur ces documents (AGENTS.md,
+3. Un sommaire est complet : une personne ou un agent qui le lit n'a pas
+   besoin d'ouvrir le PDF pour travailler. Il contient toute l'information
+   utile du document (chaque compétence, critère, notion, pondération, règle,
+   date, condition), reformulée. Seuls changent la forme et les mots, pas la
+   quantité d'information. Ce qui ne peut pas être recopié (questions et
+   sujets d'exemple) est décrit en détail dans une fiche (section 5, règle
+   8), jamais omis.
+4. Le gouvernement du Québec détient les droits sur ces documents (AGENTS.md,
    section 10). Donc :
    1. les PDF, leur texte extrait et l'inventaire restent locaux :
       `documents-officiels/pdf/`, `documents-officiels/texte/` et
@@ -25,7 +34,7 @@ détaillé qui sert à améliorer les skills, sans reproduire les documents.
    3. une citation est rare, de 15 mots au plus, entre guillemets, avec la
       page. Les noms officiels courts (titre d'une compétence, d'un critère,
       code d'objectif) ne comptent pas comme des citations.
-4. Ne télécharge que des documents publics de `cdn-contenu.quebec.ca` ou de
+5. Ne télécharge que des documents publics de `cdn-contenu.quebec.ca` ou de
    Québec.ca. Jamais une épreuve sécurisée.
 
 ## 2. Outils
@@ -97,16 +106,55 @@ ne se déduit pas de l'adresse). Types : section 5.
 Pour chaque type : quand l'utiliser, quoi extraire, comment le noter. Un
 élément à extraire qui n'existe pas dans le document s'écrit « absent ».
 
+Les listes de cette section sont des minimums. Tout autre contenu utile du
+document entre aussi dans le sommaire.
+
 Règles communes à tous les types :
 
-1. Garde les noms officiels courts (compétences, critères, objectifs, codes)
-   tels quels : les skills doivent employer le vocabulaire officiel.
-2. Tout le reste en tes mots, en phrases courtes ou en listes.
-3. Donne la page source de chaque élément : « (p. 12) ».
-4. Regroupe plutôt que d'énumérer : ne recopie pas une liste ou un tableau
-   ligne par ligne. Une ligne de sommaire peut couvrir un groupe de notions.
-5. Ajoute ce qui sert aux skills : à quelle question d'un élève ou d'un parent
+1. Exhaustivité : chaque section du document a sa place dans le sommaire.
+   Chaque élément d'une liste ou d'un tableau officiel (compétence,
+   composante, critère, notion, objectif, élément, échelon, pondération) est
+   présent, sans exception. Aucune limite de longueur.
+2. Garde les noms officiels courts (compétences, critères, objectifs, codes,
+   titres de notions) tels quels : les skills doivent employer le vocabulaire
+   officiel.
+3. Tout le reste en tes mots : explications, descriptions, définitions,
+   conditions. Change la forme (phrases en listes, prose en tableau, autre
+   ordre des idées) et les mots, jamais le sens ni la précision.
+4. Les nombres sont exacts : pourcentages, durées, nombres de mots, de
+   questions, de points, d'échelons, dates.
+5. Donne la page source de chaque élément : « (p. 12) ».
+6. Ajoute ce qui sert aux skills : à quelle question d'un élève ou d'un parent
    ce passage répond, et quel skill s'en sert.
+7. Termine par la table de correspondance (section 6) : chaque section du
+   document et l'endroit du sommaire qui la couvre.
+8. Questions, tâches et sujets d'exemple : ils sont importants. Les skills
+   s'en servent pour créer des exemples équivalents et originaux (examens de
+   pratique, sujets de rédaction, situations problèmes). Ne recopie jamais
+   leur texte, leurs documents, leurs nombres ni leurs extraits. Fais
+   plutôt une fiche par question, tâche ou sujet, assez précise pour en
+   créer un équivalent sans voir l'original :
+   1. numéro, section et page;
+   2. compétence, critère et notions de la PDA évalués (noms officiels);
+   3. format : choix multiple (nombre de choix), réponse courte, réponse
+      construite, production écrite, situation problème, autre;
+   4. ce qui est fourni à l'élève : nombre et types de documents (texte,
+      image, carte, graphique, tableau de données), genre et longueur d'un
+      texte, époque ou thème, sans leur contenu;
+   5. ce qui est demandé : l'opération attendue (ex. situer dans le temps,
+      établir un lien de causalité, comparer, justifier, calculer, modéliser),
+      en tes mots;
+   6. forme et longueur de la réponse attendue : nombre d'éléments, de
+      phrases ou de mots, unités, démarche exigée;
+   7. points, échelons ou critères de correction, et ce qui donne tous les
+      points ou une partie des points;
+   8. difficulté et pièges : étapes, distracteurs, erreurs fréquentes si le
+      document les donne;
+   9. gabarit original : la structure de la question en tes mots, avec des
+      champs à remplir (ex. « À partir de [deux documents sur un même
+      événement], indique [un changement] et explique [sa cause] »).
+   Une question, une tâche ou un sujet sans fiche rend le sommaire
+   incomplet.
 
 ### 5.1 Primaire et secondaire
 
@@ -120,10 +168,10 @@ SN) ou par option (base, enrichi, ST, ATS).
 2. Compétences disciplinaires : numéro et nom officiel; composantes, en une
    ligne chacune.
 3. Critères d'évaluation : nom officiel, par compétence.
-4. Attentes de fin de cycle : 1 ou 2 phrases en tes mots par compétence et
-   par cycle.
-5. Contenu de formation : thèmes et grandes familles de savoirs, regroupés;
-   stratégies; repères culturels (types seulement).
+4. Attentes de fin de cycle : toute l'attente, en tes mots, par compétence
+   et par cycle.
+5. Contenu de formation : tous les savoirs essentiels, par thème; toutes les
+   stratégies; les repères culturels (catégories et exemples donnés).
 6. Vocabulaire officiel : termes que les skills doivent employer, avec une
    définition en tes mots (ex. grammaire actuelle, démarche
    d'investigation, situation-problème).
@@ -146,23 +194,23 @@ Document de référence pour savoir si une notion est attendue à une année.
    1. `I` : l'élève apprend avec l'intervention de l'enseignant;
    2. `M` : l'élève maîtrise seul à la fin de l'année;
    3. `R` : l'élève réutilise.
-3. Par grand thème : un tableau qui regroupe les notions (une ligne par
-   groupe, en tes mots) avec, par année, la lettre `I`, `M` ou `R`.
-   Exemple de ligne : « Fractions : sens, lecture, écriture | 3e I | 4e I |
-   5e M | 6e R (p. 8) ».
+3. Par grand thème : un tableau avec chaque notion de la PDA (une ligne par
+   notion, formulation courte en tes mots ou titre officiel court) et, par
+   année, la lettre `I`, `M` ou `R`, ou rien. Exemple de ligne :
+   « Lire et écrire une fraction | 3e I | 4e I | 5e M | 6e R (p. 8) ».
 4. Seuils utiles : à quelle année chaque notion clé doit être maîtrisée, et
    ce qui est préalable à quoi.
 5. Écarts avec le programme ou le matériel courant des élèves, s'il y en a.
 6. Usage : `scolaire-tuteur-socratique` (étape 2, situer une notion), examens
    de pratique, `scolaire-aide-parents`.
 
-Ne recopie pas la PDA entière : au plus une ligne par groupe de notions, et
-renvoie à la page pour le détail.
+Aucune notion ne manque : le sommaire remplace la PDA pour situer une notion.
+Reformule les énoncés longs; garde les titres courts.
 
 #### 5.1.3 Précision des apprentissages (`precision-apprentissages`)
 
 1. Ce qu'elle précise ou remplace dans la PDA ou le programme.
-2. Les notions ajoutées, retirées ou détaillées, regroupées, avec la page.
+2. Chaque notion ajoutée, retirée ou détaillée, avec la page.
 3. Les années ou cours visés (ex. Monde contemporain à deux ou quatre
    unités).
 
@@ -186,8 +234,8 @@ renvoie à la page pour le détail.
 3. Préparation : phase préparatoire, aide-mémoire, dossier préparatoire ou
    documentaire, ce qui est permis ou non.
 4. Matériel permis : dictionnaire, calculatrice, aide-mémoire.
-5. Types de tâches et de questions : décris le type, jamais le contenu d'un
-   exemple.
+5. Types de tâches et de questions : une fiche par exemple (règle 8),
+   jamais son texte.
 6. Conseils aux parents, en tes mots.
 7. Part de l'épreuve dans le résultat final et sessions, avec la mention « à
    vérifier sur Québec.ca chaque année ».
@@ -201,13 +249,14 @@ Comme le guide pour les parents (5.1.5), plus :
 1. Structure détaillée : sections, nombre et types de questions, points par
    section ou par tâche.
 2. Grille d'évaluation : critères (noms officiels), nombre d'échelons, ce qui
-   distingue en gros un échelon élevé d'un échelon faible, en tes mots.
+   décrit chaque échelon de chaque critère, en tes mots.
 3. Contenu couvert : renvoi à la PDA (années, thèmes).
 4. Règles de l'aide-mémoire ou du dossier : format, taille, contenu permis.
 5. Année scolaire de validité du document.
 
-Ne reproduis aucune question d'exemple : note seulement son type et ce
-qu'elle évalue.
+6. Chaque question, tâche ou exemple de réponse commentée : une fiche
+   (règle 8), jamais son texte. Pour une réponse commentée, décris aussi ce
+   qui la place à son échelon.
 
 #### 5.1.7 Précisions sur les outils d'évaluation (`precisions-evaluation`)
 
@@ -223,7 +272,7 @@ Feuillets pour les parents ou le personnel enseignant, synthèses, processus
 d'élaboration, versions dans une autre langue.
 
 1. Public visé et but, en une phrase.
-2. Les 3 à 5 idées utiles aux skills.
+2. Toutes les idées du document, en tes mots.
 3. Une version dans une autre langue n'a pas besoin de sommaire : note
    seulement qu'elle existe.
 
@@ -237,12 +286,12 @@ générale. Fais un sommaire en deux parties.
 
 1. Identification : programme, code, version, date, nombre d'unités
    (formation spécifique, formation générale, total).
-2. Buts du programme et intentions éducatives : 3 à 6 lignes en tes mots.
+2. Buts du programme et intentions éducatives : tous, en tes mots.
 3. Pour chaque objectif de la formation spécifique (ex. 0B01, 0P02, 0F01,
    0NTC) :
    1. code et énoncé de la compétence (nom officiel court);
-   2. éléments de la compétence, en une ligne chacun;
-   3. critères de performance, regroupés en 2 à 4 idées;
+   2. chaque élément de la compétence;
+   3. chaque critère de performance, par élément, en tes mots;
    4. contexte de réalisation : matériel, outils, conditions;
    5. discipline et heures ou unités, si le devis les donne;
    6. statut : commun, facultatif (ex. 0GNF, 0B0F, 0C0F) ou d'intégration.
@@ -251,7 +300,7 @@ générale. Fais un sommaire en deux parties.
 5. Formation générale, pour chaque discipline (français, philosophie,
    anglais ou français langue seconde, éducation physique) :
    1. codes et énoncés (ex. 4EF0 à 4EFP, 4PH0 à 4PHP, 4SA0 à 4SAS);
-   2. éléments et critères regroupés, comme au point 3;
+   2. chaque élément et chaque critère, comme au point 3;
    3. activités d'apprentissage imposées : genres, époques, nombre d'œuvres,
       longueur des textes, si le devis les fixe;
    4. ensembles : formation générale commune, propre au programme,
@@ -268,19 +317,23 @@ générale. Fais un sommaire en deux parties.
 3. Grille : critères et sous-critères (noms officiels), nombre d'aspects,
    seuils qui font échouer un critère (ex. nombre maximal de fautes), et
    comment les résultats se combinent pour la réussite.
-4. Compétences préparatoires : liste regroupée, et lien avec les cours de
+4. Compétences préparatoires : chacune, en tes mots, et lien avec les cours de
    français de la formation générale (4EF0 à 4EF2).
 5. Avec la mention « à vérifier sur Québec.ca avant chaque session ».
 6. Usage : `collegial-francais-epreuve-uniforme`,
    `collegial-francais-litterature`.
 
-Ne reproduis jamais un sujet de rédaction ni un extrait de texte d'une épreuve.
+7. Chaque sujet de rédaction ou exemple de copie commentée : une fiche
+   (règle 8). Pour un sujet, décris en plus la forme de l'énoncé (thème,
+   question posée, nombre d'extraits, genres, époques, longueur des
+   extraits), sans recopier l'énoncé ni les extraits. Pour une copie
+   commentée, décris ce qui lui vaut sa note à chaque critère.
 
 #### 5.2.3 Profils de sortie des langues secondes (`profil-sortie-langues`)
 
 1. Niveaux définis et leurs codes (ex. 4SA0 à 4SA3).
-2. Pour chaque niveau : ce que l'étudiant peut faire à la sortie, en 2 ou 3
-   lignes, par habileté (compréhension, production, interaction).
+2. Pour chaque niveau : tout ce que l'étudiant peut faire à la sortie, par
+   habileté (compréhension, production, interaction).
 3. Comment le cégep classe l'étudiant dans un niveau, si le document le dit.
 4. Usage : `collegial-anglais` (adapter les activités au niveau).
 
@@ -291,7 +344,8 @@ Ne reproduis jamais un sujet de rédaction ni un extrait de texte d'une épreuve
    épreuve ministérielle, documents d'information, devis 200.B1, épreuve
    uniforme.
 2. Lis le texte extrait par parties : table des matières d'abord, puis les
-   sections utiles du type (section 5). Ne lis pas tout d'un bloc.
+   sections une à une, jusqu'à la dernière page. Ne saute aucune section :
+   le sommaire doit tout couvrir.
 3. Écris `documents-officiels/sommaires/<niveau>/<type>/<id>.md` avec ce
    gabarit :
 
@@ -317,6 +371,12 @@ Ne reproduis jamais un sujet de rédaction ni un extrait de texte d'une épreuve
 
    ## <Sections de la section 5 pour ce type, dans l'ordre>
 
+   ## Questions, tâches et sujets d'exemple
+
+   ### <numéro ou titre> (p. N)
+
+   <fiche de la règle 8 de la section 5>
+
    ## Usage dans les skills
 
    - <skill> : <question à laquelle ce document répond>
@@ -325,12 +385,29 @@ Ne reproduis jamais un sujet de rédaction ni un extrait de texte d'une épreuve
 
    - <fichier partage/ ou SKILL.md> : <ce qui est inexact, manquant ou
      dépassé>, (p. N)
+
+   ## Table de correspondance
+
+   | Section du document | Pages | Section du sommaire |
+   | --- | --- | --- |
+   | <titre de la section> | <p. N à M> | <titre du sommaire> |
    ```
+
+   La table liste toutes les sections du document, annexes comprises.
+   Aucune section n'est exclue : les questions et sujets d'exemple renvoient
+   à leurs fiches.
 
 4. Lance `verifier` sur le sommaire. Reformule chaque passage signalé, puis
    relance jusqu'à zéro passage. Un nom officiel de plus de 10 mots peut
    rester s'il est entre guillemets avec la page.
-5. Relis : aucune question d'épreuve, aucun tableau recopié, aucun
+5. Contrôle de complétude : prends 5 questions qu'un skill pourrait poser
+   au document (ex. « Cette notion est-elle maîtrisée en 4e année? », « Quel
+   est le poids de cette compétence? », « Combien de temps dure l'épreuve? »,
+   « Puis-je créer une question équivalente à la question 3? »).
+   Réponds avec le sommaire seul, puis vérifie dans le texte. Si une réponse
+   manque ou diffère, complète le sommaire.
+6. Relis : aucun texte de question, de sujet ou d'extrait recopié, aucun
+   passage recopié, aucun
    renseignement personnel.
 
 ## 7. Faire passer les faits dans le dépôt

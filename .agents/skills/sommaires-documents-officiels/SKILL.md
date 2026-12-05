@@ -15,11 +15,16 @@ Ce skill sert seulement dans ce dépôt. Il n'est dans aucun plugin.
    1. les PDF et le texte extrait restent locaux (ignorés par git). Ne les
       ajoute jamais au dépôt. Seuls les sommaires réécrits, dans
       `documents-officiels/sommaires/`, sont versionnés;
-   2. un sommaire est écrit en tes mots. Citation rare, 15 mots au plus,
-      avec la page;
+   2. un sommaire est complet : il contient toute l'information utile du
+      document, pour qu'on n'ait jamais à lire l'original. Il est écrit en
+      tes mots; seuls les noms officiels courts restent tels quels. Citation
+      rare, 15 mots au plus, avec la page;
    3. lance `python -I scripts/documents-officiels.py verifier <sommaire>`
       sur chaque sommaire et corrige tout passage signalé;
-   4. ne reproduis jamais une question d'épreuve ni un sujet de rédaction.
+   4. ne recopie jamais une question, un sujet ou un extrait d'exemple. Ils
+      sont importants : fais pour chacun une fiche détaillée (règle 8 de la
+      section 5 de la procédure), assez précise pour créer un exemple
+      équivalent et original sans voir l'original.
 4. Un document à la fois. À la fin, donne à la personne :
    1. les sommaires rédigés et leur chemin;
    2. les écarts trouvés avec les fichiers du dépôt;
