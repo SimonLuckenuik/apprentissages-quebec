@@ -32,12 +32,30 @@ Base commune, notée `<PFE>` :
 - [Documents préparatoires](https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/epreuves-ministerielles/documents-preparatoires)
   (page d'entrée).
 - [Guides à l'intention des parents](https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/epreuves-ministerielles/documents-preparatoires/guides-parents)
-  (15 guides, un PDF chacun).
+  (un PDF par guide). Les guides de 4e secondaire présentent le matériel,
+  le déroulement et des exemples publics :
+  1. [Mathématique (CST, TS et SN)](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_Math_4e_Sec.pdf).
+  2. [Science et technologie](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf).
+  3. [Applications technologiques et scientifiques](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf).
+  4. [Histoire du Québec et du Canada](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-HQC-4e-Sec.pdf).
   - Modèle d'adresse des PDF :
     `https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/<fichier>.pdf`.
     Exemple :
     [Guide-parents-math-6e-prim.pdf](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-math-6e-prim.pdf).
     Prends le nom exact sur la page des guides.
+- Documents d'information de 4e secondaire :
+  1. [Mathématique (CST, TS et SN)](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_Math_4e_sec.pdf).
+  2. [Science et technologie et Applications technologiques et scientifiques](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_ST_ATS_4e_sec.pdf).
+     Le [document complémentaire d'accompagnement](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/Science_doc_acc.pdf)
+     précise les notions évaluables et les conventions en ST et en ATS.
+  3. [Histoire du Québec et du Canada](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_HQC_4e_sec.pdf).
+     Consulte aussi les [précisions sur les outils d'évaluation](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/HQC_Precisions_outils_evaluation.pdf)
+     pour les barèmes et le crédit partiel.
+- Documents d'information sur les épreuves de français et de mathématique :
+  1. [Français, 4e année du primaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_FLE_4e_prim.pdf).
+  2. [Français, 6e année du primaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_FLE_6e_prim.pdf).
+  3. [Mathématique, 6e année du primaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_Math_6e_primaire.pdf).
+  4. [Français, écriture, 5e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_FLE_5e_sec.pdf).
 - Documents d'information et précisions sur les outils d'évaluation :
   - Modèle d'adresse :
     `https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/<fichier>.pdf`.

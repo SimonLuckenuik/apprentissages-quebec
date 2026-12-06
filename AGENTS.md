@@ -106,6 +106,43 @@ Règles pour les documents destinés au grand public (`README.md`,
    d'adresse qui n'est pas une vraie page (ex. avec `<fichier>`) reste en code
    en ligne. Le script de construction refuse les adresses nues hors du code.
 
+### Formats dans les fichiers Markdown
+
+Les skills consultent les exemples du guide dans leur propre plugin.
+Garde les deux copies identiques lors d’une mise à jour.
+[Guide scolaire](plugins/apprentissages-scolaires-quebec/partage/formats-de-communication.md) ·
+[Guide collégial](plugins/apprentissages-collegiaux-quebec/partage/formats-de-communication.md)
+
+1. Écris les formules et les symboles mathématiques en LaTeX pour le rendu
+   KaTeX. Utilise
+   `$...$` dans une phrase et `$$...$$` sur des lignes séparées pour une
+   équation à mettre en évidence. Par exemple, écris
+   `$E_k = \frac{1}{2}mv^2$` pour conserver l’indice et l’exposant.
+2. Utilise un accent grave de chaque côté pour les codes, les identifiants et
+   les notations littérales. Pour un bloc de plusieurs lignes, indique le
+   format après les trois accents graves d’ouverture. Écris par exemple
+   `text` pour du texte à conserver tel quel, `json` pour des données JSON,
+   `powershell` pour une commande PowerShell ou `mermaid` pour un diagramme.
+3. Choisis un tableau Markdown pour comparer des valeurs précises. Utilise
+   du texte ASCII ou Unicode, dans un bloc `text` si l’alignement compte,
+   pour une représentation simple.
+4. Utilise Mermaid pour expliquer des étapes, des relations ou des parcours,
+   ou Graphviz DOT pour un graphe dont les nœuds et les liens demandent une
+   disposition plus précise. Nomme les relations importantes dans le texte
+   pour que le fichier reste lisible si la plateforme affiche le bloc sans
+   le rendre.
+5. Utilise une figure SVG lorsqu’un diagramme standard ne rend pas bien la
+   géométrie ou la disposition voulue. Joins-la au document par un chemin
+   relatif et ajoute un texte de remplacement. Un bloc `svg` convient pour
+   présenter le code source de la figure.
+6. Pour les données, utilise les graphiques natifs ou Chart.js pour les
+   graphiques courants, Vega ou Vega-Lite pour décrire le graphique sous
+   forme de spécification, et D3 pour une visualisation personnalisée.
+7. Utilise HTML et JavaScript pour une visualisation interactive lorsque la
+   manipulation aide à comprendre le contenu. Choisis Three.js lorsque la
+   représentation en trois dimensions est utile, par exemple pour examiner
+   une figure sous plusieurs angles.
+
 ## 6. Quoi mettre à jour
 
 Avant de terminer un changement, vérifie cette liste. `<préfixe>` vaut
@@ -126,6 +163,8 @@ Avant de terminer un changement, vérifie cette liste. `<préfixe>` vaut
 | la structure du dépôt ou le script de construction | `CONTRIBUER.md` et, au besoin, ce fichier |
 | un skill de dépôt (`.claude/skills/`, `.agents/skills/`) | les deux copies de son `SKILL.md`, identiques, et la section 12 |
 | la procédure des documents officiels ou `scripts/documents-officiels.py` | `docs/procedure-documents-officiels.md` et le `SKILL.md` de `sommaires-documents-officiels` |
+| un élément de [todo.md](todo.md) (fait, ajouté ou abandonné) | la case de cet élément dans `todo.md` |
+| une source d'examens ou d'exercices publics | [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md), avec l'adresse vérifiée et la date |
 | la série de versions (ex. passer à 0.2) | le fichier `VERSION`. Chaque poussée sur `main` publie une version numérotée. N'ajoute pas de `version` dans `plugin.json` ni `marketplace.json` (voir `CONTRIBUER.md`) |
 
 `scripts/build.ps1` vérifie automatiquement une partie de ces règles : skill

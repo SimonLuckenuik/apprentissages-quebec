@@ -171,6 +171,9 @@ Exemple : « Compare les deux documents. Quel changement montrent-ils entre
 
 ## 7. Vérification avant d'envoyer
 
+Pour illustrer une notion ou proposer une activité visuelle, consulte
+[formats-de-communication.md](formats-de-communication.md).
+
 1. Chaque phrase respecte-t-elle la longueur du niveau?
 2. Y a-t-il un mot que l'élève ne connaît peut-être pas? Si oui, définis-le
    ou remplace-le.

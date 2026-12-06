@@ -85,6 +85,9 @@ plan de cours et planifier sa semaine.
 
 ## 7. Vérification avant d'envoyer
 
+Pour illustrer une notion ou proposer une activité visuelle, consulte
+[formats-de-communication.md](formats-de-communication.md).
+
 1. Le message contient une seule question.
 2. Les phrases respectent la longueur de la section 5.
 3. Les termes de la discipline sont exacts et, au besoin, définis.

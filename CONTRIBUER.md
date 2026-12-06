@@ -32,6 +32,7 @@ CONTRIBUER.md              ce guide
 AGENTS.md                  contexte et règles de travail (agents et personnes)
 CLAUDE.md                  renvoie à AGENTS.md pour Claude Code
 VERSION                    début du numéro de version (X.Y)
+todo.md                    ce qui reste à couvrir (pistes, à cocher)
 .claude-plugin/
   marketplace.json         catalogue des plugins
 .claude/skills/            skills de dépôt pour Claude Code (non distribués)
@@ -41,6 +42,7 @@ VERSION                    début du numéro de version (X.Y)
 docs/
   organisation-site-quebec-ca.md   où trouver les documents du PFEQ
   procedure-documents-officiels.md téléchargement et sommaires des PDF officiels
+  sources-exemples-examens.md      examens et exercices publics trouvés en ligne
 plateformes/
   anthropic-claude.md      installation dans Claude (grand public)
   google-gemini.md         installation dans Google Gemini (grand public)
