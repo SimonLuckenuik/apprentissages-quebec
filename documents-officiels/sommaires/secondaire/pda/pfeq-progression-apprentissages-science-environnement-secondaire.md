@@ -86,6 +86,10 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 
 En ATS, choisis le schéma qui explique le fonctionnement ou la construction. Lis et construis dessins, sections, projections, cotation et développements de solides. Justifie choix, assemblage et paramètres d’une liaison ou d’un guidage, compare frottement et adhérence, transmission et transformation du mouvement, came et excentrique et changement de vitesse. Repère source électrique, commande, protection, résistances codées, circuit imprimé, condensateur, diode, transistor et relais dans des appareils usuels. Relie les contraintes, traitements thermiques et protecteurs et propriétés des plastiques, céramiques et composites au choix de matériau. Pour une pièce, relie gamme, façonnage, contrôle et mesure directe ou indirecte. Les compétences de laboratoire et les notions scientifiques sont le cœur de l’option SE.
 
+Pour les p. 33, 35, 36 et 39, consulte les [cellules de dessin, mécanique,
+électricité et contrôle](pfeq-progression-apprentissages-applications-technologiques-scientifiques-secondaire.md#cellules-de-dessin-mécanique-électricité-et-contrôle).
+La colonne SE indique le réinvestissement des opérations listées.
+
 ## Techniques (p. 40 à 43)
 
 En ATS, schématise avec une vue éloquente et les détails nécessaires, dessine avec instruments et outil vectoriel, assemble les composants d’un circuit d’après le schéma, puis mesure et vérifie la conformité d’une pièce. Utilise les outils d’atelier et de laboratoire de façon sécuritaire. Maîtrise le choix des instruments de mesure et l’échantillonnage. En SE, réinvestis les techniques de laboratoire et approfondis la fidélité, la justesse, la sensibilité et les sources d’erreurs de mesure.

@@ -9,6 +9,8 @@ Ce skill sert seulement dans ce dépôt. Il n'est dans aucun plugin.
 
 1. Lis `docs/procedure-documents-officiels.md` en entier avant d'agir, et
    suis-le étape par étape.
+   Pour les sources supplémentaires, utilise les tableaux de
+   `documents-officiels/urls-supplementaires.md`.
 2. Lis aussi `AGENTS.md`, sections 5 et 10 : règles de rédaction et droit
    d'auteur.
 3. Règles qui ne changent jamais :

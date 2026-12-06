@@ -30,8 +30,21 @@ Mobilise observation, expérimentation, construction d’un modèle, analyse doc
 
 ## Fiches des situations d’apprentissage et d’évaluation
 
-1. **Simuler un mouvement à l’écran** (p. 37 et 38). Planifie puis filme un déplacement miniature, étudie ses mesures et justifie comment l’échelle de temps change la perception. Évalue hypothèse, démarche et modèle cinématique. Gabarit original. Avec [une bille ou un objet roulant] et [une vidéo], compare le mouvement mesuré au rendu recherché dans [une animation fictive].
-2. **Énergie et profil de piste** (p. 39 à 41). Compare plusieurs profils récréatifs au moyen de descriptions, modèles et calculs. Relie énergie, forces, vitesse et écarts entre modèle et réalité. L’élève remet une trace expliquée. Gabarit original. Avec [plusieurs pistes miniatures], compare les vitesses prévues à différentes positions et justifie les écarts observés.
+### Simuler un mouvement à l’écran (p. 37 et 38)
+
+1. **Compétence et notions.** Compétence 1, résolution d'un problème expérimental. Distinguer les composantes horizontale et verticale du mouvement et relier les mesures à un modèle de cinématique.
+2. **Format et support.** Situation expérimentale. À partir d'une contrainte de mise à l'échelle, construire une démarche d'observation et exploiter un relevé d'images repérées dans le temps et dans l'espace.
+3. **Production attendue.** Expliquer la représentation du problème, présenter le plan, le relevé et les calculs sur deux axes, tracer les graphiques de position et de vitesse, puis proposer un réglage temporel pour le rendu. Vérifier l'ordre de grandeur.
+4. **Critères.** Observer la formulation du problème, la pertinence du plan, la fiabilité des observations et le lien entre les résultats, la conclusion et la contrainte. Aucun barème chiffré.
+5. **Gabarit original.** À partir de [positions horodatées d'une bille] et de [la durée visée dans une animation], compare les graphes sur les deux axes, puis explique quel ajustement du temps donnerait le rendu souhaité.
+
+### Énergie et profil de piste (p. 39 à 41)
+
+1. **Compétences et notions.** Mettre à profit ses connaissances en physique et communiquer dans les langages scientifiques. Relier forces, transformation d'énergie, vitesse et frottement.
+2. **Format et support.** Analyse d'application à partir de trois schémas ou séries de données sur des profils de pistes. La lecture de chaque profil précède le choix d'un modèle.
+3. **Production attendue.** Dans un journal de bord, décrire les profils étudiés, présenter un calcul avec les unités et expliquer pourquoi les résultats du modèle peuvent différer des mesures.
+4. **Critères.** Pertinence de la question, des principes appliqués et des explications. Cohérence des schémas, des symboles et des comparaisons. Aucun barème chiffré.
+5. **Gabarit original.** Avec [des profils originaux de pistes de chariots] et [des mesures de vitesse nouvelles], compare les prévisions en deux positions et interprète les écarts.
 
 ## Usage dans les skills
 

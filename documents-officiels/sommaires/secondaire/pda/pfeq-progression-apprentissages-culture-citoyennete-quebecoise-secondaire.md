@@ -50,6 +50,22 @@ Le document organise les indicateurs par cycle et les thèmes par année. Les co
 1. **Quête de sens et visions du monde.** Examine sens de la vie et de la mort, liberté, déterminisme, bonheur, ambivalence et dilemmes. Relie construction de soi, introspection, affirmation de soi et agentivité sexuelle. Discute les relations affectives et amoureuses, les rites de passage, les choix professionnels ou parentaux, les responsabilités de l’âge adulte et l’engagement. Compare religions et spiritualités, philosophies, idéologies, sciences et savoirs issus de la tradition orale, de la pratique et de l’expérience. Relie ces formes à leurs fonctions et à leurs façons de valider la connaissance.
 2. **Groupes sociaux et rapports de pouvoir.** Décris les formes et la légitimité du pouvoir. Analyse sexisme et inégalités liées au genre ou à la sexualité, racisme et colonialisme, inégalités socioéconomiques et environnementales. Observe leurs effets, comme la discrimination, la marginalisation ou l’exclusion. Compare égalité juridique et réelle, politiques d’accessibilité et d’équité, pratiques d’entraide et de partage et démarches de réconciliation avec les peuples autochtones. Explique les modes d’action des mouvements sociaux et les facteurs qui favorisent les réformes ou les transformations des pratiques.
 
+## Concepts prescrits par année
+
+Pour ces thèmes, le PDF distingue les concepts principaux, les concepts
+particuliers cochés et les exemples avec un chevron. Les deux premières
+colonnes de contenu ci-dessous regroupent les éléments obligatoires.
+Choisis les exemples et situations à partir du matériel du cours.
+
+| Année et thème | Concepts principaux | Concepts particuliers cochés | Page PDF |
+| --- | --- | --- | --- |
+| 4e, relations et bienveillance | Expériences intimes positives, pratiques de bienveillance, communication numérique | Désir et plaisir sexuels, intimités affective et sexuelle, relations égalitaires et respect de soi, violence dans les relations intimes, care, altruisme, écologisme, bienveillance et hostilité en ligne, authenticité, expression numérique de la sexualité. | 19 |
+| 4e, justice et droit | Institutions juridiques et judiciaires, justice et injustice, encadrement juridique de la vie amoureuse et sexuelle | Principes et types de justice, discrimination, tribunaux et recours juridiques, chartes des droits et libertés, Code criminel et Code civil, consentement et violence sexuelle, violence conjugale. | 21 |
+| 4e, culture et productions symboliques | Culture, sous-culture, cultures autochtones, représentations de la sexualité | Culture matérielle et immatérielle, cultures numériques, transformation culturelle, culture religieuse, culture classique et culture scolaire, cultures populaire et de masse, cultures alternatives. | 23 |
+| 4e, technologies et défis d'avenir | Technologie, innovation technologique, technologies de l'information, technologie environnementale | Transhumanisme et posthumanisme, biotechnologies, intelligence artificielle, algorithmes. | 25 |
+| 5e, quête de sens et visions du monde | Formes de savoirs, construction de soi, intégration sociale et culturelle | Questions philosophiques existentielles, agentivité sexuelle et affirmation de soi, réflexion sur soi et introspection, relations interpersonnelles, affectives et amoureuses, rites de passage et expériences marquantes, choix relatifs à l'âge adulte, engagement social, religions et spiritualités, philosophies, idéologies, savoirs oraux, pratiques et expérientiels, sciences. | 27 |
+| 5e, groupes sociaux et rapports de pouvoir | Pouvoir, inégalités sociales, mouvement social, changement social, égalité et inclusion sociale | Sexisme et autres inégalités liées au genre et à la sexualité, racisme et colonialisme, inégalités socioéconomiques, inégalités environnementales, politiques publiques égalitaires, pratiques égalitaires, réconciliation. | 29 |
+
 ## Correspondance
 
 | Pages PDF | Contenu |
@@ -59,6 +75,6 @@ Le document organise les indicateurs par cycle et les thèmes par année. Les co
 | 9 | Répartition et caractère prescrit des concepts |
 | 10 à 13 | Thèmes de 1re |
 | 14 à 17 | Thèmes de 2e |
-| 18 à 25 | Thèmes de 4e |
-| 26 à 29 | Thèmes de 5e |
+| 18 à 25 | Thèmes de 4e et concepts prescrits par année |
+| 26 à 29 | Thèmes de 5e et concepts prescrits par année |
 | 30 | Fin du document |

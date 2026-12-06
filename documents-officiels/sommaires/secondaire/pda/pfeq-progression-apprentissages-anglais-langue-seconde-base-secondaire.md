@@ -73,6 +73,21 @@ Travaille avec des textes authentiques et variés, courants, informatifs ou litt
 | Expliquer ce qui peut se généraliser au-delà du texte et en discuter | M | R | 17 |
 | Analyser des exemples de textes avant d’écrire | M | R | 17 |
 | Préparer des idées, vérifier le public et le registre et élaborer un plan | R | R | 17 |
+| Faire un lien personnel avec le texte et en discuter | R | R | 17 |
+| Rédiger un brouillon en suivant les grandes lignes du plan | R | R | 17 |
+| Ajuster le plan pendant la rédaction | M | R | 18 |
+| Recueillir des commentaires sur le contenu, vérifier l'intention et le public et remanier les idées ou les formulations | M | R | 18 |
+| Faire relire la langue, corriger, produire la version finale et évaluer sa démarche | M | R | 18 |
+| Communiquer le texte au public voulu lors d'une publication facultative | R | R | 18 |
+| Repérer les éléments constitutifs d'un modèle médiatique | R | R | 18 |
+| Analyser des modèles médiatiques | M | R | 19 |
+| Planifier la production, chercher les idées, choisir le support, le registre, le public et les repères culturels | R | R | 19 |
+| Valider les idées de préproduction et les ajuster selon les retours | R | R | 19 |
+| Produire une version préliminaire en équipe, appliquer les conventions et la faire essayer au public cible | M | R | 19 |
+| Partager la version finale et évaluer le résultat et sa démarche | M | R | 19 |
+| Explorer différents types de textes authentiques | I | I | 20 |
+| Utiliser les éléments constitutifs des textes pour comprendre ou produire | R | R | 20 |
+| Tenir compte du contenu, du registre, du public et du but dans les démarches de compréhension et de production | M | R | 20 |
 
 I indique l’apprentissage accompagné, M la réalisation autonome
 et R le réinvestissement. En 5e, fais pratiquer ensemble une

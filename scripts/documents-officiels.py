@@ -31,9 +31,13 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 SORTIE = RACINE / "documents-officiels"
 INVENTAIRE = SORTIE / "inventaire.json"
-SUPPLEMENTS = SORTIE / "urls-supplementaires.txt"
+SUPPLEMENTS = SORTIE / "urls-supplementaires.md"
 AGENT = "apprentissages-quebec-documents/1.0"
 LIEN_PDF = re.compile(r"\[([^\]]+)\]\((https://[^)\s<>]+\.pdf)\)")
+LIGNE_SUPPLEMENT = re.compile(
+    r"\|\s*" + LIEN_PDF.pattern + r"\s*\|\s*`([a-z0-9-]+)`\s*\|",
+    re.IGNORECASE,
+)
 
 
 def classer_type(url: str, libelle: str = "") -> str:
@@ -93,14 +97,10 @@ def collecter() -> dict:
             ajouter(docs, url, libelle, md.relative_to(RACINE).as_posix(), plugin, discipline)
     if SUPPLEMENTS.exists():
         for ligne in SUPPLEMENTS.read_text(encoding="utf-8").splitlines():
-            ligne = ligne.strip()
-            if not ligne or ligne.startswith("#"):
-                continue
-            url, _, reste = ligne.partition("\t")
-            plugin, _, libelle = reste.partition("\t")
-            plugin = plugin or "apprentissages-scolaires-quebec"
-            ajouter(docs, url.strip(), libelle.strip() or url.rsplit("/", 1)[-1],
-                    SUPPLEMENTS.name, plugin, "general")
+            entree = LIGNE_SUPPLEMENT.fullmatch(ligne.strip())
+            if entree:
+                libelle, url, plugin = entree.groups()
+                ajouter(docs, url, libelle.strip(), SUPPLEMENTS.name, plugin, "general")
     return docs
 
 

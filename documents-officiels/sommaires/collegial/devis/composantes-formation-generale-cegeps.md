@@ -109,6 +109,19 @@ d'une infographie du programme et deux questions à adresser à un pair.
 En `4SAN`, demande de synthétiser les arguments de deux sources spécialisées
 puis de défendre une interprétation devant un public donné.
 
+### Repères d'observation et activités originales par niveau
+
+| Codes | Interaction orale | Écriture et réinvestissement | Activité originale |
+| --- | --- | --- | --- |
+| `4SA4`, `4SAK` | Poser une question simple et y répondre, prendre une initiative dans une situation prévisible avec un appui ponctuel, vérifier que l'autre comprend. | Organiser un texte bref avec des liens usuels. Identifier l'essentiel et des détails d'un document, puis s'appuyer sur un élément précis pour exprimer une idée personnelle. | En commune, demander et donner un renseignement sur une activité locale. En propre, expliquer les étapes d'une tâche courante du programme à un pair. |
+| `4SA5`, `4SAL` | Réagir de façon spontanée à une situation un peu moins prévisible, relancer en tenant compte du propos de l'autre et demeurer compréhensible. | Planifier et développer une explication cohérente, exploiter les détails utiles d'un document et en tirer une réflexion claire pour un public. | En commune, expliquer les conséquences d'un changement d'horaire d'un service. En propre, interpréter une infographie du domaine et répondre à une question imprévue. |
+| `4SA6`, `4SAM` | Organiser une présentation sur un sujet modérément complexe, prendre l'initiative, argumenter et ajuster ses réponses avec précision. | Produire un texte structuré, formuler une hypothèse ou une explication et exploiter les indices de plusieurs passages pour proposer une idée précise. | En commune, discuter les avantages et limites d'une décision collective. En propre, expliquer deux interprétations plausibles d'un résultat et justifier sa préférence. |
+| `4SA7`, `4SAN` | Soutenir un échange fluide sur un problème complexe, expliquer les implications d'un argument, répondre avec nuance et réguler l'échange de façon autonome. | Rédiger une interprétation approfondie et personnelle avec des procédés variés, puis étayer ses nuances par une compréhension fine des documents. | En commune, comparer les présupposés de deux prises de position. En propre, synthétiser deux sources spécialisées adressées à des publics différents et défendre une interprétation. |
+
+Dans chaque activité, demande une trace du progrès après rétroaction.
+Elle peut prendre la forme d'une relance orale plus claire, d'un passage
+révisé ou d'une meilleure justification du lien avec la source.
+
 ## Formation complémentaire (p. 46 à 60)
 
 Les deux objectifs retenus valent chacun 2 unités et 45 périodes. Les

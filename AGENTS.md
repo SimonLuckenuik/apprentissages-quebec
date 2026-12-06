@@ -332,4 +332,4 @@ renvoient à une procédure de `docs/`.
 
 | Skill | Rôle |
 | --- | --- |
-| `sommaires-documents-officiels` | Télécharger les PDF officiels cités dans `partage/`, en faire un sommaire en ses mots par type de document, et corriger les fichiers du dépôt. Procédure : [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md). |
+| `sommaires-documents-officiels` | Télécharger les PDF officiels cités dans `partage/` et dans les [tableaux des sources supplémentaires](documents-officiels/urls-supplementaires.md), en faire un sommaire par type et corriger les fichiers du dépôt. Voir la [procédure](docs/procedure-documents-officiels.md). |

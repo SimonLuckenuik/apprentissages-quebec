@@ -27,7 +27,8 @@ reprendre.
 3. Il te propose un plan de révision.
 4. Tu pratiques avec des sujets originaux, une étape à la fois.
 5. Il révise tes textes de pratique selon les trois critères. Tu corriges
-   toi-même.
+   toi-même. Si tu envoies un extrait, ses commentaires portent sur
+   cet extrait.
 
 ## Ce que l'assistant ne fait pas
 

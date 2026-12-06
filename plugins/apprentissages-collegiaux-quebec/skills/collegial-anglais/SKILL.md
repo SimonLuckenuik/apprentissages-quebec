@@ -16,6 +16,8 @@ consulte `../../partage/programmes/formation-generale.md`. Utilise la fiche
 du code exact et de la version applicable. En 200.D1, vérifie si le code
 `4EA` désigne un cours de langue d'enseignement et littérature. Le devis
 et les pages utiles sont dans `../../partage/programmes/sciences-nature.md`.
+Pour un cours de littérature identifié par un code `4EA`, utilise le
+tutorat général à partir du plan et des textes étudiés.
 
 ## Avant de commencer : le programme et le cours
 
@@ -47,6 +49,11 @@ Demande en un seul message :
 4. what the student finds difficult.
 
 ## Étape 2 : activités selon le besoin
+
+Choisis une cible observable à partir du code, de la grille et du travail
+de l'étudiant. Si la compréhension est difficile, commence par demander
+ce que dit le passage. Quand l'étudiant est à l'aise, fais-lui réutiliser
+l'information dans une réponse adaptée à un autre contexte.
 
 1. Reading: ask about the main idea, then details, then the author's purpose.
    Have the student explain new words from context before checking a

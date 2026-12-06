@@ -96,6 +96,32 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 3. En ST, repère alimentation, conduction, isolation, protection, commande et conversion d’énergie. En STE, lis la résistance par code de couleurs, décris circuit imprimé, types d’interrupteurs, condensateur et diode.
 4. Relie traction, compression, torsion, flexion et cisaillement au choix des matériaux. Compare métaux, plastiques, céramiques et composites et les traitements protecteurs. En STE, explique l’effet des traitements thermiques et le choix d’un façonnage lié au matériau. Relie cahier des charges, gamme, mesure et contrôle. Les procédés de biotechnologie sont étudiés par leur fonction et leur usage.
 
+### Cellules des fonctions mécaniques et électriques
+
+Chaque colonne vise la 4e secondaire. Le point médian marque une cellule
+vide. Une description simple peut relever du réinvestissement alors que le
+choix motivé d'un mécanisme relève de la maîtrise.
+
+| Opération | ST | STE | Page PDF |
+| --- | --- | --- | --- |
+| Repérer des guidages et identifier des liaisons dans un objet | R | R | 38 |
+| Décrire et choisir les caractéristiques des liaisons et juger un assemblage | M | R | 38 |
+| Expliquer l'utilité de limiter le mouvement d'une pièce et discuter l'effet de l'adhérence ou du frottement | · | M | 38 |
+| Justifier le choix d'une liaison ou d'un guidage | M | R | 38 |
+| Repérer les transmissions et décrire leurs composants, la variation de vitesse ou la réversibilité | R | R | 38 |
+| Justifier le choix d'une transmission | M | R | 39 |
+| Repérer les transformations du mouvement et décrire leurs composants, la variation de vitesse ou la réversibilité | R | R | 39 |
+| Justifier le choix d'une transformation avec les mécanismes usuels | M | · | 39 |
+| Justifier le choix d'une transformation dans la ligne qui inclut l'excentrique | · | M | 39 |
+| Intégrer un mécanisme de changement de vitesse à un objet | M | R | 39 |
+| Définir l'alimentation, identifier la source et expliquer conduction, isolation, protection et facteurs de conductibilité | M | R | 39 |
+| Lire la résistance à partir du marquage et expliquer le circuit imprimé | · | M | 40 |
+| Définir la commande, reconnaître des types d'interrupteurs et décrire la conversion d'énergie dans les appareils | M | R | 40 |
+| Distinguer le nombre de pôles et de directions d'un interrupteur et expliquer le rôle du condensateur ou de la diode | · | M | 40 |
+| Décrire les contraintes comprenant la flexion et le cisaillement | M | R | 40 |
+| Expliquer le choix d'un matériau et les usages des plastiques, céramiques et composites, puis identifier des protections contre la dégradation | M | R | 41 |
+| Relier le traitement thermique à la modification des propriétés d'un matériau | · | M | 41 |
+
 ## Techniques (p. 44 à 47)
 
 Trace et lis un plan, choisis la représentation, l’instrument et l’échelle. Planifie le façonnage, la finition, l’assemblage et le contrôle d’une pièce, avec les mesures de sécurité. En science, choisis moyens d’observation, de mesure et de séparation, prépare les solutions prescrites et consigne les prélèvements. Vérifie justesse, sensibilité et répétabilité et distingue erreur d’instrument, d’utilisateur et d’environnement.

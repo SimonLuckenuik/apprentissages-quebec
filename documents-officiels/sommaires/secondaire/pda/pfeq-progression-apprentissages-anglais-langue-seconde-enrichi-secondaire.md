@@ -73,6 +73,21 @@ Travaille avec des textes authentiques et variés, courants, informatifs ou litt
 | Faire un retour sur le registre et le public à l’aide de différents outils | M | R | 13 |
 | Généraliser une question du texte et discuter des généralisations | M | R | 18 |
 | Réfléchir à sa démarche de réponse à partir d’une autoévaluation ou d’une rétroaction | M | R | 18 |
+| Interpréter le sens figuré, discuter de sa lecture et établir des liens personnels | R | R | 18 |
+| Relever les éléments constitutifs des modèles écrits | R | R | 18 |
+| Analyser des modèles avant d'écrire | M | R | 19 |
+| Préparer et documenter ses idées, choisir les repères culturels, adapter le registre et construire un plan | R | R | 19 |
+| Rédiger en suivant le plan et, au besoin, en le modifiant | R | R | 19 |
+| Intégrer les repères culturels ciblés et vérifier leur présence en révision | M | R | 19 |
+| Recueillir des commentaires sur le contenu, vérifier le but et le public, réorganiser le texte et corriger la langue | R | R | 19 |
+| Produire une version finale et, si la publication est prévue, la partager | R | R | 19 |
+| Revenir sur sa démarche d'écriture et sur le texte terminé | M | R | 19 |
+| Repérer les éléments constitutifs d'un modèle médiatique | R | R | 20 |
+| Analyser des modèles médiatiques | M | R | 20 |
+| Chercher des idées, sélectionner le média et le registre, fixer le but, planifier et valider la préproduction | R | R | 20 |
+| Intégrer des repères culturels ciblés dans un texte médiatique | M | R | 20 |
+| Préparer un prototype, appliquer les conventions, le valider auprès d'un groupe témoin et partager la version finale | R | R | 20 |
+| Faire un retour sur la démarche et sur la production médiatique finale | M | R | 21 |
 
 M indique la réalisation autonome et R le réinvestissement.
 Une pratique de 5e peut demander à l’élève d’expliquer comment

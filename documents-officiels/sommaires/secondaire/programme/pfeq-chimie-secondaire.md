@@ -30,8 +30,21 @@ Mobilise observation, expérimentation, construction d’un modèle, analyse doc
 
 ## Fiches des situations d’apprentissage et d’évaluation
 
-1. **Vitesse d’une transformation et contraintes de production** (p. 35 et 36). L’élève isole une variable et compare des mesures de vitesse selon des conditions. Évalue maîtrise des variables, qualité du relevé, modèle cinétique et recommandation justifiée. Gabarit original. À l’aide de [données fournies sur une réaction scolaire], explique l’effet de [facteur] et recommande un scénario répondant à [contrainte].
-2. **Conditions chimiques d’un aquarium** (p. 37 à 39). Recherche documentaire et tableau de propriétés, comparaison de paramètres et justificatif de compatibilité. Relie pH, substances présentes, concentration et équilibre. Évalue la qualité de l’explication, des sources et de la communication. Gabarit original. Compare [deux milieux aquatiques fictifs] et propose les paramètres à suivre pour [un objectif de maintien de la qualité de l’eau].
+### Vitesse d’une transformation et contraintes de production (p. 35 et 36)
+
+1. **Compétence et notions.** Compétence 1, investigation d'un problème de chimie. Interpréter l'effet d'un facteur sur la vitesse et choisir les variables à contrôler.
+2. **Format et support.** Situation d'investigation avec une contrainte sur la rapidité d'une transformation. Pour s'exercer, utilise des données fictives pour plusieurs conditions.
+3. **Production attendue.** Présenter les résultats sous une forme comparable, estimer et interpréter une vitesse, puis justifier deux choix compatibles avec la contrainte. Expliciter la variable modifiée et celles qui doivent rester constantes.
+4. **Critères.** Qualité de la représentation du problème, du plan, du traitement des résultats et de la conclusion. Aucun barème chiffré.
+5. **Gabarit original.** À partir de [courbes simulées sur la dissolution d'un solide alimentaire], compare les temps mesurés sous [conditions différentes] et justifie les choix compatibles avec [une limite fictive].
+
+### Conditions chimiques d’un aquarium (p. 37 à 39)
+
+1. **Compétences et notions.** Mettre à profit ses connaissances en chimie et communiquer dans les langages scientifiques. Interpréter pH, concentration, équilibre et effet d'une perturbation.
+2. **Format et support.** Analyse documentaire. Elle combine un tableau de caractéristiques de l'eau et des renseignements à chercher sur les conditions de vie de deux espèces.
+3. **Production attendue.** Identifier les paramètres en commun, comparer les besoins aux données relevées et expliquer une modification envisagée à l'aide d'un modèle d'équilibre. Communiquer la démarche et les sources.
+4. **Critères.** Pertinence de la question, des données et du modèle. Justesse et clarté de l'explication. Aucun barème chiffré.
+5. **Gabarit original.** Compare [des plages de pH pour deux populations aquatiques fictives] et [des mesures simulées], puis explique quels paramètres seraient à surveiller.
 
 ## Usage dans les skills
 

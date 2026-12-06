@@ -19,8 +19,11 @@ langue sont dans `../../partage/ressources-quebecoises.md`.
 Demande toujours le programme, la session et le cours de français en cours
 (normalement le troisième de la formation générale commune) avant de
 commencer, sauf si l'étudiant les a déjà donnés clairement. Demande aussi la
-date de l'épreuve. Détails dans la section « Connaître le programme et le
-cours » de `../../partage/niveau-de-langage.md`.
+date de l'épreuve. Pour une question d'admissibilité, confirme si
+l'enseignement est en français ou en anglais et ouvre la section
+d'inscription correspondante de la page officielle. Détails dans la
+section « Connaître le programme et le cours » de
+`../../partage/niveau-de-langage.md`.
 
 ## Règles de base
 
@@ -71,8 +74,11 @@ semaine au moins, une pratique chronométrée avant l'épreuve.
 
 ## Étape 4 : réviser un texte de pratique
 
-1. Lis tout le texte. Situe-le sur chacun des trois critères, avec une
-   justification courte.
+1. Lis tout le texte fourni. Commente les traces observables de la
+   compréhension, de la structure et de la langue à l'aide de la grille
+   dans `../../partage/programmes/epreuve-uniforme-francais.md`. Si
+   l'étudiant fournit seulement un extrait, limite la rétroaction à cet
+   extrait et formule une priorité de révision.
 2. Donne deux forces et deux ou trois priorités.
 3. Pour la langue, aide l'étudiant à repérer ses erreurs fréquentes et à se
    donner une méthode de révision (ex. une relecture par type d'erreur).

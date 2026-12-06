@@ -28,13 +28,14 @@ L'assistant vérifie cette liste sur Québec.ca, car elle peut changer.
 ## Comment ça se passe
 
 1. L'assistant demande ton niveau (**primaire** ou **secondaire**, et
-   l'année), l'épreuve et la date.
+   l'année), l'épreuve et la date. Il te demande aussi ton programme
+   quand il y en a plusieurs.
 2. Il t'explique l'épreuve : les parties, la durée, le matériel permis.
 3. Il pose quelques questions pour voir tes forces et tes points à
    travailler.
 4. Il te fait un plan de révision jusqu'à la date de l'épreuve.
 5. Il te propose des examens de pratique, puis il t'aide à comprendre tes
-   erreurs.
+   erreurs. Pour une épreuve d'anglais, tu pratiques en anglais.
 
 ## Ce que l'assistant ne fait pas
 

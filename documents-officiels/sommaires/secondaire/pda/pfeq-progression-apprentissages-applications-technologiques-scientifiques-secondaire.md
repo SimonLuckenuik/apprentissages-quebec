@@ -86,6 +86,33 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 
 En ATS, choisis le schéma qui explique le fonctionnement ou la construction. Lis et construis dessins, sections, projections, cotation et développements de solides. Justifie choix, assemblage et paramètres d’une liaison ou d’un guidage, compare frottement et adhérence, transmission et transformation du mouvement, came et excentrique et changement de vitesse. Repère source électrique, commande, protection, résistances codées, circuit imprimé, condensateur, diode, transistor et relais dans des appareils usuels. Relie les contraintes, traitements thermiques et protecteurs et propriétés des plastiques, céramiques et composites au choix de matériau. Pour une pièce, relie gamme, façonnage, contrôle et mesure directe ou indirecte. Les compétences de laboratoire et les notions scientifiques sont le cœur de l’option SE.
 
+### Cellules de dessin, mécanique, électricité et contrôle
+
+Les lettres M et R indiquent respectivement une maîtrise attendue et un
+réinvestissement dans la colonne de 4e secondaire.
+
+| Opération | ATS | SE | Page PDF |
+| --- | --- | --- | --- |
+| Lire ou produire une coupe simple, distinguer coupe et section, expliquer les sections sorties ou rabattues | R | R | 33 |
+| Lire les cotes nécessaires à la fabrication et décrire une tolérance | R | R | 33 |
+| Expliquer les tolérances dont dépend le fonctionnement de l'objet | M | R | 33 |
+| Associer les développements à la fabrication à partir d'une feuille et tracer le développement d'un solide | M | R | 33 |
+| Justifier un type de liaison ou de guidage et discuter les effets de l'adhérence et du frottement | M | R | 35 |
+| Repérer les transmissions et transformations, décrire leurs composants et caractériser leur vitesse ou leur réversibilité | R | R | 35 |
+| Justifier le mécanisme choisi pour transmettre ou transformer le mouvement | M | R | 35 |
+| Distinguer une came d'une roue excentrique | M | R | 35 |
+| Intégrer un mécanisme qui change la vitesse | R | R | 35 |
+| Expliquer une variation de vitesse à l'aide des couples moteur et résistant | M | R | 36 |
+| Définir l'alimentation et reconnaître la conduction, l'isolation et les composants de protection | R | R | 36 |
+| Identifier la source du courant dans un appareil et analyser les facteurs de conductibilité | M | R | 36 |
+| Lire la résistance à partir du marquage ou décrire le circuit imprimé | M | R | 36 |
+| Définir la commande et reconnaître les types usuels d'interrupteurs | R | R | 36 |
+| Distinguer le nombre de pôles ou de directions d'un interrupteur | M | R | 36 |
+| Associer un composant à une conversion d'énergie et expliquer son rôle dans un appareil | M | R | 36 |
+| Expliquer le rôle d'un condensateur, d'une diode, d'un transistor ou d'un relais | M | R | 36 |
+| Expliquer l'utilité d'un contrôle par mesure directe | R | R | 39 |
+| Choisir l'instrument de mesure ou le contrôle indirect selon la précision recherchée | M | R | 39 |
+
 ## Techniques (p. 40 à 43)
 
 En ATS, schématise avec une vue éloquente et les détails nécessaires, dessine avec instruments et outil vectoriel, assemble les composants d’un circuit d’après le schéma, puis mesure et vérifie la conformité d’une pièce. Utilise les outils d’atelier et de laboratoire de façon sécuritaire. Maîtrise le choix des instruments de mesure et l’échantillonnage. En SE, réinvestis les techniques de laboratoire et approfondis la fidélité, la justesse, la sensibilité et les sources d’erreurs de mesure.

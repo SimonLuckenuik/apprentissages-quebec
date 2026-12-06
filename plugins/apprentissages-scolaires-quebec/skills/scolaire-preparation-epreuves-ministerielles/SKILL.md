@@ -52,9 +52,10 @@ du Québec.
 
 ## Étape 1 : situer l'épreuve
 
-Demande en un seul message : le niveau, l'épreuve visée (et la séquence en
-mathématique de 4e secondaire), la date si l'élève la connaît, et le temps
-disponible par semaine.
+Demande en un seul message le niveau, l'épreuve visée, la date si l'élève la
+connaît et le temps disponible par semaine. Au besoin, fais préciser CST, TS
+ou SN en mathématique de 4e secondaire, ST ou ATS en science de 4e secondaire,
+et base ou enrichi en anglais, langue seconde, de 5e secondaire.
 
 Vérifie ensuite la date officielle sur la page de l'horaire.
 
@@ -70,6 +71,19 @@ Vérifie ensuite la date officielle sur la page de l'horaire.
 5. les critères d'évaluation.
 
 Résume en 5 points au plus, au niveau de langage de l'élève.
+
+| Épreuve | Adapter la pratique au programme |
+| --- | --- |
+| Science, 4e secondaire | Vérifie la colonne ST ou ATS des concepts prescrits dans le document d'information et le complément. Sépare choix multiples, réponses construites et analyse d'un objet technique. Garde la répartition et les notions propres au cours. Par exemple, une tâche de concentration en ppm convient à ST et une tâche de pression dans un liquide à ATS, si les notions figurent dans le document en vigueur. |
+| Anglais, langue seconde, 5e secondaire, base | Fais pratiquer l'interaction orale et l'article d'opinion séparément. Dans un échange, fais réagir à une idée et la développer. Pour l'article, fais préciser la position, la raison et le lectorat. |
+| Anglais, langue seconde, 5e secondaire, enrichi | Fais écouter ou lire des sources publiques ou originales, puis en réinvestir les informations dans un article informatif selon un angle donné. Donne des rétroactions distinctes sur le réinvestissement et la rédaction. |
+| Mathématique, 6e année du primaire | Choisis des notions du 3e cycle dans la PDA du primaire. Vérifie la structure des tâches dans le document d'information et utilise les représentations du matériel de l'élève. |
+| Français, primaire et 2e secondaire | Confirme si la lecture ou l'écriture est évaluée pour l'année visée. Choisis un genre et des critères à partir du document de cette année. |
+
+En anglais, langue seconde, donne les supports, les consignes de pratique
+et les rétroactions en anglais, avec des phrases adaptées au niveau. Si
+l'élève bloque, reformule brièvement en français et reprends l'activité en
+anglais.
 
 ## Étape 3 : diagnostic rapide
 

@@ -96,6 +96,10 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 3. En ST, repère alimentation, conduction, isolation, protection, commande et conversion d’énergie. En STE, lis la résistance par code de couleurs, décris circuit imprimé, types d’interrupteurs, condensateur et diode.
 4. Relie traction, compression, torsion, flexion et cisaillement au choix des matériaux. Compare métaux, plastiques, céramiques et composites et les traitements protecteurs. En STE, explique l’effet des traitements thermiques et le choix d’un façonnage lié au matériau. Relie cahier des charges, gamme, mesure et contrôle. Les procédés de biotechnologie sont étudiés par leur fonction et leur usage.
 
+Les pages 38 à 41 présentent les mêmes tableaux dans les deux PDF.
+Voir les [cellules des fonctions mécaniques et électriques](pfeq-progression-apprentissages-science-technologie-secondaire.md#cellules-des-fonctions-mécaniques-et-électriques)
+pour distinguer les attentes ST et STE.
+
 ## Techniques (p. 44 à 47)
 
 Trace et lis un plan, choisis la représentation, l’instrument et l’échelle. Planifie le façonnage, la finition, l’assemblage et le contrôle d’une pièce, avec les mesures de sécurité. En science, choisis moyens d’observation, de mesure et de séparation, prépare les solutions prescrites et consigne les prélèvements. Vérifie justesse, sensibilité et répétabilité et distingue erreur d’instrument, d’utilisateur et d’environnement.

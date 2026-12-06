@@ -23,7 +23,8 @@ d'anglais, langue seconde.
 1. L'assistant demande ton programme, ta session et ton cours d'anglais, avec
    ton niveau.
 2. Tu envoies la consigne et le texte ou le sujet.
-3. Il te fait pratiquer en anglais : lecture, plan d'un texte, conversation.
+3. Il choisit une habileté à travailler avec toi et te fait pratiquer en
+   anglais, par exemple lire un texte et expliquer son idée principale.
 4. Il révise ton texte en te donnant quelques priorités. Tu corriges
    toi-même.
 5. À la fin, il te donne un objectif pour la prochaine fois.

@@ -66,6 +66,52 @@ Réutilise la concentration (g/L, pourcentage, ppm, mol/L) et les proportions st
 | Une constante de solubilité | Construis l’expression à partir des ions dissous et de leurs coefficients. Pour $\mathrm{MX_2(s)}\rightleftharpoons\mathrm{M^{2+}(aq)}+2\,\mathrm{X^-(aq)}$, utilise $K_{\mathrm{ps}}=[\mathrm{M^{2+}}][\mathrm{X^-}]^2$. Cet exemple emploie des espèces fictives. |
 | L’ionisation de l’eau | À 25 °C, utilise $K_w=[\mathrm{H_3O^+}][\mathrm{OH^-}]=1{,}0\times10^{-14}$. Une mesure du pH donne $[\mathrm{H_3O^+}]=10^{-\mathrm{pH}}$ dans le modèle de solution diluée utilisé au cours. |
 
+### Attentes propres au cours et réinvestissements
+
+`M` indique la maîtrise, `R` le réinvestissement et `·` une cellule vide.
+Les deux colonnes de 4e reprennent les en-têtes groupés du PDF.
+
+| Notion ou opération | ATS-SE 4e | ST-STE 4e | Chimie 5e | Pages |
+| --- | --- | --- | --- | --- |
+| Choisir un gaz pour un usage en tenant compte de sa réactivité | · | · | M | 6 |
+| Comparer la compressibilité des fluides, expliquer la pression et ses facteurs | R | R | R | 6, 12 |
+| Expliquer compressibilité, diffusion et expansion d'un gaz à partir du mouvement de ses particules | · | · | M | 6 |
+| Décrire qualitativement le lien pression-volume | R | R | R | 7, 12 |
+| Utiliser le nombre d'Avogadro pour passer à un nombre de particules | · | M | R | 7 |
+| Définir la mole et exprimer une quantité de matière dans cette unité | M | M | R | 7, 8, 12 |
+| Relier les paires pression-volume, pression-température, volume-température, pression-quantité et volume-quantité en fixant les deux autres variables | · | · | M | 7 |
+| Comparer deux états du gaz par $pV/(nT)$ et utiliser $pV=nRT$ dans une situation | · | · | M | 7 |
+| Expliquer les pressions partielles et les additionner, puis prédire les quantités de gaz selon l'hypothèse d'Avogadro | · | · | M | 7 |
+| Déterminer le volume molaire aux conditions normales, aux conditions ambiantes de température et de pression normale, ou aux conditions données | · | · | M | 7 |
+| Nommer le joule comme unité de l'énergie | · | R | R | 8 |
+| Reconnaître la combustion, distinguer endothermique et exothermique à partir d'indices ou de l'équation, relier chaleur et température | M | M | R | 8 |
+| Construire et lire un diagramme énergétique, y déduire l'énergie d'activation et expliquer ou déterminer la variation d'enthalpie | · | · | M | 8, 9 |
+| Représenter une décomposition ou une synthèse avec un modèle de particules | · | R | R | 9 |
+| Associer une transformation connue à une décomposition ou à une synthèse | M | R | R | 9 |
+| Représenter une oxydation ou reconnaître une oxydation connue | M | R | R | 9 |
+| Reconnaître une oxydation dans une équation à partir du dioxygène réactif | M | M | R | 9 |
+| Reconnaître et représenter une précipitation | M | R | R | 9 |
+| Relier l'énergie thermique à la masse, à la capacité thermique massique et à la variation de température, qualitativement et par calcul | M | M | R | 9 |
+| Déterminer la chaleur molaire de réaction par calorimétrie, loi de Hess ou enthalpies de liaison | · | · | M | 9 |
+| Relier les quantités de soluté ou de solvant à la concentration | R | R | R | 10, 12 |
+| Déterminer une concentration dans les unités indiquées et calculer des quantités par stœchiométrie | M | M | R | 10, 12 |
+| Identifier expérimentalement les moyens de faire varier la vitesse et expliquer les effets de la nature des réactifs, de leur concentration, de la surface de contact, de la température ou d'un catalyseur | · | · | M | 10 |
+| Lire une loi algébrique de vitesse et en déduire l'effet d'une variation de concentration | · | · | M | 11 |
+| Expliquer l'équilibre dynamique et les effets de la température, de la pression ou de la concentration | · | · | M | 12, 13 |
+| Prévoir le sens du déplacement de l'équilibre et ses effets sur les concentrations à l'aide du principe de Le Chatelier | · | · | M | 13 |
+| Définir, reconnaître et représenter la liaison ionique, la relier aux électrolytes, à leur dissociation et à la conduction électrique | M | M | R | 13 |
+| Reconnaître une neutralisation et ses produits, retrouver la formule du sel et décrire l'échelle de pH | M | M | R | 13 |
+| Exprimer et déterminer les constantes d'acidité ou de basicité, puis les relier à la force de l'acide ou de la base | · | · | M | 13 |
+| Écrire et calculer le produit de solubilité et l'employer pour expliquer une application | · | · | M | 13 |
+| Écrire la constante d'ionisation de l'eau et retrouver les concentrations ioniques à $25\,^{\circ}\mathrm{C}$ | · | · | M | 14 |
+| Relier l'acidité aux concentrations en ions hydronium et hydroxyde et calculer $\mathrm{pH}=-\log_{10}[\mathrm{H_3O^+}]$ | · | · | M | 14 |
+
+La neutralisation apparaît deux fois dans la PDA. Les trois opérations
+de reconnaissance, d'exemplification et d'identification des produits
+sont marquées `· / M / R` à la p. 9 et `M / M / R` à la p. 13.
+Pour attribuer une attente à ST, ATS, STE ou SE pris séparément, vérifie
+la colonne du cours dans sa propre PDA.
+
 ## Techniques
 
 Utilise de façon sûre les appareils et les produits. Choisis les instruments d’observation. Prépare une solution de concentration connue à partir d’un solide ou par dilution. Choisis un prélèvement et des conditions de conservation adaptés. Vérifie la répétabilité d’un instrument par plusieurs mesures et sa justesse par le réglage ou l’étalonnage. Choisis sa sensibilité selon la grandeur mesurée et établis l’erreur liée à l’instrument, à l’opérateur et à l’environnement. Présente les résultats avec des chiffres significatifs cohérents et indique l’incertitude absolue ou relative.

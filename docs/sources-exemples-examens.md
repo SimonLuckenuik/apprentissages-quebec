@@ -177,3 +177,14 @@ compte des nuances de l’extrait.
 | Dessaules, août 2017 | Interpréter la manière dont une jeune diariste se présente et exprime une révolte. | Fais interpréter la place de la contestation et du doute dans deux entrées d’un journal fictif. |
 | Hébert, décembre 2015 | Mettre en balance deux sentiments dans le regard d’un personnage. | Fais peser fascination et inquiétude dans le regard d’un personnage devant une ville inconnue. |
 | Baudelaire, décembre 2007 | Évaluer l’importance d’un effet esthétique et le rôle des images dans un poème. | Fais juger si la décrépitude domine un poème original consacré à une gare abandonnée. |
+
+## 5. Secondaire 5
+
+| Discipline | Fiches et usages |
+| --- | --- |
+| Français, écriture | [Guide pour les parents et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-fle-5e-sec.md). Repérer le genre, le destinataire et les ressources de préparation avant de créer une situation argumentative originale. |
+| Anglais, langue seconde, base | [Guide et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-als-base-5e-sec.md). Préparer séparément une interaction et un article d'opinion. |
+| Anglais, langue seconde, enrichi | [Guide et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-als-enrichi-5e-sec.md). Croiser des sources écrites et audio en vue d'un article informatif. |
+| Mathématique CST, TS et SN | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-mathematique-secondaire-deuxieme-cycle.md). Choisir une piste d'exploration, puis vérifier la séquence et l'année dans la PDA. |
+| Chimie | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-chimie-secondaire.md). Pratiquer l'interprétation de données de cinétique ou l'analyse documentaire d'un équilibre. |
+| Physique | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-physique-secondaire.md). Pratiquer l'analyse de données cinématiques ou l'interprétation d'un modèle d'énergie. |

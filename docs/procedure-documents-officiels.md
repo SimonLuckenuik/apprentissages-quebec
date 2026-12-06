@@ -46,7 +46,7 @@ l'original.
 
 | Commande | Effet |
 | --- | --- |
-| `python -I scripts/documents-officiels.py telecharger` | Lit les liens PDF de `plugins/*/partage/**/*.md` et de `documents-officiels/urls-supplementaires.txt`, télécharge les fichiers absents et écrit `documents-officiels/inventaire.json`. Options : `--forcer`, `--limite N`. |
+| `python -I scripts/documents-officiels.py telecharger` | Lit les liens PDF de `plugins/*/partage/**/*.md` et les tableaux de `documents-officiels/urls-supplementaires.md`, télécharge les fichiers absents et écrit `documents-officiels/inventaire.json`. Options : `--forcer`, `--limite N`. |
 | `python -I scripts/documents-officiels.py extraire` | Extrait le texte de chaque PDF, avec une ligne `=== page N ===` par page. |
 | `python -I scripts/documents-officiels.py etat` | Tableau : PDF, texte et sommaire présents ou non, par document. |
 | `python -I scripts/documents-officiels.py verifier <sommaire.md>` | Cherche les passages de 10 mots ou plus repris de la source. Code de sortie 1 s'il y en a. |
@@ -57,7 +57,7 @@ Organisation de `documents-officiels/` :
 documents-officiels/
   inventaire.json            un objet par document : url, libellé, niveau, type,
                              discipline, chemins, taille, empreinte sha256, date
-  urls-supplementaires.txt   facultatif : une adresse par ligne (étape 3.3)
+  urls-supplementaires.md    tableaux des sources supplémentaires (étape 3.3)
   pdf/<niveau>/<type>/<id>.pdf       ignoré par git
   texte/<niveau>/<type>/<id>.txt     ignoré par git
   sommaires/<niveau>/<type>/<id>.md  versionné
@@ -85,9 +85,10 @@ ne se déduit pas de l'adresse). Types : section 5.
    1. ouvre les pages « Guides à l'intention des parents » et « Documents
       préparatoires » citées dans
       `plugins/apprentissages-scolaires-quebec/partage/ressources-quebecoises.md`;
-   2. copie chaque adresse de PDF dans `documents-officiels/urls-supplementaires.txt`,
-      une par ligne. Facultatif : ajoute une tabulation, le nom du plugin,
-      une tabulation et un libellé;
+   2. ajoute une ligne par PDF au tableau de la section correspondante dans
+      [urls-supplementaires.md](../documents-officiels/urls-supplementaires.md).
+      Utilise un lien Markdown dans la colonne « Document » et le nom du
+      plugin entre accents graves dans la colonne « Plugin »;
    3. relance `telecharger`.
 4. Mise à jour : relance avec `--forcer`. Si l'empreinte `sha256` d'un
    document change, refais son sommaire (étape 6) et note la nouvelle version.

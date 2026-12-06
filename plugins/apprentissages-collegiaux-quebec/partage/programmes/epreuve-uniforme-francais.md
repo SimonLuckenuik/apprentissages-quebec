@@ -4,8 +4,8 @@ Liens vers les documents officiels du ministère de l'Enseignement supérieur
 pour cette épreuve. Pour savoir quel document ouvrir selon la situation, lis
 d'abord [index.md](index.md), dans le même dossier.
 
-Liens ministériels utilisés pour les repères ci-dessous vérifiés le 5 décembre
-2026.
+Liens ministériels utilisés pour les repères ci-dessous vérifiés les 5 et
+6 décembre 2026.
 
 ## Pages et documents
 
@@ -37,3 +37,15 @@ Ces repères changent rarement, mais vérifie-les avant de les donner :
    En enseignement en anglais, le guide précise le parcours préparatoire
    4UF0, 4UF1 et 4UF2 ainsi que les conditions de substitution.
    L'inscription et l'admissibilité se confirment auprès du cégep.
+
+## Repérer le bon critère dans la grille
+
+| Critère | Trace à examiner dans le brouillon |
+| --- | --- |
+| Compréhension et qualité de l'argumentation | La position répond-elle à la question? Les arguments reposent-ils sur des preuves tirées des textes et dont la portée est expliquée? |
+| Structure du texte | L'introduction et la conclusion remplissent-elles leur rôle? Le développement et les paragraphes s'enchaînent-ils clairement? |
+| Maîtrise de la langue | Le vocabulaire est-il précis? Quelles constructions, quels signes de ponctuation ou quels accords l'étudiant peut-il revoir? |
+
+Pour une pratique courte, commente les traces présentes et propose une
+priorité de révision. La grille complète sert à examiner une dissertation
+entière et la décision officielle dépend de chacun des trois critères.

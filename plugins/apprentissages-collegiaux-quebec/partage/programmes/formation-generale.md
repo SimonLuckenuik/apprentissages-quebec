@@ -82,3 +82,14 @@ Lien de la compilation ministérielle vérifié le 6 décembre 2026.
 - [Actualisation des compétences en langues secondes](https://www.quebec.ca/education/cegeps-colleges-prives/services/programmes/travaux-actualisation-competences-langues-secondes-formation-generale),
   avec les
   [profils de sortie des langues secondes (juin 2024)](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/second-language/Profils-sortie-langues-secondes-formation-generale-college.pdf).
+
+Le profil de sortie sert à doser l'aide, la difficulté du support et
+l'autonomie demandée. Dans le PDF de juin 2024, consulte les p. 6 à 10
+pour le français et les p. 11 à 14 pour l'anglais. Utilise le devis et le
+plan de cours pour identifier le code et les critères applicables au cours.
+
+| Habileté à observer | Adapter l'activité |
+| --- | --- |
+| Interaction | Propose un modèle de relance si l'étudiant hésite. Fais ensuite préciser une idée, demander une clarification ou nuancer une réponse. |
+| Compréhension et réinvestissement | Commence avec un support familier au besoin. Quand l'étudiant est prêt, fais relier des idées de plusieurs passages et adapter l'information à un nouveau public. |
+| Écriture et révision | Guide le plan et la recherche de mots au départ. Fais graduellement justifier les choix de registre et repérer les corrections de façon autonome. |

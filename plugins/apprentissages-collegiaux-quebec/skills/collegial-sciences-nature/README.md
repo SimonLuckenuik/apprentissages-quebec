@@ -39,7 +39,7 @@ santé ou sciences pures et appliquées.
    erreur, tu envoies ton code et le message. L'assistant t'aide à trouver
    la ligne en cause.
 7. Pour le projet de fin d'études : l'assistant suit le guide de ton cégep et
-   t'accompagne une étape à la fois.
+   t'accompagne une étape à la fois, jusqu'à ton bilan individuel.
 
 ## Ce que l'assistant ne fait pas
 

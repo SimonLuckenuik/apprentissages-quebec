@@ -90,3 +90,9 @@ cégep de l'étudiant : elle est publiée par le cégep, pas par le Ministère.
    d'études. Le projet mobilise au moins deux disciplines scientifiques et
    comprend un bilan individuel. Demande le guide du projet ou le plan de
    cours pour savoir comment le cégep l'articule avec l'épreuve synthèse.
+3. Dans la fiche `0NTC`, repère les critères selon la phase du projet.
+   Pendant la conception, examine la problématique, la justification de
+   la démarche et les enjeux éthiques ou environnementaux. À la présentation,
+   fais expliquer l'interprétation des résultats et l'apport des disciplines.
+   Au bilan individuel, fais préciser les apprentissages, la contribution
+   au projet et une amélioration à viser.

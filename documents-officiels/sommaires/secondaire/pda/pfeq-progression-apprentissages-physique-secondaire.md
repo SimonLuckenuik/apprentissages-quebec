@@ -54,6 +54,51 @@ les unités ou les hypothèses à discuter avec l’élève.
 | Miroir ou lentille | Trace les rayons depuis le même point de l’objet. Une image virtuelle se situe à l’intersection de prolongements. Justifie le caractère droit ou inversé et la taille par le tracé et par le grandissement. |
 | Réflexion totale interne | Vérifie que le passage se fait du milieu d’indice élevé vers le milieu d’indice moindre. Compare l’angle d’incidence à l’angle critique mesuré depuis la normale, défini par $\sin\theta_c=n_2/n_1$ dans ce cas. |
 
+### Attentes propres au cours et réinvestissements
+
+`M` indique la maîtrise, `R` le réinvestissement et `·` une cellule vide.
+Les deux colonnes de 4e reprennent les en-têtes groupés du PDF.
+
+| Notion ou opération | ATS-SE 4e | ST-STE 4e | Physique 5e | Pages |
+| --- | --- | --- | --- | --- |
+| Relier vitesse constante, distance et temps, qualitativement et par calcul | M | · | R | 6 |
+| Exploiter un mécanisme qui change la vitesse dans un objet | M | M | R | 6 |
+| Choisir le référentiel, lire le graphe du MRU, appliquer $\Delta x=v\Delta t$ et distinguer déplacement et distance | · | · | M | 6 |
+| Relier par un graphe et par calcul l'accélération au temps, à la variation de vitesse et au déplacement dans le MRUA | · | · | M | 7 |
+| Calculer ou interpréter vitesse moyenne et vitesse instantanée | · | · | M | 7 |
+| Expliquer avec un graphe et déterminer les grandeurs du mouvement en chute libre et sur un plan incliné | · | · | M | 7 |
+| Expliquer la combinaison des mouvements d'un objet lancé et déterminer sa position, son déplacement, sa vitesse ou le temps | · | · | M | 7 |
+| Décrire et calculer le travail, relier masse et poids, définir et lire graphiquement la composante de force utile au déplacement | M | M | R | 8, 10 |
+| Comparer l'accélération gravitationnelle sur Terre et sur la Lune, puis relier gravité, chute et poids | · | · | M | 8 |
+| Déterminer la composante du poids qui suit le déplacement | · | · | M | 9 |
+| Interpréter l'inertie, la relation $\vec F_{\mathrm{net}}=m\vec a$ et l'action-réaction dans des contextes concrets | · | · | M | 9 |
+| Définir la pression à partir de l'action des particules sur une surface | R | R | R | 9 |
+| Expliquer l'utilité et les limites de l'adhérence et du frottement dans un objet | M | M | R | 9 |
+| Expliquer les effets et les facteurs du frottement, puis en déduire la valeur à partir des autres forces | · | · | M | 9 |
+| Décrire traction, compression et torsion | R | R | R | 9 |
+| Décrire ces contraintes dans un objet et y ajouter la flexion et le cisaillement | M | M | R | 9 |
+| Expliquer l'effet centripète, tracer les forces sur un corps, déterminer la résultante et l'équilibrante | · | · | M | 9 |
+| Décrire les formes d'énergie | R | R | R | 10 |
+| Nommer le joule comme unité d'énergie | · | R | R | 10 |
+| Expliquer et appliquer la conservation de l'énergie, interpréter le rendement et relier l'énergie potentielle à $m$, $g$ et $h$ | M | M | R | 10 |
+| Relier l'énergie cinétique à la masse et à la vitesse, puis le travail à la variation d'énergie | M | M | R | 11 |
+| Analyser les transformations d'énergie mécanique en mobilisant énergie cinétique, énergies potentielles, travail et chaleur | · | · | M | 11 |
+| Expliquer et calculer l'énergie élastique d'un ressort selon son allongement | · | · | M | 11 |
+| Relier l'énergie électrique utilisée à la puissance et au temps, qualitativement et par calcul | M | M | R | 11 |
+| Relier qualitativement et numériquement la puissance mécanique, le travail et le temps | · | · | M | 11 |
+| Décrire la déviation des rayons par un miroir plan ou une surface translucide courbe, déterminer un angle de réflexion | R | R | R | 12 |
+| Définir un rayon lumineux, reconnaître les rayons incident et réfléchi, distinguer réflexion diffuse et spéculaire | · | · | M | 12 |
+| Mesurer les angles d'incidence et de réflexion et expliquer un phénomène avec la loi de la réflexion | · | · | M | 12 |
+| Situer le foyer et relier sa position à la déviation des rayons dans une lentille | R | R | R | 12 |
+| Identifier des parties de l'œil et décrire leur rôle optique | R | R | R | 13 |
+| Identifier les rayons incident et réfracté, mesurer les angles, définir et déterminer l'indice | · | · | M | 13 |
+| Utiliser la loi de la réfraction et expliquer la réflexion totale interne | · | · | M | 13 |
+| Distinguer image réelle et virtuelle et déterminer la position, l'orientation et la taille de l'image | · | · | M | 13 |
+
+Pour le frottement, la note de la p. 9 exclut le calcul à partir d'un
+coefficient de frottement. Pour les miroirs, la note de la p. 13 limite
+le travail aux miroirs plans ou sphériques.
+
 ## Techniques
 
 Dans la colonne de 5e, les opérations sur la chute libre, le plan incliné et

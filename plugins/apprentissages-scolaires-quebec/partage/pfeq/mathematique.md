@@ -37,3 +37,14 @@ présentées dans le programme de SN à la deuxième année du cycle, soit en
 4e secondaire. Pour choisir les exercices de 5e, repère dans la PDA si la
 notion constitue un nouvel apprentissage ou un réinvestissement.
 [Progression des apprentissages](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-mathematique-secondaire.pdf).
+
+### Graphes, matrices et finance en 5e secondaire
+
+Aux p. 39 à 43 de la PDA, les graphes, le choix social et la finance sont
+des attentes de maîtrise en CST. En TS, la transformation géométrique
+par matrice est une attente de maîtrise. La représentation de données,
+les opérations sur les matrices et la résolution d'un système par
+matrice augmentée sont indiquées comme apprentissages accompagnés.
+Vérifie la ligne de la notion avant de choisir un exercice autonome.
+
+Lien vers la PDA vérifié le 6 décembre 2026.

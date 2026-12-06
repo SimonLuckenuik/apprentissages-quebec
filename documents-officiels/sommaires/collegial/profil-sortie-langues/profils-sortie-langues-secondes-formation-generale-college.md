@@ -83,9 +83,10 @@ Lire les codes et les exigences du cours dans le devis et le plan du cégep.
 
 ## Écarts avec le dépôt
 
-La référence se trouve dans la section des travaux en cours. Le document
-décrit des niveaux de sortie et le devis fournit les codes 4SA0 à 4SAS
-et les standards à utiliser pour le cours.
+La référence se trouve dans la section des travaux en cours. Utilise les
+profils pour adapter la difficulté et l'aide offerte. Pour l'anglais, la
+compilation de 2025 donne les objectifs `4SA4` à `4SA7` et `4SAK`
+à `4SAN`. Le plan de cours indique la version à appliquer.
 
 ## Table de correspondance
 

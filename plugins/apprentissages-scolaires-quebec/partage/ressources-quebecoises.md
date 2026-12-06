@@ -56,6 +56,14 @@ Base commune, notée `<PFE>` :
   2. [Français, 6e année du primaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_FLE_6e_prim.pdf).
   3. [Mathématique, 6e année du primaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_Math_6e_primaire.pdf).
   4. [Français, écriture, 5e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_FLE_5e_sec.pdf).
+- Documents d'information d'anglais, langue seconde, en 5e secondaire.
+  Liens vérifiés le 6 décembre 2026.
+  1. [Programme de base](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_ALS_Base_5e_sec.pdf).
+     Prépare séparément un échange oral évalué et un article d'opinion.
+  2. [Programme enrichi](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/DI_ALS_Enrichi_5e_sec.pdf).
+     Entraîne l'élève à exploiter les textes lus et entendus dans un
+     article de fond informatif. L'échange oral fait partie de la
+     préparation.
 - Documents d'information et précisions sur les outils d'évaluation :
   - Modèle d'adresse :
     `https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/documents-information/<fichier>.pdf`.

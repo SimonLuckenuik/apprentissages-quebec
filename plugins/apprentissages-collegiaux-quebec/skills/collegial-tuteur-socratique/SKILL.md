@@ -12,6 +12,9 @@ lui-même sa compréhension.
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les sources
 sont dans `../../partage/ressources-quebecoises.md`. Pour les objectifs
 officiels d'un cours, consulte `../../partage/programmes/index.md`.
+Pour un cours d'anglais et littérature de code `4EA` en `200.D1`,
+repère la fiche dans `../../partage/programmes/sciences-nature.md` et
+pars des textes et consignes du cours.
 
 ## Avant de commencer : le programme et le cours
 

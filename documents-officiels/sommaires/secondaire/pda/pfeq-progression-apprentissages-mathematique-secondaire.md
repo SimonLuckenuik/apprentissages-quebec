@@ -40,6 +40,40 @@ Cette lecture de la progression vise les deux dernières années du secondaire. 
 | Transformer des expressions avec des valeurs absolues | · | · | · | · | · | M |
 | Définir le rôle d’un paramètre dans une expression | · | · | I | M | M | R |
 
+### Lignes communes aux trois séquences en arithmétique
+
+Une ligne commune a une seule cellule par année dans le PDF. Plusieurs
+opérations portant la même marque sont regroupées.
+
+| Opération | 4e | 5e | Pages PDF |
+| --- | --- | --- | --- |
+| Lire, représenter, ordonner, décomposer et classer les petits nombres naturels, et en faire une approximation | · | · | 7 |
+| Représenter des fractions, distinguer leurs sens, vérifier leur équivalence et les comparer dans les cas du tableau | · | · | 7 |
+| Lire, écrire, représenter, décomposer, comparer et arrondir des décimaux jusqu'aux millièmes | · | · | 7 |
+| Représenter, lire, écrire et ordonner des entiers | · | · | 7, 8 |
+| Passer d'une fraction, d'un décimal ou d'un pourcentage à une autre écriture et utiliser une approximation en contexte | R | R | 8 |
+| Écrire la puissance d'un naturel | · | · | 8 |
+| Écrire des carrés, des racines carrées et des puissances à exposant entier | R | R | 8 |
+| Estimer l'ordre de grandeur, avec ou sans notation scientifique | R | R | 8 |
+| Comparer des nombres dans la ligne limitée aux écritures fractionnaires ou décimales | · | · | 8 |
+| Comparer ou ordonner des nombres présentés dans une variété d'écritures, dont pourcentage, racine et notation scientifique | R | R | 8 |
+| Choisir ou modéliser une opération dans les lignes propres aux naturels, aux fractions et aux décimaux | · | · | 9 |
+| Choisir une écriture adaptée, chercher des expressions équivalentes, modéliser par une chaîne d'opérations, prévoir et interpréter le résultat | R | R | 9 |
+| Calcul avec les naturels, fractions et décimaux dans les lignes correspondant aux techniques du primaire | · | · | 10 |
+| Appliquer en contexte les critères de divisibilité par 2, 3, 4, 5 et 10 | R | R | 10 |
+| Estimer un résultat, calculer mentalement, effectuer les opérations avec des décimaux signés ou avec des fractions | R | R | 11 |
+| Exécuter des calculs écrits avec des fractions positives dans la ligne liée aux schémas ou au matériel | · | · | 11 |
+| Effectuer une chaîne d'opérations correctement à l'écrit ou avec la calculatrice | R | R | 11 |
+| Passer d'une écriture à une autre en mobilisant le répertoire élargi du 2e cycle | R | R | 11 |
+| Calculer une puissance d'un naturel, factoriser un naturel en nombres premiers et exploiter les propriétés des exposants entiers ou fractionnaires | R | R | 11 |
+| Calculer les pourcentages, traduire, interpréter et comparer des rapports ou des taux et prévoir l'effet d'une variation de terme | R | R | 12 |
+| Reconnaître, représenter, résoudre ou interpréter une proportionnalité directe ou inverse et la relier à une famille de fonctions | R | R | 12 |
+
+La p. 8 distingue la comparaison des seules fractions ou des seuls
+décimaux de la comparaison de nombres écrits sous plusieurs formes.
+De même, la p. 11 distingue les conversions travaillées plus tôt
+de leur extension aux nouvelles écritures du deuxième cycle.
+
 En CST, la ligne sur les puissances ne prescrit pas les propriétés des
 radicaux. En TS de 4e, pour le changement de base des puissances, les
 bases mises à profit sont 2 et 10. En SN, on fait déduire les propriétés
@@ -228,6 +262,34 @@ Pour appliquer les relations métriques du triangle rectangle (p. 32), ferme le 
 | Choix social | Compare méthodes d’agrégation des préférences et procédures de décision. Vérifie l’effet de la règle sur l’issue, l’équité et l’interprétation du résultat. |
 | Matrices | Lis lignes et colonnes, encode des données et réalise des opérations adaptées. En TS, applique une matrice de transformation ou utilise une matrice augmentée dans un système selon les situations prescrites. |
 | Finance | En CST de 5e, M pour le taux, la période, l’actualisation et la capitalisation. Modélise la situation. À partir des formules fournies, calcule la valeur future $C_n = C_0(1+i)^n$ ou la valeur actuelle $C_0 = \frac{C_n}{(1+i)^n}$. Détermine une donnée manquante par résolution d’équation, compare et justifie une décision (p. 43). |
+
+### Cellules des graphes, du choix social, des matrices et de la finance
+
+Les triplets suivent l’ordre CST, TS et SN. Le point médian indique une
+cellule vide. Pour la lecture d'un tableau de nombres, la source donne
+une seule cellule par année, commune aux trois séquences.
+
+| Notion ou opération | 4e | 5e | Page |
+| --- | --- | --- | --- |
+| Décrire degré, distance, chaîne et cycle d’un graphe | · / · / · | M / · / · | 39 |
+| Reconnaître chaînes et cycles eulériens ou hamiltoniens | · / · / · | M / · / · | 39 |
+| Construire un graphe orienté, pondéré, coloré ou un arbre | · / · / · | M / · / · | 39 |
+| Dégager les propriétés d’un graphe | · / · / · | M / · / · | 39 |
+| Associer les éléments du problème aux sommets et arêtes | · / · / · | M / · / · | 39 |
+| Représenter une situation par un graphe et comparer des graphes | · / · / · | M / · / · | 39 |
+| Choisir un parcours eulérien ou hamiltonien, un chemin critique, une chaîne minimale, un arbre de valeurs extrêmes ou un coloriage minimal | · / · / · | M / · / · | 40 |
+| Dénombrer les possibilités dans une décision collective | · / · / · | M / · / · | 41 |
+| Comparer des règles de vote et interpréter leurs résultats | · / · / · | M / · / · | 41 |
+| Lire la position d’un nombre dans un tableau | R | R | 42 |
+| Représenter ou interpréter des données avec une matrice | · / · / · | · / I / · | 42 |
+| Additionner, soustraire ou multiplier des matrices, ou multiplier par un scalaire | · / · / · | · / I / · | 42 |
+| Appliquer une transformation géométrique par matrice | · / · / · | · / M / · | 42 |
+| Résoudre un système avec une matrice augmentée | · / · / · | · / I / · | 42 |
+| Décrire le taux, les intérêts simple et composé, la période et les valeurs actuelle et future | · / · / · | M / · / · | 43 |
+| Modéliser une situation financière | · / · / · | M / · / · | 43 |
+| Calculer une valeur future ou actuelle avec la formule fournie | · / · / · | M / · / · | 43 |
+| Retrouver une donnée financière par une équation | · / · / · | M / · / · | 43 |
+| Comparer des situations et choisir selon le contexte | · / · / · | M / · / · | 43 |
 
 ## Usage dans les skills
 

@@ -126,7 +126,8 @@ flowchart LR
 ### Liste des disciplines
 
 Liens de la liste vérifiés le 5 décembre 2026. Le feuillet de français
-de 5e secondaire a été ajouté et vérifié le 6 décembre 2026.
+de 5e secondaire et les liens vers les PDA de mathématique, de chimie et
+de physique ont été vérifiés le 6 décembre 2026.
 
 | Discipline | Niveaux | Fichier |
 | --- | --- | --- |

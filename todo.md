@@ -8,22 +8,36 @@ Ordre recommandé : sections 1, 5.1, 5.2, puis 2 à 4.
 
 ## 1. Contenu de référence
 
+Inventaire vérifié le 6 décembre 2026. Les 179 sources recensées ont un PDF
+et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
+
+| Niveau ou catégorie | Sources | Sommaires présents | À rédiger |
+| --- | ---: | ---: | ---: |
+| Primaire | 49 | 42 | 7 |
+| Secondaire | 113 | 113 | 0 |
+| Scolaire sans niveau déduit de l'adresse | 9 | 9 | 0 |
+| Collégial | 8 | 8 | 0 |
+
 1. [ ] Rédiger les sommaires des documents officiels, selon
    [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md).
    Les sommaires rédigés se trouvent dans `documents-officiels/sommaires/`.
    La commande `etat` de la procédure indique les fichiers qui restent
    à traiter. Les PDF et le texte extrait sont conservés localement.
-   1. [ ] Épreuves les plus suivies d'abord : documents d'information, cadre
+   1. [x] Épreuves les plus suivies d'abord : documents d'information, cadre
       d'évaluation et PDA de français (5e secondaire), de mathématique
       (4e secondaire) et d'histoire du Québec et du Canada (4e secondaire).
-   2. [ ] Les autres épreuves ministérielles : français (4e et 6e année du
-      primaire, 2e secondaire), mathématique (6e année du primaire), science et
-      technologie (4e secondaire), anglais, langue seconde (5e secondaire).
+   2. [ ] Rédiger les sept sommaires d'épreuves qui restent au primaire.
+      1. [ ] Français, langue d'enseignement, en 4e et 6e année : les deux
+         guides aux parents et les deux documents de précision sur les
+         grilles d'évaluation de fin de cycle.
+      2. [ ] Anglais, langue d'enseignement, en 6e année : le document
+         d'information et le guide aux parents.
+      3. [ ] Mathématique en 6e année : le guide aux parents.
    3. [x] Devis 200.B1 (Sciences de la nature) et formation générale du
       collégial.
    4. [x] Épreuve uniforme de français : grille, compétences préparatoires,
       guide.
-   5. [ ] Les autres PDA et programmes, discipline par discipline.
+   5. [x] Rédiger un sommaire pour chaque PDA et programme recensé.
    6. [x] Couvrir les cadres d’évaluation des matières obligatoires de 4e et
       de 5e secondaire dans le réseau francophone, ainsi que ceux de STE,
       SE, chimie et physique.
@@ -35,7 +49,15 @@ Ordre recommandé : sections 1, 5.1, 5.2, puis 2 à 4.
       4e et de 5e secondaire dans le réseau francophone.
    9. [ ] Détailler les progressions de 4e et de 5e secondaire jusqu’à
       l’échelle des cellules (notion, année, parcours et niveau
-      d’appropriation) et compléter le relevé des exemples de chaque programme.
+      d’appropriation).
+      1. [x] Ajouter les cellules d'arithmétique et de mathématiques
+         discrètes et financières, les attentes disciplinaires de chimie
+         et de physique, des cellules des démarches d'anglais et la liste
+         des concepts prescrits en culture et citoyenneté québécoise.
+         Distinguer aussi les colonnes des quatre parcours en ingénierie
+         mécanique et électrique de 4e secondaire.
+      2. [ ] Poursuivre le relevé exhaustif des lignes des autres tableaux
+         et des notes, notamment en ST, STE, ATS, SE, en français et en arts.
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -62,26 +84,41 @@ Ordre recommandé : sections 1, 5.1, 5.2, puis 2 à 4.
       2e secondaire.
    4. [x] Relever les 20 sujets publics de l’épreuve uniforme de français
       et donner une variante originale pour chacun.
+   5. [x] Détailler les situations de chimie et de physique de 5e secondaire
+      et le modèle de comparaison des procédures de vote en mathématique CST.
+   6. [ ] Vérifier une fiche par tâche d'exemple dans les autres programmes
+      et dans les sources d'exercices supplémentaires recensées.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la
       nature.
    2. [ ] Autres niveaux et programmes.
+   3. [x] Indexer les fiches déjà disponibles pour la 5e secondaire.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
-5. [x] Ajouter dans `documents-officiels/urls-supplementaires.txt` les guides
-   pour les parents et les documents d'information des épreuves du primaire
-   et du secondaire, ainsi que le guide de l'épreuve uniforme de français.
+   1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,
+      les différences de préparation aux épreuves ST, ATS et d'anglais de
+      5e secondaire, puis les repères de l'EUF, des profils de langue et
+      du projet intégrateur au collégial.
+5. [x] Regrouper les sources supplémentaires par section dans
+   [urls-supplementaires.md](documents-officiels/urls-supplementaires.md).
+   La liste comprend les guides pour les parents et les documents
+   d'information du primaire et du secondaire, ainsi que le guide de
+   l'épreuve uniforme de français.
 
-## 2. Épreuves ministérielles sans skill dédié
+## 2. Préparation des épreuves ministérielles à vérifier
 
-1. [ ] Science et technologie, 4e secondaire (ST et ATS) : épreuve
-   ministérielle couverte seulement par le tuteur général.
-2. [ ] Anglais, langue seconde, 5e secondaire : activités en anglais, comme
-   `collegial-anglais`.
-3. [ ] Mathématique, 6e année du primaire :
-   `scolaire-mathematique-situation-probleme` vise seulement les séquences
-   CST, TS et SN du secondaire.
+Les [cas de vérification des skills](docs/cas-verification-skills.md)
+décrivent les réponses attendues pour les parcours du secondaire et les
+références du collégial.
+
+1. [ ] Science et technologie, 4e secondaire (ST et ATS) : tester si
+   `scolaire-preparation-epreuves-ministerielles` adapte les exercices au
+   parcours de l'élève.
+2. [ ] Anglais, langue seconde, 5e secondaire : vérifier que les activités
+   se font en anglais et correspondent au programme de base ou enrichi.
+3. [ ] Mathématique, 6e année du primaire : vérifier que les deux skills
+   de préparation et de résolution proposent des tâches du niveau visé.
 4. [ ] Français, 4e et 6e année du primaire et 2e secondaire : vérifier que
    `scolaire-francais-ecriture` et
    `scolaire-preparation-epreuves-ministerielles` suffisent.
@@ -122,6 +159,8 @@ Ordre recommandé : sections 1, 5.1, 5.2, puis 2 à 4.
    5. [ ] l'agent demande le niveau scolaire, ou le programme et le cours,
       avant de commencer;
    6. [ ] l'agent oriente vers une ressource d'aide en cas de détresse.
+   7. [x] Rédiger neuf cas de vérification pour les parcours du secondaire
+      et les critères du collégial.
 2. [ ] Page sur la confidentialité pour les parents : quelles données vont
    où, réglages de chaque plateforme (historique, entraînement des
    modèles), cadre de la Loi 25. Les élèves sont mineurs et envoient des

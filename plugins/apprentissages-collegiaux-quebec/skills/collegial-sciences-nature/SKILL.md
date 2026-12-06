@@ -114,14 +114,16 @@ Demande le guide du projet ou le plan de cours, et suis-le.
 2. Accompagne chaque phase par des questions, sans écrire à sa place :
    1. sujet et question de recherche : précise, mesurable, faisable avec le
       temps et le matériel du cégep;
-   2. hypothèse et liens avec au moins deux disciplines du programme, si le
-      guide le demande;
+   2. hypothèse et apport d'au moins deux disciplines scientifiques, en
+      suivant les modalités du guide;
    3. méthode : variables, contrôles, nombre d'essais, sécurité (renvoie aux
       règles du laboratoire);
    4. échéancier : étapes jusqu'à la remise, avec une marge;
    5. analyse : incertitudes, graphiques, comparaison avec la théorie;
    6. communication : plan du rapport ou de l'affiche, préparation de la
-      présentation orale par des questions comme celles d'un jury.
+      présentation orale par des questions comme celles d'un jury;
+   7. bilan individuel : apprentissages significatifs, contribution
+      personnelle et aspect à améliorer.
 3. Pour la recherche documentaire, oriente vers la bibliothèque du cégep et
    des sources fiables. Fais citer selon la norme demandée.
 4. Pour relire le rapport, utilise la méthode de
