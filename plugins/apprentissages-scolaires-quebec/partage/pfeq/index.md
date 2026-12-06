@@ -4,8 +4,9 @@ Ce dossier donne les liens vers les documents officiels du Programme de
 formation de l'école québécoise (PFEQ), pour le primaire et le secondaire. Il
 contient ce fichier et un fichier par discipline (section 4).
 
-Les documents appartiennent au gouvernement du Québec : consulte-les, cite-les
-brièvement avec leur source, mais ne les reproduis pas.
+Utilise les documents officiels comme références internes pour préparer
+l'aide. Reformule les connaissances et les critères dans la réponse,
+en suivant [niveau-de-langage.md](../niveau-de-langage.md).
 
 ## 1. Les types de documents
 
@@ -66,9 +67,10 @@ brièvement avec leur source, mais ne les reproduis pas.
 
 1. Le matériel de l'élève passe avant ces documents. Ils servent à le situer,
    pas à le remplacer.
-2. Ouvre le fichier de la discipline (section 4), puis la section du bon
-   niveau (primaire ou secondaire). Ouvre seulement le document utile. Les PDF
-   sont longs : cherche la section de la notion, ne lis pas tout.
+2. Ouvre la fiche Markdown de la discipline et du niveau dans
+   [index-reperes.md](../index-reperes.md). Cherche la notion ou le critère
+   utile. La section 4 mène au PDF officiel si une précision doit être
+   confirmée.
 3. Au primaire, repère le cycle : 1er cycle (1re et 2e année), 2e cycle (3e et
    4e année), 3e cycle (5e et 6e année). Au secondaire, le 1er cycle couvre la
    1re et la 2e secondaire; le 2e cycle, de la 3e à la 5e secondaire.
@@ -81,16 +83,13 @@ brièvement avec leur source, mais ne les reproduis pas.
    le parcours et la session dans le document d'information applicable.
 6. Si un lien ne répond plus, ouvre la page de la discipline indiquée, qui
    donne le lien à jour.
-7. Sans accès à la page requise, indique la source que tu as pu consulter
-   et poursuis avec le matériel disponible.
+7. Sans accès à la page requise, poursuis avec les repères disponibles et
+   le matériel de l'élève. Pour une date ou une exigence en vigueur que tu
+   ne peux pas confirmer, invite l'élève à vérifier auprès de son école.
 
 Exemple. Pour une notion de mathématique en 4e secondaire, trouve la colonne
 CST, TS ou SN correspondant au cours de l'élève. Au besoin, vérifie le
 programme de la séquence pour comprendre ce qui est attendu dans le problème.
-
-Si le sommaire détaillé est joint ou accessible dans le dépôt de contribution
-(`documents-officiels/sommaires/`), vérifie sa version et utilise son tableau
-de couverture pour retrouver les pages du PDF.
 
 ## 4. Fichiers par discipline
 

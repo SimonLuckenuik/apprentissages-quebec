@@ -6,8 +6,10 @@ d'abord [index.md](index.md), dans le même dossier.
 
 ## Où trouver les objectifs
 
-Ouvre la compilation ministérielle pour les objectifs et standards à
-jour. Le devis situe ces objectifs dans le programme d'études.
+Cherche le code du plan de cours dans la fiche Markdown de formation
+générale, accessible par [index-reperes.md](../index-reperes.md). Consulte
+la compilation ou le devis au besoin pour confirmer la version, un
+critère ou la place de l'objectif dans le programme.
 
 - [Composantes de la formation générale, août 2025](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/Composantes-formation-generale-cegeps.pdf)
 - [Sciences de la nature (200.B1), version 2021](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf)
@@ -49,11 +51,12 @@ Dans le PDF d'août 2025, commence par la liste des codes aux p. 17 à 18.
 | Éducation physique | p. 43 à 45 |
 | Formation complémentaire | p. 46 à 60 |
 
-Pour un cours marqué `4SAL`, lis les p. 37 à 38 pour choisir un exercice
-de compréhension, d'interaction ou d'écriture lié au champ d'études.
-Pour `4SAQ`, ouvre la fiche de l'ancienne version indiquée au plan de cours.
-Pour un code `4EA` en 200.D1, ouvre plutôt le devis de la variante enrichie
-par [sciences-nature.md](sciences-nature.md).
+Pour `4SAL`, repère d'abord les capacités d'interaction, d'écriture ou de
+compréhension dans la fiche de la compilation. Les p. 37 à 38 du PDF
+permettent de confirmer un critère au besoin. Pour `4SAQ`, cherche la
+version indiquée au plan de cours. Pour un code `4EA` en 200.D1, choisis
+la fiche Markdown de la variante enrichie et consulte
+[sciences-nature.md](sciences-nature.md) au besoin.
 
 ## Cheminement et diplomation
 

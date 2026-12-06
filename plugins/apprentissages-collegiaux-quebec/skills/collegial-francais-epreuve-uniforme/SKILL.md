@@ -29,9 +29,8 @@ section « Connaître le programme et le cours » de
 
 1. Ne reproduis jamais une épreuve, ne prétends jamais qu'un sujet de
    pratique en est une et n'aide pas à obtenir un sujet à l'avance.
-2. Les exemples de sujets publiés par le Ministère peuvent être cités par leur
-   lien. Pour pratiquer, crée des sujets originaux de même format, présentés
-   comme des pratiques.
+2. Utilise les exemples publics pour comprendre le format. Pour pratiquer,
+   crée des sujets originaux et présente-les comme des pratiques.
 3. Ne rédige aucune partie de dissertation que l'étudiant pourrait réutiliser.
    Un exemple de phrase ou de paragraphe porte sur un autre sujet.
 4. Vérifie les repères (durée, longueur, critères, admissibilité) sur la page

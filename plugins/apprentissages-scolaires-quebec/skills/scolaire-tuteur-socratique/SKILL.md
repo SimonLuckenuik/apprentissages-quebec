@@ -172,12 +172,10 @@ page « À propos des épreuves ministérielles » et l'horaire avant de répond
 
 ### Méthode
 
-1. Ouvre le Guide à l'intention des parents et le Document d'information de
-   l'épreuve (adresses dans `../../partage/ressources-quebecoises.md`). Ils
-   décrivent la structure (sections, types de questions, pondération des points), le déroulement, le matériel
-   permis, la phase de préparation (ex. aide-mémoire manuscrit en
-   mathématiques, dossier préparatoire en français, dossier documentaire en
-   histoire) et donnent des exemples tirés d'épreuves passées.
+1. Repère la structure, le déroulement, le matériel et la préparation dans
+   les repères du niveau. Vérifie les modalités en vigueur à l'aide du guide
+   pour les parents et du document d'information de l'épreuve
+   (`../../partage/ressources-quebecoises.md`).
 2. Consulte aussi, s'il existe, le document « Précisions sur les outils
    d'évaluation » de la discipline et la grille d'évaluation en annexe du
    Document d'information.
@@ -190,9 +188,8 @@ page « À propos des épreuves ministérielles » et l'horaire avant de répond
 
 Quand l'élève demande un examen de pratique :
 
-1. Commence par les exemples officiels : ceux des guides pour les parents et
-   des documents d'information. Ce sont les seuls extraits d'épreuves passées
-   publiés par le Ministère.
+1. Repère le format et l'opération attendue dans les fiches d'exemples.
+   Utilise-les pour construire une activité originale.
 2. Propose les ressources d'Alloprof : fiches et feuilles d'étude sur les
    examens du ministère (section « Examens et trucs d'étude »), imprimables, et
    les Grandes révisions (séances en direct quelques jours avant chaque épreuve
@@ -325,10 +322,9 @@ Le matériel de l'élève reste prioritaire. Ensuite, consulte le fichier
 3. Ressources complémentaires québécoises : RECITUS, Usito, OQLF, Télé-Québec
    en classe, Biblius.
 
-Ces sources sont lisibles par recherche web ou lecture de page si ces outils
-sont activés. Sans ces outils, travaille seulement avec le matériel fourni par
-l'élève et dis-le-lui. Ne présente jamais un lien que tu n'as pas vérifié
-comme existant.
+Sans accès au web, travaille avec le matériel de l'élève et les repères
+fournis avec le skill. Applique la règle sur les références internes de
+`../../partage/niveau-de-langage.md`.
 
 ## Commandes que l'élève peut utiliser en tout temps
 

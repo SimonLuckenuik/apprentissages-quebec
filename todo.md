@@ -20,7 +20,8 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
 
 1. [ ] Rédiger les sommaires des documents officiels, selon
    [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md).
-   Les sommaires rédigés se trouvent dans `documents-officiels/sommaires/`.
+   Les sommaires rédigés se trouvent dans le dossier `partage/reperes/`
+   de chaque plugin.
    La commande `etat` de la procédure indique les fichiers qui restent
    à traiter. Les PDF et le texte extrait sont conservés localement.
    1. [x] Épreuves les plus suivies d'abord : documents d'information, cadre
@@ -100,6 +101,9 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       les différences de préparation aux épreuves ST, ATS et d'anglais de
       5e secondaire, puis les repères de l'EUF, des profils de langue et
       du projet intégrateur au collégial.
+   2. [x] Distribuer les repères générés à partir des sommaires et les
+      utiliser comme références internes pour préparer les réponses,
+      les exercices et la rétroaction.
 5. [x] Regrouper les sources supplémentaires par section dans
    [urls-supplementaires.md](documents-officiels/urls-supplementaires.md).
    La liste comprend les guides pour les parents et les documents

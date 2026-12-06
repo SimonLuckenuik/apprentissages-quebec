@@ -25,8 +25,7 @@ Aucune connaissance technique n'est nécessaire.
    1. `<outil>-connaissances.zip` (toujours);
    2. `<outil>-microsoft-copilot.zip` (seulement pour l'option avec skill,
       plus bas).
-3. Décompressez le fichier `<outil>-connaissances.zip`. Il contient cinq
-   fichiers.
+3. Décompressez le fichier `<outil>-connaissances.zip`.
 
 La liste des outils est dans le [README](../README.md). Les noms des fichiers
 commencent par `scolaire-` pour le primaire et le secondaire, et par
@@ -41,9 +40,9 @@ commencent par `scolaire-` pour le primaire et le secondaire, et par
 3. **Nom** : par exemple « Tuteur socratique (Québec) ».
 4. **Instructions** : ouvrez le fichier `INSTRUCTIONS-a-coller.md` avec le
    Bloc-notes, copiez tout le texte et collez-le.
-5. **Connaissances** (Knowledge) : ajoutez les quatre autres fichiers
-   (`SKILL.md`, `niveau-de-langage.md`, `ressources-quebecoises.md`, et
-   `pfeq.md` ou `programmes.md`).
+5. Dans **Connaissances** (Knowledge), ajoutez tous les fichiers
+   décompressés sauf `INSTRUCTIONS-a-coller.md`, déjà utilisé à l'étape
+   précédente.
 6. Activez la recherche web, si l'option est offerte. Elle permet de consulter
    les pages du Ministère et d'Alloprof.
 7. Cliquez sur **Créer**.

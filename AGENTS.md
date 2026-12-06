@@ -163,6 +163,7 @@ Avant de terminer un changement, vérifie cette liste. `<préfixe>` vaut
 | la structure du dépôt ou le script de construction | `CONTRIBUER.md` et, au besoin, ce fichier |
 | un skill de dépôt (`.claude/skills/`, `.agents/skills/`) | les deux copies de son `SKILL.md`, identiques, et la section 12 |
 | la procédure des documents officiels ou `scripts/documents-officiels.py` | `docs/procedure-documents-officiels.md` et le `SKILL.md` de `sommaires-documents-officiels` |
+| l'ajout, le déplacement, le retrait ou le titre d'un sommaire dans `partage/reperes/` | les index des plugins, générés par `pwsh scripts/generer-reperes.ps1` |
 | un élément de [todo.md](todo.md) (fait, ajouté ou abandonné) | la case de cet élément dans `todo.md` |
 | une source d'examens ou d'exercices publics | [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md), avec l'adresse vérifiée et la date |
 | la série de versions (ex. passer à 0.2) | le fichier `VERSION`. Chaque poussée sur `main` publie une version numérotée. N'ajoute pas de `version` dans `plugin.json` ni `marketplace.json` (voir `CONTRIBUER.md`) |
@@ -303,9 +304,16 @@ Chaque plugin a son `partage/niveau-de-langage.md`.
    seulement les sommaires réécrits en ses mots, assez complets pour ne pas
    avoir à lire l'original, avec une fiche détaillée par question ou sujet
    d'exemple pour en créer des équivalents originaux
-   (`documents-officiels/sommaires/`, vérifiés par
+   (`plugins/<plugin>/partage/reperes/`, vérifiés par
    `scripts/documents-officiels.py verifier`) et des faits courts dans
    `partage/`, toujours avec le lien vers la source.
+6. Les sommaires de `partage/reperes/` sont les fiches internes des skills.
+   Consulte d'abord la fiche Markdown pour choisir les notions, construire
+   des exercices originaux et guider la rétroaction. Ouvre le PDF officiel
+   si la fiche manque ou si une précision doit être confirmée.
+   Le matériel et les consignes de l'enseignant restent prioritaires.
+   Garde les références officielles et internes hors des réponses
+   pédagogiques.
 
 ## 11. Vérification des faits
 

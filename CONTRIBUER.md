@@ -56,6 +56,8 @@ plugins/
     partage/               références communes à tous les skills du plugin
       niveau-de-langage.md
       ressources-quebecoises.md
+      index-reperes.md      index généré des sommaires
+      reperes/             sommaires éditables par niveau et type
       pfeq/
         index.md           mode d'emploi des documents du PFEQ
         <discipline>.md    liens par discipline
@@ -69,6 +71,8 @@ plugins/
     partage/
       niveau-de-langage.md
       ressources-quebecoises.md
+      index-reperes.md
+      reperes/
       programmes/
         index.md           mode d'emploi des devis ministériels
         <programme>.md     liens par programme ou composante
@@ -77,11 +81,12 @@ plugins/
 scripts/
   build.ps1                vérifications et paquets
   documents-officiels.py   téléchargement, extraction et vérification des sommaires
+  generer-reperes.ps1      index des sommaires et regroupements pour les paquets à plat
   instructions-courtes/
     scolaire.md            modèle d'instructions pour GPT et agents Copilot
     collegial.md
 dist/                      paquets générés (ignorés par git)
-documents-officiels/       sommaires réécrits (versionnés); PDF et texte locaux (ignorés)
+documents-officiels/       liens supplémentaires versionnés, PDF et texte locaux ignorés
 ```
 
 ## 3. Construire les paquets
@@ -114,7 +119,7 @@ Le script refuse la construction si :
 11. un texte contient une adresse web nue, hors du code : utilise
     `[texte](adresse)`, et un lien relatif entre fichiers du dépôt;
 12. les instructions courtes dépassent 8 000 caractères;
-13. un sommaire de `documents-officiels/sommaires/` contient un tiret
+13. un sommaire de `partage/reperes/` contient un tiret
     cadratin ou demi-cadratin, ou une adresse nue;
 14. un skill de dépôt n'a pas la même copie de `SKILL.md` dans
     `.claude/skills/` et dans `.agents/skills/`.
@@ -126,7 +131,7 @@ Il crée quatre paquets par skill dans `dist/` :
 | `<skill>.zip` | dossier du skill, références dans `references/` | Claude.ai, ChatGPT (Skills) |
 | `<skill>-microsoft-copilot.zip` | même contenu, `SKILL.md` à la racine | Microsoft 365 Copilot (Agent Builder, Skills) |
 | `<skill>-google-gemini.zip` | même contenu, `SKILL.md` à la racine | Google Gemini (page Compétences) |
-| `<skill>-connaissances.zip` | instructions à coller et fichiers à plat; chaque sous-dossier de `partage/` qui a un `index.md` est réuni en un fichier (`pfeq.md`, `programmes.md`) | GPT personnalisé, agent Copilot sans skills |
+| `<skill>-connaissances.zip` | Instructions à coller, références à plat (`pfeq.md` ou `programmes.md`) et repères internes regroupés par niveau. | GPT personnalisé, agent Copilot sans skills |
 
 Le `README.md` d'un skill n'est pas inclus dans les paquets : il s'adresse aux
 personnes qui consultent le dépôt.
@@ -207,8 +212,14 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    téléchargement des PDF, extraction du texte, sommaire par type de
    document, vérification qu'aucun passage n'est recopié. Dans Claude Code et
    Codex, le skill de dépôt `sommaires-documents-officiels` lance cette
-   procédure. Les PDF et leur texte restent locaux, ignorés par git. Seuls
-   les sommaires réécrits de `documents-officiels/sommaires/` sont versionnés.
+   procédure. Les PDF et leur texte restent locaux, ignorés par git.
+   Modifie chaque sommaire directement dans le `partage/reperes/` du
+   plugin concerné. Quand le titre ou le chemin d'un sommaire change,
+   lance `pwsh scripts/generer-reperes.ps1` pour actualiser
+   `index-reperes.md`. Le marketplace et les paquets de skills fournissent
+   une fiche par sommaire. La construction vérifie l'index et produit les
+   regroupements par niveau dans `dist/` pour les paquets de connaissances
+   à plat.
 
 ### 7.1 Skills de dépôt
 

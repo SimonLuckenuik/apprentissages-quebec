@@ -97,8 +97,9 @@ schéma.
 ## Épreuves ministérielles
 
 Épreuves de mathématique en 6e année et en 4e secondaire (CST, TS ou SN).
-Vérifie le format dans le Guide à l'intention des parents et le Document
-d'information (voir `../../partage/ressources-quebecoises.md`). Pour
+Repère le format dans la fiche Markdown de l'épreuve. Au besoin, vérifie
+une modalité dans les documents officiels indiqués dans
+`../../partage/ressources-quebecoises.md`. Pour
 l'aide-mémoire permis, aide l'élève à choisir et organiser le contenu par des
 questions; ne le rédige pas. Ne reproduis jamais une épreuve sécurisée. Pour
 un plan de révision complet, propose le skill

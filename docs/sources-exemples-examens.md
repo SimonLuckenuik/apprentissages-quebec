@@ -43,7 +43,7 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 | [Archives de mathématique, secondaire 4 CST](https://www.itum.qc.ca/wp-content/uploads/2020/05/Archives-math-Secondaire-4-cst-v4-1.pdf) | ITUM | 2020 | L | Liste de cahiers de renforcement par notion, chacun avec sa version corrigée. |
 | [Guide de préparation à l'épreuve de reprise locale, 4e secondaire SN](https://www.cssdd.gouv.qc.ca/wp-content/uploads/2021/06/4SN-Guide-de-preparation-a-lepreuve-de-reprise-locale-2021.pdf) | Centre de services scolaire des Découvreurs | 2021 | L | Notions à revoir par champ, avec des ressources de révision. |
 | [Règles ministérielles pour l'utilisation des calculatrices, 4e secondaire](https://mistral.cssphares.gouv.qc.ca/wp-content/uploads/sites/10/2026/05/Regles-ministerielles-pour-lutilisation-des-calculatrices-4e-sec.pdf) | Centre de services scolaire des Phares | 2026 | L | Matériel permis à l'épreuve, CST et SN. |
-| [Guide à l'intention des parents, mathématique 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_Math_4e_Sec.pdf) | Ministère | 2025 | É | Choix multiple, réponse courte et situations d’application. [Sommaire et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-math-4e-sec.md). |
+| [Guide à l'intention des parents, mathématique 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_Math_4e_Sec.pdf) | Ministère | 2025 | É | Choix multiple, réponse courte et situations d’application. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-math-4e-sec.md). |
 
 ### 2.2 Science et technologie (ST et ATS)
 
@@ -51,15 +51,15 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 | --- | --- | --- | --- | --- |
 | [Simulation d'examen du ministère ST, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-05/is1592-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ST%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | Questions à réponse construite, avec corrections. |
 | [Informations sur l'examen du ministère ATS et imprimables](https://cms.alloprof.qc.ca/sites/default/files/2026-03/is1612-%5BInformations%20sur%20l%27examen%20du%20ministe%CC%80re%20ATS%5D%20%26%20Imprimables.pdf) | Alloprof | 2026 | L | Durée, matériel fourni, part de l'épreuve dans le résultat. À vérifier sur Québec.ca. |
-| [Guide à l'intention des parents, ST 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-st-4e-sec.md). |
-| [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
+| [Guide à l'intention des parents, ST 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-st-4e-sec.md). |
+| [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
 
 ### 2.3 Histoire du Québec et du Canada
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Feuille d'étude sur l'examen du ministère d'histoire](https://cms.alloprof.qc.ca/sites/default/files/2024-06/ih0011-feuille-etude-examen-ministere-histoire.pdf) | Alloprof | 2024 | L | Sections de l'épreuve, usage du dossier documentaire. |
-| [Guide à l'intention des parents, histoire 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-HQC-4e-Sec.pdf) | Ministère | 2025 | É | Exemples de documents et de questions, avec les grilles de B et C. [Sommaire et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-hqc-4e-sec.md). |
+| [Guide à l'intention des parents, histoire 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-HQC-4e-Sec.pdf) | Ministère | 2025 | É | Exemples de documents et de questions, avec les grilles de B et C. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-hqc-4e-sec.md). |
 
 ### 2.4 Pistes à explorer
 
@@ -138,7 +138,7 @@ Les fiches ci-dessous résument l’opération de lecture et donnent
 une idée de sujet original. Pour réaliser l’exercice, rédige un
 texte original ou utilise un texte dont la réutilisation est
 autorisée. Appuie le retour sur les critères de la
-[grille ministérielle](../documents-officiels/sommaires/collegial/epreuve-uniforme/criteres-correction.md).
+[grille ministérielle](../plugins/apprentissages-collegiaux-quebec/partage/reperes/collegial/epreuve-uniforme/criteres-correction.md).
 
 ### 4.1 Comparer deux textes
 
@@ -182,9 +182,9 @@ compte des nuances de l’extrait.
 
 | Discipline | Fiches et usages |
 | --- | --- |
-| Français, écriture | [Guide pour les parents et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-fle-5e-sec.md). Repérer le genre, le destinataire et les ressources de préparation avant de créer une situation argumentative originale. |
-| Anglais, langue seconde, base | [Guide et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-als-base-5e-sec.md). Préparer séparément une interaction et un article d'opinion. |
-| Anglais, langue seconde, enrichi | [Guide et fiches](../documents-officiels/sommaires/secondaire/guide-parents/guide-parents-als-enrichi-5e-sec.md). Croiser des sources écrites et audio en vue d'un article informatif. |
-| Mathématique CST, TS et SN | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-mathematique-secondaire-deuxieme-cycle.md). Choisir une piste d'exploration, puis vérifier la séquence et l'année dans la PDA. |
-| Chimie | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-chimie-secondaire.md). Pratiquer l'interprétation de données de cinétique ou l'analyse documentaire d'un équilibre. |
-| Physique | [Programme et fiches](../documents-officiels/sommaires/secondaire/programme/pfeq-physique-secondaire.md). Pratiquer l'analyse de données cinématiques ou l'interprétation d'un modèle d'énergie. |
+| Français, écriture | [Guide pour les parents et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-fle-5e-sec.md). Repérer le genre, le destinataire et les ressources de préparation avant de créer une situation argumentative originale. |
+| Anglais, langue seconde, base | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-als-base-5e-sec.md). Préparer séparément une interaction et un article d'opinion. |
+| Anglais, langue seconde, enrichi | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-als-enrichi-5e-sec.md). Croiser des sources écrites et audio en vue d'un article informatif. |
+| Mathématique CST, TS et SN | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-mathematique-secondaire-deuxieme-cycle.md). Choisir une piste d'exploration, puis vérifier la séquence et l'année dans la PDA. |
+| Chimie | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-chimie-secondaire.md). Pratiquer l'interprétation de données de cinétique ou l'analyse documentaire d'un équilibre. |
+| Physique | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-physique-secondaire.md). Pratiquer l'analyse de données cinématiques ou l'interprétation d'un modèle d'énergie. |

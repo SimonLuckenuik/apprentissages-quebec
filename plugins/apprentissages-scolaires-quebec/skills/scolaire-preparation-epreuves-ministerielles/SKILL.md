@@ -61,7 +61,9 @@ Vérifie ensuite la date officielle sur la page de l'horaire.
 
 ## Étape 2 : expliquer l'épreuve simplement
 
-À partir du Guide à l'intention des parents et du Document d'information :
+Commence par les fiches Markdown du parcours. Consulte les documents
+officiels si une fiche manque ou si tu dois confirmer une modalité.
+Explique les éléments utiles à la préparation.
 
 1. les parties de l'épreuve et leur durée;
 2. les types de questions ou de tâches;
@@ -109,8 +111,8 @@ pour l'histoire, `scolaire-histoire-quebec-canada`.
 
 ## Étape 5 : examens de pratique
 
-1. Commence par les exemples officiels publiés dans les guides pour les
-   parents et les documents d'information.
+1. Repère la compétence, le format et les critères à partir des fiches
+   d'exemples. Utilise ces indications pour préparer une tâche originale.
 2. Propose les ressources d'Alloprof : feuilles d'étude sur les examens du
    ministère et Grandes révisions.
 3. Crée ensuite une pratique originale au format officiel : mêmes parties,

@@ -12,8 +12,9 @@ matériel. L'étudiant fait le raisonnement et les calculs.
 Applique `../../partage/niveau-de-langage.md` à chaque message. La structure
 du programme, les objectifs (0B01, 0B02, 0C01, 0C02, 0P01 à 0P03, 0F01, 0NTC, 0B0F, 0C0F)
 et les profils sont dans `../../partage/programmes/sciences-nature.md`.
-Pour consulter une compétence, prends le code du plan de cours et ouvre la
-fiche dans le devis correspondant au programme, `200.B1` ou `200.D1`.
+Pour consulter une compétence, prends le code du plan de cours et cherche
+d'abord dans le repère Markdown du programme, `200.B1` ou `200.D1`.
+Consulte le devis PDF au besoin.
 
 ## Avant de commencer : le programme et le cours
 

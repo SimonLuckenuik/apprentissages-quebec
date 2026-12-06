@@ -48,16 +48,14 @@ Skills. Si l'option n'apparaît pas, demandez-lui.
 Un GPT personnalisé est une version de ChatGPT préparée pour un usage précis.
 On en crée un par outil. Commencez par le Tuteur socratique.
 
-1. Décompressez le fichier `<outil>-connaissances.zip`. Il contient cinq
-   fichiers.
+1. Décompressez le fichier `<outil>-connaissances.zip`.
 2. Dans ChatGPT, ouvrez **Explorer les GPT**, puis **Créer**.
 3. Choisissez l'onglet **Configurer**.
 4. **Nom** : par exemple « Tuteur socratique (Québec) ».
 5. **Instructions** : ouvrez le fichier `INSTRUCTIONS-a-coller.md` avec le
    Bloc-notes, copiez tout le texte et collez-le.
-6. **Connaissances** : ajoutez les quatre autres fichiers (`SKILL.md`,
-   `niveau-de-langage.md`, `ressources-quebecoises.md`, et `pfeq.md` ou
-   `programmes.md`).
+6. Dans **Connaissances**, ajoutez tous les fichiers décompressés sauf
+   `INSTRUCTIONS-a-coller.md`, déjà utilisé à l'étape précédente.
 7. **Fonctionnalités** : cochez la recherche web. Elle permet de consulter les
    pages du Ministère et d'Alloprof.
 8. Cliquez sur **Créer**, puis choisissez qui peut l'utiliser (vous seul, ou

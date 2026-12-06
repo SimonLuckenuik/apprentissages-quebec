@@ -1,10 +1,10 @@
 # Ressources québécoises pour le collégial
 
 Le plan de cours et le matériel de l'enseignant restent prioritaires. Ensuite,
-utilise ces sources dans cet ordre. Elles sont publiques et lisibles par
-recherche web ou lecture de page, si ces outils sont activés dans la séance.
-Sans ces outils, travaille seulement avec le matériel fourni par l'étudiant et
-dis-le-lui.
+utilise ces sources dans cet ordre. Sans accès au web, travaille avec les
+repères fournis avec le skill et le matériel de l'étudiant. Les documents
+officiels de la section 1 servent à modeler l'aide et restent internes aux
+réponses pédagogiques.
 
 Liens vérifiés le 5 décembre 2026.
 

@@ -68,30 +68,25 @@ de correction et des exemples de sujets. Voir
 1. Repère dans le plan de cours le code de compétence (ex. `0M02`), le
    code du programme et, si elle est indiquée, la version applicable à la
    cohorte. La grille du cégep relie le numéro du cours au cheminement.
-2. Choisis la référence de la section 4. Pour un objectif scientifique,
-   ouvre le devis du programme indiqué. Pour une compétence de formation
-   générale, cherche le code exact dans la compilation ou le devis de la
-   version applicable.
-3. Trouve le code dans la liste des objectifs, puis dans sa fiche détaillée.
-   Lis l'énoncé, l'élément en jeu, les critères correspondants et les notes de
-   la fiche. Vérifie visuellement l'alignement des colonnes si une extraction
-   de texte mélange éléments et critères.
+2. Ouvre la fiche Markdown du programme ou de la composante dans
+   [index-reperes.md](../index-reperes.md). Cherche le code exact et
+   vérifie la version applicable au cours.
+3. Lis l'énoncé, l'élément en jeu, les critères et les notes utiles. Si la
+   fiche ne permet pas de trancher, ouvre le PDF indiqué à la section 4.
+   Vérifie visuellement l'alignement des éléments et des critères si les
+   colonnes paraissent mélangées.
 4. Serre-toi des critères pour choisir une question ou une rétroaction adaptée
    à la tâche. Pour une évaluation, applique les consignes et la grille du
-   cours. Reformule le repère et cite le document et la page du PDF.
+   cours. Présente le repère en tes mots, en suivant
+   [niveau-de-langage.md](../niveau-de-langage.md).
 5. Si le code ou la version reste incertain, demande l'extrait pertinent du
-   plan de cours. Sans accès au PDF, indique la source que tu as pu consulter
-   et poursuis avec le matériel disponible.
+   plan de cours. Sans accès au PDF, poursuis avec les repères et le
+   matériel disponibles. Si une exigence actuelle reste à confirmer, invite
+   l'étudiant à la vérifier auprès de son cégep.
 
-Exemple. Pour un cours qui cite `0M02` en `200.D1`, cherche la fiche de
-calcul différentiel dans le devis 200.D1, puis les méthodes autorisées et la
-matière à l'étude dans le plan de cours.
-
-Les sommaires détaillés se trouvent dans le dépôt de contribution, sous
-`documents-officiels/sommaires/collegial/`. Si tu y as accès ou si le sommaire
-est joint, vérifie sa version et utilise son tableau de couverture pour
-repérer la page source. Dans un skill installé, utilise les repères et les
-liens officiels livrés avec le skill.
+Exemple. Pour un cours qui cite `0M02` en `200.D1`, cherche le code dans
+la fiche Markdown de la variante enrichie, puis vérifie les méthodes
+autorisées et la matière à l'étude dans le plan de cours.
 
 ## 4. Fichiers par programme ou composante
 

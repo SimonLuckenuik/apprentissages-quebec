@@ -2,10 +2,9 @@
 des plugins, en extrait le texte et vérifie qu'un sommaire ne recopie pas sa
 source. Procédure complète : docs/procedure-documents-officiels.md.
 
-Tout est écrit dans documents-officiels/. Les PDF, leur texte et
-l'inventaire sont ignorés par git : ils appartiennent au gouvernement du
-Québec, ne les ajoute jamais au dépôt. Seuls les sommaires réécrits
-(documents-officiels/sommaires/) sont versionnés.
+Les PDF, leur texte et l'inventaire restent dans documents-officiels/,
+ignorés par git. Les sommaires réécrits sont versionnés dans
+plugins/<plugin>/partage/reperes/.
 
 Usage (depuis la racine du dépôt) :
     python -I scripts/documents-officiels.py telecharger [--forcer] [--limite N]
@@ -87,14 +86,21 @@ def identifiant(url: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", nom.lower()).strip("-")
 
 
+def chemin_sommaire(plugin: str, niveau: str, type_doc: str, ident: str) -> str:
+    return f"plugins/{plugin}/partage/reperes/{niveau}/{type_doc}/{ident}.md"
+
+
 def collecter() -> dict:
-    """Liens PDF des fichiers partage/*.md, puis du fichier de suppléments."""
+    """Liens PDF des références éditoriales et du tableau de suppléments."""
     docs = {}
     for md in sorted(RACINE.glob("plugins/*/partage/**/*.md")):
-        plugin = md.relative_to(RACINE).parts[1]
+        relatif = md.relative_to(RACINE)
+        if relatif.parts[3] == "reperes":
+            continue
+        plugin = relatif.parts[1]
         discipline = md.stem if md.stem not in ("index", "ressources-quebecoises") else "general"
         for libelle, url in LIEN_PDF.findall(md.read_text(encoding="utf-8")):
-            ajouter(docs, url, libelle, md.relative_to(RACINE).as_posix(), plugin, discipline)
+            ajouter(docs, url, libelle, relatif.as_posix(), plugin, discipline)
     if SUPPLEMENTS.exists():
         for ligne in SUPPLEMENTS.read_text(encoding="utf-8").splitlines():
             entree = LIGNE_SUPPLEMENT.fullmatch(ligne.strip())
@@ -114,14 +120,19 @@ def ajouter(docs, url, libelle, source, plugin, discipline):
     docs[url] = {
         "id": ident, "url": url, "libelle": libelle, "sources": [source],
         "plugin": plugin, "discipline": discipline, "niveau": niveau, "type": type_doc,
-        "pdf": f"pdf/{rel}.pdf", "texte": f"texte/{rel}.txt", "sommaire": f"sommaires/{rel}.md",
+        "pdf": f"pdf/{rel}.pdf", "texte": f"texte/{rel}.txt",
+        "sommaire": chemin_sommaire(plugin, niveau, type_doc, ident),
     }
 
 
 def lire_inventaire() -> dict:
     if not INVENTAIRE.exists():
         sys.exit("Inventaire absent : lance d'abord la commande telecharger.")
-    return {d["url"]: d for d in json.loads(INVENTAIRE.read_text(encoding="utf-8"))}
+    docs = json.loads(INVENTAIRE.read_text(encoding="utf-8"))
+    for d in docs:
+        if d["sommaire"].startswith("sommaires/"):
+            d["sommaire"] = chemin_sommaire(d["plugin"], d["niveau"], d["type"], d["id"])
+    return {d["url"]: d for d in docs}
 
 
 def ecrire_inventaire(docs: dict):
@@ -197,8 +208,10 @@ def etat(_args):
     print("| Niveau | Type | Document | PDF | Texte | Sommaire |")
     print("| --- | --- | --- | --- | --- | --- |")
     for d in sorted(docs.values(), key=lambda d: (d["niveau"], d["type"], d["id"])):
-        ok = lambda cle: "oui" if (SORTIE / d[cle]).exists() else "non"
-        print(f"| {d['niveau']} | {d['type']} | {d['id']} | {ok('pdf')} | {ok('texte')} | {ok('sommaire')} |")
+        pdf = "oui" if (SORTIE / d["pdf"]).is_file() else "non"
+        texte = "oui" if (SORTIE / d["texte"]).is_file() else "non"
+        sommaire = "oui" if (RACINE / d["sommaire"]).is_file() else "non"
+        print(f"| {d['niveau']} | {d['type']} | {d['id']} | {pdf} | {texte} | {sommaire} |")
     return 0
 
 
@@ -212,7 +225,7 @@ def mots(texte: str) -> list:
 
 def verifier(args):
     sommaire = Path(args.sommaire).resolve()
-    rel = sommaire.relative_to(SORTIE).as_posix() if sommaire.is_relative_to(SORTIE) else None
+    rel = sommaire.relative_to(RACINE).as_posix() if sommaire.is_relative_to(RACINE) else None
     doc = next((d for d in lire_inventaire().values() if d["sommaire"] == rel), None)
     if doc is None:
         sys.exit("Ce sommaire ne correspond à aucun document de l'inventaire.")

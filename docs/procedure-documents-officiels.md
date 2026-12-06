@@ -14,7 +14,7 @@ l'original.
    pondérations, structure des épreuves, notions attendues par année).
 2. Un sommaire est un texte réécrit en tes mots. Ce n'est pas une copie,
    une traduction ni une adaptation du document. Les sommaires sont
-   versionnés dans le dépôt, dans `documents-officiels/sommaires/`.
+   versionnés directement dans `plugins/<plugin>/partage/reperes/`.
 3. Un sommaire est complet : une personne ou un agent qui le lit n'a pas
    besoin d'ouvrir le PDF pour travailler. Il contient toute l'information
    utile du document (chaque compétence, critère, notion, pondération, règle,
@@ -46,7 +46,7 @@ l'original.
 
 | Commande | Effet |
 | --- | --- |
-| `python -I scripts/documents-officiels.py telecharger` | Lit les liens PDF de `plugins/*/partage/**/*.md` et les tableaux de `documents-officiels/urls-supplementaires.md`, télécharge les fichiers absents et écrit `documents-officiels/inventaire.json`. Options : `--forcer`, `--limite N`. |
+| `python -I scripts/documents-officiels.py telecharger` | Lit les liens PDF de `plugins/*/partage/` hors des sommaires de `reperes/`, ainsi que les tableaux de `documents-officiels/urls-supplementaires.md`. Télécharge les fichiers absents et écrit `documents-officiels/inventaire.json`. Options : `--forcer`, `--limite N`. |
 | `python -I scripts/documents-officiels.py extraire` | Extrait le texte de chaque PDF, avec une ligne `=== page N ===` par page. |
 | `python -I scripts/documents-officiels.py etat` | Tableau : PDF, texte et sommaire présents ou non, par document. |
 | `python -I scripts/documents-officiels.py verifier <sommaire.md>` | Cherche les passages de 10 mots ou plus repris de la source. Code de sortie 1 s'il y en a. |
@@ -60,10 +60,13 @@ documents-officiels/
   urls-supplementaires.md    tableaux des sources supplémentaires (étape 3.3)
   pdf/<niveau>/<type>/<id>.pdf       ignoré par git
   texte/<niveau>/<type>/<id>.txt     ignoré par git
-  sommaires/<niveau>/<type>/<id>.md  versionné
+plugins/<plugin>/partage/
+  index-reperes.md                   index généré
+  reperes/<niveau>/<type>/<id>.md    sommaire éditable et versionné
 ```
 
-L'inventaire est aussi ignoré par git.
+L'inventaire indique le chemin du sommaire à partir de la racine du dépôt.
+Il est aussi ignoré par git.
 
 Niveaux : `primaire`, `secondaire`, `collegial`, `scolaire` (quand le niveau
 ne se déduit pas de l'adresse). Types : section 5.
@@ -347,8 +350,9 @@ générale. Fais un sommaire en deux parties.
 2. Lis le texte extrait par parties : table des matières d'abord, puis les
    sections une à une, jusqu'à la dernière page. Ne saute aucune section :
    le sommaire doit tout couvrir.
-3. Écris `documents-officiels/sommaires/<niveau>/<type>/<id>.md` avec ce
-   gabarit :
+3. Écris le sommaire dans le chemin indiqué par l'inventaire, sous
+   `plugins/<plugin>/partage/reperes/<niveau>/<type>/<id>.md`, avec ce
+   gabarit.
 
    ```markdown
    # Sommaire : <titre du document>
@@ -413,8 +417,14 @@ générale. Fais un sommaire en deux parties.
 
 ## 7. Faire passer les faits dans le dépôt
 
-Le sommaire est versionné, mais les skills ne le lisent pas : il n'est dans
-aucun plugin. Les faits utiles aux skills entrent dans les plugins ainsi :
+Les sommaires versionnés dans `partage/reperes/` sont les fiches internes
+des plugins. L'index généré `index-reperes.md` permet de trouver la fiche
+pertinente dans le marketplace et les paquets de skills. Les paquets de
+connaissances présentent les mêmes fiches regroupées par niveau.
+Le skill consulte d'abord le Markdown, puis
+ouvre le PDF officiel si la fiche manque ou si une précision doit être
+confirmée. Ces références servent à préparer l'aide, les exercices et la
+rétroaction. Elles restent internes aux réponses pédagogiques.
 
 1. Lis la section « Écarts avec le dépôt » du sommaire.
 2. Corrige le fichier visé (`partage/pfeq/<discipline>.md`,
@@ -425,8 +435,11 @@ aucun plugin. Les faits utiles aux skills entrent dans les plugins ainsi :
    notion doit être maîtrisée.
 3. Respecte AGENTS.md : public du fichier, ton, numérotation, pas de tiret
    cadratin ni demi-cadratin, liens Markdown, date « Liens vérifiés le ».
-4. Lance `pwsh scripts/build.ps1`. Il vérifie aussi les sommaires : pas de
-   tiret cadratin ni demi-cadratin, pas d'adresse nue. Il ne peut pas lancer
+4. Lance `pwsh scripts/generer-reperes.ps1` si un sommaire est ajouté,
+   déplacé, retiré ou renommé, ou si son titre change. Versionne l'index
+   si la commande l'a modifié. Lance ensuite
+   `pwsh scripts/build.ps1`. Il vérifie les index et les textes
+   (tirets interdits et adresses nues). Il ne peut pas lancer
    `verifier`, car le texte source n'est pas dans le dépôt : lance-le
    toi-même avant chaque commit d'un sommaire.
 5. Dans le message de commit, cite les documents consultés (titre et

@@ -67,20 +67,14 @@ function Test-Texte([string]$chemin, [string]$etiquette) {
 
 if (Test-Path $dist) { Remove-Item -Recurse -Force $dist -Confirm:$false }
 New-Item -ItemType Directory -Force $travail | Out-Null
+$reperesConnaissances = Join-Path $travail 'reperes-connaissances'
+& (Join-Path $PSScriptRoot 'generer-reperes.ps1') -Verifier -Connaissances $reperesConnaissances
 
 foreach ($f in Get-ChildItem -File $racine -Filter *.md) { Test-Texte $f.FullName $f.Name }
 foreach ($dossierDoc in 'docs', 'plateformes') {
     $d = Join-Path $racine $dossierDoc
     if (Test-Path $d) {
         foreach ($f in Get-ChildItem -Recurse -File $d -Filter *.md) { Test-Texte $f.FullName "$dossierDoc/$($f.Name)" }
-    }
-}
-
-# Sommaires réécrits des documents officiels (les PDF et le texte sont ignorés par git)
-$sommaires = Join-Path $racine 'documents-officiels/sommaires'
-if (Test-Path $sommaires) {
-    foreach ($f in Get-ChildItem -Recurse -File $sommaires -Filter *.md) {
-        Test-Texte $f.FullName "documents-officiels/sommaires/$($f.Name)"
     }
 }
 
@@ -276,6 +270,7 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
             if (Test-Path $refsPropres) { Get-ChildItem -Recurse -File $refsPropres | Copy-Item -Destination $connaissances }
         }
         foreach ($d in $reunis.Keys) { Write-Texte (Join-Path $connaissances "$d.md") $reunis[$d] }
+        Copy-Item -Path (Join-Path $reperesConnaissances "$($plugin.Name)/*.md") -Destination $connaissances -Force
         Write-Texte (Join-Path $connaissances 'INSTRUCTIONS-a-coller.md') $texteInstr
         Compress-Archive -Path (Join-Path $connaissances '*') `
             -DestinationPath (Join-Path $dist "$nom-connaissances.zip")

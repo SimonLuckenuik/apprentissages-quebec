@@ -15,14 +15,15 @@ Ce skill sert seulement dans ce dépôt. Il n'est dans aucun plugin.
    d'auteur.
 3. Règles qui ne changent jamais :
    1. les PDF et le texte extrait restent locaux (ignorés par git). Ne les
-      ajoute jamais au dépôt. Seuls les sommaires réécrits, dans
-      `documents-officiels/sommaires/`, sont versionnés;
+      ajoute jamais au dépôt. Écris les sommaires réécrits directement dans
+      `plugins/<plugin>/partage/reperes/`;
    2. un sommaire est complet : il contient toute l'information utile du
       document, pour qu'on n'ait jamais à lire l'original. Il est écrit en
       tes mots; seuls les noms officiels courts restent tels quels. Citation
       rare, 15 mots au plus, avec la page;
    3. lance `python -I scripts/documents-officiels.py verifier <sommaire>`
-      sur chaque sommaire et corrige tout passage signalé;
+      sur chaque sommaire et corrige tout passage signalé. Si le titre ou
+      le chemin change, régénère l'index avec `pwsh scripts/generer-reperes.ps1`;
    4. ne recopie jamais une question, un sujet ou un extrait d'exemple. Ils
       sont importants : fais pour chacun une fiche détaillée (règle 8 de la
       section 5 de la procédure), assez précise pour créer un exemple
