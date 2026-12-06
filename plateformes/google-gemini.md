@@ -1,8 +1,8 @@
 # Installer les outils dans Google Gemini
 
-Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
-et d'Apprentissages Collégiaux Québec à Gemini, l'assistant de Google. Aucune
-connaissance technique n'est nécessaire. Comptez environ 10 minutes.
+Ce guide explique comment ajouter les outils d'Apprentissages Québec à
+Gemini, l'assistant de Google. Aucune connaissance technique n'est
+nécessaire. Comptez environ 10 minutes.
 
 ## Avant de commencer
 

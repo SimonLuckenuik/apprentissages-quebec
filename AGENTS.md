@@ -9,8 +9,8 @@ Les procédures techniques (structure, construction, publication) sont dans
 
 ## 1. Contexte
 
-Ce dépôt regroupe des outils d'apprentissage en français pour le Québec, en
-deux plugins :
+Le dépôt `apprentissages-quebec` (« Apprentissages Québec ») regroupe des
+outils d'apprentissage en français pour le Québec. Il contient deux plugins.
 
 1. `apprentissages-scolaires-quebec` (« Apprentissages Scolaires Québec ») :
    élèves de la 1re année du primaire à la 5e secondaire, et leurs parents;

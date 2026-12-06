@@ -1,4 +1,4 @@
-# Apprentissages Scolaires Québec
+# Apprentissages Québec
 
 Des outils gratuits pour aider les élèves et les étudiants du Québec à
 étudier avec un assistant d'intelligence artificielle (Claude, ChatGPT,

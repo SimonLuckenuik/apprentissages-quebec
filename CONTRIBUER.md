@@ -1,6 +1,7 @@
 # Contribuer
 
-Guide technique pour modifier les outils, en ajouter ou publier une version.
+Guide technique pour modifier les outils d'Apprentissages Québec, en ajouter
+ou publier une version.
 Les règles de contenu, de ton et de mise à jour sont dans
 [AGENTS.md](AGENTS.md) : lisez-les avant de commencer.
 
@@ -140,8 +141,8 @@ Depuis GitHub :
 /plugin install apprentissages-collegiaux-quebec@apprentissages-quebec
 ```
 
-Pour tester une copie locale, remplacer le dépôt GitHub par le chemin du
-dossier (ex. `C:/dev/apprentissages-scolaires-quebec`).
+Pour tester une copie locale, remplace le dépôt GitHub par le chemin de
+ton dossier de travail.
 
 Validation :
 

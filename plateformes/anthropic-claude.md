@@ -1,9 +1,9 @@
 # Installer les outils dans Claude
 
-Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
-(primaire et secondaire) et d'Apprentissages Collégiaux Québec (cégep)
-à Claude, l'assistant d'Anthropic. Aucune connaissance technique n'est
-nécessaire. Comptez environ 10 minutes.
+Ce guide explique comment ajouter les outils d'Apprentissages Québec à
+Claude, l'assistant d'Anthropic. Les deux collections couvrent le primaire,
+le secondaire et le cégep. Aucune connaissance technique n'est nécessaire.
+Comptez environ 10 minutes.
 
 ## Avant de commencer
 

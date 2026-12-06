@@ -92,6 +92,6 @@ jobs:
         run: |
           gh release create "$ETIQUETTE" dist/*.zip \
             --target "$GITHUB_SHA" \
-            --title "Apprentissages Scolaires Québec $ETIQUETTE" \
+            --title "Apprentissages Québec $ETIQUETTE" \
             --generate-notes \
             --latest

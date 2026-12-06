@@ -1,8 +1,8 @@
 # Installer les outils dans ChatGPT
 
-Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
-(primaire et secondaire) et d'Apprentissages Collégiaux Québec (cégep)
-à ChatGPT. Aucune connaissance technique n'est nécessaire.
+Ce guide explique comment ajouter les outils d'Apprentissages Québec à
+ChatGPT. Les deux collections couvrent le primaire, le secondaire et le
+cégep. Aucune connaissance technique n'est nécessaire.
 
 Il y a deux façons de faire. Choisissez selon votre forfait ChatGPT :
 

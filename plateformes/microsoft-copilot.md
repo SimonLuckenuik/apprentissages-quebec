@@ -1,9 +1,9 @@
 # Installer les outils dans Microsoft Copilot
 
-Ce guide explique comment ajouter les outils d'Apprentissages Scolaires Québec
-(primaire et secondaire) et d'Apprentissages Collégiaux Québec (cégep)
-à Microsoft 365 Copilot, le Copilot intégré à Word, Outlook et Teams. Aucune
-connaissance technique n'est nécessaire.
+Ce guide explique comment ajouter les outils d'Apprentissages Québec à
+Microsoft 365 Copilot, le Copilot intégré à Word, Outlook et Teams.
+Les deux collections couvrent le primaire, le secondaire et le cégep.
+Aucune connaissance technique n'est nécessaire.
 
 ## Avant de commencer
 
