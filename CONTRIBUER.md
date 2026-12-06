@@ -135,7 +135,7 @@ personnes qui consultent le dépôt.
 Depuis GitHub :
 
 ```
-/plugin marketplace add SimonLuckenuik/apprentissages-scolaires-quebec
+/plugin marketplace add SimonLuckenuik/apprentissages-quebec
 /plugin install apprentissages-scolaires-quebec@apprentissages-quebec
 /plugin install apprentissages-collegiaux-quebec@apprentissages-quebec
 ```

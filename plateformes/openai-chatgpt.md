@@ -14,7 +14,7 @@ Il y a deux façons de faire. Choisissez selon votre forfait ChatGPT :
 
 ## Étape commune : télécharger les fichiers
 
-1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-scolaires-quebec/releases).
+1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-quebec/releases).
 2. Choisissez la version la plus récente, marquée **Latest**. Dans sa
    section « Assets », téléchargez les
    fichiers de l'outil voulu :

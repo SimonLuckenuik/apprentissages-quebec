@@ -19,7 +19,7 @@ connaissance technique n'est nécessaire. Comptez environ 10 minutes.
 
 ## Étape 1 : télécharger les fichiers
 
-1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-scolaires-quebec/releases).
+1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-quebec/releases).
 2. Choisissez la version la plus récente, marquée **Latest**. Dans sa
    section « Assets », téléchargez les fichiers qui finissent par
    `-google-gemini.zip`, par exemple :
