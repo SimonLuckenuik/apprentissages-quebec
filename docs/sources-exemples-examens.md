@@ -58,6 +58,9 @@ cahiers de pratique.
 | [Informations sur l'examen du ministère ATS et imprimables](https://cms.alloprof.qc.ca/sites/default/files/2026-03/is1612-%5BInformations%20sur%20l%27examen%20du%20ministe%CC%80re%20ATS%5D%20%26%20Imprimables.pdf) | Alloprof | 2026 | L | Durée, matériel fourni, part de l'épreuve dans le résultat. À vérifier sur Québec.ca. |
 | [Guide à l'intention des parents, ST 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-st-4e-sec.md). |
 | [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
+| [Guide de préparation, science et technologie 4e secondaire](https://www.cssdd.gouv.qc.ca/wp-content/uploads/2022/07/Science-ST4e-secondaire-Guide-de-prepration.docx.pdf) | Centre de services scolaire des Découvreurs | 2022 | L | Notions à revoir pour la reprise d'été. Lien vérifié le 6 décembre 2026. |
+| [Situation d'apprentissage « Des sacs compostables, vraiment? »](https://campus.recit.qc.ca/mod/resource/view.php?id=31721) | RÉCIT MST | Sans date confirmée | É | Science et technologie, 4e secondaire, 59 pages. Licence CC BY-NC-SA 4.0 : adaptation permise en citant l'auteur, sans usage commercial. Lien vérifié le 6 décembre 2026. |
+| [Campus RÉCIT](https://campus.recit.qc.ca/) | Service national du RÉCIT | À jour | É | Situations d'apprentissage et d'évaluation, tests diagnostiques. Licence à vérifier pour chaque ressource. |
 
 ### 2.3 Histoire du Québec et du Canada
 
@@ -65,6 +68,8 @@ cahiers de pratique.
 | --- | --- | --- | --- | --- |
 | [Feuille d'étude sur l'examen du ministère d'histoire](https://cms.alloprof.qc.ca/sites/default/files/2024-06/ih0011-feuille-etude-examen-ministere-histoire.pdf) | Alloprof | 2024 | L | Sections de l'épreuve, usage du dossier documentaire. |
 | [Guide à l'intention des parents, histoire 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-HQC-4e-Sec.pdf) | Ministère | 2025 | É | Exemples de documents et de questions, avec les grilles de B et C. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-hqc-4e-sec.md). |
+| [Situation d'apprentissage, la période des référendums, cahier de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2024-08/SAE%CC%81_histoire%20sec.%204%20-%20La%20periode%20des%20referendums_Cahier%20enseignant.pdf) | Alloprof | 2024 | É, C | Tâches sur documents avec réponses attendues. Lien vérifié le 6 décembre 2026. |
+| [Activité, la deuxième phase d'industrialisation au Canada, guide de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2025-08/iz0297%20-%20La%20deuxie%CC%80me%20phase%20d%E2%80%99industrialisation%20au%20Canada_enseignant.pdf) | Alloprof | 2025 | É, C | Déroulement et réponses. Lien vérifié le 6 décembre 2026. |
 
 ### 2.4 Pistes à explorer
 
@@ -85,11 +90,10 @@ fiches de pratique ajoutées ont été vérifiés le 6 décembre 2026.
 
 ### 3.1 Mathématique
 
-Les [fiches de 81 questions](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md)
-couvrent cinq examens du Collège Dawson. Les quatre objectifs du devis
-(0M01 à 0M04) sont couverts. Le calcul différentiel dispose de deux
-examens. Les pages du document et les points publiés figurent dans les
-fiches.
+Les [fiches de 112 questions](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md)
+couvrent cinq examens du Collège Dawson et deux examens publics des
+archives de John Abbott. Les quatre objectifs du devis (0M01 à 0M04)
+sont couverts. Les pages et les points publiés figurent dans les fiches.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -98,12 +102,13 @@ fiches.
 | [Département de mathématique, archives et matériel](https://departments.johnabbott.qc.ca/departments/mathematics/) | Collège John Abbott | Plusieurs années | É, parfois C | Archive d’examens et recueils séparés pour le calcul et l’algèbre en sciences et en sciences humaines. |
 | [Primitives et équations différentielles](https://math.cmaisonneuve.qc.ca/sites/math.cmaisonneuve.qc.ca/files/2_primitive.pdf) | Collège de Maisonneuve | Sans date confirmée | É | En français. Exercices intercalés dans les notes, notamment sur les primitives et les équations différentielles. |
 | [Autres ressources du Portail de Math](https://math.ccdmd.qc.ca/autres-ressources/) | CCDMD | Sans date | L | Répertoire en français. Sélectionner les activités selon le cours et distinguer celles qui exigent un logiciel. |
-| [Examen final 201-NYA, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-science.pdf) | Collège Dawson | récent | É | Calcul différentiel, en anglais. |
+| [Plan de cours 201-NYA, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-science.pdf) | Collège Dawson | Sans date confirmée | L | Objectifs et conditions d’évaluation du cours de calcul différentiel, en anglais. |
 | [Examen final 201-NYA, Science, automne 2021](https://dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-science-fall2021.pdf) | Collège Dawson | 2021 | É | En anglais. |
 | [Examen final de calcul intégral, automne 2025](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-MA2-RE-Fall2025.pdf) | Collège Dawson | 2025 | É | En anglais, nouveau code de cours. |
 | [Archives d'examens du Collège John Abbott](https://www.math.mcgill.ca/rags/jacarc/oldexams.html) | Collège John Abbott, hébergé par McGill | 1997 à 2018 | É, parfois C | En anglais. Examens de calcul et d'algèbre linéaire par année. |
 | [Examen final 201-NYA, mai 2007](https://www.math.mcgill.ca/rags/jacarc/exam07/nya071.pdf) | Collège John Abbott | 2007 | É, C | Réponses à la fin. |
-| [Examen final 201-NYB, hiver 2001](https://www.math.mcgill.ca/rags/jacarc/exam01/NYB-01-1.pdf) | Collège John Abbott | 2001 | É | Calcul intégral. |
+| [Examen final 201-NYB, hiver 2001](https://www.math.mcgill.ca/rags/jacarc/exam01/NYB-01-1.pdf) | Collège John Abbott | 2001 | É, C | Calcul intégral. Réponses sur la même page. |
+| [Calcul I, automne 2021 : tests et solutions](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/) | Collège Vanier, page d'un enseignant | 2021 | É, C | En anglais. Deux tests de 201-NYA, chacun avec sa solution. Lien vérifié le 6 décembre 2026. |
 | [Examen intra MTH1101 avec solutions](https://www.quiz.aep.polymtl.ca/fichiers_quiz/MTH1101_Intra1_A2014_QS.pdf) | Association des étudiants de Polytechnique | 2014 | É, C | Niveau universitaire de 1re année, en français. Suites et séries. Utile comme modèle de rédaction en français. |
 
 ### 3.2 Physique
@@ -125,7 +130,9 @@ présence d’un corrigé pour le fichier retenu.
 | --- | --- | --- | --- | --- |
 | [Physique NYA de Simon Vézina : notes, exercices, révisions et solutions](https://physique.cmaisonneuve.qc.ca/svezina/nya/nya.html) | Collège de Maisonneuve | à jour | É, C | Mécanique, en français. Très complet. |
 | [Physique NYB de Simon Vézina](https://physique.cmaisonneuve.qc.ca/svezina/nyb/nyb.html) | Collège de Maisonneuve | à jour | É, C | Électricité et magnétisme, en français. |
-| [Synthèse de révision NYA, profil sciences pures](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Synthese_NYA_Revision_Pure.pdf) | Collège de Maisonneuve | récent | É | Révision de fin de session. |
+| [Mécanique : examens et solutions](https://www.physique.merici.ca/mecanique/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions des exercices de chaque chapitre. La meilleure source trouvée pour la forme des examens de physique au cégep en français. Lien vérifié le 6 décembre 2026. |
+| [Électricité et magnétisme : examens et solutions](https://www.physique.merici.ca/electricite/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions de chaque chapitre. Lien vérifié le 6 décembre 2026. |
+| [Synthèse de révision NYA, profil sciences pures](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Synthese_NYA_Revision_Pure.pdf) | Collège de Maisonneuve | Sans date confirmée | L | Tableau de stratégies de résolution et de formules, en français. |
 | [Devoir NYA, une cloueuse pneumatique](https://physique.cmaisonneuve.qc.ca/svezina/nya/devoir_nya/NYA_Devoir-Chap_3.10-Une_cloueuse_pneumatique.pdf) | Collège de Maisonneuve | récent | É | Exemple de problème en contexte. |
 | [Révision de secondaire 5 pour la physique NYA](https://physique.cmaisonneuve.qc.ca/svezina/nya/note_nya/Physique_NYA-Revision_de_secondaire_5.pdf) | Collège de Maisonneuve | récent | É | Préalables mathématiques. Utile pour le passage du secondaire au cégep. |
 | [Liste d'exercices pour l'examen 2 de NYA](https://physique.cmaisonneuve.qc.ca/btardif/NYA/H20-NYA-ListeExercices-Examen2.pdf) | Collège de Maisonneuve | 2020 | L | Renvoie au manuel. |
@@ -140,12 +147,29 @@ couvrent les onze questions du cahier John Abbott et quatre exercices
 de chimie des solutions du CCDMD. Elles couvrent aussi les 15 questions
 publiées du spécimen 202-NYB-05 avec corrigé.
 
+Les [fiches supplémentaires de chimie](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md)
+couvrent les 29 questions de l’examen de structure de la matière
+d’hiver 2009, les 14 questions du second spécimen de chimie des solutions,
+la série de cinq problèmes de précipitation et trois fiches de nomenclature.
+Leur registre de sources donne les corrigés publics et signale une
+incohérence dans la charge du bicarbonate à la p. 1 d’une fiche du collège.
+
+Les [fiches de chimie organique](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-organique.md)
+couvrent les 198 questions principales des onze séries corrigées et les
+23 questions principales des deux examens publics 202-DCP du Collège
+John Abbott. Le site du département associe 202-DCP au 202-SNU-RE.
+Les fiches sont rattachées à l’objectif facultatif 0C0F et indiquent la
+page du PDF, une variante et un critère de correction.
+
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Examen final 202-NYA, hiver 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2020/09/202-NYA-W2020-Final.pdf) | Collège John Abbott | 2020 | É | Chimie générale, en anglais. |
+| [Examen final 202-NYA, hiver 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2020/09/202-NYA-W2020-Final.pdf) | Collège John Abbott | 2020 | É, C | Chimie générale, en anglais. Corrigé associé aux fiches. |
 | [Examen final 202-NYA, automne 2011](https://dbaril.neocities.org/SN1/NYA_F2011_Final.pdf) | Collège Dawson, page d'un enseignant | 2011 | É | Chimie générale, en anglais. |
 | [Spécimen 202-NYB-05](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/05/Chemistry-202-NYB-05-Sample-Final-ExamV2.pdf) | Collège John Abbott | Sans date dans le PDF | É, C | Questions 16 à 30 et corrigé. Solutions, équilibres, cinétique, oxydoréduction et propriétés colligatives. Comparer avec le plan de cours 202-SN2-RE. |
+| [La chimie générale pour les Gee-Gees](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/915/13/La-Chimie-Generale-pour-les-Gee-Gees-1631566136._print.pdf) | Université d'Ottawa, eCampusOntario | Sans date confirmée | É, C | Manuel libre en français : stœchiométrie, liaisons, solutions. Licence CC BY-NC-SA 4.0. Niveau proche de la 1re année de cégep. Lien vérifié le 6 décembre 2026. |
 | [Banque du département de chimie](https://departments.johnabbott.qc.ca/fr/departments/chemistry/) | Collège John Abbott | Plusieurs années | É, C | Examens de chimie générale et des solutions. Examens et séries corrigées de chimie organique 202-SNU-RE ou ancien code 202-DCP. |
+| [Examen 202-NYA, hiver 2009](https://departments.johnabbott.qc.ca/wp-content/uploads/2014/10/202-NYA-05-Final-W09.pdf) | Collège John Abbott | 2009 | É, C | Examen et corrigé distinct. Structure de la matière et thermochimie. |
+| [Examen de pratique 202-NYB, automne 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/02/PracticeNYBFinalF2020.pdf) | Collège John Abbott | 2020 | É, C | Deux heures, questions à choix multiples et à réponse construite. |
 
 ### 3.4 Biologie et programme
 
@@ -181,8 +205,8 @@ s’appuient sur des résultats, figures et protocoles fictifs.
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats.
-3. Ficher les séries et spécimens de chimie organique du Collège John
-   Abbott et les comparer à un plan de cours 202-SNU-RE.
+3. Comparer les fiches des séries et examens de chimie organique à un
+   plan de cours 202-SNU-RE avant de choisir les thèmes d’une pratique.
 
 ## 4. Collégial, épreuve uniforme de français
 

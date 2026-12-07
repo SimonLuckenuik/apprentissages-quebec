@@ -1,8 +1,8 @@
 # Gabarits d'exercices publics en mathématique, Sciences de la nature
 
 Référence interne pour concevoir un exercice original selon le cours et son
-plan de cours. Les examens publics proviennent du Collège Dawson. Les
-[objectifs du programme 200.B1](index-reperes.md)
+plan de cours. Les examens publics proviennent des collèges Dawson et John
+Abbott. Les [objectifs du programme 200.B1](index-reperes.md)
 donnent les critères de compétence. Vérifie les méthodes et les outils
 autorisés dans le cours avant de proposer la variante.
 
@@ -117,6 +117,61 @@ technique enseignée dans le cours lorsque plusieurs approches conviennent.
 | 12, p. 7 | 10 | Distinguer convergence absolue, convergence conditionnelle et divergence. | Crée des exemples contrastés avec des signes alternés. Fais étudier la série des valeurs absolues avant de conclure. |
 | 13, p. 8 | 6 | Donner rayon et intervalle de convergence d'une série entière. | Choisis des coefficients qui obligent à examiner les deux frontières séparément. Fais expliciter l'inclusion ou l'exclusion de chacune. |
 | 14, p. 9 | 6 | Construire une série de Maclaurin à partir des dérivées puis l'intégrer après composition. | Choisis une autre fonction usuelle et un argument polynomial. Fais vérifier le domaine d'usage et la constante de la primitive. |
+
+## Archives d’examens de John Abbott
+
+### Calcul différentiel, mai 2007
+
+Le [final 201-NYA](https://www.math.mcgill.ca/rags/jacarc/exam07/nya071.pdf)
+comporte 19 questions à réponse construite et des réponses à la p. 3.
+Les questions 15 à 19 travaillent les primitives et l’intégration selon
+l’ancien plan de cours. Confirme le bon cours avant de proposer la variante.
+Lien vérifié le 6 décembre 2026.
+
+| Question | Données et opération attendue | Variante et rétroaction |
+| --- | --- | --- |
+| 1, p. 1, 4 points | Lire des valeurs et des limites dans un graphique. | Trace une courbe originale avec des points isolés et un saut. Fais distinguer la valeur et les deux limites latérales. |
+| 2, p. 1, 9 points | Calculer des limites symboliques ou justifier leur absence. | Donne des formes différentes, avec un quotient et une limite infinie. Vérifie les signes lorsque le dénominateur tend vers zéro. |
+| 3, p. 1, 4 points | Vérifier la continuité à deux raccords d’une fonction par morceaux. | Prépare un raccord continu et un raccord discontinu. Fais comparer valeur, limite à gauche et limite à droite. |
+| 4, p. 1, 2 points | Choisir un paramètre pour assurer la continuité. | Donne des branches affines qui se raccordent en un point différent. Explique l’équation sur le paramètre. |
+| 5, p. 1, 4 points | Énoncer puis appliquer la définition de la dérivée par une limite. | Utilise une nouvelle fonction polynomiale et vérifie les simplifications avant le passage à la limite. |
+| 6, p. 1, 15 points | Dériver une série de fonctions par les règles usuelles. | Prépare des produits, quotients et compositions. Vérifie les facteurs internes sans imposer de simplification. |
+| 7, p. 1, 3 points | Déterminer les abscisses des tangentes horizontales. | Choisis une autre courbe et vérifie domaine et annulation de la dérivée. |
+| 8, p. 1, 4 points | Loi de position d’une particule. En déduire les grandeurs cinématiques demandées. | Donne le mouvement d’un ascenseur fictif. Vérifie les dérivées et les unités. |
+| 9, p. 2, 4 points | Trouver l’équation de la tangente à une abscisse donnée. | Choisis un point admissible et fais distinguer les calculs de l’ordonnée et de la pente. |
+| 10, p. 2, 4 points | Dériver une relation implicite. | Change la relation et exige la présence de $y'$ chaque fois qu’un terme dépend de $y$. |
+| 11, p. 2, 5 points | Déterminer un taux lié dans un contenant conique. | Utilise une autre cuve de forme semblable. Relie ses dimensions par similitude avant de dériver. |
+| 12, p. 2, 4 points | Déterminer si une fonction possède un minimum ou un maximum global. | Choisis un domaine non borné et vérifie les comportements aux frontières du domaine. |
+| 13, p. 2, 5 points | Optimiser un trajet dont le coût par unité de longueur dépend du terrain. | Modélise deux types de sentiers entre des points fictifs et compare les points critiques aux bornes. |
+| 14, p. 2, 8 points | Faire l’étude complète d’une fonction et en esquisser le graphe. | Donne une courbe rationnelle différente. Fais vérifier les asymptotes, la variation et les changements de concavité. |
+| 15, p. 2, 12 points | Calculer plusieurs intégrales. | Fais choisir les méthodes adaptées et vérifier les primitives par dérivation. |
+| 16, p. 2, 3 points | Dériver une fonction définie par une intégrale. | Utilise une borne composée et vérifie le facteur issu de la règle de chaîne. |
+| 17, p. 2, 3 points | Retrouver une fonction avec sa dérivée et une condition initiale. | Donne une dérivée mélangeant polynôme et terme logarithmique après intégration. Vérifie le domaine. |
+| 18, p. 2, 3 points | Déduire de nouvelles intégrales à partir de leurs valeurs sur plusieurs intervalles. | Modifie les bornes et fais utiliser additivité et changement d’orientation. |
+| 19, p. 2, 4 points | Trouver l’aire d’une région délimitée par une courbe et des droites. | Choisis une courbe non négative sur un intervalle différent. Vérifie les bornes et l’unité d’aire. |
+
+### Calcul intégral, hiver 2001
+
+Le [final 201-NYB](https://www.math.mcgill.ca/rags/jacarc/exam01/NYB-01-1.pdf)
+regroupe 12 questions à réponse construite et leurs réponses sur une page.
+Le document public ne publie pas de barème détaillé. Vérifie au plan de
+cours la place des suites, des séries et des équations différentielles.
+Lien vérifié le 6 décembre 2026.
+
+| Question, p. 1 | Données et opération attendue | Variante et rétroaction |
+| --- | --- | --- |
+| 1 | Calculer l’aire d’une région et poser deux intégrales de solides de révolution. | Donne une autre région bornée et change les axes de rotation. Fais justifier rayons, hauteur et bornes. |
+| 2 | Évaluer une série d’intégrales. | Combine plusieurs techniques et fais vérifier les primitives obtenues par dérivation. |
+| 3 | Dériver et simplifier une fonction définie par une intégrale. | Choisis une autre borne variable et fais appliquer le théorème fondamental et la chaîne. |
+| 4 | Évaluer des limites. | Utilise des formes indéterminées différentes et précise les méthodes permises. |
+| 5 | Déterminer la convergence d’intégrales impropres et leur valeur éventuelle. | Compare un intervalle infini à une singularité au bord. Exige l’écriture de chaque limite. |
+| 6 | Résoudre une équation différentielle. | Donne une équation à variables séparables et une condition initiale. Vérifie les solutions constantes avant de diviser. |
+| 7 | Déterminer la convergence de suites et donner la limite le cas échéant. | Prépare deux suites de comportements différents. Fais justifier la limite ou l’oscillation. |
+| 8 | Calculer la somme d’une série lorsque c’est possible. | Présente une série géométrique ou télescopique avec un autre indice de départ. |
+| 9 | Classer plusieurs séries par convergence et justifier. | Choisis des cas qui exigent des critères différents et demande d’en vérifier les hypothèses. |
+| 10 | Distinguer convergence absolue, conditionnelle et divergence. | Compare une série alternée, la série de valeurs absolues et un contre-exemple divergent. |
+| 11 | Donner rayon et intervalle de convergence d’une série entière. | Déplace le centre et impose un test des deux extrémités. |
+| 12 | Donner les premiers termes d’une série de Maclaurin. | Choisis une fonction composée et précise le nombre de termes non nuls attendu. |
 
 ## Algèbre linéaire et géométrie vectorielle (0M04)
 

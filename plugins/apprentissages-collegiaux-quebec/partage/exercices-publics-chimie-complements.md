@@ -1,0 +1,91 @@
+# Gabarits supplémentaires de chimie, Sciences de la nature
+
+Référence interne pour la structure de la matière (0C01) et la chimie des
+solutions (0C02). Les documents du [Collège John Abbott](https://departments.johnabbott.qc.ca/fr/departments/chemistry/)
+emploient les anciens codes 202-NYA et 202-NYB. Confirme les exigences du
+plan de cours avant de réutiliser les gabarits. Les variantes sont des
+exercices sur papier avec des données nouvelles. Les critères de correction
+ci-dessous sont des repères pédagogiques. Liens vérifiés le 6 décembre 2026.
+
+## Fiches de nomenclature en solution
+
+| Document | Gabarit original | Rétroaction |
+| --- | --- | --- |
+| [Composés ioniques solubles](https://departments.johnabbott.qc.ca/wp-content/uploads/2022/10/202-NYB_Soluble-Ionic-Compounds-Exercise.pdf), p. 1 et 2 | Construis un tableau associant nom, ions, formule du solide et schéma particulaire en solution. Donne d’autres composés et des diagrammes à associer. | Pour un composé dissous, les rapports entre particules doivent correspondre aux indices de la formule et assurer l’électroneutralité. |
+| [Ions polyatomiques](https://departments.johnabbott.qc.ca/wp-content/uploads/2022/10/202-NYB_Polyatomic-Ions.pdf), p. 1 et 2 | Prépare des cartes de rappel à partir de noms et de formules ou fais classer les ions selon leur charge. | La p. 1 donne une charge erronée au bicarbonate. Utilise $\mathrm{HCO_3^-}$, comme dans le tableau de la p. 2. |
+| [Écriture de formules](https://departments.johnabbott.qc.ca/wp-content/uploads/2022/10/202-NYB_Formula-Writing-Exercise.pdf), p. 1 et 2 | Propose un tableau de noms inédits. Pour chaque nom, fais identifier le type ionique ou moléculaire puis écrire la formule. | Pour un sel, vérifie l’électroneutralité. Pour un composé moléculaire, relie les indices aux préfixes du nom. |
+
+## Série de stœchiométrie en solution
+
+[PDF public du Collège John Abbott](https://departments.johnabbott.qc.ca/wp-content/uploads/2022/10/202-NYB_Precipitation-Stoichiometry-Questions.pdf). Cinq problèmes avec corrigé à la p. 2. Utilise des précipités usuels dans des exercices sur papier.
+
+| Question | Données et opération | Variante ou rétroaction |
+| --- | --- | --- |
+| 1, p. 1 | Masse initiale et volume d’une solution. Calculer la quantité d’un produit gazeux et identifier le réactif limitant. | Choisis un dégagement gazeux bénin et vérifie les unités et le bilan de matière. |
+| 2, p. 1 | Deux volumes et deux concentrations. Déterminer les quantités liées à un précipité. | Utilise deux sels inoffensifs dans la variante et demande l’équation ionique nette et le bilan des réactifs. |
+| 3, p. 1 | Une masse de solide et une solution réactive. Calculer le rendement théorique. | Change le couple de réactifs et fais déterminer le rapport stœchiométrique. |
+| 4, p. 1 | Masse exprimée dans une unité différente et volume de solution. Identifier l’excès et prédire une masse. | Force la conversion d’unité avant de comparer les quantités de matière. |
+| 5, p. 1 | Mélange d’une solution et d’un solide ionique. Déterminer ce qui demeure en solution. | Vérifie le rôle des ions spectateurs et la cohérence du volume final proposé. |
+
+## Examen de structure de la matière, hiver 2009
+
+[PDF public du Collège John Abbott](https://departments.johnabbott.qc.ca/wp-content/uploads/2014/10/202-NYA-05-Final-W09.pdf). Les 29 questions ont un corrigé distinct. Confirme les sujets qui figurent au plan du cours actuel.
+
+[Corrigé d’hiver 2009](https://departments.johnabbott.qc.ca/wp-content/uploads/2016/05/Answers_NYAFINAL_W09.pdf).
+
+| Question | Données et opération | Variante ou rétroaction |
+| --- | --- | --- |
+| 1, p. 1, 4 points | Décrire le modèle atomique historique et discuter ses écarts avec le modèle actuel. | Fais justifier un énoncé à partir des isotopes et un autre à partir des transformations nucléaires. |
+| 2, p. 1, 10 points | Fréquence d’un photon émis et niveau final. Déterminer l’énergie et le niveau de départ. | Fais vérifier que l’énergie du photon est positive et que le niveau initial est plus élevé. |
+| 3, p. 1, 4 points | Comparer l’énergie d’un électron dans deux espèces hydrogénoïdes. | Choisis de nouveaux noyaux et justifie avec la charge nucléaire et le niveau. |
+| 4, p. 1, 4 points | Longueur d’onde d’une raie. Calculer l’énergie transportée par une mole de photons. | Vérifie la conversion en mètres puis le passage de l’énergie individuelle à l’énergie molaire. |
+| 5, p. 1, 5 points | Illustrer la dualité de la lumière avec deux phénomènes. | Exige l’indice observable qui justifie chaque modèle. |
+| 6, p. 1, 3 points | Liste d’atomes et d’ions. Former des groupes isoélectroniques. | Compte les électrons à partir du numéro atomique et de la charge. |
+| 7, p. 1, 8 points | Nombres quantiques. Nommer des orbitales et dénombrer les possibilités associées. | Applique les valeurs permises pour chaque nombre quantique. |
+| 8, p. 2, 12 points | Tableau de configurations et de propriétés magnétiques. Compléter les entrées. | Vérifie le nombre d’électrons non appariés. |
+| 9, p. 2, 5 points | Charge, nombre de masse et occupation électronique. Identifier l’élément ou l’isotope. | Déduis successivement le nombre d’électrons puis de protons et de neutrons. |
+| 10, p. 2, 6 points | Comparer des rayons ioniques et justifier la tendance. | Propose une série isoélectronique et compare l’attraction du noyau. |
+| 11, p. 2, 8 points | Expliquer les facteurs qui déterminent l’énergie réticulaire. | Fais varier charges et distances en contrôlant l’autre paramètre. |
+| 12, p. 2, 18 points | Établir un cycle de Born-Haber et calculer une énergie à partir des données. | Définis la convention de signe et vérifie les coefficients de chaque étape. |
+| 13, p. 3 | Discuter la plausibilité énergétique d’un état d’oxydation proposé. | Demande de comparer les coûts d’ionisation et les gains de stabilisation dans le modèle fourni. |
+| 14, p. 3, 5 points | Choisir une géométrie parmi plusieurs schémas selon la répulsion des domaines électroniques. | Fais placer les doublets non liants puis nommer la géométrie moléculaire. |
+| 15, p. 3, 6 points | Déterminer la polarité de plusieurs molécules et la justifier. | Compare les dipôles individuels et leur somme. |
+| 16, p. 3, 6 points | Données thermochimiques de réactions auxiliaires. Trouver l’enthalpie d’une transformation. | Change les équations et fais expliciter les inversions et multiplicateurs. |
+| 17, p. 3, 3 points | Dessiner la structure de Lewis préférée pour un squelette imposé. | Vérifie les octets et indique toutes les charges formelles non nulles. |
+| 18, p. 3, 6 points | Tracer des recouvrements d’orbitales et identifier l’hybridation. | Fais distinguer les recouvrements sigma et pi. |
+| 19, p. 4, 15 points | Compléter un tableau de Lewis, de formes moléculaires et de géométrie spatiale. | Propose des molécules relevant de plusieurs nombres de domaines. |
+| 20, p. 4, 9 points | Dessiner des stéréoisomères ou isomères demandés d’une même formule brute. | Vérifie chaque relation en comparant connectivité et configuration. |
+| 21, p. 4, 4 points | Comparer des longueurs de liaison à partir de structures et de résonance. | Justifie par l’ordre de liaison moyen et compare des liaisons entre mêmes éléments. |
+| 22, p. 4, 9 points | Calculer une grandeur thermochimique liée aux enthalpies de liaison dans une équation donnée. | Vérifie le décompte des liaisons rompues et formées. |
+| 23, p. 5, 8 points | Classer des substances selon leur point d’ébullition. | Compare les forces intermoléculaires et la taille des molécules. |
+| 24, p. 6, 6 points | Associer des paires de structures à leurs relations d’isomérie. | Examine la connectivité avant la géométrie. |
+| 25, p. 6, 4 points | Dessiner l’interaction intermoléculaire dominante pour un couple donné. | Repère le donneur et l’accepteur de la liaison hydrogène, s’il y a lieu. |
+| 26, p. 6, 4 points | Choisir la base la plus forte dans une paire et expliquer. | Compare les acides conjugués ou la stabilité des bases. |
+| 27, p. 7, 6 points | Classer des solides à partir d’un tableau de propriétés. | Croise conductivité, température de fusion et nature des particules. |
+| 28, p. 7, 10 points | Classer des acides par $pK_a$ et justifier les écarts. | Fais comparer les bases conjuguées et les effets électroniques. |
+| 29, p. 8, 12 points | Lire une courbe de calorimétrie et déterminer une enthalpie de dissolution. | Vérifie le signe par l’évolution de température et précise ce qui est inclus dans la capacité thermique. |
+
+Pour les onze questions de [l’examen d’hiver 2020](exercices-publics-sciences-nature.md#structure-de-la-matière),
+utilise les fiches de structure de la matière.
+
+
+## Examen de pratique de chimie des solutions, automne 2020
+
+[PDF public du Collège John Abbott](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/02/PracticeNYBFinalF2020.pdf). Quatorze questions et corrigé aux p. 6 et 7. Vérifie la correspondance avec les sujets retenus dans le cours actuel.
+
+| Question | Données et opération | Variante ou rétroaction |
+| --- | --- | --- |
+| 1, p. 1 | Précipitation, écritures moléculaire et ionique, et quantités liées à la réaction. | Vérifie la solubilité, le bilan de charge et le réactif limitant si les données le permettent. |
+| 2, p. 1 | Pile galvanique avec tableau de potentiels. Écrire les demi-réactions et déterminer les grandeurs demandées. | Équilibre les électrons sans multiplier les potentiels standards. |
+| 3, p. 2 | Titrage d’un diacide de masse connue. Exploiter les données d’équivalence. | Identifie l’équivalence utilisée et son rapport stœchiométrique. |
+| 4, p. 2 | Choix d’un composé moléculaire qui rend une solution fortement conductrice. | Fais distinguer ionisation presque complète et simple dissolution. |
+| 5, p. 2 | Tube en U et membrane perméable au solvant. Prédire la variation des niveaux. | Compare les concentrations effectives de particules et justifie le sens du flux initial. |
+| 6, p. 2 | Données de cinétique et transformation du graphe. Déterminer le temps pour atteindre une concentration demandée. | Vérifie l’ordre, les unités de la constante et la loi intégrée sélectionnée. |
+| 7, p. 3 | Mécanisme proposé. Trouver l’équation globale et la loi de vitesse compatible. | Annule les intermédiaires et vérifie l’étape qui impose la loi. Contrôle aussi le bilan des atomes du corrigé. |
+| 8, p. 4 | Données de préparation d’une solution. Déterminer un effet colligatif. | Distingue masse de solvant et volume ou masse de solution. |
+| 9, p. 4 | Équilibre hétérogène et modifications possibles. Choisir celle qui entraîne le déplacement demandé. | Compte les gaz et tiens compte des phases pures. |
+| 10, p. 4 | Identifier la base conjuguée d’un ion amphiprotique. | Retire un proton et ajuste la charge d’une unité. |
+| 11, p. 4 | Déterminer l’espèce dissoute prédominante pour un acide faible donné. | Compare concentration analytique et degré de dissociation. |
+| 12, p. 4 | Tableau d’acides avec $K_a$ et concentrations. Comparer les solutions selon la grandeur demandée. | Distingue force de l’acide et effet de la concentration sur le pH. |
+| 13, p. 5 | Tampon et perturbation. Écrire l’équilibre et calculer le pH avec le modèle du cours. | Fais le bilan en moles avant le calcul de pH après ajout. |
+| 14, p. 5 | Courbe de titrage d’un acide faible. Donner les repères et calculer les grandeurs aux étapes demandées. | Distingue zone tampon, équivalence et excès de titrant. |

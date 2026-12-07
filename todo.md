@@ -121,9 +121,16 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        secondaire.
    11. [x] Ficher le spécimen de chimie des solutions de John Abbott et le
        second examen de calcul différentiel de Dawson.
-   12. [ ] Ficher les autres banques publiques recensées, dont les
-       spécimens et séries corrigées de chimie organique, et poursuivre les
-       exercices par année et par matière au secondaire.
+   12. [x] Ficher les onze séries et les deux examens publics de chimie
+       organique de John Abbott, avec un gabarit pour chacune des 221
+       questions principales.
+   13. [x] Ficher les autres examens et séries de chimie de la banque
+       John Abbott pour la structure de la matière et les solutions.
+   14. [x] Ficher les 31 questions des deux examens de calcul des archives
+       John Abbott sélectionnés dans le catalogue.
+   15. [ ] Ficher les autres banques publiques recensées en mathématique
+       et en physique. Poursuivre les exercices par année et par matière
+       au secondaire.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la

@@ -13,6 +13,7 @@ et les limites de longueur lorsqu'elles sont importantes, sans fournir les
 critères de crédit partiel. Choisis les exercices pertinents selon
 l'objectif actuel du cours. Par exemple, la stéréochimie peut relever du
 cours de chimie organique plutôt que de structure de la matière.
+[Corrigé publié par le Collège John Abbott](https://departments.johnabbott.qc.ca/wp-content/uploads/2022/05/202-NYA-W2020-Final-Exam-Answers.pdf).
 
 | Question | Points | Données et opération | Gabarit original et point de vigilance |
 | --- | ---: | --- | --- |

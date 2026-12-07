@@ -18,6 +18,11 @@ Consulte le devis PDF au besoin.
 Pour préparer un exercice original de biologie, de chimie, de physique,
 de programmation ou de démarche scientifique, consulte
 `../../partage/exercices-publics-sciences-nature.md` comme référence interne.
+Pour la structure de la matière et la chimie des solutions, utilise au besoin
+`../../partage/exercices-publics-chimie-complements.md`.
+Pour la chimie organique, consulte aussi
+`../../partage/exercices-publics-chimie-organique.md` lorsque le plan de cours
+aborde les notions visées par l’objectif facultatif 0C0F.
 
 ## Avant de commencer : le programme et le cours
 
