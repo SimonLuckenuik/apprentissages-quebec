@@ -15,6 +15,17 @@ function Lire-Markdown([string]$chemin) {
     [System.IO.File]::ReadAllText($chemin).Replace("`r`n", "`n")
 }
 
+function Lire-FichesDansOrdre([string]$dossier) {
+    $fichesParChemin = [System.Collections.Generic.SortedDictionary[string, System.IO.FileInfo]]::new(
+        [System.StringComparer]::Ordinal
+    )
+    foreach ($fichier in Get-ChildItem -LiteralPath $dossier -Recurse -File -Filter '*.md') {
+        $cheminSansExtension = Join-Path $fichier.DirectoryName $fichier.BaseName
+        $fichesParChemin.Add($cheminSansExtension, $fichier)
+    }
+    $fichesParChemin.Values
+}
+
 function Enregistrer-Repere([string]$chemin, [string]$contenu) {
     if ($Verifier) {
         if (-not (Test-Path -LiteralPath $chemin -PathType Leaf) -or
@@ -38,7 +49,7 @@ foreach ($ordre in $niveauxParOrdre.Keys) {
         "Choisis le niveau et le type de document, puis ouvre la fiche Markdown pertinente. Consulte le PDF officiel au besoin."
         foreach ($niveau in $niveaux.Keys) {
             $dossier = Join-Path $dossierReperes $niveau
-            $fichiers = @(Get-ChildItem -LiteralPath $dossier -Recurse -File -Filter '*.md' | Sort-Object FullName)
+            $fichiers = @(Lire-FichesDansOrdre $dossier)
             if ($fichiers.Count -eq 0) { throw "Aucun sommaire pour le niveau $niveau." }
             "## $($niveaux[$niveau])"
             $sections = @(
@@ -71,7 +82,7 @@ foreach ($ordre in $niveauxParOrdre.Keys) {
             "- [$($niveaux[$niveau])](reperes-$niveau.md)"
             $dossier = Join-Path $dossierReperes $niveau
             $fiches = @(
-                foreach ($fichier in Get-ChildItem -LiteralPath $dossier -Recurse -File -Filter '*.md' | Sort-Object FullName) {
+                foreach ($fichier in Lire-FichesDansOrdre $dossier) {
                     $texte = Lire-Markdown $fichier.FullName
                     $texte = [regex]::Replace($texte, $sectionEntretien, '')
                     $texte = [regex]::Replace($texte, $liensLocaux, '${texte} (`${id}`)')

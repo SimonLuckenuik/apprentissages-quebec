@@ -47,19 +47,28 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | --- | :---: | :---: | :---: |
 | Déterminer la concentration en $\mathrm{g/L}$, en pourcentage ou en ppm | M | R | 8 |
 | Exprimer la concentration en $\mathrm{mol/L}$ | · | M | 8 |
+| Décrire le rôle des ions mobiles dans la conduction électrique d’une solution | M | R | 8 |
 | Relier le degré de dissociation à la force de l’électrolyte | · | M | 8 |
 | Interpréter le pH et le déterminer pour des substances usuelles | M | R | 8 |
+| Reconnaître une forme d’oxydation à partir d’une équation qui fait intervenir le dioxygène | · | M | 10 |
 | Reconnaître une neutralisation d’après son équation | M | R | 10 |
 | Déduire la formule du sel à partir des réactifs de la neutralisation | · | M | 10 |
 | Distinguer, schématiser et reconnaître les liaisons ionique et covalente | · | M | 10 |
+| Expliquer la conservation de la masse en réaction et l’illustrer avec des particules | M | R | 10 |
 | Équilibrer une équation pour conserver les atomes de chaque élément | M | R | 11 |
 | Déduire une masse ou une quantité de matière à partir d’une équation équilibrée | · | M | 11 |
 | Reconnaître endothermie et exothermie par une observation ou le bilan dans l’équation | · | M | 11 |
+| Suivre les transferts et les transformations d’énergie et expliquer comment augmenter la part utile de l’énergie fournie | M | R | 11 |
 | Relier masse, capacité thermique massique et variation de température par $Q=mc\Delta T$ | · | M | 12 |
+| Calculer le poids à partir de la masse et de l’intensité du champ gravitationnel | · | M | 12 |
 | Déterminer graphiquement la composante de force parallèle au déplacement puis calculer le travail | · | M | 12 |
 | Relier travail et variation d’énergie par $W=\Delta E$ | · | M | 12 |
 | Utiliser le modèle de Rutherford-Bohr et représenter la valence selon Lewis | M | R | 13 |
+| Traduire le nom ou la formule d’un composé binaire et reconnaître des ions polyatomiques usuels | · | M | 13 |
+| Convertir un nombre d’entités en quantité de matière à l’aide de la constante d’Avogadro | · | M | 13 et 14 |
 | Justifier les différences entre les isotopes d’un élément et interpréter la masse atomique relative | · | M | 14 |
+| Lire les tendances périodiques du rayon atomique ou de l’électronégativité | · | M | 14 |
+| Expliquer la charge statique par un transfert d’électrons et la relation entre tension, courant et résistance par $U=RI$ | M | R | 15 |
 | Distinguer circuit en série et en parallèle puis appliquer $P=UI$ et $E=P\Delta t$ | M | R | 16 |
 | Expliquer la répartition du courant et des tensions, puis calculer une résistance équivalente | · | M | 16 |
 | Schématiser un champ électrique et calculer la norme de la force entre charges ponctuelles, $F=k\lvert q_1q_2\rvert/r^2$ | · | M | 16 |
@@ -72,8 +81,50 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | Expliquer l’utilité d’une vue éclatée et interpréter un dessin d’ensemble simple | · | M | 36 |
 | Repérer une cote et sa marge permise dans les exigences de fabrication | · | M | 37 |
 | Choisir et disposer les composants électroniques d’après le schéma | · | M | 46 |
-| Utiliser un pied à coulisse et distinguer fidélité, justesse et sensibilité | · | M | 47 |
+| Utiliser le pied à coulisse lors d’une mesure scientifique et distinguer fidélité, justesse et sensibilité | · | M | 47 |
 | Estimer les erreurs et choisir le nombre de chiffres significatifs en conséquence | · | M | 47 |
+
+### Réinvestissement en univers matériel
+
+Ces opérations portent toutes la marque R dans les deux colonnes de 4e
+secondaire. Utilise-les comme préalables à une tâche qui cible une notion
+de l’année.
+
+| Opération à réutiliser en ST et en STE | Page PDF |
+| --- | --- |
+| Identifier une substance par son point de fusion, son point d’ébullition ou sa masse volumique, en le comparant à une valeur de référence | 7 |
+| Distinguer soluté et solvant et prévoir l’effet de la température sur la solubilité | 7 |
+| Déterminer une concentration en $\mathrm{g/L}$ ou en pourcentage. Le calcul en ppm relève d’une ligne qui vise la maîtrise en ST | 8 |
+| Choisir les étapes de séparation d’un mélange et calculer la concentration ou le volume final d’une dilution | 9 |
+| Distinguer synthèse, décomposition, oxydation et précipitation à partir d’indices ou d’un modèle particulaire | 9 et 10 |
+| Expliquer le lien pression-volume d’un gaz et distinguer des fluides selon leur compressibilité | 14 |
+| Relier la fréquence à la hauteur du son et la longueur d’onde au domaine du spectre électromagnétique | 14 et 15 |
+| Déterminer un angle de réflexion et localiser le foyer d’une lentille convergente ou divergente | 15 |
+
+### Notes et renvois de l’univers matériel
+
+1. Le losange en marge signale un énoncé du programme obligatoire. Lis
+   l’en-tête de la section et les deux cellules de 4e pour connaître le
+   parcours et la cible. Par exemple, le losange devant la précipitation
+   accompagne une maîtrise en 3e et un réinvestissement dans les deux
+   colonnes de 4e (p. 6 et 10).
+2. La conservation de la matière se travaille sur plusieurs lignes. La
+   démonstration expérimentale générale est réinvestie dans les deux
+   colonnes de 4e (p. 8). L’explication de la loi et sa représentation
+   particulaire sont M en ST et R en STE (p. 10). L’équilibrage a ses
+   propres cellules à la p. 11.
+3. Les renvois de la p. 17 relient l’échelle de pH aux propriétés acides
+   et basiques, la séparation des mélanges aux techniques, la
+   photosynthèse et la respiration à l’univers vivant, les isotopes aux
+   transformations nucléaires et les composants des circuits à
+   l’ingénierie électrique. Pour l’énergie, distingue les transformations
+   dans un système, la conservation et le rendement.
+4. Pour les ondes sonores (p. 14 et 15), distingue la fréquence, qui
+   renseigne sur la hauteur du son, et l’amplitude, qui décrit l’ampleur
+   de la variation. La puissance sonore et le niveau en décibels sont
+   des grandeurs distinctes. Pour une dilution (p. 9), le calcul porte
+   sur le volume final de la solution. Doubler ce volume divise la
+   concentration par deux lorsque la quantité de soluté reste fixe.
 
 ## Univers vivant (p. 18 à 27)
 
@@ -82,12 +133,67 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 3. **STE, M.** Décris hérédité, chromosomes, gènes, allèles, bases et structure de l’ADN. Distingue génotype et phénotype, homozygote et hétérozygote, dominance et récessivité. Explique conceptuellement le passage de l’information génétique aux protéines et l’effet d’un croisement sur la transmission de caractères.
 4. Relie les notions aux acquis sur cellule, diffusion et osmose, reproduction, mitose et méiose et systèmes humains. Distingue les acquis utiles au problème du contenu des cours antérieurs.
 
+### Cellules de maîtrise dans l’univers vivant
+
+| Opération | ST | STE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Décrire une population, sa densité, sa répartition et l'influence des ressources et des facteurs du milieu | M | R | 19 |
+| Distinguer une population, une communauté et un écosystème à l'aide des interactions en cause | M | R | 19 |
+| Relier la productivité primaire aux conditions du milieu | M | R | 19 |
+| Suivre les flux de matière et d'énergie et expliquer le recyclage chimique | M | R | 19 |
+| Définir un contaminant par ses effets sur les propriétés d'un milieu ou d'un organisme | · | M | 19 |
+| Distinguer l'accumulation par le milieu ou l'alimentation, la bioconcentration par le milieu seul et l'amplification le long d'une chaîne alimentaire | · | M | 20 |
+| Distinguer seuil et facteurs de toxicité, dont exposition, organisme et conditions du milieu | · | M | 20 |
+| Équilibrer les équations de photosynthèse et de respiration | M | R | 22 |
+| Associer l'information héréditaire à un gène et reconnaître les constituants et l'organisation générale de l'ADN | · | M | 20 |
+| Relier allèles, dominance, génotype et phénotype pour décrire un caractère | · | M | 21 |
+| Expliquer au niveau du modèle le rôle de la transcription et de la traduction | · | M | 21 |
+| Relier un croisement à la transmission de caractères chez des animaux ou des végétaux | · | M | 21 |
+
 ## Terre et espace (p. 28 à 34)
 
 1. **ST, M.** Compare minéral et minerai, composition et horizons d’un sol, réactivité des sols et effets du dégel du pergélisol. Explique les transformations des cycles du carbone et de l’azote.
 2. **ST, M.** Délimite le bassin versant, relie salinité et masse volumique et explique courants, circulation thermohaline, glaciers et banquise. Relie masses d’air, pression, vents, cyclones, nuages et effet de serre. Compare facteurs et caractéristiques des biomes terrestres et aquatiques. Décris la production d’électricité à partir des ressources de la Terre et ses conséquences. Relie marées à la gravitation et flux solaire à la réflexion et à l’absorption.
 3. **STE, R et M.** Étudie épuisement, capacité tampon et contamination des sols, et ajoute le cycle du phosphore. Identifie sources de contamination de l’eau et accélération de l’eutrophisation. Explique l’effet des vents sur la dispersion et relève les contaminants de l’air.
 4. Comme acquis, situe les structures de la Terre, roches, phénomènes tectoniques, érosion, cycle de l’eau, jours, saisons, phases et éclipses. Le tableau comporte aussi des entrées de stratigraphie, de paléontologie, de ressources et d’échelles astronomiques.
+
+Pour des exemples de contaminants du sol, de l'eau et de l'air, la note
+renvoie à l'écotoxicologie de l'univers vivant (p. 34). Pour
+la lumière, elle renvoie aux formes d'énergie de l'univers matériel.
+
+### Cellules de maîtrise en Terre et espace
+
+Les colonnes visent la 4e secondaire. M indique la maîtrise autonome,
+R le réinvestissement et « · » une cellule sans indication pour le cours.
+Les acquis réinvestis dans les deux cours sont présentés plus haut.
+
+| Opération | ST | STE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Distinguer un minerai d'un minéral et expliquer les effets de l'extraction ou du traitement | M | R | 29 |
+| Décrire les horizons d'un sol et relier sa composition à sa réactivité | M | R | 29 |
+| Reconnaître le sol gelé en permanence et prévoir des effets de son dégel | M | R | 29 |
+| Relier l'épuisement des sols aux usages humains | · | M | 30 |
+| Définir la capacité tampon et expliquer son intérêt | · | M | 30 |
+| Identifier des contaminants du sol | · | M | 30 |
+| Décrire des transformations des cycles du carbone et de l'azote | M | R | 30 |
+| Décrire des transformations du cycle du phosphore | · | M | 30 |
+| Délimiter le territoire drainé et décrire l'effet d'une activité humaine sur ses cours d'eau | M | R | 30 |
+| Définir la salinité et relier sa variation à celle de la masse volumique | M | R | 30 |
+| Expliquer l'origine des courants océaniques et le rôle climatique de la circulation thermohaline | M | R | 30 |
+| Distinguer la glace continentale de la banquise et expliquer des effets de la fonte | M | R | 31 |
+| Identifier des contaminants de l'eau | · | M | 31 |
+| Décrire l'eutrophisation et expliquer son accélération par les activités humaines | · | M | 31 |
+| Décrire l'effet de serre et les effets d'une concentration accrue de gaz à effet de serre | M | R | 31 |
+| Caractériser une masse d'air et expliquer la formation de nuages à la rencontre de masses distinctes | M | R | 31 |
+| Relier la circulation atmosphérique aux écarts de pression et au réchauffement inégal | M | R | 31 |
+| Expliquer la dispersion régionale d'un polluant par les vents dominants | · | M | 31 |
+| Expliquer la formation des dépressions et des anticyclones | M | R | 31 |
+| Identifier des contaminants atmosphériques | · | M | 31 |
+| Relier les conditions géographiques et climatiques à la répartition des biomes | M | R | 31 |
+| Caractériser les biomes terrestres et aquatiques | M | R | 31 et 32 |
+| Décrire des moyens de produire de l'électricité à partir de ressources naturelles et leurs impacts | M | R | 32 |
+| Expliquer les marées par l'interaction gravitationnelle Terre-Lune | M | R | 33 |
+| Relier réflexion et absorption à la quantité d'énergie solaire reçue au sol | M | R | 33 |
 
 ## Univers technologique (p. 35 à 43)
 
@@ -125,6 +231,26 @@ choix motivé d'un mécanisme relève de la maîtrise.
 ## Techniques (p. 44 à 47)
 
 Trace et lis un plan, choisis la représentation, l’instrument et l’échelle. Planifie le façonnage, la finition, l’assemblage et le contrôle d’une pièce, avec les mesures de sécurité. En science, choisis moyens d’observation, de mesure et de séparation, prépare les solutions prescrites et consigne les prélèvements. Vérifie justesse, sensibilité et répétabilité et distingue erreur d’instrument, d’utilisateur et d’environnement.
+
+### Cellules de technique en 4e secondaire
+
+| Opération | ST | STE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Choisir une vue qui rend l'objet compréhensible et y indiquer les renseignements de fonctionnement ou de construction | M | R | 44 |
+| Utiliser l'instrument approprié pour une projection ou une perspective et travailler avec les machines-outils en sécurité | M | R | 45 |
+| Choisir et relier les composants électriques en suivant leur schéma | M | R | 46 |
+| Sélectionner et placer les composants électroniques selon le schéma | · | M | 46 |
+| Vérifier les dimensions d'une pièce fabriquée avec les spécifications, une règle, un gabarit ou un pied à coulisse | M | R | 46 |
+| Utiliser le matériel et manipuler les produits de laboratoire en respectant les règles de sécurité | I | M | 46 |
+| Se servir correctement d'un instrument de mesure et prélever des échantillons selon le besoin | M | R | 47 |
+| Utiliser le pied à coulisse dans la liste des techniques scientifiques de mesure | · | M | 47 |
+| Répéter une mesure pour tester la fidélité, contrôler la justesse et choisir selon la sensibilité | · | M | 47 |
+| Estimer les erreurs liées à l'instrument, à la personne et au milieu et exprimer le résultat avec une précision cohérente | · | M | 47 |
+
+Les notes (p. 47) relient le dessin d'atelier à l'univers
+technologique et expliquent que les objets à représenter gagnent en
+complexité. Pour une technique nouvelle, l'enseignant présente les règles
+de sécurité et les rappelle avant d'attendre leur application autonome.
 
 ## Stratégies de travail
 

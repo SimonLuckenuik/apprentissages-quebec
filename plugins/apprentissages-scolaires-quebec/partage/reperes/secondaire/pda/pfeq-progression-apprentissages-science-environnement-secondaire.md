@@ -67,7 +67,7 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | Expliquer l’effet de serre et l’effet des vents dominants sur la dispersion | · | M | 28 |
 | Choisir une liaison et justifier les limites de mouvement selon le fonctionnement voulu | M | R | 34 |
 | Choisir et disposer des composants électroniques et vérifier une dimension selon les exigences d’un dessin | M | R | 42 |
-| Utiliser un pied à coulisse et distinguer fidélité, justesse et sensibilité | · | M | 43 |
+| Utiliser le pied à coulisse lors d’une mesure scientifique et distinguer fidélité, justesse et sensibilité | · | M | 43 |
 | Estimer les erreurs et choisir le nombre de chiffres significatifs en conséquence | · | M | 43 |
 
 ## Univers vivant (p. 17 à 25)
@@ -76,11 +76,20 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 2. **SE, R et M.** Réutilise l’écologie et analyse les contaminants, leur seuil de toxicité et les facteurs qui modifient l’exposition. Distingue accumulation directe, accumulation dans l’organisme et amplification au fil des niveaux trophiques. Représente les transformations de photosynthèse et de respiration par des équations équilibrées.
 3. Mobilise les acquis suivant la tâche sur le vivant, la diversité, les cellules, l’osmose et la diffusion, les systèmes humains, la reproduction et la division cellulaire.
 
+### Cellules de maîtrise dans l’univers vivant
+
+Consulte le [tableau des deux cours](pfeq-progression-apprentissages-applications-technologiques-scientifiques-secondaire.md#cellules-de-maîtrise-dans-lunivers-vivant).
+
 ## Terre et espace (p. 26 à 30)
 
 1. **ATS, M.** Distingue minéral et minerai, explique les impacts d’une exploitation et d’une transformation, et relie effets des activités humaines aux cours d’eau d’un bassin. Décris masse d’air, formation des nuages et systèmes de haute et basse pression. Explique les moyens de produire de l’électricité et leurs impacts, puis les marées par gravitation.
 2. **SE, M.** Relie horizons du sol, composition, réactions et capacité tampon. Identifie contaminants du sol et de l’eau, et distingue eutrophisation naturelle et accélération liée aux activités humaines. Décris effet de serre, agents de la circulation de l’air, dispersion par les vents dominants et contaminants atmosphériques.
 3. Situe les acquis sur roches, relief, tectonique, érosion, cycle de l’eau, ressources renouvelables, lumière, saisons, phases et éclipses.
+
+### Cellules de maîtrise en Terre et espace
+
+Consulte les [cellules de maîtrise des deux cours](pfeq-progression-apprentissages-applications-technologiques-scientifiques-secondaire.md#cellules-de-maîtrise-en-terre-et-espace).
+Les pages du tableau correspondent aux pages du présent PDF.
 
 ## Univers technologique (p. 31 à 39)
 
@@ -93,6 +102,10 @@ La colonne SE indique le réinvestissement des opérations listées.
 ## Techniques (p. 40 à 43)
 
 En ATS, schématise avec une vue éloquente et les détails nécessaires, dessine avec instruments et outil vectoriel, assemble les composants d’un circuit d’après le schéma, puis mesure et vérifie la conformité d’une pièce. Utilise les outils d’atelier et de laboratoire de façon sécuritaire. Maîtrise le choix des instruments de mesure et l’échantillonnage. En SE, réinvestis les techniques de laboratoire et approfondis la fidélité, la justesse, la sensibilité et les sources d’erreurs de mesure.
+
+### Cellules de technique en 4e secondaire
+
+Consulte le [tableau des deux cours](pfeq-progression-apprentissages-applications-technologiques-scientifiques-secondaire.md#cellules-de-technique-en-4e-secondaire).
 
 ## Stratégies de travail
 

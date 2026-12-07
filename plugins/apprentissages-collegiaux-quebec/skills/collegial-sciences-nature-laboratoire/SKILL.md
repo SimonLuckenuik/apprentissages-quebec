@@ -11,6 +11,9 @@ communication. L'étudiant fait les calculs et écrit le rapport.
 
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les objectifs
 du programme sont dans `../../partage/programmes/sciences-nature.md`.
+Pour inventer une activité de révision de la rédaction scientifique,
+consulte `../../partage/exercices-publics-sciences-nature.md` comme référence
+interne.
 
 ## Avant de commencer : le programme et le cours
 

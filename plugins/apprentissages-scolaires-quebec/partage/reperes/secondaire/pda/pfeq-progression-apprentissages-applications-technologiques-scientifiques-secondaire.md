@@ -44,14 +44,23 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | Savoir ou opération | ATS | SE | Page |
 | --- | :---: | :---: | :---: |
 | Expliquer la solubilité et ce qui arrive lorsqu’on change la température | · | M | 7 |
+| Déterminer une concentration en $\mathrm{g/L}$ ou en pourcentage à partir du volume et de la quantité de soluté | R | R | 7 |
 | Déterminer une concentration en $\mathrm{g/L}$, en pourcentage, en ppm ou en $\mathrm{mol/L}$ | · | M | 7 |
 | Relier le degré de dissociation à la force de l’électrolyte | · | M | 8 |
+| Expliquer pourquoi les ions mobiles permettent le passage du courant dans une solution | · | M | 8 |
 | Interpréter le pH et le déterminer pour des substances usuelles | · | M | 8 |
+| Expliquer la dissolution au moyen d’un schéma des particules, puis déterminer le volume ou la concentration après une dilution | · | M | 9 |
+| Décrire et illustrer une transformation physique par le modèle particulaire | R | R | 9 |
+| Associer certaines réactions à la synthèse ou à la décomposition | · | M | 9 |
+| Reconnaître une oxydation courante et la représenter par le modèle particulaire | M | R | 9 |
+| Classer une oxydation donnée à partir d’une équation qui comprend du dioxygène | · | M | 9 |
+| Expliquer la formation d’un solide lors du mélange de deux solutions et la représenter | · | M | 9 |
 | Utiliser le triangle du feu pour expliquer la combustion | M | R | 10 |
 | Reconnaître une neutralisation à partir de l’équation et trouver la formule du sel produit | · | M | 10 |
 | Distinguer, schématiser et reconnaître les liaisons ionique et covalente | · | M | 10 |
 | Équilibrer une équation et l’utiliser pour déterminer une masse ou une quantité de matière | · | M | 10 |
 | Distinguer chaleur et température et expliquer la conservation de l’énergie | M | R | 11 |
+| Comparer le rendement de deux systèmes à partir des énergies utiles et fournies | M | R | 11 |
 | Appliquer $Q=mc\Delta T$, $E_p=mgh$, $E_k=\frac12mv^2$ et $W=\Delta E$ aux situations appropriées | · | M | 11 |
 | Dessiner le modèle atomique simplifié et représenter la valence selon Lewis | · | M | 12 |
 | Justifier les différences entre les isotopes d’un élément et interpréter la masse atomique relative | · | M | 12 |
@@ -59,16 +68,42 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | Interpréter la loi d’Ohm $U=RI$ et lire un circuit en série ou en parallèle | M | R | 14 |
 | Appliquer $P=UI$ et $E=P\Delta t$ | M | R | 15 |
 | Expliquer le rôle du courant et du noyau dans le champ d’une bobine et reconnaître des situations d’induction | M | R | 15 |
+| Expliquer l’équilibre d’un corps soumis à deux forces et reconnaître des forces dans un objet technique | M | R | 15 |
 | Calculer la vitesse constante $v=d/\Delta t$ | M | R | 15 |
 | Définir la composante efficace d’une force et calculer son travail | · | M | 15 et 16 |
+| Calculer le poids $F_g=mg$ et le distinguer de la masse | M | R | 16 |
 | Décrire des effets humains sur les cours d’eau d’un bassin versant | M | R | 27 |
 | Expliquer le rôle du pouvoir tampon des sols et l’eutrophisation naturelle ou accélérée | · | M | 27 |
 | Décrire la rencontre de masses d’air et l’apparition de nuages | M | R | 28 |
 | Expliquer l’effet de serre et l’effet des vents dominants sur la dispersion | · | M | 28 |
 | Choisir une liaison et justifier les limites de mouvement selon le fonctionnement voulu | M | R | 34 |
 | Choisir et disposer des composants électroniques et vérifier une dimension selon les exigences d’un dessin | M | R | 42 |
-| Utiliser un pied à coulisse et distinguer fidélité, justesse et sensibilité | · | M | 43 |
+| Utiliser le pied à coulisse lors d’une mesure scientifique et distinguer fidélité, justesse et sensibilité | · | M | 43 |
 | Estimer les erreurs et choisir le nombre de chiffres significatifs en conséquence | · | M | 43 |
+
+Pour une activité sur les solutions, fais d’abord calculer une concentration
+en $\mathrm{g/L}$ dans les deux parcours. En SE, fais ensuite prévoir le
+résultat d’une dilution à partir de la conservation de la quantité de
+soluté. En ATS, une activité sur un objet peut faire passer du dessin des
+forces au calcul du poids ou à l’explication de l’équilibre.
+
+### Notes et renvois de l’univers matériel
+
+1. Repère le losange en marge pour les énoncés du programme obligatoire.
+   Vérifie ensuite la cellule de l’année. Devant la description générale
+   de la dissolution et de la dilution, il accompagne un réinvestissement
+   en ATS et en SE. Les lignes consacrées à l’explication de la dissolution
+   et au calcul de dilution portent une étoile en SE (p. 6 et 9).
+2. Les renvois de la p. 16 relient la séparation des mélanges aux
+   techniques, la photosynthèse et la respiration à l’univers vivant et
+   les circuits à l’ingénierie électrique. Les forces et mouvements du
+   premier cycle se trouvent dans l’univers technologique. Le tableau de
+   4e sur la force efficace, le travail et le poids se lit dans l’univers
+   matériel.
+3. Pour un calcul de travail, choisis la composante de la force dans la
+   direction du déplacement. Une composante opposée donne un travail
+   négatif. Vérifie cette composante avant de demander un résultat en
+   joules (p. 15 et 16).
 
 ## Univers vivant (p. 17 à 25)
 
@@ -76,11 +111,52 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 2. **SE, R et M.** Réutilise l’écologie et analyse les contaminants, leur seuil de toxicité et les facteurs qui modifient l’exposition. Distingue accumulation directe, accumulation dans l’organisme et amplification au fil des niveaux trophiques. Représente les transformations de photosynthèse et de respiration par des équations équilibrées.
 3. Mobilise les acquis suivant la tâche sur le vivant, la diversité, les cellules, l’osmose et la diffusion, les systèmes humains, la reproduction et la division cellulaire.
 
+### Cellules de maîtrise dans l’univers vivant
+
+| Opération | ATS | SE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Relier la productivité primaire aux conditions du milieu | M | R | 18 |
+| Suivre les flux de matière et d'énergie et expliquer le recyclage chimique | M | R | 18 |
+| Relier la distribution des biomes à des conditions géographiques et climatiques | M | R | 18 |
+| Définir un contaminant par ses effets sur les propriétés d'un milieu ou d'un organisme | · | M | 18 |
+| Distinguer l'accumulation par le milieu ou l'alimentation, la bioconcentration par le milieu seul et l'amplification le long d'une chaîne alimentaire | · | M | 18 |
+| Distinguer seuil et facteurs de toxicité, dont exposition, organisme et conditions du milieu | · | M | 19 |
+| Équilibrer les équations de photosynthèse et de respiration | · | M | 20 |
+
 ## Terre et espace (p. 26 à 30)
 
 1. **ATS, M.** Distingue minéral et minerai, explique les impacts d’une exploitation et d’une transformation, et relie effets des activités humaines aux cours d’eau d’un bassin. Décris masse d’air, formation des nuages et systèmes de haute et basse pression. Explique les moyens de produire de l’électricité et leurs impacts, puis les marées par gravitation.
 2. **SE, M.** Relie horizons du sol, composition, réactions et capacité tampon. Identifie contaminants du sol et de l’eau, et distingue eutrophisation naturelle et accélération liée aux activités humaines. Décris effet de serre, agents de la circulation de l’air, dispersion par les vents dominants et contaminants atmosphériques.
 3. Situe les acquis sur roches, relief, tectonique, érosion, cycle de l’eau, ressources renouvelables, lumière, saisons, phases et éclipses.
+
+Pour des exemples de contaminants du sol, de l'eau et de l'air, la note
+renvoie à l'écotoxicologie de l'univers vivant (p. 30). Pour
+la lumière, elle renvoie aux formes d'énergie de l'univers matériel.
+
+### Cellules de maîtrise en Terre et espace
+
+Les colonnes visent la 4e secondaire. M indique la maîtrise autonome,
+R le réinvestissement et « · » une cellule sans indication pour le cours.
+Les acquis réinvestis dans les deux cours sont présentés plus haut.
+
+| Opération | ATS | SE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Distinguer un minerai d'un minéral et expliquer les effets de l'extraction ou du traitement | M | R | 27 |
+| Décrire les horizons d'un sol et relier sa composition à sa réactivité | · | M | 27 |
+| Définir la capacité tampon et expliquer son intérêt | · | M | 27 |
+| Identifier des contaminants du sol | · | M | 27 |
+| Délimiter le territoire drainé et décrire l'effet d'une activité humaine sur ses cours d'eau | M | R | 27 |
+| Identifier des contaminants de l'eau | · | M | 27 |
+| Décrire l'eutrophisation et expliquer son accélération par les activités humaines | · | M | 27 |
+| Décrire l'effet de serre et les effets d'une concentration accrue de gaz à effet de serre | · | M | 28 |
+| Caractériser une masse d'air et expliquer la formation de nuages à la rencontre de masses distinctes | M | R | 28 |
+| Relier la circulation atmosphérique aux écarts de pression et au réchauffement inégal | · | M | 28 |
+| Expliquer la dispersion régionale d'un polluant par les vents dominants | · | M | 28 |
+| Expliquer la formation des dépressions et des anticyclones | M | R | 28 |
+| Identifier des contaminants atmosphériques | · | M | 28 |
+| Décrire des moyens de produire de l'électricité à partir de ressources naturelles et leurs impacts | M | R | 29 |
+| Expliquer les marées par l'interaction gravitationnelle Terre-Lune | M | R | 29 |
+| Relier réflexion et absorption à la quantité d'énergie solaire reçue au sol | M | R | 29 |
 
 ## Univers technologique (p. 31 à 39)
 
@@ -116,6 +192,28 @@ réinvestissement dans la colonne de 4e secondaire.
 ## Techniques (p. 40 à 43)
 
 En ATS, schématise avec une vue éloquente et les détails nécessaires, dessine avec instruments et outil vectoriel, assemble les composants d’un circuit d’après le schéma, puis mesure et vérifie la conformité d’une pièce. Utilise les outils d’atelier et de laboratoire de façon sécuritaire. Maîtrise le choix des instruments de mesure et l’échantillonnage. En SE, réinvestis les techniques de laboratoire et approfondis la fidélité, la justesse, la sensibilité et les sources d’erreurs de mesure.
+
+### Cellules de technique en 4e secondaire
+
+| Opération | ATS | SE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Choisir une vue qui rend l'objet compréhensible et y indiquer les renseignements de fonctionnement ou de construction | M | R | 40 |
+| Utiliser l'instrument approprié pour une projection ou une perspective et travailler avec les machines-outils en sécurité | M | R | 41 |
+| Réaliser des schémas de deux ou trois dimensions avec un logiciel vectoriel | M | R | 41 |
+| Choisir et relier les composants électriques en suivant leur schéma | M | R | 42 |
+| Sélectionner et placer les composants électroniques selon le schéma | M | R | 42 |
+| Assembler un circuit imprimé et enlever au besoin une soudure avec l'outil approprié | M | R | 42 |
+| Vérifier les dimensions d'une pièce fabriquée avec les spécifications, une règle, un gabarit ou un pied à coulisse | M | R | 42 |
+| Utiliser le matériel et manipuler les produits de laboratoire en respectant les règles de sécurité | I | M | 42 |
+| Se servir correctement d'un instrument de mesure et prélever des échantillons selon le besoin | M | R | 43 |
+| Utiliser le pied à coulisse dans la liste des techniques scientifiques de mesure | · | M | 43 |
+| Répéter une mesure pour tester la fidélité, contrôler la justesse et choisir selon la sensibilité | · | M | 43 |
+| Estimer les erreurs liées à l'instrument, à la personne et au milieu et exprimer le résultat avec une précision cohérente | · | M | 43 |
+
+Les notes (p. 43) relient le dessin d'atelier à l'univers
+technologique et expliquent que les objets à représenter gagnent en
+complexité. Pour une technique nouvelle, l'enseignant présente les règles
+de sécurité et les rappelle avant d'attendre leur application autonome.
 
 ## Stratégies de travail
 

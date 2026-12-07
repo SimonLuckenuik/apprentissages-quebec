@@ -1,0 +1,319 @@
+# Gabarits d'exercices publics en chimie et en physique
+
+Référence interne pour créer et évaluer un exercice original. Situe la
+difficulté à l'aide du [devis de Sciences de la nature](index-reperes.md)
+et du plan de cours. Liens vérifiés le 6 décembre 2026.
+
+## Structure de la matière
+
+[Examen 202-NYA du Collège John Abbott, hiver 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2020/09/202-NYA-W2020-Final.pdf).
+Les conditions de cette session ont conduit à un examen de deux heures,
+uniquement à réponses construites. Le cahier indique les points par partie
+et les limites de longueur lorsqu'elles sont importantes, sans fournir les
+critères de crédit partiel. Choisis les exercices pertinents selon
+l'objectif actuel du cours. Par exemple, la stéréochimie peut relever du
+cours de chimie organique plutôt que de structure de la matière.
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | ---: | --- | --- |
+| 1, p. 1 | 14 | Identifier un élément ou classer un ion à partir des configurations. Produire des configurations, un diagramme d'orbitales et de brèves justifications. | Donne un état électronique d'un cation de transition différent. Vérifie le retrait des électrons, les électrons non appariés et la configuration de valence commune à une famille. |
+| 2, p. 2 | 10 | Expliquer des tendances, classer trois rayons et interpréter un graphe d'énergies d'ionisation successives. | Change les éléments et les points du graphe. Demande de repérer le saut au premier arrachement d'un électron de cœur. |
+| 3, p. 3 | 7 | Comparer des énergies de réseau à partir d'un tableau et justifier l'écart par deux facteurs. | Choisis des familles ioniques et compare la valeur absolue de l'énergie, les charges et les distances internucléaires. |
+| 4, p. 4 | 11 | Interpréter deux longueurs de liaison avec le modèle de Lewis, les charges formelles et la résonance. | Propose deux espèces de composition ou de charge voisines. Fais relier l'ordre moyen de liaison à la longueur mesurée. |
+| 5, p. 5 | 18 | Classer les angles avec des représentations spatiales, nommer la géométrie électronique et moléculaire, puis comparer la polarité de deux arrangements. | Prépare des espèces à nombres différents de doublets non liants et demande de sommer qualitativement les dipôles. Trois parties de 6 points. |
+| 6, p. 6 | 10 | Trouver une enthalpie de réaction à partir d'un tableau d'énergies de liaison et de structures de Lewis. | Choisis une réaction scolaire différente. Sépare les liaisons rompues et formées et vérifie le signe du bilan. |
+| 7, p. 7 | 6 | Déduire l'hybridation à partir d'un diagramme d'orbitales et trouver un site correspondant sur une formule développée. | Donne une molécule où coexistent plusieurs hybridations. Fais compter les orbitales hybrides et les orbitales restantes. |
+| 8, p. 8 | 8 | Analyser un schéma de recouvrement en identifiant les liaisons et les orbitales participantes. | Dessine une petite molécule avec liaison simple et double. Fais distinguer les recouvrements axial et latéral. |
+| 9, p. 9 | 10 | Comparer six structures et classer isomères de constitution, énantiomères et diastéréoisomères cis-trans, puis dénombrer les structures chirales. | Crée des structures originales avec une même formule brute et des cas achiraux. Vérifie la connectivité avant la stéréochimie. |
+| 10, p. 10 | 10 | Classer des températures d'ébullition et choisir le composé le plus soluble dans l'eau avec une justification brève. | Propose trois petites molécules aux interactions contrastées. Alloue 6 points à l'ébullition et 4 à la solubilité. |
+| 11, p. 10 et 11 | 16 | Écrire une dissociation acide, relier la constante d'acidité à la base conjuguée, puis évaluer l'effet de la taille, de la résonance et de l'induction. | Prépare trois paires d'acides et un ion dont la base conjuguée se représente par résonance. Vérifie la conservation des charges et la cohérence des explications. |
+
+## Chimie des solutions
+
+[Chimie du milieu aqueux, chapitre public du CCDMD](https://ccdmd.qc.ca/wp-content/uploads/2024/01/tdm3.pdf).
+Les exercices choisis sont à réponse construite. Les pages ci-dessous sont
+les pages imprimées et il n'y a pas de points attribués.
+
+| Exercice | Données et réponse | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1.29, p. 72 | Tableau donnant le rapport de dilution, des volumes finaux et les concentrations initiales. Trouver le prélèvement et la concentration après dilution. | Prépare trois cas numériques originaux de solutions aqueuses. Fais distinguer volume final et volume d'eau ajouté. |
+| 1.30, p. 72 | Rapports de dilution et volume de prélèvement minimal. Choisir une capacité de fiole compatible. | Donne des fioles et pipettes fictives pour une activité de calcul. Justifie chaque choix par le rapport et l'exigence de précision. |
+| 1.31, p. 75 | Transformation chimique décrite qualitativement et quantitativement. Écrire l'équation, donner un rapport molaire et passer d'une masse de départ à des quantités de réactifs ou de produits à deux échelles. | Choisis une autre réaction scolaire et deux ordres de grandeur. Vérifie chaque conversion et la cohérence du rapport molaire. |
+| 1.32, p. 76 | Quantité de réactif dans une solution et deux équations. Déterminer sa capacité de réaction et la comparer à une limite indiquée. | Donne une chaîne réactionnelle fictive pour un dosage. Demande les moles disponibles, la valeur maximale mesurable et une conclusion d'adéquation rédigée. |
+
+### Spécimen de chimie des solutions du Collège John Abbott
+
+Le [spécimen 202-NYB-05](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/05/Chemistry-202-NYB-05-Sample-Final-ExamV2.pdf)
+contient les questions 16 à 30, avec corrigé à la p. 6. Les 15 choix
+multiples du document d’origine sont omis de la version publique.
+Le département associe NYB à SN2 et indique que le contenu a évolué.
+Confirme les thèmes retenus avec le plan du cours et l’objectif 0C02
+avant de composer une pratique. Les points ci-dessous viennent du
+spécimen. Il ne fournit pas de barème partiel détaillé.
+
+| Question | Données et réponse attendue | Variante originale et correction |
+| --- | --- | --- |
+| 16, p. 1, 10 points | Deux paires de réactifs aqueux. Écrire les équations moléculaires et ioniques nettes avec états physiques. | Donne une précipitation et une réaction avec dégagement gazeux. Vérifie les espèces spectatrices et les bilans des atomes et des charges. |
+| 17, p. 1, 20 points | Masses, volumes et concentration de départ. Écrire l’équation nette, calculer le rendement théorique, le rendement en pourcentage et les concentrations ioniques finales. | Change le produit solide et la quantité récupérée. Dis si le rendement reflète une perte à la filtration. Précise l’additivité des volumes et distingue les ions spectateurs du réactif en excès. |
+| 18, p. 1-2, 18 points | Tableau d’observations métal-ion. Classer les réducteurs, justifier le choix de l’oxydant le plus fort et prédire quatre observations. | Donne une grille fictive de réactivité et quelques cases vides. Vérifie que les observations déterminent l’ordre demandé et que l’étudiant compare l’oxydant et le réducteur adéquats. |
+| 19, p. 2, 15 points | Trois tracés, dont des transformations de la concentration en fonction du temps. Trouver l’ordre, la constante et ses unités, la demi-vie et une concentration prédite. | Fabrique trois tracés cohérents à partir d’un même jeu de données. Vérifie la linéarité, le signe de la pente et le domaine de la loi intégrée choisie. |
+| 20, p. 2, 10 points | Plusieurs solutions de même concentration. Donner formule, force de l’électrolyte et zone de pH. | Mélange des sels neutre et basique, un acide, une base et un non-électrolyte. Vérifie séparément la dissociation et les réactions acido-basiques. |
+| 21, p. 3, 6 points | Équilibre exothermique hétérogène. Prédire l’effet de quatre perturbations. | Change les coefficients pour comparer un cas où la compression a un effet et un autre où elle n’en a pas. Précise que chaque phase pure reste présente. |
+| 22, p. 3, 15 points | Volumes et concentrations de solutions mères, volume final et concentration mesurée du complexe. Calculer la constante d’équilibre. | Donne un jeu fictif de mesures et un autre complexe. Vérifie les dilutions, l’avancement et l’expression de la constante. |
+| 23, p. 3, 5 points | Schéma d’une cellule électrolytique, trois propositions à juger et une demi-équation à écrire. | Représente une cellule à électrolyte fondu sans contexte de manipulation. Vérifie la distinction entre mouvement des ions, circuit externe et rôle de l’anode. |
+| 24, p. 3, 2 points | Nommer deux applications des propriétés colligatives. | Fournis trois situations fictives et demande d’en retenir deux avec le phénomène associé. Vérifie qu’il dépend du nombre de particules dissoutes dans le modèle. |
+| 25, p. 4, 8 points | Deux solutions idéales de même molalité. Calculer les points de congélation et comparer les points d’ébullition avec justification. | Change les solutés et fixe l’hypothèse de dissociation complète. Vérifie le facteur de van ’t Hoff, la molalité et le signe du déplacement à la congélation. |
+| 26, p. 4, 8 points | Deux solutions séparées par une membrane perméable au solvant. Schématiser les niveaux à l’équilibre et expliquer leur sens de variation. | Utilise deux solutés non électrolytes fictifs ou indique leur facteur effectif. Précise les conditions initiales et fais relier le changement de niveau à la pression hydrostatique. |
+| 27, p. 4, 8 points | Courbe de pression de vapeur du solvant. Ajouter celle de la solution et placer les deux points d’ébullition à une pression donnée. | Utilise un soluté non volatil et une pression extérieure fixée. Vérifie les axes, les intersections et l’ordre des températures. |
+| 28, p. 4, 10 points | pH initial, deux volumes et concentration de l’acide. Calculer le pH d’un mélange acide-base. | Choisis des espèces monoprotique et monobasique fortes et des volumes additifs. Vérifie le réactif en excès avant de passer à la concentration et au pH. |
+| 29, p. 5, 20 points | Courbe de titrage d’une base faible. Écrire l’équation, lire l’équivalence, trouver la concentration initiale et relier demi-équivalence, pH et constante. Calculer aussi le pH à l’équivalence. | Change de base faible et trace une courbe cohérente avec les données. Vérifie la dilution au point d’équivalence et l’hydrolyse de l’acide conjugué. |
+| 30, p. 5, 15 points | Composition et volume d’un tampon, constante acide et dose d’acide fort. Trouver le pH avant et après l’ajout. | Donne un couple tampon différent et une dose inférieure à la quantité de base disponible. Vérifie le nombre d’ions par formule du sel et mets les quantités à jour avant le calcul de pH. |
+
+## Mécanique (0P01)
+
+[Simulation 203-SN1-RE du Collège Dawson](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/203_SN1_sample_final_exam_F24-v3.pdf).
+La partie I compte six problèmes sur 10 points chacun avec démarches. La
+partie II demande une réponse parmi cinq propositions, sauf mention
+contraire, à 2 points chacune. Les résultats et certaines démarches sont
+donnés aux p. 14 et 15. Pour les problèmes, vérifie la démarche, les
+hypothèses, les signes et les unités. Pour les choix, fais justifier
+oralement la réponse pendant la pratique.
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | ---: | --- | --- |
+| I-1, p. 2 | 10 | Graphe de vitesse et position initiale. Tracer position et accélération puis repérer les phases où la norme de la vitesse augmente. | Construis un graphe original dont la vitesse change de signe. Prévois 4, 4 et 2 points. Vérifie l'aire algébrique et le signe des pentes. |
+| I-2, p. 3 | 10 | Deux corps en contact, force inclinée et frottements. Dessiner les forces, calculer l'accélération commune et la force de contact. | Fais pousser deux caisses par une force dirigée vers le haut. Vérifie les normales avant les frottements. Répartis 3, 5 et 2 points. |
+| I-3, p. 4 | 10 | Roue à deux rayons, forces tangentielles et masse suspendue. Calculer l'accélération angulaire et le nombre de tours. | Utilise un treuil d'atelier fictif. Exige l'équation de translation du poids et celle de rotation du treuil. Répartis 7 et 3 points. |
+| I-4, p. 5 | 10 | Ressort, variation de hauteur et zone avec frottement. Calculer une vitesse et une distance jusqu'à l'arrêt. | Choisis une maquette sur laquelle les pertes surviennent sur une portion différente. Distingue conservation et bilan avec travail non conservatif. Répartis 4 et 6 points. |
+| I-5, p. 6 | 10 | Deux corps qui s'assemblent après un choc dans le plan. Déduire la vitesse initiale inconnue, la fraction d'énergie perdue et la vitesse du centre de masse. | Utilise deux chariots de laboratoire. Répartis 5, 3 et 2 points, et vérifie la conservation par composante. |
+| I-6, p. 7 | 10 | Points accélération-tension. Tracer l'ajustement, calculer pente et ordonnée, puis déduire la force de frottement avec incertitude. | Fournis un graphique original d'un chariot tiré. Fais expliquer les unités et la propagation selon la méthode du cours. Répartis 1, 1, 3 et 5 points. |
+| II-1, p. 8 | 2 | Comparer des déplacements à partir de deux courbes vitesse-temps. | Choisis deux mobiles avec la même vitesse finale et des aires différentes. |
+| II-2, p. 8 | 2 | Déduire une hauteur initiale de la durée d'une chute avec vitesse initiale verticale. | Utilise un objet lâché par un ascenseur fictif en mouvement. Garde le signe de la vitesse au lâcher. |
+| II-3, p. 8 | 2 | Déduire la classe d'angle du signe du produit scalaire. | Donne une relation vectorielle originale et demande angle aigu, droit ou obtus. |
+| II-4, p. 8 | 2 | Comparer la normale et le poids pendant une accélération verticale. | Utilise la lecture d'une balance dans un ascenseur au démarrage. |
+| II-5, p. 9 | 2 | Identifier la force nette en mouvement rectiligne à vitesse constante. | Propose un chariot montant à vitesse constante. Variante à quatre choix. |
+| II-6, p. 9 | 2 | Calculer une force de contact dans un ensemble de blocs en translation. | Donne une poussée et la masse de trois boîtes. Isole celles à entraîner par le contact demandé. |
+| II-7, p. 9 | 2 | Relier la vitesse et le frottement statique requis en mouvement circulaire. | Utilise une pièce qui suit un disque horizontal. Fais préciser la direction de la force. |
+| II-8, p. 9 | 2 | Trouver une position d'arrêt avec un graphe force-position. | Crée un graphe avec changement de signe. Compare le travail total à l'énergie cinétique initiale. |
+| II-9, p. 10 | 2 | Calculer la variation d'énergie cinétique entre deux hauteurs avec la gravité seule. | Fournis un trajet courbe fictif et une différence de niveaux. Le détour ne change pas le bilan. |
+| II-10, p. 10 | 2 | Comparer hauteur maximale et hauteur initiale quand l'objet possède déjà une vitesse. | Utilise deux rampes sans perte. Fais distinguer vitesse initiale et vitesse nulle au point de rebroussement. |
+| II-11, p. 10 | 2 | Donner la vitesse au point haut d'un mouvement plan sous la gravité. | Choisis un mouvement de balle dans un jeu fictif et vérifie la composante horizontale restante. |
+| II-12, p. 11 | 2 | Donner la vitesse angulaire après fixation d'une masse sur un disque. | Change la distance radiale et le moment d'inertie. Compare les moments cinétiques avant et après. |
+| II-13, p. 11 | 2 | Identifier la propriété du mouvement d'un solide à vitesse angulaire uniforme. | Compare deux points à rayons distincts. Distingue accélération radiale et tangentielle. Variante à quatre choix. |
+| II-14, p. 11 | 2 | Trouver le sens de rotation ou l'équilibre en comparant deux moments de force. | Fournis une barre avec deux charges et un pivot décentré. Variante à quatre choix. |
+| II-15, p. 11 | 2 | Trouver la force nette à partir d'une position fonction du temps et d'une masse. | Choisis une loi de déplacement d'un chariot. Fais dériver deux fois avant d'appliquer la deuxième loi de Newton. |
+| II-16, p. 11 | 2 | Reconnaître le graphe angle-temps après un changement de sens de rotation. | Propose deux vitesses angulaires distinctes et des durées cohérentes avec le retour à l'orientation initiale. |
+| II-17, p. 12 | 2 | Déterminer le signe, la direction et la norme d'un moment de force. | Donne un point d'application et une force plane non colinéaires. Fais vérifier le produit vectoriel. |
+| II-18, p. 12 | 2 | Identifier la grandeur constante quand le moment de force est constant. | Utilise un rotor à inertie fixe et compare vitesse, angle et accélération angulaires. |
+| II-19, p. 12 | 2 | Déduire le moment d'inertie avec un couple et une variation de vitesse angulaire. | Choisis une donnée en tours par minute afin de faire convertir les unités. |
+| II-20, p. 12 | 2 | Trouver la fraction d'énergie cinétique liée à la rotation d'un objet qui roule sans glisser. | Change le solide et donne son moment d'inertie. Demande d'utiliser la relation entre vitesse angulaire et vitesse linéaire. |
+
+## Électricité et magnétisme (0P02)
+
+[Simulation 203-SN2-RE du Collège Dawson](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/Official-203SN2-sample-exam.pdf)
+et [corrigé](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/203-SN2-SolutionsToSampleExam-.pdf).
+Les quatre problèmes de la partie 2 valent 10 points chacun. À l'entraînement, demande les schémas, les conventions de signe,
+les unités et le sens physique du résultat.
+
+| Question | Matériel et production attendue | Gabarit original |
+| --- | --- | --- |
+| 1, p. 11 | Schéma de charges ponctuelles fixées. Donner la norme et la direction de la force résultante, puis une vitesse à grande distance par un bilan d'énergie. Le document répartit les points également entre les deux opérations. | Répartis des charges de signes différents autour d'un point. Pour la force, exige les composantes; pour le mouvement, sépare le potentiel électrique de l'énergie potentielle de la charge mobile. |
+| 2, p. 12 | Schéma d'un circuit à quatre branches. Déterminer des courants, une tension de source inconnue et l'échange de puissance d'une source. | Dessine un circuit à plusieurs branches avec une mesure partielle. Fais vérifier les lois des nœuds et des mailles et le sens de l'échange d'énergie. |
+| 3, p. 13 | Deux fils parallèles et un point d'observation. Donner les composantes du champ magnétique, la force sur une charge mobile et le champ électrique qui compenserait cette force. | Change la disposition des fils et le signe de la charge. Fais construire les vecteurs de champ avant d'évaluer les forces. |
+| 4, p. 14 | Une bobine pénètre dans une région de champ uniforme. Trouver sens et intensité du courant, force magnétique et énergie dissipée pendant le passage. | Propose une bobine qui sort d'une région de champ. Fais décrire les intervalles où le flux varie et déterminer le sens du courant avant le bilan de puissance. |
+
+### Partie 1, choix multiples en électricité et magnétisme
+
+Chaque choix correct donne 2 points. Pendant la pratique, demande une
+justification courte qui fait ressortir le modèle et les unités.
+
+| Question | Page PDF | Choix | Matériel et opération | Gabarit original et point de vigilance |
+| --- | --- | ---: | --- | --- |
+| 1 | 2 | 5 | Trois schémas de forces entre trois charges. Reconnaître un ensemble de forces mutuelles physiquement possible. | Dessine trois configurations de flèches dans un triangle. Pour chaque paire, vérifie la direction, la troisième loi de Newton et la cohérence des attractions ou répulsions. |
+| 2 | 2 | 5 | Force vectorielle sur une charge négative. Retrouver l'orientation et la norme du champ électrique. | Donne une charge négative différente et une force selon un axe. Varie le signe et l'ordre de grandeur dans les choix. |
+| 3 | 2 | 5 | Deux charges positives inégales disposées sur un axe. Localiser qualitativement le point de champ nul. | Déplace la plus forte charge. Fais d'abord exclure les régions où les deux contributions ont le même sens, puis comparer les distances. |
+| 4 | 3 | 5 | Une charge ponctuelle et un point sur un quadrillage. Donner les deux composantes du champ au point repéré. | Change le signe de la charge et place le point dans un autre quadrant. Fais calculer la distance réelle, puis projeter le champ. |
+| 5 | 3 | 5 | Le sens de la vitesse et de la force magnétique est donné. Identifier la direction du champ parmi les axes proposés. | Impose un champ perpendiculaire à la vitesse et change le signe de la charge. La composante parallèle à la vitesse serait indétectable par cette seule force. |
+| 6 | 3 | 5 | Vitesse et champ magnétique donnés en composantes. Calculer le vecteur force. | Choisis deux vecteurs non parallèles dans un plan et fais vérifier le signe du produit vectoriel avant de multiplier par la charge. |
+| 7 | 4 | 5 | Une spire et un fil rectiligne. Reconnaître les orientations de courant qui annulent le champ au centre de la spire. | Inverse la position de la spire et exige la liste complète des paires de sens compatibles. La direction seule laisse deux possibilités opposées si les normes sont égales. |
+| 8 | 4 | 5 | Une particule chargée en mouvement circulaire dans un champ magnétique uniforme. Donner le nombre de tours en une durée donnée. | Choisis des données fictives cohérentes avec le régime classique et indique que la vitesse est perpendiculaire au champ. Distingue période et fréquence angulaire. |
+| 9 | 4 | 5 | Champ uniforme et coordonnées de deux points. Évaluer leur différence de potentiel. | Choisis un déplacement orthogonal à une composante du champ. Vérifie l'ordre des points et le signe du produit scalaire. |
+| 10 | 5 | 4 | Charge négative qui se rapproche d'une plaque de condensateur. Donner les signes du changement de potentiel et d'énergie potentielle. | Donne deux plaques de potentiels distincts et inverse le signe de la charge. Fais analyser séparément les deux variations. |
+| 11 | 5 | 4 | Vitesse initiale d'un électron et différence de potentiel traversée. Calculer sa vitesse finale. | Donne un écart de potentiel avec signe et précise le point d'arrivée. Vérifie la variation de l'énergie cinétique et les unités. |
+| 12 | 5 | 5 | Dipôle incliné dans un champ uniforme. Calculer la norme du moment de force à partir du schéma. | Choisis un angle mesuré depuis une direction qui oblige à repérer l'angle entre le moment dipolaire et le champ. |
+| 13 | 5 | 5 | Circuit en parallèle et courant connu dans une branche. Trouver la puissance dissipée par une autre résistance. | Donne des résistances différentes et une mesure partielle. Fais repérer les nœuds communs avant d'appliquer la loi d'Ohm. |
+| 14 | 6 | 5 | Schéma à plusieurs branches avec deux courants connus. Déterminer la norme et le sens du courant dans la branche centrale. | Dessine deux sources de polarités distinctes. Fais écrire le bilan des courants au nœud, puis interpréter le signe obtenu. |
+| 15 | 6 | 5 | Deux anneaux uniformément chargés partagent un axe. Donner la composante du champ au centre de l'un d'eux. | Choisis des rayons et un écart différents. Fais isoler la contribution nulle par symétrie et déterminer le sens de l'autre. |
+| 16 | 6 | 5 | Particule entrant dans un champ électrique uniforme opposé à son mouvement. Trouver la distance à la deuxième plaque au rebroussement. | Donne une distance entre les plaques supérieure au déplacement maximal. Fais distinguer la distance parcourue et la distance restante. |
+| 17 | 7 | 5 | Condensateur plan raccordé à une source constante. Prédire la charge après une modification de l'écart entre les plaques. | Modifie l'écart et compare éventuellement le cas d'un condensateur isolé dans une autre question. Fixe clairement la grandeur maintenue. |
+| 18 | 7 | 4 | Deux boucles coplanaires. Identifier le sens du courant induit dans la seconde lorsque le courant primaire augmente puis diminue. | Dessine la position des boucles et une variation par intervalles. Fais déterminer le flux externe à la boucle secondaire, puis le sens qui s'oppose à sa variation. |
+| 19 | 7 | 5 | Variation de courant imposée dans une inductance. Donner la différence de potentiel dans le sens de parcours indiqué. | Choisis une rampe décroissante. Fais convertir la durée et préciser la convention de signe de la tension. |
+| 20 | 8 | 5 | Schéma de condensateurs combinés. Déterminer la capacité équivalente entre deux bornes. | Construis un réseau à trois réductions et vérifie que les éléments dits en parallèle ont les mêmes nœuds. |
+| 21 | 8 | 4 | Réseau de résistances composé de branches. Calculer la résistance équivalente vue par la source. | Redessine le réseau avec des branches de longueur graphique trompeuse. Simplifie les connexions par nœuds. |
+| 22 | 8 | 5 | Décharge d'un condensateur à travers une résistance. Trouver le temps où le courant atteint une valeur donnée. | Choisis un courant cible inférieur au courant initial en norme. Fais isoler le temps à l'aide d'un logarithme et vérifier son signe. |
+| 23 | 8 | 5 | Vitesse initiale et champ uniforme opposé. Calculer le temps nécessaire pour retrouver la même norme en sens inverse. | Donne une charge positive et une vitesse plus faible. Fais distinguer l'instant d'arrêt du retour à la norme initiale. |
+| 24 | 9 | 5 | Carte d'équipotentielles et cinq schémas de lignes de champ. Identifier le tracé compatible. | Crée une carte originale avec des valeurs de potentiel. Exige orthogonalité, direction vers les potentiels décroissants et densité cohérente. |
+| 25 | 9 | 5 | Charge mobile près d'un fil parcouru par un courant. Trouver le sens de la force magnétique. | Place la charge de l'autre côté du fil. Fais appliquer la règle de la main droite au champ du fil, puis au produit de la vitesse avec le champ. |
+| 26 | 9 | 5 | Boucle rectangulaire près d'un fil. Déterminer le sens ou l'annulation de la force et du moment résultants. | Inverse le courant de la boucle. Compare les côtés parallèles à des distances différentes, puis vérifie le moment par symétrie. |
+| 27 | 10 | 3 | Anneau voisin d'un fil dont le courant augmente. Choisir le sens du courant induit ou son absence. | Fais décroître le courant du fil dans une autre configuration. Distingue la valeur du courant et sa variation dans le temps. |
+| 28 | 10 | 5 | Circuit RL en série à la fermeture de l'interrupteur. Calculer le courant à un instant donné. | Choisis un instant comparable à la constante de temps. Vérifie que la réponse est comprise entre le courant initial et le régime permanent. |
+| 29 | 10 | 5 | Géométrie d'une bobine et courant. Estimer l'énergie stockée en déduisant son inductance. | Fournis le nombre de spires d'une bobine idéale ou les données pour l'estimer et précise le type de noyau supposé. |
+| 30 | 10 | 5 | Vitesse d'un électron lié dans un modèle classique à orbite circulaire. Estimer le rayon à partir de la force électrostatique. | Utilise un modèle fictif de deux charges opposées. Précise l'approximation classique et fais égaler force radiale et masse multipliée par accélération centripète. |
+
+## Ondes et physique moderne (0P03)
+
+[Simulation 203-SN3-RE du Collège Dawson](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/SN3_SampleFinalExam_New-Version_W26v3.pdf).
+La partie I comporte six problèmes sur 40 points.
+Exige les conditions d'application, les étapes et les unités. La partie II
+compte 30 questions sur 60 points.
+
+| Question | Points | Données et production attendue | Gabarit original et point de vigilance |
+| --- | ---: | --- | --- |
+| 1, p. 2 | 7 | Données d'une onde transversale sur une corde tendue. Calculer les deux vitesses, expliquer leur différence, puis déduire masse linéique et puissance. | Modélise une corde vibrante différente. Fais distinguer la propagation du déplacement local et utiliser la fréquence plutôt que la durée totale des oscillations. |
+| 2, p. 2 | 8 | Oscillateur portant une source sonore. Déduire une masse, les fréquences extrêmes et une intensité minimale. | Donne des paramètres simulés et une position d'écoute. Fais distinguer l'effet Doppler de la variation d'intensité avec la distance. |
+| 3, p. 2 et 3 | 7 | Deux sources cohérentes et un trajet d'écoute. Déterminer le déphasage, le prochain type d'interférence extrême et la position correspondante. | Donne un trajet original où la différence de marche évolue dans un sens identifiable. Fais justifier la première condition rencontrée avant de résoudre la géométrie. |
+| 4, p. 3 | 5 | Excitation d'un atome et transition indiquée. Déduire un niveau compatible et la longueur d'onde émise. | Fournis un diagramme de niveaux d'énergie fictifs. Fais choisir un niveau accessible et convertir la différence de niveaux en longueur d'onde. |
+| 5, p. 3 | 7 | Raies observées avec un réseau. Déduire la densité du réseau, un écart angulaire, les ordres complets et leurs chevauchements. | Utilise des raies fictives d'une lampe. Vérifie les unités du pas et la condition d'existence des angles avant de comparer les ordres. |
+| 6, p. 3 | 6 | Décroissance radioactive. Relier nombre de noyaux, activité, durée et énergie totale de désintégration. | Utilise un traceur fictif et une énergie par désintégration donnée. Distingue l'activité instantanée du nombre de désintégrations cumulé et harmonise les unités de temps. |
+
+### Partie II, choix multiples en ondes et physique moderne
+
+Chaque choix correct donne 2 points. Le corrigé se trouve à la fin du
+cahier. Utilise les fiches pour créer des questions à réponse unique
+avec un modèle explicite.
+
+| Question | Page PDF | Choix | Matériel et opération | Gabarit original et point de vigilance |
+| --- | --- | ---: | --- | --- |
+| 1 | 4 | 8 | Deux oscillateurs idéaux dont les masses et les périodes sont liées. Déterminer le rapport des raideurs. | Change les rapports imposés et fais partir de la dépendance de la période à la racine du rapport masse-raideur. |
+| 2 | 4 et 5 | 5 | Amplitude et pulsation données, cinq courbes temporelles. Reconnaître la courbe compatible. | Trace cinq oscillations originales dont certaines partagent l'amplitude et d'autres la période. Fais convertir la pulsation en période. |
+| 3 | 5 | 8 | Série de propositions sur les ondes progressives et stationnaires. Identifier l'affirmation incompatible avec le modèle. | Propose des descriptions de vibrations dans un milieu. Distingue transport d'énergie et déplacement moyen de matière. |
+| 4 | 5 et 6 | 8 | Quatre expressions d'ondes progressives. Identifier celles qui ont la même célérité. | Fournis quatre nouveaux couples de nombres d'onde et pulsations. Compare leur quotient en valeur absolue, indépendamment de l'amplitude et du sens. |
+| 5 | 6 | 8 | Longueur d'un tube ouvert aux deux extrémités et fréquence de résonance. Donner la distance entre le centre et le ventre de déplacement le plus proche. | Choisis un harmonique cohérent avec la célérité du son. Fais dessiner les nœuds et ventres pour le déplacement. |
+| 6 | 7 | 8 | Une corde de longueur fixe passe d'une tension à une autre tout en restant au fondamental. Comparer les longueurs d'onde. | Fais varier la célérité et demande d'identifier la grandeur fixée par les nœuds aux extrémités. |
+| 7 | 7 | 8 | Source et récepteur mobiles décrits par leurs vitesses. Déterminer une longueur d'onde sonore. | Demande la longueur d'onde devant la source dans le référentiel de l'air, ou la fréquence mesurée par le récepteur dans une question distincte. Une vitesse de récepteur peut modifier la fréquence mesurée sans modifier l'espacement des fronts dans l'air. |
+| 8 | 8 | 8 | Un changement de distance à une source ponctuelle. Déduire le facteur d'intensité. | Choisis un autre rapport et précise que la puissance rayonnée est constante et se répartit sur une sphère. |
+| 9 | 8 | 8 | Niveau sonore à une distance connue. Estimer le niveau à une autre distance. | Fais convertir d'abord le rapport des intensités en différence de décibels. |
+| 10 | 9 | 8 | Sept bandes électromagnétiques. Choisir le classement par longueur d'onde. | Demande un classement par fréquence croissante pour éviter de reconduire la liste. Implique la relation inverse entre longueur d'onde et fréquence dans le vide. |
+| 11 | 9 | 8 | Plusieurs changements terrestres. Identifier un facteur qui augmente le bilan radiatif net. | Fais isoler un mécanisme précis, par exemple une absorption supplémentaire du rayonnement infrarouge, avec une seule option qui le décrit. Une baisse de l'albédo peut aussi produire un forçage positif. |
+| 12 | 10 | 8 | Variation de l'absorption dans un modèle à plusieurs couches. Interpréter la forte augmentation prédite de température. | Donne la relation du modèle dans l'énoncé et fais distinguer son comportement limite du comportement d'une atmosphère réelle. |
+| 13 | 10 | 8 | Variation de l'écart entre les fentes d'un dispositif d'interférence. Déduire l'effet sur les franges. | Demande uniquement l'espacement de deux franges successives et fixe la longueur d'onde et la distance à l'écran. Deux descriptions de la compression du motif peuvent être équivalentes. |
+| 14 | 11 | 8 | Maximum central et premier ordre brillant. Comparer leurs intensités dans un modèle à deux fentes. | Précise si les fentes sont idéalisées comme ponctuelles ou si une enveloppe de diffraction intervient. Un maximum d'interférence ne fixe pas à lui seul l'intensité avec des fentes de largeur finie. |
+| 15 | 11 | 8 | Densité de traits d'un réseau et bande de longueurs d'onde. Trouver le plus grand ordre entier visible pour toute la bande. | Modifie la bande et la densité. Vérifie la condition d'existence de l'angle pour la plus longue longueur d'onde. |
+| 16 | 12 | 8 | Ouverture circulaire et changement de diamètre. Comparer la résolution selon le modèle de diffraction. | Précise si on compare la séparation angulaire minimale ou son inverse. Donne une longueur d'onde fixe. |
+| 17 | 12 | 8 | Une impulsion lumineuse, son énergie et sa longueur d'onde. Estimer le nombre de photons. | Choisis une impulsion de mesure de faible énergie. Vérifie que la durée n'intervient que si l'on doit retrouver l'énergie à partir de la puissance. |
+| 18 | 13 | 8 | Fréquence fixée au-dessus du seuil photoélectrique, variation d'intensité. Prédire l'effet sur le taux d'émission et l'énergie cinétique maximale. | Garde la même surface et distingue le nombre de photons incidents de leur énergie individuelle. |
+| 19 | 13 | 8 | Température d'un corps noir multipliée par un facteur. Comparer les longueurs d'onde au maximum d'émission. | Change le facteur en kelvins et vérifie la dépendance inverse prévue par la loi de Wien. |
+| 20 | 14 | 8 | Longueur d'onde d'une raie de l'hydrogène et niveau d'arrivée. Retrouver le niveau de départ. | Choisis une autre raie et fournis les données du modèle. Vérifie que l'indice obtenu correspond à une transition autorisée par le modèle utilisé. |
+| 21 | 14 | 8 | Variation du rayon d'une planète à température fixée. Déduire le changement de puissance totale émise. | Précise l'émissivité et demande l'effet d'un nouveau facteur de rayon. Distingue puissance surfacique et puissance totale. |
+| 22 | 15 | 8 | Modèle de température d'équilibre sans effet de serre. Choisir le paramètre dont l'augmentation abaisse la température. | Précise que seul l'albédo est modifié dans le bilan solaire absorbé, ou formule une question à réponses multiples avec une relation explicite. Plusieurs symboles de l'équation peuvent donner une baisse si on les traite comme variables. |
+| 23 | 15 | 8 | Émissivité ou absorption et température d'équilibre données dans un modèle à une couche. Estimer la température de surface. | Fournis l'équation du modèle choisi et un jeu cohérent de valeurs. Fais distinguer température d'équilibre effective et température de surface. |
+| 24 | 16 | 8 | Variation d'albédo et autres paramètres constants. Estimer le signe et la taille du changement de température d'équilibre. | Choisis une température de référence et une autre variation d'albédo. Fais comparer le facteur d'absorption à la quatrième puissance de la température. |
+| 25 | 16 | 8 | Lumière non polarisée traversant trois polariseurs. Calculer la fraction transmise. | Donne deux écarts angulaires différents entre les axes successifs. Applique séparément la perte au premier filtre et la loi de Malus aux suivants. |
+| 26 | 17 | 8 | Barre en conduction et plusieurs variations de géométrie ou de conditions. Identifier une modification qui conserve le flux thermique total. | Construis des facteurs dont un seul conserve le produit conductivité, aire et écart de température divisé par la longueur, ou demande toutes les combinaisons valides. |
+| 27 | 17 | 8 | Puissance radiative et aire d'un filament dans un milieu ambiant. Estimer sa température. | Donne l'émissivité et précise si la puissance est brute ou nette. Utilise les températures absolues dans le bilan radiatif et convertis seulement le résultat. |
+| 28 | 18 | 8 | Deux concentrations de dioxyde de carbone. Estimer la variation de forçage avec une relation logarithmique. | Fournis la relation et sa constante pour un scénario fictif. Vérifie le rapport de concentrations, le signe et l'unité. |
+| 29 | 18 | 5 | Diagramme d'une suite de désintégrations. Identifier le noyau désigné. | Donne un diagramme original avec noyaux fictifs et quelques transitions alpha et bêta. Fais conserver le nombre de masse et suivre les changements du numéro atomique. |
+| 30 | 19 | 8 | Travail d'extraction et tension d'arrêt d'un dispositif photoélectrique. Retrouver la longueur d'onde incidente. | Choisis deux nouvelles valeurs et fais reconstituer l'énergie du photon en ajoutant le travail d'extraction à l'énergie cinétique maximale. |
+
+### Ambiguïtés à corriger lors de la création d'un exercice
+
+- Les questions 11 et 22 demandent une seule réponse, alors que le signe
+  du bilan radiatif ou de la variation de température peut résulter de
+  plusieurs changements proposés. Fixe les paramètres et le mécanisme.
+- À la question 26, plusieurs combinaisons conservent le rapport
+  $kA\Delta T/\ell$, alors que le corrigé ne retient qu'un choix.
+- À la question 27, les données seules ne fixent pas la température
+  attendue si l'émissivité n'est pas indiquée. Si l'énoncé suppose un
+  corps noir, le calcul donne un ordre de grandeur différent du choix
+  indiqué dans le corrigé.
+
+## Biologie cellulaire, évolution et écologie (0B01 et 0B02)
+
+Les [descriptions de cours du Cégep de Saint-Laurent](https://www.cegepsl-qc.ca/programmes/sciences-de-la-nature/grille-de-cours-sciences-pures-et-appliquees/index.html)
+situent les disciplines dans le programme. Les exemples choisissent des
+questions ouvertes de [génétique mendélienne](https://openstax.org/books/biology-2e/pages/12-critical-thinking-questions),
+de [génétique des populations](https://openstax.org/books/biology-2e/pages/19-critical-thinking-questions)
+et d'[écologie](https://openstax.org/books/biology-2e/pages/44-critical-thinking-questions)
+d'OpenStax. Les questions sources ne donnent aucun point. Vérifie le
+niveau mathématique et les hypothèses autorisées dans le plan de cours.
+
+| Exemple | Données et réponse attendue | Variante et rétroaction |
+| --- | --- | --- |
+| Chap. 12, question 24 | Deux caractères avec dominance et parents homozygotes. Calculer une probabilité phénotypique pour deux générations. | Donne deux caractères fictifs à transmission indépendante. Fais reconnaître les génotypes des parents avant de combiner des probabilités. |
+| Chap. 12, question 26 | Un caractère à deux allèles. Énumérer les génotypes et phénotypes possibles de deux générations. | Utilise une espèce végétale fictive avec dominance complète. Demande des proportions et fais préciser la distinction entre le résultat attendu et un échantillon réel. |
+| Chap. 19, question 16 | Trois effectifs génotypiques. Déterminer la structure génétique de la population. | Fournis une population théorique. Fais expliquer pourquoi le dénominateur diffère entre fréquence génotypique et fréquence allélique. |
+| Chap. 19, question 17 | Question conceptuelle sur l'équilibre de Hardy-Weinberg. Décrire le modèle et ses hypothèses. | Demande de nommer deux conditions et d'expliquer en quoi leur violation rend l'équilibre improbable sans identifier à elle seule un mécanisme précis. |
+| Chap. 19, question 19 | Situation à construire, puis explication des effets sur les fréquences. | Fais décrire une réduction aléatoire d'une population d'arbres après une tempête. Vérifie la distinction entre changement d'effectif et sélection selon un caractère. |
+| Chap. 19, question 20 | Expliquer la sélection naturelle avec un exemple argumenté. | Propose des observations fictives d'une population végétale dans deux milieux. Fais relier caractère héréditaire et succès reproducteur relatif sur plusieurs générations. |
+| Chap. 44, question 15 | Définir une population puis examiner les limites de ses frontières. | Donne deux groupes d'une espèce séparés par une route. Demande quelles observations justifieraient de les traiter comme une ou deux populations. |
+| Chap. 44, question 16 | Comparer la remontée d'eau profonde et les brassages saisonniers. | Donne des profils de température fictifs dans un lac et un contexte côtier. Demande ce qui provoque le mouvement dans chaque milieu et une conséquence pour les nutriments. |
+| Chap. 44, question 17 | Proposer une explication plausible de l'endémisme sur un territoire isolé. | Présente une espèce végétale fictive observée sur une seule île. Fais formuler une hypothèse et indiquer une observation qui la mettrait à l'épreuve. |
+
+### Exercices de biologie à partir de modèles et de figures
+
+Les fiches associent une ressource publique à des données et des questions
+originales. Pour une révision en français, commence avec
+[La cellule animale du CCDMD](https://cellule.ccdmd.qc.ca/). Pour les
+figures et la simulation en anglais, donne au besoin la traduction des
+axes ou des paramètres et conserve les unités. Utilise les figures
+comme repères d’analyse et fabrique un jeu de données pour la variante.
+Les gabarits ci-dessous n’ont pas de barème publié.
+
+| Ressource | Objectif et données à fournir | Réponse attendue et rétroaction |
+| --- | --- | --- |
+| Cellule animale du CCDMD, anatomie | 0B01. Prépare un schéma original de cellule et une courte liste de fonctions. | Relier trois organites à leur fonction et expliquer le trajet d’une protéine sécrétée. Vérifie le rôle de la traduction, du réticulum, du Golgi et des vésicules. |
+| Cellule animale du CCDMD, transport membranaire | 0B01. Fournis un gradient de concentration, deux schémas de membranes et des renseignements sur les protéines présentes. | Classer deux transports, tracer le sens du mouvement net et préciser la source d’énergie si nécessaire. Vérifie la distinction entre canal, transporteur et pompe. |
+| Cellule animale du CCDMD, mitose et méiose | 0B01. Donne les dessins originaux de cellules d’une espèce fictive avec un faible nombre de chromosomes. | Remettre les étapes en ordre, puis donner ploïdie et nombre de chromatides à deux étapes. Vérifie la distinction entre réplication et changement du nombre de jeux chromosomiques. |
+| [Régulation du cycle, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/role-p53-cell-cycle) | 0B01. Donne des données fictives sur la fraction de cellules en mitose pour deux groupes et plusieurs temps, avec un repère initial. | Lire axes et légende, comparer les tendances et proposer une interprétation limitée à la régulation du cycle. Demande une observation qui permettrait de distinguer un retard de division d’une baisse du nombre total de cellules. |
+| [Photosynthèse et stress salin, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/salt-stress-impacts-photosynthesis-algae) | 0B01. Fournis des mesures simulées d’un indicateur de l’activité photosynthétique dans trois conditions, avec témoin et répétitions. | Décrire une tendance chiffrée, relier le signal à la photosynthèse et préciser une limite. Vérifie ce que mesure l’indicateur et les autres facteurs qui doivent rester constants. |
+| [Dynamique des populations, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/population-dynamics) | 0B02. Donne deux courbes simulées pour le même effectif de départ et fais varier la capacité du milieu. | Identifier les modèles exponentiel et logistique. Estimer la capacité limite, indiquer le moment où les courbes se séparent et expliquer l’hypothèse de ressources limitées. |
+| [Consanguinité et populations insulaires, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | 0B02. Donne trois graphiques fictifs pour des plantes d’une île et du continent, avec fréquences d’allèles, proportions d’homozygotes et points individuels. | Comparer les groupes et expliquer comment le nombre d’homozygotes peut augmenter sans hausse mesurable de la fréquence d’un allèle. Vérifie qu’une différence non significative ne prouve pas une égalité. |
+| Consanguinité et populations insulaires, volet conservation | 0B02. Donne deux scénarios fictifs de restauration de l’habitat et des données simplifiées sur la diversité et les effectifs. | Choisir un scénario et justifier la décision avec deux indices et un suivi mesurable. Exiger une limite liée aux données disponibles. |
+
+## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
+
+Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)
+situe la programmation dans le cheminement et décrit les productions de
+l'épreuve synthèse aux p. 12 à 15 du cahier. Les démarches suivantes
+constituent des situations d'entraînement originales. Pour un travail
+évalué, guide l'étudiant à partir de ses propres traces et des permissions
+du plan de cours.
+
+| Objectif | Gabarit original | Points à vérifier dans la démarche |
+| --- | --- | --- |
+| 0F01, traiter des données | Fournis un petit tableau fictif de mesures de température, avec une valeur absente et des répétitions. Demande une fonction de validation, un résumé et un graphique. | Faire définir une règle pour la valeur manquante, documenter les unités et vérifier des entrées normales et limites. |
+| 0F01, simuler un phénomène | Donne un modèle mathématique simple de refroidissement avec deux jeux de paramètres. Demande de choisir les entrées, de simuler l'évolution et de comparer les courbes. | Distinguer le modèle scientifique et l'algorithme. Tester d'abord un cas dont le résultat est connu, puis interpréter le résultat dans le contexte. |
+| 0NTC, conception | Une équipe veut comparer l'évolution de la température dans deux microclimats. Fais préciser question, mesures disponibles, variables et apport d'au moins deux disciplines. | Vérifier la faisabilité, la méthode et les limites avant le calcul. Au besoin, travailler uniquement sur des données simulées. |
+| 0NTC, réalisation et communication | Donne un journal d'équipe fictif, des graphiques et une difficulté de mesure. Fais préparer un bilan de méthode puis un plan de présentation. | Vérifier que la conclusion reflète la qualité des données, que chaque discipline sert l'analyse et que les contributions sont documentées. |
+
+## Rédaction d'un rapport de laboratoire
+
+[Le rapport de laboratoire, CCDMD](https://ameliofrancais.ccdmd.qc.ca/ressources/107/le-rapport-de-laboratoire).
+Le fascicule propose des activités écrites sans barème chiffré, une grille
+de révision et un exemple commenté. Les critères ci-dessous servent à
+rétroagir sur le texte de l'étudiant selon les consignes de son cours.
+
+| Activité source | Production et critère | Gabarit original |
+| --- | --- | --- |
+| Placer les éléments de l'expérience au premier plan, p. 19 et suivantes | Réécrire de courtes formulations centrées sur le narrateur afin de mettre en évidence l'observation, la variable ou le résultat. Vérifier que le sens et les données restent exacts. | Donne une observation fictive sur le refroidissement d'un liquide. Fais choisir quel élément doit porter le sujet de la phrase et justifier le choix. |
+| Mettre en évidence l'expérience et limiter les connecteurs, section Activités | Réviser des phrases ou un passage, puis expliquer les reformulations. Un connecteur doit signaler un lien réel. | Donne un petit extrait fictif de discussion scientifique. Fais souligner le connecteur inutile et conserver celui qui indique une véritable opposition. |
+| Reconnaître les connecteurs, section Activités | Identifier les mots de liaison et préciser la relation exprimée. Vérifier la distinction entre addition, cause, conséquence et opposition. | Avec trois phrases originales sur l'analyse d'un graphique, demande de choisir le terme de liaison qui respecte la logique de chacune. |
+
+### Révision de résultats, de figures et de discussions
+
+Le [guide de rédaction scientifique du Collège John Abbott](https://departments.johnabbott.qc.ca/wp-content/uploads/2019/06/John-Abbott-College-Science-Style-Guide_revised-June-2018.pdf)
+illustre la méthode, les résultats et la discussion (p. 3 à 7 du PDF).
+[Les gestes de la science du CCDMD](https://ccdmd.qc.ca/ressources/les-gestes-de-la-science/)
+fournit des démonstrations d’instruments. Les exercices suivants sont
+originaux, utilisent des traces fictives et n’ont pas de barème publié.
+Pour un rapport évalué, fais réviser une section à la fois en suivant
+les conventions du cours.
+
+| Référence et point travaillé | Gabarit original | Réponse attendue et critères |
+| --- | --- | --- |
+| Guide John Abbott, méthode, p. 4 | Fournis un protocole de mesure de température et un carnet fictif où un intervalle de mesure a changé. | Faire relever l’écart, expliquer son effet possible et indiquer le détail nécessaire pour reproduire la mesure. |
+| Guide John Abbott, résultats et figures, p. 4 à 6 | Donne des relevés fictifs de temps et de position avec un graphique qui inverse les axes et omet les unités. | Corriger les axes, choisir un nuage de points ou une courbe selon les données et rédiger une légende autonome. Exiger une observation chiffrée. |
+| Guide John Abbott, ajustement, p. 6 | Donne une courbe simulée, une droite ajustée et un graphique des résidus avec une courbure. | Examiner la validité du modèle. Demander un indice autre que $R^2$ et une conséquence pour l’extrapolation. |
+| Guide John Abbott, discussion, p. 6 et 7 | Donne une valeur mesurée, une valeur de référence et leurs incertitudes avec la convention du cours. | Comparer selon cette convention, expliquer une limite qui agit sur le résultat et proposer une amélioration ciblée. Vérifie le lien entre la limite, l’effet attendu et le sens de l’écart. |
+| CCDMD, pipette et burette | Fournis deux fiches d’instruments, leur capacité ou graduation et un volume fictif à mesurer ou à délivrer. | Justifier le choix pour un volume fixe ou variable, inscrire les unités et appliquer la règle d’incertitude du cours. Pour une lecture de burette, calculer la différence entre les deux relevés. |
+| CCDMD, spectrophotomètre et loi de Beer | Fournis des données fictives d’étalonnage, un blanc et une absorbance d’échantillon au-delà de la plage étalonnée. | Distinguer signal de fond et résultat, vérifier si une interpolation est possible et expliquer comment obtenir un résultat dans la plage. |

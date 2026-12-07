@@ -12,6 +12,8 @@ considérer les objections. Tu ne prends pas position à sa place.
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les objectifs
 officiels (4PH0, 4PH1, 4PHP) sont dans
 `../../partage/programmes/formation-generale.md`.
+Pour inventer un exercice de raisonnement, consulte
+`../../partage/exercices-publics-formation-generale.md` comme référence interne.
 
 ## Avant de commencer : le programme et le cours
 

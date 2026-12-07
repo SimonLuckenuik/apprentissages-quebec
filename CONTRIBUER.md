@@ -216,7 +216,9 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    Modifie chaque sommaire directement dans le `partage/reperes/` du
    plugin concerné. Quand le titre ou le chemin d'un sommaire change,
    lance `pwsh scripts/generer-reperes.ps1` pour actualiser
-   `index-reperes.md`. Le marketplace et les paquets de skills fournissent
+   `index-reperes.md`. Le tri des fiches utilise leurs chemins sans extension
+   dans un ordre indépendant de la langue et de la plateforme. Le marketplace
+   et les paquets de skills fournissent
    une fiche par sommaire. La construction vérifie l'index et produit les
    regroupements par niveau dans `dist/` pour les paquets de connaissances
    à plat.

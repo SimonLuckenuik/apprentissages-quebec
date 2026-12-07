@@ -91,6 +91,101 @@ une instance identifiable et rejoint aussi le public par sa diffusion.
 Pour comparer une lettre et un débat, fais expliquer à qui s’adresse chacun
 des arguments et comment la forme de la réponse change selon son public.
 
+### Cellules d’explication
+
+Les marques ci-dessous résument le stade indiqué dans chaque colonne. Lis
+les lettres L, É et O de la cellule originale si tu dois confirmer dans
+quel mode de communication l’apprentissage est visé. Deux codes dans une
+même colonne signalent des attentes différentes selon le mode.
+
+| Opération | 4e | 5e | Page PDF |
+| --- | --- | --- | --- |
+| Employer une langue standard pour expliquer | M | M | 13 |
+| Reconnaître que le traitement d’un reportage peut traduire le point de vue du journaliste | · | M (O, écoute) | 14 |
+| Employer une explication pour appuyer une prise de position | M (É) | M (É, O) | 14 |
+| Employer une langue standard dans un résumé ou une autre production explicative | M (É) | R | 14 |
+| Vérifier la crédibilité des sources écrites, sonores et visuelles | R | R | 14 |
+| Introduire le phénomène à expliquer ou montrer pourquoi une réponse donnée est insuffisante | M | R | 15 |
+| Relier plusieurs causes et conséquences dans leur ordre d’enchaînement | M | R | 15 |
+| Utiliser une relative ou un groupe participial pour préciser une relation causale selon le contexte | M | R | 15 |
+| Relier le degré d’un phénomène à sa conséquence, par exemple « tellement … que … » | M | M | 15 |
+| Concrétiser une explication par un exemple ou une analogie et reconnaître ce qui limite la comparaison | M | R | 15 |
+| Employer un terme spécialisé à propos et intégrer des paroles dont la provenance est vérifiée | M | R pour le lexique, M pour les paroles rapportées | 16 |
+| Fermer l’explication par une synthèse et marquer la conclusion par un organisateur | R | M | 16 |
+
+Pour vérifier la compréhension, fais expliquer le même phénomène à deux
+publics. Demande à l’élève ce qui change dans l’exemple et le vocabulaire,
+puis fais-lui relier chaque étape de sa chaîne à la suivante.
+
+### Cellules de narration
+
+| Opération | 4e | 5e | Page PDF |
+| --- | --- | --- | --- |
+| Faire le point sur ses préférences et stratégies de lecture ou d’écoute, puis distinguer le contexte de création du cadre du récit | M | R | 29 |
+| Distinguer un narrateur omniscient d’un narrateur personnage, protagoniste ou témoin | M (L) | R | 30 |
+| Reconnaître plusieurs narrateurs | · | M (L) | 30 |
+| Écrire un récit à la première personne | M (É) | R | 30 |
+| Choisir de marquer ou non le rapport entre le narrateur et son destinataire | I (É) | M (É) | 30 |
+| Déduire l’attitude du narrateur envers les personnages ou le propos | M (L) | M (L) | 30 |
+| Caractériser un personnage par une description, une relative ou un monologue intérieur | M (L, É) | R | 30 |
+| Insérer ou reconnaître un commentaire du narrateur | I (L, É) | M (L, É) | 30 |
+| Faire deviner le milieu par des associations de mots ou d’images et des indices culturels | M (L), I (É) | M (L, É) | 31 |
+| Distinguer des liens entre les déplacements et la quête du personnage | M (L, É) | R | 31 |
+| Décrire l’époque du récit | M (L) | R | 31 |
+| Évoquer l’époque du récit par des indices | I (É) | M (É) | 31 |
+| Reconnaître ou employer une ouverture au moment de la perturbation ou du dénouement | I (É) | M (É, O) | 31 |
+| Suivre des actions entrelacées ou un récit enchâssé | I (L) | M (L) | 31 |
+| Tenir compte du retour en arrière ou de l’anticipation et de leurs effets | R | M (É) | 31 |
+| Repérer une explication insérée dans le récit et expliquer sa fonction | M (L) | R | 31 |
+| Reconnaître un passage argumentatif ou évaluer son effet dans le récit | M | M | 32 |
+| Interpréter le regard du narrateur sur le monde représenté | I | M | 32 |
+| Maintenir le temps dominant dans un récit situé dans le passé | M | R | 32 |
+| Relier thèmes, motivations et contexte social. Vérifier la cohérence des personnages, de l’action et des lieux avec le genre choisi | I ou M selon le mode | M | 32 |
+
+Pour travailler le point de vue, fais réécrire une courte scène par un
+témoin qui ignore les pensées des autres. Demande quels indices ont dû
+changer et quelles informations le lecteur peut encore déduire.
+
+### Cellules de théâtre
+
+| Opération | 4e | 5e | Page PDF |
+| --- | --- | --- | --- |
+| Distinguer le travail de l’auteur de celui de la mise en scène et situer la création de la pièce ou sa représentation | M | R | 35 |
+| Déterminer ce qu’on cherche en lisant ou en regardant la pièce et utiliser le titre comme indice | M | R | 35 |
+| Reconstituer qui parle et à qui à partir des répliques, des didascalies et de leur ordre | M | R | 35 |
+| Distinguer un aparté, une tirade, un monologue et une réplique par leur fonction dans le jeu | M | R | 35 |
+| Déduire des traits des personnages et du lieu à partir des paroles, de la diction, de l’éclairage ou des costumes | M | R | 36 |
+| Distinguer un cadre unifié d’une intrigue qui change d’action, de lieu ou de temps | M | R | 36 |
+| Expliquer ce qui fait avancer l’intrigue et reconnaître la fonction d’un passage de narration, de justification ou d’argumentation | M | R | 36 |
+| Comparer les effets de genres dramatiques et interpréter une parole en tenant compte du jeu et de la scène | M | R | 36 |
+| S’appuyer sur les actes, scènes et tableaux, les indications de changement et les noms avant les répliques pour suivre la représentation | M | R | 36 |
+
+Pour évaluer une interprétation, demande un indice du texte et un choix de
+mise en scène. Fais expliquer ce que chaque indice change dans la lecture
+d’une réplique.
+
+### Cellules de poésie
+
+| Opération | 4e | 5e | Page PDF |
+| --- | --- | --- | --- |
+| Relier les images à une émotion, à une opinion ou à un univers imaginé et repérer à qui la voix s’adresse | M | R | 39 |
+| Situer le poème par rapport à son contexte social et historique | M | M | 39 |
+| Interpréter un contraste, une antithèse ou une personnification | M (L, O) | R | 40 |
+| Tenter d’interpréter une métonymie | I (L, O) | I (L, O) | 40 |
+| Reconnaître un symbole | · | M (L, O) | 40 |
+| Examiner les sens et les connotations des mots, la ponctuation et les rimes | M (L, O) | R | 40 |
+| Distinguer vers réguliers et vers libres et expliquer l’effet d’une construction qui s’écarte de la syntaxe courante | M (L, O) | M (L, O) | 40 |
+| Analyser un enjambement ou le report d’un court groupe au vers suivant | · | M (L, O) | 41 |
+| Relier l’engagement et la vision du monde aux choix de la voix poétique | M (L, O) | M (L, O) | 41 |
+| Choisir de rendre la voix poétique plus ou moins présente dans son propre texte | M (É) | M (É) | 41 |
+| Organiser des mots pour produire un rythme et choisir un titre évocateur | M (É) | R | 41 |
+| Suivre l’évolution du thème par les champs lexicaux, les figures et la structure des strophes ou du refrain | M | M | 42 |
+| Relier la mise en page au sens ou à la mise en relief de certains mots | M | R | 42 |
+
+Fais lire deux fois des vers qui débordent sur le suivant, en variant la
+pause. Demande à l’élève d’expliquer ce que le découpage change dans
+l’attente créée ou dans le sens perçu.
+
 ## Ressources de la langue
 
 | Ressource | Repères de travail |
@@ -99,6 +194,74 @@ des arguments et comment la forme de la réponse change selon son public.
 | Situer dans le temps (p. 55 à 61) | Relie repères temporels, adverbes, prépositions et subordonnées aux plans du récit ou de l’explication. Trie les événements selon antériorité, simultanéité et postériorité. Justifie le système des temps et le maintien du point de repère. Vérifie conjugaison, emploi des auxiliaires, concordance et accords. |
 | Rapporter une parole (p. 62 à 65) | Distingue discours direct et indirect. Attribue la source, emploie le verbe introducteur approprié et ajuste personne, temps et repères du discours. Respecte guillemets, deux-points, ponctuation, incises et intégration d’une citation. |
 | Modaliser (p. 66 à 69) | Relève les traces de certitude, de doute, d’évaluation et d’engagement dans le vocabulaire, les auxiliaires, les modes verbaux, les adverbes, la ponctuation et les constructions. Relie neutralité apparente ou prise de position au genre et au destinataire. |
+
+### Grammaire et reprise de l'information en 4e et 5e secondaire
+
+Ces cellules de « Nommer et caractériser » indiquent la progression en
+lecture (L), écriture (É) et oral (O). M indique l'autonomie, I un
+travail accompagné, R le réinvestissement et « · » l'absence de marque.
+
+| Opération | 4e | 5e | Page PDF |
+| --- | :---: | :---: | ---: |
+| Analyser ou employer une relative construite avec une préposition et une forme de *lequel* | M LÉO | R | 50 |
+| Analyser ou employer une relative introduite par une préposition suivie de *qui* ou *quoi* | M LÉO | R | 50 |
+| Distinguer la relative qui restreint le sens du nom de celle qui apporte une précision, puis appliquer la ponctuation | · | M LÉ | 50 |
+| Distinguer la complétive qui complète le nom d'une relative introduite par *que* | · | M LÉ | 50 |
+| Repérer un attribut du sujet ou du complément direct et expliquer son apport à la caractérisation | M LÉ | R | 50 |
+| Choisir de répéter ou d'omettre une préposition dans des groupes coordonnés | I LÉ | M LÉO | 50 |
+| Juxtaposer ou coordonner des subordonnées | M LÉ | R | 51 |
+| Reprendre un nom collectif par un pronom sujet | M O | R | 51 |
+| Remplacer une portion de texte par un pronom complément | M LÉ | R | 51 |
+| Reprendre un élément par un pronom indéfini ou employer *faire* pour reprendre une action | M LÉO | R | 51 |
+| Effectuer une reprise associative avec un déterminant indéfini | M LÉO | R | 51 |
+| Choisir un synonyme qui convient au registre de langue, ou reprendre une proposition par un terme englobant | M | R | 52 |
+| Reprendre une information par un groupe adverbial qui établit une comparaison | M | R | 52 |
+| Condenser plusieurs éléments en un terme synthétique ou reconnaître l'attitude exprimée par une reprise | · | M | 52 |
+| Vérifier les constructions usuelles d'un mot et ses associations possibles | M | R | 54 |
+| Enrichir un champ lexical à l'aide d'un dictionnaire analogique ou méthodique | M | R | 54 |
+| Explorer des dictionnaires spécialisés, par exemple sur les anglicismes | I | M | 54 |
+
+### Temps, discours rapporté et modalisation
+
+Les marques ci-dessous concernent les opérations indiquées. Consulte les
+lignes précédentes sur les genres pour déterminer dans quelle production
+faire travailler la notion.
+
+| Opération | 4e | 5e | Page PDF |
+| --- | :---: | :---: | ---: |
+| Reconnaître un auxiliaire d'aspect ou de modalité et expliquer sa valeur | M | R | 56 |
+| Accorder le verbe avec un sujet formé avec *plus d'un* ou *moins de deux* | · | M | 56 |
+| Appliquer les règles du participe passé avec *en* ou *le* reprenant une idée, ou devant un infinitif | M | R | 57 |
+| Travailler l'accord du participe passé des verbes pronominaux et reconnaître le cas des verbes impersonnels | · | M | 57 |
+| Employer une expansion prépositionnelle ou participiale pour marquer un rapport temporel | M | R | 57 |
+| Analyser une complétive attribut du sujet ou une expansion attribut du complément direct | M | R | 57 |
+| Réduire une complétive à un infinitif lorsque les conditions s'y prêtent | M | R | 58 |
+| Relier le mode subordonné au sens du verbe principal, au subordonnant ou à une construction impersonnelle | M | R | 58 |
+| Distinguer aspect accompli et non accompli dans les formes composées et simples de l'indicatif | · | M | 59 |
+| Interpréter un futur qui annonce une suite dans un passage construit au passé | · | M | 60 |
+| Reconnaître des emplois modaux de l'impératif, du subjonctif, du futur ou du conditionnel | M | R | 60 |
+| Identifier les constituants de la phrase syntaxique et vérifier leur fonction par manipulation | M | M | 61 |
+| Repérer plusieurs sources de discours qui relèvent de situations d'énonciation différentes | M | R | 63 |
+| Attribuer des propos à une source générique et juger la fidélité du discours rapporté | M | M | 63 |
+| Identifier à l'oral ou à l'écrit des changements de modalisation ou de registre lorsqu'une parole est rapportée | M | M | 63 |
+| Distinguer les formes de parole théâtrale, dont l'aparté et le soliloque | M | R | 63 |
+| Reconnaître le rôle du retrait et du nom de personnage au théâtre, ou d'une formule annonçant une citation | M | R | 64 |
+| Choisir le temps et le mode de la complétive dans le discours indirect | M | R | 65 |
+| Reconnaître le discours indirect libre | · | M | 65 |
+| Signaler une coupure dans une citation par des points de suspension entre crochets | M | R | 65 |
+| Signaler un ajout explicatif par des crochets | M | M | 65 |
+| Indiquer par `[sic]` qu'une erreur appartient à la source citée | · | M | 65 |
+| Fournir les références précises des paroles ou écrits rapportés | · | M | 65 |
+| Comparer l'oral et l'écrit ou deux registres et interpréter la prosodie lors du passage à l'écrit | M | R | 65 |
+| Reconnaître une question rhétorique ou interpréter un écart intentionnel aux règles de convenance | M | R | 66 et 67 |
+| Reconnaître des marques lexicales d'appréciation, de certitude, de doute ou de nécessité | M | M | 67 et 68 |
+| Explorer les effets de l'euphémisme, de l'hyperbole, de l'ironie, de la litote et de l'oxymoron | I | I | 68 |
+| Observer l'effet de distance du pronom *on* ou d'une phrase impersonnelle | M | R | 68 |
+| Observer comment *nous* marque un point de vue présenté comme partagé | M | M | 68 |
+| Interpréter les valeurs d'atténuation, de prise de distance ou d'ordre des temps verbaux | I | M | 68 |
+| Observer l'effet de distance créé par des propos rapportés | I | I | 68 |
+| Dégager l'effet de l'exclamation, de la suspension ou de l'interrogation dans une tournure déclarative | I | M | 68 |
+| Interpréter la prosodie, le non-verbal ou les changements typographiques | M | R | 69 |
 
 ## Enseignement systématique et stratégie (p. 70 à 87)
 

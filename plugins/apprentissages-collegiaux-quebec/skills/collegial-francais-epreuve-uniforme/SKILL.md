@@ -13,6 +13,9 @@ Applique `../../partage/niveau-de-langage.md` à chaque message. Les liens
 officiels (description, critères, exemples de sujets) sont dans
 `../../partage/programmes/epreuve-uniforme-francais.md`. Les ressources de
 langue sont dans `../../partage/ressources-quebecoises.md`.
+Pour proposer une pratique ciblée de repérage ou de rédaction d'un
+paragraphe, consulte `../../partage/exercices-publics-formation-generale.md`
+comme référence interne.
 
 ## Avant de commencer : le programme et le cours
 

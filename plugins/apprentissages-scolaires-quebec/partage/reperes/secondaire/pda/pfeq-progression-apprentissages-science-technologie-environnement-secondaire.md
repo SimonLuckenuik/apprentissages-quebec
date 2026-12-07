@@ -72,7 +72,7 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 | Expliquer l’utilité d’une vue éclatée et interpréter un dessin d’ensemble simple | · | M | 36 |
 | Repérer une cote et sa marge permise dans les exigences de fabrication | · | M | 37 |
 | Choisir et disposer les composants électroniques d’après le schéma | · | M | 46 |
-| Utiliser un pied à coulisse et distinguer fidélité, justesse et sensibilité | · | M | 47 |
+| Utiliser le pied à coulisse lors d’une mesure scientifique et distinguer fidélité, justesse et sensibilité | · | M | 47 |
 | Estimer les erreurs et choisir le nombre de chiffres significatifs en conséquence | · | M | 47 |
 
 ## Univers vivant (p. 18 à 27)
@@ -82,12 +82,21 @@ pour les opérations listées. Les pages renvoient aux tableaux du PDF.
 3. **STE, M.** Décris hérédité, chromosomes, gènes, allèles, bases et structure de l’ADN. Distingue génotype et phénotype, homozygote et hétérozygote, dominance et récessivité. Explique conceptuellement le passage de l’information génétique aux protéines et l’effet d’un croisement sur la transmission de caractères.
 4. Relie les notions aux acquis sur cellule, diffusion et osmose, reproduction, mitose et méiose et systèmes humains. Distingue les acquis utiles au problème du contenu des cours antérieurs.
 
+### Cellules de maîtrise dans l’univers vivant
+
+Consulte le [tableau des deux cours](pfeq-progression-apprentissages-science-technologie-secondaire.md#cellules-de-maîtrise-dans-lunivers-vivant).
+
 ## Terre et espace (p. 28 à 34)
 
 1. **ST, M.** Compare minéral et minerai, composition et horizons d’un sol, réactivité des sols et effets du dégel du pergélisol. Explique les transformations des cycles du carbone et de l’azote.
 2. **ST, M.** Délimite le bassin versant, relie salinité et masse volumique et explique courants, circulation thermohaline, glaciers et banquise. Relie masses d’air, pression, vents, cyclones, nuages et effet de serre. Compare facteurs et caractéristiques des biomes terrestres et aquatiques. Décris la production d’électricité à partir des ressources de la Terre et ses conséquences. Relie marées à la gravitation et flux solaire à la réflexion et à l’absorption.
 3. **STE, R et M.** Étudie épuisement, capacité tampon et contamination des sols, et ajoute le cycle du phosphore. Identifie sources de contamination de l’eau et accélération de l’eutrophisation. Explique l’effet des vents sur la dispersion et relève les contaminants de l’air.
 4. Comme acquis, situe les structures de la Terre, roches, phénomènes tectoniques, érosion, cycle de l’eau, jours, saisons, phases et éclipses. Le tableau comporte aussi des entrées de stratigraphie, de paléontologie, de ressources et d’échelles astronomiques.
+
+### Cellules de maîtrise en Terre et espace
+
+Consulte les [cellules de maîtrise des deux cours](pfeq-progression-apprentissages-science-technologie-secondaire.md#cellules-de-maîtrise-en-terre-et-espace).
+Les pages du tableau correspondent aux pages du présent PDF.
 
 ## Univers technologique (p. 35 à 43)
 
@@ -103,6 +112,10 @@ pour distinguer les attentes ST et STE.
 ## Techniques (p. 44 à 47)
 
 Trace et lis un plan, choisis la représentation, l’instrument et l’échelle. Planifie le façonnage, la finition, l’assemblage et le contrôle d’une pièce, avec les mesures de sécurité. En science, choisis moyens d’observation, de mesure et de séparation, prépare les solutions prescrites et consigne les prélèvements. Vérifie justesse, sensibilité et répétabilité et distingue erreur d’instrument, d’utilisateur et d’environnement.
+
+### Cellules de technique en 4e secondaire
+
+Consulte le [tableau des deux cours](pfeq-progression-apprentissages-science-technologie-secondaire.md#cellules-de-technique-en-4e-secondaire).
 
 ## Stratégies de travail
 

@@ -15,6 +15,9 @@ et les profils sont dans `../../partage/programmes/sciences-nature.md`.
 Pour consulter une compétence, prends le code du plan de cours et cherche
 d'abord dans le repère Markdown du programme, `200.B1` ou `200.D1`.
 Consulte le devis PDF au besoin.
+Pour préparer un exercice original de biologie, de chimie, de physique,
+de programmation ou de démarche scientifique, consulte
+`../../partage/exercices-publics-sciences-nature.md` comme référence interne.
 
 ## Avant de commencer : le programme et le cours
 

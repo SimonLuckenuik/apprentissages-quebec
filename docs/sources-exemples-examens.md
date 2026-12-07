@@ -34,10 +34,15 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 
 ### 2.1 Mathématique (CST, TS, SN)
 
+Les [fiches des simulations](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-simulations-cst-ts-et-sn)
+couvrent les huit questions de chaque séquence. Liens vérifiés le
+6 décembre 2026. La durée et les points indiqués appartiennent aux
+cahiers de pratique.
+
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Simulation d'examen du ministère, 4e secondaire CST, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-06/im1535-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%204-CST%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Forme de l'épreuve unique, sur 56 points. Le corrigé est offert sur la page de la simulation. |
-| [Page de la simulation CST (en anglais)](https://www.alloprof.qc.ca/en/students/vl/mathematics/ministry-exam-mathematics-secondary-4-m1535) | Alloprof | 2026 | É, C | Liens vers le cahier et le corrigé. |
+| [Simulation d'examen du ministère, 4e secondaire CST, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1535-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%204-CST%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Cahier sur 56 points. |
+| [Page de la simulation CST](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/examen-du-ministere-mathematiques-secondaire-4-cst-m1535) | Alloprof | 2026 | É, C | Liens vers le cahier et le corrigé. |
 | [Simulation d'examen du ministère, 4e secondaire TS, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1561-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-TS%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence TS. |
 | [Simulation d'examen du ministère, 4e secondaire SN, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1590-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-SN%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence SN. |
 | [Archives de mathématique, secondaire 4 CST](https://www.itum.qc.ca/wp-content/uploads/2020/05/Archives-math-Secondaire-4-cst-v4-1.pdf) | ITUM | 2020 | L | Liste de cahiers de renforcement par notion, chacun avec sa version corrigée. |
@@ -49,7 +54,7 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Simulation d'examen du ministère ST, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-05/is1592-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ST%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | Questions à réponse construite, avec corrections. |
+| [Simulation d'examen du ministère ST, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-05/is1592-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ST%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | [Cinq fiches de questions à réponse construite](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md). Lien vérifié le 6 décembre 2026. |
 | [Informations sur l'examen du ministère ATS et imprimables](https://cms.alloprof.qc.ca/sites/default/files/2026-03/is1612-%5BInformations%20sur%20l%27examen%20du%20ministe%CC%80re%20ATS%5D%20%26%20Imprimables.pdf) | Alloprof | 2026 | L | Durée, matériel fourni, part de l'épreuve dans le résultat. À vérifier sur Québec.ca. |
 | [Guide à l'intention des parents, ST 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-st-4e-sec.md). |
 | [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
@@ -71,18 +76,28 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 3. Sites des écoles secondaires et des centres de services scolaires :
    guides de reprise d'été, examens de fin d'étape publiés.
 
-## 3. Collégial, Sciences de la nature, 1re année
+## 3. Collégial, Sciences de la nature
 
-Les sources ci-dessous suivent surtout l'ancien devis 200.B0 et ses codes
-(201-NYA, 203-NYA, etc.). Le devis 200.B1 a de nouveaux codes, mais le
-contenu des cours de 1re année reste proche : vérifie avec le plan de cours.
-Plusieurs sources viennent de cégeps anglophones.
+Les sources comprennent l'ancien devis 200.B0 et des cours rattachés au
+devis 200.B1. Vérifie les notions, les méthodes et la session dans le plan
+de cours. Plusieurs sources viennent de cégeps anglophones. Les liens des
+fiches de pratique ajoutées ont été vérifiés le 6 décembre 2026.
 
 ### 3.1 Mathématique
+
+Les [fiches de 81 questions](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md)
+couvrent cinq examens du Collège Dawson. Les quatre objectifs du devis
+(0M01 à 0M04) sont couverts. Le calcul différentiel dispose de deux
+examens. Les pages du document et les points publiés figurent dans les
+fiches.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Examens finaux antérieurs de mathématique](https://www.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2019 à 2025 | É, parfois C | En anglais. Calcul différentiel (201-NYA), calcul intégral (201-NYB), algèbre linéaire (201-NYC) et cours des nouveaux codes. |
+| [Final A, calcul différentiel 201-SN2-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/Fall-2024-2.pdf) | Collège Dawson | Automne 2024 | É | 16 questions. Limites, dérivées, tracés, optimisation, taux liés et primitives. |
+| [Département de mathématique, archives et matériel](https://departments.johnabbott.qc.ca/departments/mathematics/) | Collège John Abbott | Plusieurs années | É, parfois C | Archive d’examens et recueils séparés pour le calcul et l’algèbre en sciences et en sciences humaines. |
+| [Primitives et équations différentielles](https://math.cmaisonneuve.qc.ca/sites/math.cmaisonneuve.qc.ca/files/2_primitive.pdf) | Collège de Maisonneuve | Sans date confirmée | É | En français. Exercices intercalés dans les notes, notamment sur les primitives et les équations différentielles. |
+| [Autres ressources du Portail de Math](https://math.ccdmd.qc.ca/autres-ressources/) | CCDMD | Sans date | L | Répertoire en français. Sélectionner les activités selon le cours et distinguer celles qui exigent un logiciel. |
 | [Examen final 201-NYA, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-science.pdf) | Collège Dawson | récent | É | Calcul différentiel, en anglais. |
 | [Examen final 201-NYA, Science, automne 2021](https://dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-science-fall2021.pdf) | Collège Dawson | 2021 | É | En anglais. |
 | [Examen final de calcul intégral, automne 2025](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-MA2-RE-Fall2025.pdf) | Collège Dawson | 2025 | É | En anglais, nouveau code de cours. |
@@ -92,6 +107,19 @@ Plusieurs sources viennent de cégeps anglophones.
 | [Examen intra MTH1101 avec solutions](https://www.quiz.aep.polymtl.ca/fichiers_quiz/MTH1101_Intra1_A2014_QS.pdf) | Association des étudiants de Polytechnique | 2014 | É, C | Niveau universitaire de 1re année, en français. Suites et séries. Utile comme modèle de rédaction en français. |
 
 ### 3.2 Physique
+
+Les [fiches de mécanique 203-SN1-RE](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#mécanique-0p01)
+couvrent les deux parties de la simulation du Collège Dawson.
+Le même fichier couvre les 30 questions à choix multiples et les problèmes
+à réponse construite de chacune des simulations en
+[électricité et magnétisme](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#électricité-et-magnétisme-0p02)
+et en [ondes et physique moderne](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#ondes-et-physique-moderne-0p03).
+Il indique les hypothèses à fixer quand un énoncé public se prête à
+plusieurs réponses.
+
+Les [spécimens et solutions du département de physique du Collège John Abbott](https://departments.johnabbott.qc.ca/departments/physics/)
+constituent une autre banque, en anglais. Vérifie le code du cours et la
+présence d’un corrigé pour le fichier retenu.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -107,27 +135,54 @@ Plusieurs sources viennent de cégeps anglophones.
 
 ### 3.3 Chimie
 
+Les [fiches de chimie](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md)
+couvrent les onze questions du cahier John Abbott et quatre exercices
+de chimie des solutions du CCDMD. Elles couvrent aussi les 15 questions
+publiées du spécimen 202-NYB-05 avec corrigé.
+
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Examen final 202-NYA, hiver 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2020/09/202-NYA-W2020-Final.pdf) | Collège John Abbott | 2020 | É | Chimie générale, en anglais. |
 | [Examen final 202-NYA, automne 2011](https://dbaril.neocities.org/SN1/NYA_F2011_Final.pdf) | Collège Dawson, page d'un enseignant | 2011 | É | Chimie générale, en anglais. |
+| [Spécimen 202-NYB-05](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/05/Chemistry-202-NYB-05-Sample-Final-ExamV2.pdf) | Collège John Abbott | Sans date dans le PDF | É, C | Questions 16 à 30 et corrigé. Solutions, équilibres, cinétique, oxydoréduction et propriétés colligatives. Comparer avec le plan de cours 202-SN2-RE. |
+| [Banque du département de chimie](https://departments.johnabbott.qc.ca/fr/departments/chemistry/) | Collège John Abbott | Plusieurs années | É, C | Examens de chimie générale et des solutions. Examens et séries corrigées de chimie organique 202-SNU-RE ou ancien code 202-DCP. |
 
 ### 3.4 Biologie et programme
+
+Les [fiches de pratique](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#biologie-cellulaire-évolution-et-écologie-0b01-et-0b02)
+décrivent une sélection de questions ouvertes en biologie. Le même
+fichier contient des activités originales en programmation scientifique,
+en intégration et en rédaction de laboratoire.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Grille de cheminement, Sciences de la nature](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2024/11/200.B0-et-100.B0-ScNature-2024-10-21.pdf) | Cégep Édouard-Montpetit | 2024 | L | Cours et préalables par session. |
 | [Descriptions des cours de biologie](https://www.brebeuf.qc.ca/collegial/wp-content/uploads/sites/2/2014/09/cours_-_biologie.pdf) | Collège Jean-de-Brébeuf | 2014 | L | Contenu de 101-NYA (Évolution et diversité du vivant). |
+| [La cellule animale](https://cellule.ccdmd.qc.ca/) | CCDMD et Collège de Maisonneuve | 2008 | É | En français. Animations et questions par thème, dont l’anatomie cellulaire, le transport, la mitose et la méiose. |
+| [Introduction à la biologie cellulaire et moléculaire](https://campus-ressources.gouv.qc.ca/pavillonren/item/3538) | Université d’Ottawa | 2023 | L | Manuel libre en français, indexé pour le collégial et l’université. Sert à contextualiser les exercices de biologie cellulaire. |
+| [Régulation du cycle cellulaire](https://www.biointeractive.org/classroom-resources/role-p53-cell-cycle) et [photosynthèse et stress salin](https://www.biointeractive.org/classroom-resources/salt-stress-impacts-photosynthesis-algae) | HHMI BioInteractive | Sans date affichée sur les pages | É | Figures de recherche, questions d’interprétation et guides. En anglais. Adaptation au 0B01 à partir de la tâche et de données fictives. |
+| [Dynamique des populations](https://www.biointeractive.org/classroom-resources/population-dynamics) et [consanguinité et populations insulaires](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | HHMI BioInteractive | Plusieurs années | É | Simulation de croissance et activité d’analyse de figures en anglais. Exercices à associer au 0B02. |
 
-### 3.5 Pistes à explorer
+### 3.5 Laboratoire
 
-1. Biologie (101-NYA) et chimie des solutions (202-NYB) : aucun examen
-   public en français trouvé pour l'instant.
-2. Calcul différentiel et intégral en français : chercher les pages des
-   départements de mathématique des cégeps francophones et les centres
-   d'aide en mathématiques.
-3. Examens de laboratoire : forme et consignes, pour
-   `collegial-sciences-nature-laboratoire`.
+Des [gabarits de révision de rapport](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#rédaction-dun-rapport-de-laboratoire)
+s’appuient sur des résultats, figures et protocoles fictifs.
+
+| Source | Auteur | Année | Contenu | Remarques |
+| --- | --- | --- | --- | --- |
+| [Le rapport de laboratoire](https://ameliofrancais.ccdmd.qc.ca/ressources/107/le-rapport-de-laboratoire) | CCDMD | Sans date confirmée | É | Exercices écrits, grille de révision et exemple commenté, en français. |
+| [Les gestes de la science](https://ccdmd.qc.ca/ressources/les-gestes-de-la-science/) | CCDMD et Collège Lionel-Groulx | Version 2.0 | L | Démonstrations d’instruments. Point de départ pour des activités de lecture de mesures et de justification du choix de matériel. |
+| [Guide de rédaction scientifique](https://departments.johnabbott.qc.ca/wp-content/uploads/2019/06/John-Abbott-College-Science-Style-Guide_revised-June-2018.pdf) | Collège John Abbott | 2018 | L | Exemples de figures, résultats, méthode et discussion, en anglais. |
+
+### 3.6 Pistes à explorer
+
+1. Chercher des examens complets en français pour la biologie, la chimie
+   des solutions et les calculs différentiel et intégral.
+2. Chercher des évaluations pratiques de laboratoire avec critères publics.
+   Les ressources ci-dessus couvrent surtout les gestes, la présentation et
+   l’interprétation des résultats.
+3. Ficher les séries et spécimens de chimie organique du Collège John
+   Abbott et les comparer à un plan de cours 202-SNU-RE.
 
 ## 4. Collégial, épreuve uniforme de français
 
@@ -188,3 +243,44 @@ compte des nuances de l’extrait.
 | Mathématique CST, TS et SN | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-mathematique-secondaire-deuxieme-cycle.md). Choisir une piste d'exploration, puis vérifier la séquence et l'année dans la PDA. |
 | Chimie | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-chimie-secondaire.md). Pratiquer l'interprétation de données de cinétique ou l'analyse documentaire d'un équilibre. |
 | Physique | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-physique-secondaire.md). Pratiquer l'analyse de données cinématiques ou l'interprétation d'un modèle d'énergie. |
+
+Le [cahier de rattrapage 201-015-RE du Collège Dawson](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-015-RE-Winter2025.pdf)
+a été vérifié le 6 décembre 2026. Ses [17 fiches de pratique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-révision-des-préalables)
+servent à revoir certains préalables de 5e secondaire selon la séquence.
+
+## 6. Collégial, autres exercices de formation générale
+
+Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
+couvrent le repérage et l'écriture en français, le raisonnement en
+philosophie, l'écoute en anglais langue seconde et la planification en
+éducation physique. Chaque fiche indique le type de source et le niveau
+de détail accessible. Liens vérifiés le 6 décembre 2026.
+
+| Source | Auteur | Contenu | Remarques |
+| --- | --- | --- | --- |
+| [Se préparer à l’épreuve uniforme de français](https://ccdmd.qc.ca/ressources/se-preparer-a-lepreuve-uniforme-de-francais/) | CCDMD | É, C | Capsules avec exercices corrigés et exemples d’analyse, de plan et de dissertation. |
+| [La Caverne](https://caverne.ccdmd.qc.ca/apropos.html) | CCDMD | É | Activités de philosophie pour schématiser et examiner un argument. |
+| [Learning Centre](https://ccdmd.qc.ca/ressources/learning-centre/) | CCDMD | L | Répertoire de matériel d’anglais, dont des activités de langue seconde. Sélectionner selon le niveau du cours. |
+
+## 7. De la 1re à la 3e secondaire
+
+Les [fiches de mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#1re-à-3e-secondaire-exemples-de-révision)
+décrivent six exemples résolus sélectionnés dans deux aide-mémoire
+d'Alloprof. Les liens vers les deux niveaux figurent avec les fiches.
+Liens vérifiés le 6 décembre 2026.
+
+## 8. Autres exercices au secondaire
+
+Les [gabarits de pratique par matière](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md)
+couvrent plusieurs années et distinguent les activités publiques des
+gabarits originaux fondés sur une démarche ou une compétence. Liens
+vérifiés le 6 décembre 2026.
+
+| Source | Niveau et discipline | Contenu |
+| --- | --- | --- |
+| [Argumentation express](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/argumentation-express-activite-d-apprentissage-z0432) et [60 secondes pour convaincre](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/sae-60-secondes-pour-convaincre-z0136/) | Français, 4e et 5e | É. Situations d’argumentation orale avec cahier d’élève. |
+| [Répondre à des questions en lecture](https://www.alloprof.qc.ca/fr/eleves/bv/francais/trucs-pour-repondre-a-des-questions-selon-les-qu-f1682) et [Response Process](https://www.alloprof.qc.ca/fr/eleves/bv/anglais/response-process-a2620) | Français et anglais, langue seconde | L. Démarches de lecture et de réponse qui servent à des gabarits de pratique. |
+| [Classification de territoires](https://www.recitus.qc.ca/ressources/secondaire/publication/territoire-urbain-region-agricole) et [ligne du temps](https://www.recitus.qc.ca/ressources/secondaire/publication/situer-dans-le-temps-evenement) | Géographie 1re et 2e, histoire 1re à 4e | É. Observation de traces d’occupation et classement chronologique. |
+| [Dossiers d’histoire et de géographie](https://documents.recitus.qc.ca/dossiers) et [recherche et veille médiatique](https://www.recitus.qc.ca/ressources/secondaire/publication/recherche-et-veille-mediatique) | Histoire, 3e et 4e. Monde contemporain, 5e | É. Analyse documentaire et comparaison de sources. Utiliser les dossiers publics sans connexion. |
+| [Établir son budget personnel](https://www.recitus.qc.ca/ressources/secondaire/publication/budget) et [enseigner Culture et citoyenneté québécoise](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/enseigner-le-cours-de-culture-et-citoyennete-quebecoise-au-secondaire-z0227) | Éducation financière, 5e. Culture et citoyenneté québécoise, secondaire | É pour le budget et L pour le guide d’accompagnement. |
+| [Outils pour apprécier au secondaire](https://www.recitarts.ca/fr/ressources/dossier-4-arts-competence-apprecier/article/outils-pour-apprecier-au-secondaire) et [programme d’éducation physique et à la santé](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-education-physique-secondaire-deuxieme-cycle.pdf#page=23) | Arts et éducation physique, secondaire | L. Démarche d’appréciation en arts et compétence de planification en éducation physique. |

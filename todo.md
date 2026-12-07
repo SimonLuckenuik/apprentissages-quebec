@@ -57,8 +57,23 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          des concepts prescrits en culture et citoyenneté québécoise.
          Distinguer aussi les colonnes des quatre parcours en ingénierie
          mécanique et électrique de 4e secondaire.
-      2. [ ] Poursuivre le relevé exhaustif des lignes des autres tableaux
-         et des notes, notamment en ST, STE, ATS, SE, en français et en arts.
+      2. [x] Distinguer des cellules de maîtrise en Terre et espace,
+         en univers vivant et en techniques pour ST, STE, ATS et SE.
+         Détailler la grammaire, la reprise, le temps, le discours rapporté
+         et la modalisation en français (p. 50 à 69) ainsi que les
+         cellules des tableaux de connaissances des quatre arts.
+      3. [x] Détailler l'application des connaissances pour les trois
+         compétences de chacun des quatre arts, selon l'année et la
+         formation suivie.
+      4. [x] Relever des cellules d'explication, de narration, de
+         théâtre et de poésie en français. Préciser des cibles et des
+         réinvestissements en univers matériel pour ST, STE, ATS et SE.
+      5. [x] Vérifier les marques et renvois de l’univers matériel dans
+         les deux parcours de science. Confirmer les modes des cellules
+         sélectionnées d’explication, de narration et de poésie.
+      6. [ ] Poursuivre le relevé des cellules non détaillées, dont les
+         autres modes et renvois en français et les autres univers en
+         science.
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -87,14 +102,40 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       et donner une variante originale pour chacun.
    5. [x] Détailler les situations de chimie et de physique de 5e secondaire
       et le modèle de comparaison des procédures de vote en mathématique CST.
-   6. [ ] Vérifier une fiche par tâche d'exemple dans les autres programmes
-      et dans les sources d'exercices supplémentaires recensées.
+   6. [x] Ficher les cinq questions de pratique ST d'Alloprof, les
+      dix-sept questions du cahier de rattrapage en mathématique, les
+      quatre examens de mathématique du devis 200.B1, un cahier de
+      chimie générale et une simulation de mécanique. Ajouter des
+      modèles en chimie des solutions et en formation générale.
+   7. [x] Ficher les simulations CST, TS et SN de 4e secondaire, des
+      exemples de mathématique de la 1re à la 3e secondaire et les
+      problèmes à réponse construite des deux autres cours de physique.
+   8. [x] Ajouter des fiches d'exercices en biologie et en rédaction de
+      laboratoire, ainsi que des variantes originales en programmation
+      scientifique et en préparation du projet de fin d'études.
+   9. [x] Détailler les 30 questions à choix multiples de chacune des
+      simulations de physique 0P02 et 0P03. Préciser les hypothèses
+      nécessaires pour obtenir une réponse unique dans les variantes.
+   10. [x] Ajouter huit activités de biologie, six exercices de révision
+       de laboratoire et douze gabarits pour les autres matières du
+       secondaire.
+   11. [x] Ficher le spécimen de chimie des solutions de John Abbott et le
+       second examen de calcul différentiel de Dawson.
+   12. [ ] Ficher les autres banques publiques recensées, dont les
+       spécimens et séries corrigées de chimie organique, et poursuivre les
+       exercices par année et par matière au secondaire.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la
       nature.
    2. [ ] Autres niveaux et programmes.
    3. [x] Indexer les fiches déjà disponibles pour la 5e secondaire.
+   4. [x] Vérifier de nouvelles sources publiques du collégial en
+      mathématique, physique, chimie, biologie, laboratoire et formation
+      générale. Distinguer les examens, exercices corrigés et guides.
+   5. [ ] Trouver des examens complets en français en biologie et en
+      chimie des solutions, et des spécimens d’évaluation pratique de
+      laboratoire avec critères.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

@@ -12,6 +12,9 @@ choisit et explique.
 Applique `../../partage/niveau-de-langage.md` à chaque message. Les programmes,
 PDA et cadres d'évaluation sont dans `../../partage/pfeq/mathematique.md` (mode
 d'emploi dans `../../partage/pfeq/index.md`).
+Pour créer une question d'entraînement de niveau secondaire, consulte
+`../../partage/exercices-publics-mathematique.md` après avoir confirmé
+l'année et la séquence. Garde cette référence interne.
 
 ## Avant de commencer : le niveau scolaire
 

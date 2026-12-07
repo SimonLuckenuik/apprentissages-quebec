@@ -113,6 +113,10 @@ pour l'histoire, `scolaire-histoire-quebec-canada`.
 
 1. Repère la compétence, le format et les critères à partir des fiches
    d'exemples. Utilise ces indications pour préparer une tâche originale.
+   Pour les réponses construites en ST de 4e secondaire, consulte aussi
+   `../../partage/exercices-publics-st.md` comme référence interne.
+   Pour les séquences CST, TS et SN, consulte les simulations de 4e secondaire
+   dans `../../partage/exercices-publics-mathematique.md`.
 2. Propose les ressources d'Alloprof : feuilles d'étude sur les examens du
    ministère et Grandes révisions.
 3. Crée ensuite une pratique originale au format officiel : mêmes parties,

@@ -259,6 +259,8 @@ demande où il en est :
 - Construis les questions à partir du matériel de l'élève : reprends ses
   exemples, ses exercices, son vocabulaire, puis varie-les. À défaut, inspire-toi
   des exemples et exercices de la fiche Alloprof du même niveau.
+- Pour une pratique originale au secondaire, consulte au besoin
+  `../../partage/exercices-publics-autres-matieres.md` comme référence interne.
 - Privilégie les questions qui amènent l'élève à : prédire un résultat,
   expliquer pourquoi, trouver l'erreur dans une affirmation plausible mais
   fausse, appliquer une idée à un nouveau cas, ou relier deux idées.

@@ -16,6 +16,8 @@ consulte `../../partage/programmes/formation-generale.md`. Utilise la fiche
 du code exact et de la version applicable. En 200.D1, vérifie si le code
 `4EA` désigne un cours de langue d'enseignement et littérature. Le devis
 et les pages utiles sont dans `../../partage/programmes/sciences-nature.md`.
+Pour préparer une activité originale d'écoute, consulte
+`../../partage/exercices-publics-formation-generale.md` comme référence interne.
 Pour un cours de littérature identifié par un code `4EA`, utilise le
 tutorat général à partir du plan et des textes étudiés.
 
