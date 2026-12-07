@@ -131,6 +131,20 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    15. [ ] Ficher les autres banques publiques recensées en mathématique
        et en physique. Poursuivre les exercices par année et par matière
        au secondaire.
+   16. [ ] Convertir en fiches les banques vérifiées le 7 décembre 2026
+       (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
+       Le relevé local des pages et des figures est prêt.
+       1. [ ] Collège Mérici : 30 examens de physique en français,
+          477 questions (mécanique 245, électricité et magnétisme 232).
+       2. [ ] Collège John Abbott : spécimens de physique SN1, SN2, SN3 et
+          NYB (102 questions) et version française SF2 (17 questions).
+       3. [ ] Collège Vanier : test 1 et examen final de calcul
+          différentiel (21 questions, solutions manuscrites).
+       4. [ ] Collège Dawson : neuf examens de mathématique absents des
+          fiches (140 questions) et trois spécimens de chimie de Sciences
+          de la nature (42 questions).
+       5. [ ] Relever la numérotation des séries de physique de John
+          Abbott avant de les ficher.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la
@@ -142,7 +156,13 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       générale. Distinguer les examens, exercices corrigés et guides.
    5. [ ] Trouver des examens complets en français en biologie et en
       chimie des solutions, et des spécimens d’évaluation pratique de
-      laboratoire avec critères.
+      laboratoire avec critères. Recherche du 7 décembre 2026 sans
+      résultat public; spécimens en anglais de Dawson pour la chimie.
+   6. [x] Vérifier et récupérer localement les banques de physique
+      (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
+      chimie (Dawson), avec pages, questions et corrigés.
+   7. [ ] Vérifier la session et le code des spécimens sans date de
+      John Abbott et de Dawson auprès des départements.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

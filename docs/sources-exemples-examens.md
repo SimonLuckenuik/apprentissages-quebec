@@ -129,7 +129,7 @@ sont couverts. Les pages et les points publiés figurent dans les fiches.
 | [Archives d'examens du Collège John Abbott](https://www.math.mcgill.ca/rags/jacarc/oldexams.html) | Collège John Abbott, hébergé par McGill | 1997 à 2018 | É, parfois C | En anglais. Examens de calcul et d'algèbre linéaire par année. |
 | [Examen final 201-NYA, mai 2007](https://www.math.mcgill.ca/rags/jacarc/exam07/nya071.pdf) | Collège John Abbott | 2007 | É, C | Réponses à la fin. |
 | [Examen final 201-NYB, hiver 2001](https://www.math.mcgill.ca/rags/jacarc/exam01/NYB-01-1.pdf) | Collège John Abbott | 2001 | É, C | Calcul intégral. Réponses sur la même page. |
-| [Calcul I, automne 2021 : tests et solutions](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/) | Collège Vanier, page d'un enseignant | 2021 | É, C | En anglais. Deux tests de 201-NYA, chacun avec sa solution. Lien vérifié le 6 décembre 2026. |
+| [Calcul I, automne 2021 : tests et solutions](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/) | Collège Vanier, page d'un enseignant | 2021 | É, C | En anglais. Test 1 et examen final de 201-NYA-05, chacun avec des solutions manuscrites. Détail à la section 3.6.3. Lien vérifié le 7 décembre 2026. |
 | [Examen intra MTH1101 avec solutions](https://www.quiz.aep.polymtl.ca/fichiers_quiz/MTH1101_Intra1_A2014_QS.pdf) | Association des étudiants de Polytechnique | 2014 | É, C | Niveau universitaire de 1re année, en français. Suites et séries. Utile comme modèle de rédaction en français. |
 
 ### 3.2 Physique
@@ -144,16 +144,18 @@ Il indique les hypothèses à fixer quand un énoncé public se prête à
 plusieurs réponses.
 
 Les [spécimens et solutions du département de physique du Collège John Abbott](https://departments.johnabbott.qc.ca/departments/physics/)
-constituent une autre banque, en anglais. Vérifie le code du cours et la
-présence d’un corrigé pour le fichier retenu.
+constituent une autre banque, en anglais, avec une version française du
+spécimen d'électricité et magnétisme. Les fichiers sont publiés sur la
+[page des documents partagés du département](https://department-files.ephysics.ca/).
+Inventaire à la section 3.6.2.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Physique NYA de Simon Vézina : notes, exercices, révisions et solutions](https://physique.cmaisonneuve.qc.ca/svezina/nya/nya.html) | Collège de Maisonneuve | à jour | É, C | Mécanique, en français. Très complet. |
 | [Physique NYB de Simon Vézina](https://physique.cmaisonneuve.qc.ca/svezina/nyb/nyb.html) | Collège de Maisonneuve | à jour | É, C | Électricité et magnétisme, en français. |
 | [CourseGen, banque de questions de physique](https://github.com/JoMeloche/cours_cegep_physique/tree/main/questions) | Dépôt d'un enseignant de cégep | 2026 | É, C | En français. Environ 3 500 fichiers de questions pour 203-SN1-RE, 203-SN2-RE et 203-SN3-RE, avec gabarits d'examens et solutions générées. Licence MIT. Dépôt créé en novembre 2026 : vérifie l'exactitude de chaque question avant usage. Lien vérifié le 6 décembre 2026. |
-| [Mécanique : examens et solutions](https://www.physique.merici.ca/mecanique/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions des exercices de chaque chapitre. La meilleure source trouvée pour la forme des examens de physique au cégep en français. Lien vérifié le 6 décembre 2026. |
-| [Électricité et magnétisme : examens et solutions](https://www.physique.merici.ca/electricite/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions de chaque chapitre. Lien vérifié le 6 décembre 2026. |
+| [Mécanique : examens et solutions](https://www.physique.merici.ca/mecanique/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions des exercices de chaque chapitre. La meilleure source trouvée pour la forme des examens de physique au cégep en français. Inventaire des 15 examens à la section 3.6.1. Lien vérifié le 7 décembre 2026. |
+| [Électricité et magnétisme : examens et solutions](https://www.physique.merici.ca/electricite/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions de chaque chapitre. Inventaire des 15 examens à la section 3.6.1. Lien vérifié le 7 décembre 2026. |
 | [Synthèse de révision NYA, profil sciences pures](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Synthese_NYA_Revision_Pure.pdf) | Collège de Maisonneuve | Sans date confirmée | L | Tableau de stratégies de résolution et de formules, en français. |
 | [Devoir NYA, une cloueuse pneumatique](https://physique.cmaisonneuve.qc.ca/svezina/nya/devoir_nya/NYA_Devoir-Chap_3.10-Une_cloueuse_pneumatique.pdf) | Collège de Maisonneuve | récent | É | Exemple de problème en contexte. |
 | [Révision de secondaire 5 pour la physique NYA](https://physique.cmaisonneuve.qc.ca/svezina/nya/note_nya/Physique_NYA-Revision_de_secondaire_5.pdf) | Collège de Maisonneuve | récent | É | Préalables mathématiques. Utile pour le passage du secondaire au cégep. |
@@ -220,7 +222,138 @@ s’appuient sur des résultats, figures et protocoles fictifs.
 | [Les gestes de la science](https://ccdmd.qc.ca/ressources/les-gestes-de-la-science/) | CCDMD et Collège Lionel-Groulx | Version 2.0 | L | Démonstrations d’instruments. Point de départ pour des activités de lecture de mesures et de justification du choix de matériel. |
 | [Guide de rédaction scientifique](https://departments.johnabbott.qc.ca/wp-content/uploads/2019/06/John-Abbott-College-Science-Style-Guide_revised-June-2018.pdf) | Collège John Abbott | 2018 | L | Exemples de figures, résultats, méthode et discussion, en anglais. |
 
-### 3.6 Pistes à explorer
+### 3.6 Banques vérifiées le 7 décembre 2026
+
+Chaque lien ci-dessous a été ouvert sur le site de l'établissement ou de
+l'auteur le 7 décembre 2026 : réponse 200, PDF public sans connexion,
+contenu conforme au titre. Les PDF et le texte extrait sont conservés
+localement dans `documents-officiels/pdf/exemples-examens/` et
+`documents-officiels/texte/exemples-examens/`, ignorés par git. Le relevé
+local `releve-conversion.md` du même dossier donne, pour chaque question
+principale, sa page et la présence d'une figure ou d'un tableau à vérifier
+sur la page du PDF avant la conversion.
+
+Types : **examen** (examen complet réellement donné), **spécimen**
+(examen de pratique publié par le département), **série** (exercices),
+**réponses** (réponses finales seulement), **corrigé** (démarche
+détaillée), **guide** (révision ou méthode sans questions notées).
+
+État de la conversion : **à convertir** (relevé fait, aucune fiche),
+**fiches existantes** (déjà couvert par un fichier `partage/`).
+
+#### 3.6.1 Collège Mérici, physique
+
+En français. Tous les examens sont de la session d'hiver (l'en-tête de
+l'examen 3 de mécanique de 2024 n'indique pas la session). Les PDF ne
+donnent pas de code de cours : la mécanique correspond par son contenu à
+l'objectif 0P01 et l'électricité et magnétisme au 0P02, sans correspondance
+officielle vérifiable. Type : examen avec réponses finales des problèmes,
+écrites sous chaque énoncé. Les choix multiples n'ont pas de clé, sauf
+l'examen 1 de mécanique de 2026. Les examens 1 et 2 comptent 8 à
+10 questions à choix multiples et 3 ou 4 problèmes; l'examen 3, 14 ou 15
+questions à choix multiples et 5 ou 6 problèmes. Environ 80 % des
+questions dépendent d'une figure ou d'un graphique. État : à convertir.
+
+| Examen | Liens directs, pages et questions principales | Total |
+| --- | --- | ---: |
+| Mécanique, examen 1 (15 %) | [2022](https://www.physique.merici.ca/mecanique/Ex1mec-2022.pdf) : 6 p., 14 q., [2023](https://www.physique.merici.ca/mecanique/Ex1mec-2023.pdf) : 6 p., 14 q., [2024](https://www.physique.merici.ca/mecanique/Ex1mec-2024.pdf) : 6 p., 14 q., [2025](https://www.physique.merici.ca/mecanique/Ex1mec-2025.pdf) : 6 p., 14 q., [2026](https://www.physique.merici.ca/mecanique/Ex1mec-2026.pdf) : 7 p., 14 q. | 70 |
+| Mécanique, examen 2 (15 %) | [2022](https://www.physique.merici.ca/mecanique/Ex2mec-2022.pdf) : 5 p., 14 q., [2023](https://www.physique.merici.ca/mecanique/Ex2mec-2023.pdf) : 6 p., 14 q., [2024](https://www.physique.merici.ca/mecanique/Ex2mec-2024.pdf) : 6 p., 14 q., [2025](https://www.physique.merici.ca/mecanique/Ex2mec-2025.pdf) : 5 p., 14 q., [2026](https://www.physique.merici.ca/mecanique/Ex2mec-2026.pdf) : 6 p., 14 q. | 70 |
+| Mécanique, examen 3 (40 %) | [2022](https://www.physique.merici.ca/mecanique/Ex3mec-2022.pdf) : 8 p., 21 q., [2023](https://www.physique.merici.ca/mecanique/Ex3mec-2023.pdf) : 9 p., 21 q., [2024](https://www.physique.merici.ca/mecanique/Ex3mec-2024.pdf) : 9 p., 21 q., [2025](https://www.physique.merici.ca/mecanique/Ex3mec-2025.pdf) : 9 p., 21 q., [2026](https://www.physique.merici.ca/mecanique/Ex3mec-2026.pdf) : 8 p., 21 q. | 105 |
+| Électricité et magnétisme, examen 1 (15 %) | [2022](https://www.physique.merici.ca/electricite/Ex1em-2022.pdf) : 5 p., 11 q., [2023](https://www.physique.merici.ca/electricite/Ex1em-2023.pdf) : 6 p., 11 q., [2024](https://www.physique.merici.ca/electricite/Ex1em-2024.pdf) : 6 p., 12 q., [2025](https://www.physique.merici.ca/electricite/Ex1em-2025.pdf) : 6 p., 14 q., [2026](https://www.physique.merici.ca/electricite/Ex1em-2026.pdf) : 6 p., 14 q. | 62 |
+| Électricité et magnétisme, examen 2 (15 %) | [2022](https://www.physique.merici.ca/electricite/Ex2em-2022.pdf) : 5 p., 14 q., [2023](https://www.physique.merici.ca/electricite/Ex2em-2023.pdf) : 5 p., 14 q., [2024](https://www.physique.merici.ca/electricite/Ex2em-2024.pdf) : 5 p., 14 q., [2025](https://www.physique.merici.ca/electricite/Ex2em-2025.pdf) : 6 p., 14 q., [2026](https://www.physique.merici.ca/electricite/Ex2em-2026.pdf) : 6 p., 14 q. | 70 |
+| Électricité et magnétisme, examen 3 (40 %) | [2022](https://www.physique.merici.ca/electricite/Ex3em-2022.pdf) : 8 p., 20 q., [2023](https://www.physique.merici.ca/electricite/Ex3em-2023.pdf) : 8 p., 19 q., [2024](https://www.physique.merici.ca/electricite/Ex3em-2024.pdf) : 8 p., 19 q., [2025](https://www.physique.merici.ca/electricite/Ex3em-2025.pdf) : 8 p., 21 q., [2026](https://www.physique.merici.ca/electricite/Ex3em-2026.pdf) : 8 p., 21 q. | 100 |
+
+Total : 477 questions principales (mécanique 245, électricité et
+magnétisme 232). Remarque : dans l'examen 1 de mécanique de 2026, la
+réponse du problème 13 est étiquetée e) au lieu de d). Les séries
+d'exercices par chapitre et leurs solutions (`chap1mec.pdf` et
+`chap1mecsol.pdf`, etc.) sont listées sur les mêmes pages, mais n'ont pas
+été récupérées.
+
+#### 3.6.2 Collège John Abbott, physique
+
+Fichiers de la [page des documents partagés](https://department-files.ephysics.ca/),
+mise à jour de 2023 à 2026 selon le fichier. En anglais, sauf le spécimen
+SF2. Les codes 203-SN1-RE, 203-SN2-RE et 203-SN3-RE couvrent la mécanique,
+l'électricité et magnétisme et les ondes et physique moderne (0P01 à 0P03).
+Le spécimen NYB porte l'ancien code; le nom du fichier le rattache aux
+notes de SN2, mais aucune correspondance officielle n'est indiquée.
+Aucune session n'est inscrite dans les spécimens.
+
+| Document | Type | Pages | Questions principales | Corrigé | État |
+| --- | --- | ---: | --- | --- | --- |
+| [Spécimen SN1](https://department-files.ephysics.ca/files/sample-final-exams/sn1/physicssn1samplefinalexam.pdf) et [réponses](https://department-files.ephysics.ca/files/sample-final-exams/sn1/physicssn1samplefinalexamanswers.pdf) | Spécimen | 12 et 2 | 16 choix multiples et 10 problèmes (80 points) | Réponses finales et quelques explications. Les parties 1 b), 1 d) et 5 a), à dessiner, sont vides. | À convertir |
+| [Spécimen SN2, automne 2026](https://department-files.ephysics.ca/files/sample-final-exams/sn2/f26sn2samplefinal.pdf) | Spécimen | 10 | 17 | Corrigé commun avec SF2 | À convertir |
+| [Spécimen SF2, automne 2026, en français](https://department-files.ephysics.ca/files/sample-final-exams/sf2/f26sf2samplefinal.pdf) | Spécimen | 10 | 17, même structure que SN2 | [Réponses SN2 et SF2](https://department-files.ephysics.ca/files/sample-final-exams/sn2/f26sn2sf2sampleslns.pdf), 2 p., avec les éléments attendus des explications. Sans 7 B, 7 C ni 8 A. | À convertir |
+| [Spécimen SN3](https://department-files.ephysics.ca/files/sample-final-exams/sn3/physicssn3samplefinalexam.pdf) et [réponses](https://department-files.ephysics.ca/files/sample-final-exams/sn3/physicssn3samplefinalexamanswers.pdf) | Spécimen | 15 et 2 | 20 choix multiples et 10 problèmes, certains au choix (A ou B) | Réponses finales. 6 A c) vide. | À convertir |
+| [Spécimen NYB](https://department-files.ephysics.ca/files/sample-final-exams/nyb/physicsnybsamplefinalexamsn2notes.pdf) et [réponses](https://department-files.ephysics.ca/files/sample-final-exams/nyb/physicsnybsamplefinalexamanswers.pdf) | Spécimen | 16 et 2 | 20 choix multiples (20 points) et 9 problèmes (80 points) | Réponses finales. 7 B vide; 9 A ne donne que ii). | À convertir |
+| Solutions des séries SN1 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps1solutions.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps7solutions.pdf)) | Série et corrigé | 10 à 26 par série | Numérotation irrégulière, à relever | Corrigé détaillé | À relever |
+| Solutions des séries SN2 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol1.pdf) à [série 6](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol6.pdf)) et problèmes supplémentaires ([1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp1sol.pdf), [2](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp2sol.pdf), [3](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp3sol.pdf)) | Série et corrigé | 5 à 13 par série | Problèmes supplémentaires : 7, 6 et 12. Séries : questions conceptuelles et problèmes, à relever | Corrigé détaillé | À relever |
+| Solutions des séries SN3 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol1.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol7.pdf)) et [réponses des problèmes supplémentaires](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/supplementary/sn3suppproblemsanswers.pdf) | Série, corrigé et réponses | 5 à 13 par série | À relever | Corrigé détaillé; réponses seulement pour les problèmes supplémentaires | À relever |
+| [Guide de rédaction des rapports de laboratoire](https://department-files.ephysics.ca/files/links/physics-lab-report-guide.pdf) et [guide des incertitudes](https://department-files.ephysics.ca/files/links/physics-lab-guide-to-uncertainty.pdf) | Guide | 14 et 7 | Aucune | Sans grille de correction | Modèle pour les fiches de laboratoire |
+
+Total des spécimens : 102 questions principales distinctes, plus les 17
+questions de la version française SF2.
+
+#### 3.6.3 Collège Vanier, calcul différentiel
+
+[Page de l'enseignant](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/),
+201-NYA-05, automne 2021, en anglais. Le calcul différentiel correspond par
+son contenu à l'objectif 0M02; le code 201-NYA n'a pas de correspondance
+officielle vérifiée.
+
+| Document | Type | Pages | Questions principales | Corrigé | État |
+| --- | --- | ---: | --- | --- | --- |
+| [Test 1, 21 octobre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1.pdf) | Examen | 9 | 8 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1-sol.pdf), 9 p. (scan) | À convertir |
+| [Examen final, 23 décembre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2.pdf) | Examen | 24 | 13 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2-sol.pdf), 19 p. (scan) | À convertir |
+
+Remarque : le fichier `test2.pdf` est l'examen final, et non un second
+test. Le plan de cours de la même page contient l'adresse de
+l'enseignant : ne pas la reprendre.
+
+#### 3.6.4 Collège Dawson, mathématique
+
+Examens de la [page des examens finaux antérieurs](https://www.dawsoncollege.qc.ca/mathematics/previous-final-exams/)
+absents des fiches. En anglais. Les en-têtes nomment les cours :
+201-SN2-RE (calcul différentiel), 201-SN3-RE (calcul intégral) et
+201-SN4-RE (algèbre linéaire), ainsi que Calculus I, Calculus II et
+Linear Algebra pour les anciens codes 201-NYA, 201-NYB et 201-NYC. La
+correspondance des anciens codes avec les nouveaux se déduit seulement de
+ces titres.
+
+| Document | Session | Pages | Questions principales | Corrigé | État |
+| --- | --- | ---: | ---: | --- | --- |
+| [201-SN2-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN2-RE-Winter2025.pdf) | Hiver 2025 | 11 | 15 | Solutions manuscrites superposées à l'énoncé | À convertir |
+| [201-SN3-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN3-RE-Winter2025.pdf) | Hiver 2025 | 16 | 15 | Aucun | À convertir |
+| [201-SN4-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN4-RE-Fall2025.pdf) | Automne 2025 | 15 | 16 | Aucun | À convertir |
+| [201-NYA-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-Science-Fall2023.pdf) | Automne 2023 | 19 | 14 | Solutions manuscrites (scan) | À convertir |
+| [201-NYB-05, Science, version A](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-Science-Winter-2022.pdf) | Hiver 2022 | 19 | 14 | Aucun | À convertir |
+| [201-NYB-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-winter2023.pdf) | Hiver 2023 | 6 | 19 | Réponses finales sous chaque question | À convertir |
+| [201-NYC-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-Winter2025.pdf) | Hiver 2025 | 3 | 19 | Réponses finales à la p. 3 | À convertir |
+| [201-NYC-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-science-Fall2023.pdf) | Automne 2023 | 4 | 10 | Réponses manuscrites à la p. 4 | À convertir |
+| [201-SNC-DW, calcul à plusieurs variables](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SNC-DW-Fall2025.pdf) | Automne 2025 | 20 | 18 | Solutions manuscrites (scan) | À convertir. Cours hors des quatre objectifs obligatoires : vérifier le plan de cours. |
+
+Total : 140 questions principales. Doublons évités : les examens
+201-SN1-RE (automne 2025), 201-SN2-RE (hiver 2026 et automne 2024,
+final A), 201-SN3-RE (hiver 2026) et 201-SN4-RE (hiver 2026) ont déjà
+leurs fiches. Les autres examens de la page relèvent d'autres programmes
+(sciences humaines, mise à niveau du secondaire, techniques).
+
+#### 3.6.5 Collège Dawson, chimie
+
+[Page des examens de pratique du département de chimie](https://www.dawsoncollege.qc.ca/chemistry/previous-final-exams/).
+Spécimens en anglais, sans date. Chaque document précise que l'examen
+réel comprend ou peut comprendre une question sur le travail de
+laboratoire, absente du spécimen.
+
+| Document | Pages | Questions principales | Corrigé | État |
+| --- | ---: | ---: | --- | --- |
+| [Chimie générale 202-SN1-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN1-RE-Practice-Final-Exam.pdf) | 22 | 15 | Clé de réponses aux p. 20 à 22 | À convertir |
+| [Chimie des solutions 202-SN2-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN2-RE-Practice-Final-Exam.pdf) | 19 | 13 | Clé de réponses aux p. 17 à 19 | À convertir |
+| [Chimie organique 202-SNU-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Practice-Final-Exam.pdf) | 16 | 14 | [Clé distincte](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Answer-Key.pdf), 8 p. | À convertir |
+| [Mise à niveau, chimie de 5e secondaire 202-001-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-001-RE-Practice-Final-Exam.pdf) | 24 | 32 | Clé de réponses à partir de la p. 20 | Hors Sciences de la nature. Utile pour les préalables de chimie. |
+
+### 3.7 Pistes à explorer
 
 1. Chercher des examens complets en français pour la biologie et la chimie
    des solutions. Recherches du 6 décembre 2026 sans résultat : centres
@@ -234,10 +367,21 @@ s’appuient sur des résultats, figures et protocoles fictifs.
    2026 : les organisations GitHub des cégeps publient surtout des cours
    d'informatique. En formation générale et en Sciences de la nature, seuls
    des dépôts de mathématique et de physique ont été trouvés, aucun en
-   chimie, biologie, français, philosophie ni anglais.
+   chimie, biologie, français, philosophie ni anglais. Recherche du
+   7 décembre 2026 : aucun examen complet en français de biologie ni de
+   chimie des solutions publié par un cégep. Les résultats en français
+   viennent de sites de partage exclus (règle 5), de cours universitaires
+   hors Québec ou de plans de cours sans questions. La banque de chimie de
+   Dawson (section 3.6.5) comble le manque en anglais pour 202-SN2-RE.
+   La page des examens antérieurs de biologie de Dawson n'existe pas
+   (réponse 404).
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
-   l’interprétation des résultats.
+   l’interprétation des résultats. Recherche du 7 décembre 2026 : aucune
+   évaluation pratique de cégep avec grille publique. Les grilles trouvées
+   visent le volet pratique de chimie de 5e secondaire. Les guides de
+   laboratoire de physique de John Abbott (section 3.6.2) n'ont pas de
+   grille de correction.
 3. Comparer les fiches des séries et examens de chimie organique à un
    plan de cours 202-SNU-RE avant de choisir les thèmes d’une pratique.
 
