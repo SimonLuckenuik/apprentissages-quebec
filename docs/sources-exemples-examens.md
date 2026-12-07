@@ -42,6 +42,7 @@ cahiers de pratique.
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Simulation d'examen du ministère, 4e secondaire CST, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1535-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%204-CST%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Cahier sur 56 points. |
+| [Simulation d'examen du ministère, 4e secondaire CST, corrigé](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1535-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%204-CST%20%5BCorrige%CC%81%5D.pdf) | Alloprof | 2026 | C | Corrigé du cahier CST, par section. Lien vérifié le 6 décembre 2026. |
 | [Page de la simulation CST](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/examen-du-ministere-mathematiques-secondaire-4-cst-m1535) | Alloprof | 2026 | É, C | Liens vers le cahier et le corrigé. |
 | [Simulation d'examen du ministère, 4e secondaire TS, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1561-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-TS%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence TS. |
 | [Simulation d'examen du ministère, 4e secondaire SN, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1590-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-SN%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence SN. |
@@ -60,6 +61,7 @@ cahiers de pratique.
 | [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
 | [Guide de préparation, science et technologie 4e secondaire](https://www.cssdd.gouv.qc.ca/wp-content/uploads/2022/07/Science-ST4e-secondaire-Guide-de-prepration.docx.pdf) | Centre de services scolaire des Découvreurs | 2022 | L | Notions à revoir pour la reprise d'été. Lien vérifié le 6 décembre 2026. |
 | [Situation d'apprentissage « Des sacs compostables, vraiment? »](https://campus.recit.qc.ca/mod/resource/view.php?id=31721) | RÉCIT MST | Sans date confirmée | É | Science et technologie, 4e secondaire, 59 pages. Licence CC BY-NC-SA 4.0 : adaptation permise en citant l'auteur, sans usage commercial. Lien vérifié le 6 décembre 2026. |
+| [CourseGen, questions de science de 4e secondaire](https://github.com/JoMeloche/cours_cegep_physique/tree/main/questions/MAN-SEC4) | Dépôt d'un enseignant | 2026 | É, C | En français. Plus de 500 fichiers : propriétés de la matière, chimie, biologie, en questions à développement et conceptuelles. Licence MIT. Vérifie l'exactitude et l'arrimage à la PDA de ST et d'ATS. Lien vérifié le 6 décembre 2026. |
 | [Campus RÉCIT](https://campus.recit.qc.ca/) | Service national du RÉCIT | À jour | É | Situations d'apprentissage et d'évaluation, tests diagnostiques. Licence à vérifier pour chaque ressource. |
 
 ### 2.3 Histoire du Québec et du Canada
@@ -69,9 +71,22 @@ cahiers de pratique.
 | [Feuille d'étude sur l'examen du ministère d'histoire](https://cms.alloprof.qc.ca/sites/default/files/2024-06/ih0011-feuille-etude-examen-ministere-histoire.pdf) | Alloprof | 2024 | L | Sections de l'épreuve, usage du dossier documentaire. |
 | [Guide à l'intention des parents, histoire 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide-parents-HQC-4e-Sec.pdf) | Ministère | 2025 | É | Exemples de documents et de questions, avec les grilles de B et C. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-hqc-4e-sec.md). |
 | [Situation d'apprentissage, la période des référendums, cahier de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2024-08/SAE%CC%81_histoire%20sec.%204%20-%20La%20periode%20des%20referendums_Cahier%20enseignant.pdf) | Alloprof | 2024 | É, C | Tâches sur documents avec réponses attendues. Lien vérifié le 6 décembre 2026. |
+| [La période des référendums : dossier documentaire](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-dossier.pdf), [questionnaire](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-questionnaire.pdf) et [cahier de l'élève corrigé](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-eleve-corrige.pdf) | Alloprof | 2024 | É, C | Les autres pièces de la même situation : un modèle complet de dossier documentaire et de questions, avec les réponses. Liens vérifiés le 6 décembre 2026. |
 | [Activité, la deuxième phase d'industrialisation au Canada, guide de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2025-08/iz0297%20-%20La%20deuxie%CC%80me%20phase%20d%E2%80%99industrialisation%20au%20Canada_enseignant.pdf) | Alloprof | 2025 | É, C | Déroulement et réponses. Lien vérifié le 6 décembre 2026. |
 
-### 2.4 Pistes à explorer
+### 2.4 Autres matières de 4e secondaire
+
+| Source | Auteur | Année | Contenu | Remarques |
+| --- | --- | --- | --- | --- |
+| [Trousse pédagogique de 4e secondaire, semaine du 11 mai 2020](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/4e-secondaire-2020-05-11-bonifi%C3%A9e.pdf) | Site d’une école, Centre de services scolaire des Patriotes | 2020 | É | Français, lecture : extraits de nouvelles et questions de compréhension, sans corrigé. Autres semaines sur le même site. Lien vérifié le 6 décembre 2026. |
+| [Culture et citoyenneté québécoise : trousse du secondaire](https://ccq.cssdd.gouv.qc.ca/) | Centre de services scolaire des Découvreurs et partenaires | 2026 | É, L | Situations d’apprentissage, dossiers documentaires, cadre d’évaluation et grilles génériques. Sources variées : vérifier l’auteur de chaque document. Lien vérifié le 6 décembre 2026. |
+| [Thèmes et concepts de Culture et citoyenneté québécoise, 4e secondaire](https://www.cssmi.qc.ca/app/uploads/2026/02/Tableau_CCQ_4eSecondaire_2024.pdf) | Centre de services scolaire des Mille-Îles | 2024 | L | Thèmes et concepts de l’année, pour situer une activité. Lien vérifié le 6 décembre 2026. |
+
+Recherche du 6 décembre 2026 : aucun examen public de français de
+4e secondaire avec corrigé, ni d’activité d’anglais, langue seconde, de
+4e secondaire avec corrigé.
+
+### 2.5 Pistes à explorer
 
 1. Simulation complète ST (sections A et C) et simulation d'histoire sur
    Alloprof : non trouvées pour l'instant.
@@ -97,6 +112,12 @@ sont couverts. Les pages et les points publiés figurent dans les fiches.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
+| [Banque d'examens formatifs](https://www.mathsl.org/cam/examens-formatifs/) | Cégep de Saint-Laurent, département de mathématiques | Plusieurs sessions | É, souvent C | En français. Examens déjà utilisés par des enseignants du département, classés en calcul différentiel, calcul intégral et algèbre linéaire, dont plusieurs avec solutionnaire. La meilleure source trouvée en français pour les mathématiques. Lien vérifié le 6 décembre 2026. |
+| [Cours de calcul différentiel, Sciences de la nature](https://github.com/sylvainberube/cours_cegep_sn_calcul-differentiel) | Cégep de Sherbrooke, dépôt d'un enseignant | Hiver 2025 | É, C | En français. Cours complet : plan, séances, 3 examens et 8 minitests, avec solutions, exercices préparatoires et erreurs communes. Licence MIT : réutilisation permise en citant l'auteur. Lien vérifié le 6 décembre 2026. |
+| [Cours de calcul intégral](https://github.com/sylvainberube/cours_cegep_sla_calcul-integral) | Cégep de Sherbrooke, dépôt d'un enseignant | 2025 | É, C | En français. Exercices, 8 devoirs, examens et deux versions de l'examen final avec solutions. Programme Sciences, lettres et arts : comparer avec le plan de cours de Sciences de la nature. Licence MIT. Lien vérifié le 6 décembre 2026. |
+| [SympyCegep, banque de problèmes intégrateurs en calcul différentiel](https://github.com/marcelie8/SympyCegep) | Dépôt d'un enseignant de cégep | 2024 | É, C | En français. Carnets Python avec une banque de problèmes intégrateurs pour le calcul différentiel en Sciences de la nature. Licence GPL 3.0. Lien vérifié le 6 décembre 2026. |
+| [Problèmes d'algèbre linéaire de niveau cégep](https://github.com/yannlamontagne/cegep_linear_algebra_problems) | Dépôt d'un enseignant de cégep | 2016 à 2024 | É | En anglais, en LaTeX. Recueil collaboratif classé par notion. Aucune licence déclarée : modèle seulement. Lien vérifié le 6 décembre 2026. |
+| [Notes de cours de calcul différentiel](https://prof.delbecque.org/wp-content/uploads/2018/08/Notes-calcul-differentiel-final.pdf) | Cégep de Saint-Laurent, page d'un enseignant | 2018 | É | En français. Notes avec exercices. Lien vérifié le 6 décembre 2026. |
 | [Examens finaux antérieurs de mathématique](https://www.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2019 à 2025 | É, parfois C | En anglais. Calcul différentiel (201-NYA), calcul intégral (201-NYB), algèbre linéaire (201-NYC) et cours des nouveaux codes. |
 | [Final A, calcul différentiel 201-SN2-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/Fall-2024-2.pdf) | Collège Dawson | Automne 2024 | É | 16 questions. Limites, dérivées, tracés, optimisation, taux liés et primitives. |
 | [Département de mathématique, archives et matériel](https://departments.johnabbott.qc.ca/departments/mathematics/) | Collège John Abbott | Plusieurs années | É, parfois C | Archive d’examens et recueils séparés pour le calcul et l’algèbre en sciences et en sciences humaines. |
@@ -130,6 +151,7 @@ présence d’un corrigé pour le fichier retenu.
 | --- | --- | --- | --- | --- |
 | [Physique NYA de Simon Vézina : notes, exercices, révisions et solutions](https://physique.cmaisonneuve.qc.ca/svezina/nya/nya.html) | Collège de Maisonneuve | à jour | É, C | Mécanique, en français. Très complet. |
 | [Physique NYB de Simon Vézina](https://physique.cmaisonneuve.qc.ca/svezina/nyb/nyb.html) | Collège de Maisonneuve | à jour | É, C | Électricité et magnétisme, en français. |
+| [CourseGen, banque de questions de physique](https://github.com/JoMeloche/cours_cegep_physique/tree/main/questions) | Dépôt d'un enseignant de cégep | 2026 | É, C | En français. Environ 3 500 fichiers de questions pour 203-SN1-RE, 203-SN2-RE et 203-SN3-RE, avec gabarits d'examens et solutions générées. Licence MIT. Dépôt créé en novembre 2026 : vérifie l'exactitude de chaque question avant usage. Lien vérifié le 6 décembre 2026. |
 | [Mécanique : examens et solutions](https://www.physique.merici.ca/mecanique/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions des exercices de chaque chapitre. La meilleure source trouvée pour la forme des examens de physique au cégep en français. Lien vérifié le 6 décembre 2026. |
 | [Électricité et magnétisme : examens et solutions](https://www.physique.merici.ca/electricite/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions de chaque chapitre. Lien vérifié le 6 décembre 2026. |
 | [Synthèse de révision NYA, profil sciences pures](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Synthese_NYA_Revision_Pure.pdf) | Collège de Maisonneuve | Sans date confirmée | L | Tableau de stratégies de résolution et de formules, en français. |
@@ -200,8 +222,19 @@ s’appuient sur des résultats, figures et protocoles fictifs.
 
 ### 3.6 Pistes à explorer
 
-1. Chercher des examens complets en français pour la biologie, la chimie
-   des solutions et les calculs différentiel et intégral.
+1. Chercher des examens complets en français pour la biologie et la chimie
+   des solutions. Recherches du 6 décembre 2026 sans résultat : centres
+   d'aide, départements et pages d'enseignants. Les sites d'enseignants
+   cités par d'anciennes pages (Cégep Saint-Laurent, Collège Ahuntsic) ne
+   répondent plus. Piste : banques d'examens formatifs des départements,
+   sur le modèle de celle du Cégep de Saint-Laurent en mathématiques.
+   Autre piste : des enseignants publient leurs cours complets sur GitHub
+   sous licence libre (ex. Cégep de Sherbrooke). Chercher les dépôts dont
+   le nom contient « cegep » avec la discipline. Bilan du 6 décembre
+   2026 : les organisations GitHub des cégeps publient surtout des cours
+   d'informatique. En formation générale et en Sciences de la nature, seuls
+   des dépôts de mathématique et de physique ont été trouvés, aucun en
+   chimie, biologie, français, philosophie ni anglais.
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats.
@@ -285,6 +318,14 @@ de détail accessible. Liens vérifiés le 6 décembre 2026.
 | [Se préparer à l’épreuve uniforme de français](https://ccdmd.qc.ca/ressources/se-preparer-a-lepreuve-uniforme-de-francais/) | CCDMD | É, C | Capsules avec exercices corrigés et exemples d’analyse, de plan et de dissertation. |
 | [La Caverne](https://caverne.ccdmd.qc.ca/apropos.html) | CCDMD | É | Activités de philosophie pour schématiser et examiner un argument. |
 | [Learning Centre](https://ccdmd.qc.ca/ressources/learning-centre/) | CCDMD | L | Répertoire de matériel d’anglais, dont des activités de langue seconde. Sélectionner selon le niveau du cours. |
+| [Philo-aide](https://ccdmd.qc.ca/ressources/philo-aide/) | CCDMD | L | Vidéos sur la rédaction du texte argumentatif du premier cours de philosophie. Lien vérifié le 6 décembre 2026. |
+| [À quoi ressemble un texte argumentatif](https://clg.qc.ca/wp-content/uploads/2022/11/A_quoi_ressemble_un_texte_argumentatif.pdf) et [petit lexique de philo](https://clg.qc.ca/wp-content/uploads/2022/11/Petit_lexique_de_philo.pdf) | Collège Lionel-Groulx | L | Structure attendue en philosophie : thèse, arguments, objection, conclusion. Liens vérifiés le 6 décembre 2026. |
+| [L’analyse et la dissertation en littérature](https://cegepgim.ca/zoneetudiante/wp-content/uploads/Analyse-et-dissertation_20240814.pdf) | Cégep de la Gaspésie et des Îles | É | Structure et style de l’analyse littéraire (environ 700 mots en 601-101) et de la dissertation, avec exemples. Lien vérifié le 6 décembre 2026. |
+| [Writer’s Toolkit for College Students : Science](https://ccdmd.qc.ca/ressources/writers-toolkit-for-college-students-science/) | CCDMD | É | En anglais. Rédaction scientifique pour les étudiants anglophones ou en anglais, langue seconde, en sciences. Lien vérifié le 6 décembre 2026. |
+
+Recherche du 6 décembre 2026 : aucun examen public de philosophie, de
+littérature ni d’anglais, langue seconde, publié par un cégep. Les
+documents trouvés sur Studocu, Course Hero et Scribd sont exclus (règle 5).
 
 ## 7. De la 1re à la 3e secondaire
 
