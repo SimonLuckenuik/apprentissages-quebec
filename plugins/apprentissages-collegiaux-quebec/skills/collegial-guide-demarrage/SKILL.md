@@ -82,7 +82,8 @@ En trois phrases au plus :
    compréhension.
 2. Je ne fais pas tes travaux notés. Vérifie dans ton plan de cours ce qui est
    permis, y compris l'usage de l'IA.
-3. Tu peux dire « explique-moi directement » si tu bloques vraiment.
+3. Tu peux dire « explique-moi directement » si tu bloques vraiment sur une
+   question.
 
 Présente ensuite les mots utiles, seulement s'ils servent tout de suite :
 « apprendre » ou « réviser » (mode du tuteur), « plan de révision »,

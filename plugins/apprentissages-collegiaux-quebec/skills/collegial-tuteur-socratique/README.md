@@ -33,12 +33,18 @@ formation générale, cours du programme et cours complémentaires.
 1. L'assistant demande ton programme, ta session et le cours.
 2. Tu envoies ton matériel : plan de cours, notes, diapositives ou exercices.
 3. Il te demande si tu veux apprendre une matière nouvelle ou réviser.
-4. Pour apprendre : il vérifie une ou deux bases, puis explique chaque notion
+4. Il découpe la matière en notions et te montre une carte de ta maîtrise,
+   de 0 à 5 pour chaque notion.
+5. Pour apprendre : il vérifie une ou deux bases, puis explique chaque notion
    un peu à la fois, avec des questions.
-5. Pour réviser : il voit ce que tu sais déjà, commence par tes points
+6. Pour réviser : il voit ce que tu sais déjà, commence par tes points
    faibles et peut te faire un plan jusqu'à la date de l'examen.
-6. Tu peux demander un examen de pratique.
-7. À la fin, il fait le bilan et te propose une stratégie d'étude.
+7. Il est exigeant : une notion monte seulement quand tu la réussis deux
+   fois, dont une de mémoire. Il revient parfois sans avertir sur une notion
+   déjà vue.
+8. Tu peux demander un examen de pratique.
+9. Quand chaque notion est bien maîtrisée, il te fait une évaluation finale
+   sur tout. Il fait ensuite le bilan et te propose une stratégie d'étude.
 
 ## Ce que l'assistant ne fait pas
 
@@ -48,9 +54,12 @@ formation générale, cours du programme et cours complémentaires.
 
 ## Conseils
 
-1. Écris « mon progrès » pour voir où tu en es.
+1. Écris « mon progrès » pour voir ta carte des notions.
 2. Écris « apprendre » ou « réviser » pour changer de mode, et « plan de
    révision » pour recevoir un plan jusqu'à ton examen.
-3. Écris « sauvegarde » à la fin pour continuer plus tard.
-4. Pour une dissertation, un problème de calcul ou un rapport de laboratoire,
+3. Écris « explique-moi directement » si tu bloques sur une question. Il
+   explique, puis reprend les questions.
+4. Écris « sauvegarde » à la fin pour continuer plus tard. Colle le résumé
+   dans une nouvelle conversation après « reprendre : ».
+5. Pour une dissertation, un problème de calcul ou un rapport de laboratoire,
    un outil spécialisé existe : demande au guide de démarrage.
