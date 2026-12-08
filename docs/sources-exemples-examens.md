@@ -307,8 +307,8 @@ officielle vérifiée.
 
 | Document | Type | Pages | Questions principales | Corrigé | État |
 | --- | --- | ---: | --- | --- | --- |
-| [Test 1, 21 octobre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1.pdf) | Examen | 9 | 8 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1-sol.pdf), 9 p. (scan) | À convertir |
-| [Examen final, 23 décembre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2.pdf) | Examen | 24 | 13 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2-sol.pdf), 19 p. (scan) | À convertir |
+| [Test 1, 21 octobre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1.pdf) | Examen | 9 | 8 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test1-sol.pdf), 9 p. (scan) | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-calcul-vanier.md) |
+| [Examen final, 23 décembre 2021](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2.pdf) | Examen | 24 | 13 (100 points) | [Solutions manuscrites](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/test2-sol.pdf), 19 p. (scan) | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-calcul-vanier.md) |
 
 Remarque : le fichier `test2.pdf` est l'examen final, et non un second
 test. Le plan de cours de la même page contient l'adresse de

@@ -13,6 +13,8 @@ Applique `../../partage/niveau-de-langage.md` à chaque message. Les objectifs
 officiels (0M01 à 0M04) sont dans `../../partage/programmes/sciences-nature.md`.
 Pour préparer un exercice original adapté au cours, consulte au besoin
 `../../partage/exercices-publics-mathematique.md` comme référence interne.
+Pour le calcul différentiel (0M02), consulte aussi
+`../../partage/exercices-publics-calcul-vanier.md`.
 
 ## Avant de commencer : le programme et le cours
 
