@@ -136,7 +136,7 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Le relevé local des pages et des figures est prêt.
        1. [x] Collège Mérici : 30 examens de physique en français,
           477 questions (mécanique 245, électricité et magnétisme 232).
-       2. [ ] Collège John Abbott : spécimens de physique SN1, SN2, SN3 et
+       2. [x] Collège John Abbott : spécimens de physique SN1, SN2, SN3 et
           NYB (102 questions) et version française SF2 (17 questions).
        3. [ ] Collège Vanier : test 1 et examen final de calcul
           différentiel (21 questions, solutions manuscrites).
