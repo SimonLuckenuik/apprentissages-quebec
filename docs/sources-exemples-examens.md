@@ -247,12 +247,15 @@ En français. Tous les examens sont de la session d'hiver (l'en-tête de
 l'examen 3 de mécanique de 2024 n'indique pas la session). Les PDF ne
 donnent pas de code de cours : la mécanique correspond par son contenu à
 l'objectif 0P01 et l'électricité et magnétisme au 0P02, sans correspondance
-officielle vérifiable. Type : examen avec réponses finales des problèmes,
-écrites sous chaque énoncé. Les choix multiples n'ont pas de clé, sauf
-l'examen 1 de mécanique de 2026. Les examens 1 et 2 comptent 8 à
-10 questions à choix multiples et 3 ou 4 problèmes; l'examen 3, 14 ou 15
-questions à choix multiples et 5 ou 6 problèmes. Environ 80 % des
-questions dépendent d'une figure ou d'un graphique. État : à convertir.
+officielle vérifiable. Type : examen avec corrigé. Une ligne « Réponses »
+donne la clé des questions courtes, et la réponse finale de chaque problème
+est écrite sous l'énoncé. Quelques réponses manquent; chaque fiche le
+signale. Les examens 1 et 2 comptent 8 à 10 questions courtes et 3 ou
+4 problèmes; l'examen 3, 14 ou 15 questions courtes et 5 ou 6 problèmes.
+Environ 80 % des questions dépendent d'une figure ou d'un graphique. État :
+fiches existantes dans
+[exercices-publics-physique-merici.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-merici.md),
+une ligne par question.
 
 | Examen | Liens directs, pages et questions principales | Total |
 | --- | --- | ---: |

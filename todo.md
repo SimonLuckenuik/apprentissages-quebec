@@ -134,7 +134,7 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    16. [ ] Convertir en fiches les banques vérifiées le 7 décembre 2026
        (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
        Le relevé local des pages et des figures est prêt.
-       1. [ ] Collège Mérici : 30 examens de physique en français,
+       1. [x] Collège Mérici : 30 examens de physique en français,
           477 questions (mécanique 245, électricité et magnétisme 232).
        2. [ ] Collège John Abbott : spécimens de physique SN1, SN2, SN3 et
           NYB (102 questions) et version française SF2 (17 questions).
