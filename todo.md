@@ -143,8 +143,11 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        4. [x] Collège Dawson : neuf examens de mathématique absents des
           fiches (140 questions) et trois spécimens de chimie de Sciences
           de la nature (42 questions).
-       5. [ ] Relever la numérotation des séries de physique de John
-          Abbott avant de les ficher.
+       5. [x] Relever la numérotation des séries de physique de John
+          Abbott avant de les ficher (relevé à la section 3.6.2 :
+          395 questions et 52 problèmes supplémentaires).
+       6. [ ] Ficher les séries de physique de John Abbott à partir du
+          relevé de la section 3.6.2.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la

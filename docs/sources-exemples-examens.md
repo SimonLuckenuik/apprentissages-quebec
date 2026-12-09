@@ -290,13 +290,49 @@ Aucune session n'est inscrite dans les spécimens.
 | [Spécimen SF2, automne 2026, en français](https://department-files.ephysics.ca/files/sample-final-exams/sf2/f26sf2samplefinal.pdf) | Spécimen | 10 | 17, même structure que SN2 | [Réponses SN2 et SF2](https://department-files.ephysics.ca/files/sample-final-exams/sn2/f26sn2sf2sampleslns.pdf), 2 p., avec les éléments attendus des explications. Sans 7 B, 7 C ni 8 A. | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-john-abbott.md) |
 | [Spécimen SN3](https://department-files.ephysics.ca/files/sample-final-exams/sn3/physicssn3samplefinalexam.pdf) et [réponses](https://department-files.ephysics.ca/files/sample-final-exams/sn3/physicssn3samplefinalexamanswers.pdf) | Spécimen | 15 et 2 | 20 choix multiples et 10 problèmes, certains au choix (A ou B) | Réponses finales. 6 A c) vide. | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-john-abbott.md) |
 | [Spécimen NYB](https://department-files.ephysics.ca/files/sample-final-exams/nyb/physicsnybsamplefinalexamsn2notes.pdf) et [réponses](https://department-files.ephysics.ca/files/sample-final-exams/nyb/physicsnybsamplefinalexamanswers.pdf) | Spécimen | 16 et 2 | 20 choix multiples (20 points) et 9 problèmes (80 points) | Réponses finales. 7 B vide; 9 A ne donne que ii). | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-john-abbott.md) |
-| Solutions des séries SN1 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps1solutions.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps7solutions.pdf)) | Série et corrigé | 10 à 26 par série | Numérotation irrégulière, à relever | Corrigé détaillé | À relever |
-| Solutions des séries SN2 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol1.pdf) à [série 6](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol6.pdf)) et problèmes supplémentaires ([1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp1sol.pdf), [2](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp2sol.pdf), [3](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp3sol.pdf)) | Série et corrigé | 5 à 13 par série | Problèmes supplémentaires : 7, 6 et 12. Séries : questions conceptuelles et problèmes, à relever | Corrigé détaillé | À relever |
-| Solutions des séries SN3 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol1.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol7.pdf)) et [réponses des problèmes supplémentaires](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/supplementary/sn3suppproblemsanswers.pdf) | Série, corrigé et réponses | 5 à 13 par série | À relever | Corrigé détaillé; réponses seulement pour les problèmes supplémentaires | À relever |
+| Solutions des séries SN1 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps1solutions.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn1/sn1ps7solutions.pdf)) | Série et corrigé | 10 à 26 par série | 139 : 62 questions conceptuelles et 77 problèmes (relevé ci-dessous) | Corrigé détaillé | Relevées, à convertir |
+| Solutions des séries SN2 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol1.pdf) à [série 6](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/sn2pssol6.pdf)) et problèmes supplémentaires ([1](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp1sol.pdf), [2](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp2sol.pdf), [3](https://department-files.ephysics.ca/files/problem-set-solutions/sn2/supplementary/sn2supp3sol.pdf)) | Série et corrigé | 5 à 13 par série | Séries : 102, soit 55 questions conceptuelles et 47 problèmes. Problèmes supplémentaires : 7, 6 et 12 (relevé ci-dessous) | Corrigé détaillé | Relevées, à convertir |
+| Solutions des séries SN3 ([série 1](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol1.pdf) à [série 7](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/sn3pssol7.pdf)) et [réponses des problèmes supplémentaires](https://department-files.ephysics.ca/files/problem-set-solutions/sn3/supplementary/sn3suppproblemsanswers.pdf) | Série, corrigé et réponses | 5 à 13 par série | 154 : 91 questions de partie A et 63 problèmes de partie B (relevé ci-dessous) | Corrigé détaillé; réponses seulement pour les problèmes supplémentaires | Relevées, à convertir |
 | [Guide de rédaction des rapports de laboratoire](https://department-files.ephysics.ca/files/links/physics-lab-report-guide.pdf) et [guide des incertitudes](https://department-files.ephysics.ca/files/links/physics-lab-guide-to-uncertainty.pdf) | Guide | 14 et 7 | Aucune | Sans grille de correction | Modèle pour les fiches de laboratoire |
 
 Total des spécimens : 102 questions principales distinctes, plus les 17
 questions de la version française SF2.
+
+Relevé des séries, fait le 9 décembre 2026. Les numéros de problèmes de
+plusieurs séries SN1 ne sortent pas avec `pdftotext`; pdfminer les
+retrouve. Chaque série corrigée donne l'énoncé avant la solution. Les
+lettres et les numéros reprennent les étiquettes des PDF.
+
+| Série | Pages | Première partie | Deuxième partie | Total |
+| --- | ---: | --- | --- | ---: |
+| SN1, série 1 : mouvement en une et deux dimensions | 23 | Questions conceptuelles 1 à 8 | Problèmes 1 à 8 | 16 |
+| SN1, série 2 : mouvement circulaire et rotation | 10 | Questions conceptuelles 1 à 9 | Problèmes 1 à 12 | 21 |
+| SN1, série 3 : lois de Newton, frottement et gravitation | 17 | Questions conceptuelles 1 à 9 | Problèmes 1 à 12 | 21 |
+| SN1, série 4 : centre de masse, moment de force et équilibre | 12 | Questions conceptuelles 1 à 9 | Problèmes 1 à 9 (étiquette du 5 illisible) | 18 |
+| SN1, série 5 : travail, énergie et puissance | 10 | Questions conceptuelles 1 à 8 | Problèmes 1 à 11 | 19 |
+| SN1, série 6 : impulsion, quantité de mouvement et moment cinétique | 19 | Questions conceptuelles 1 à 14 | Problèmes 1 à 13 | 27 |
+| SN1, série 7 : problèmes à plusieurs notions | 26 | Questions conceptuelles 1 à 5 | Problèmes 1 à 12 | 17 |
+| SN2, série 1 : charge et champ électriques | 10 | Questions conceptuelles A à H | Problèmes 1 à 6 | 14 |
+| SN2, série 2 : potentiel et énergie potentielle électriques | 8 | Questions conceptuelles A à N | Problèmes 1 à 7 | 21 |
+| SN2, série 3 : courant et circuits | 12 | Questions conceptuelles A à H | Questions numériques 1 à 11 | 19 |
+| SN2, série 4 : condensateurs | 5 | Questions conceptuelles A à D | Questions numériques 1 à 5 | 9 |
+| SN2, série 5 : magnétisme | 13 | Questions conceptuelles A à L | Problèmes 1 à 10 | 22 |
+| SN2, série 6 : sources du champ magnétique et induction | 12 | Questions A à I | Questions 1 à 8 | 17 |
+| SN2, problèmes supplémentaires 1, 2 et 3 | 9, 7 et 7 | Électrostatique : 1 à 7; circuits et condensateurs : 1 à 6; magnétisme : 1 à 12 | Aucune | 25 |
+| SN2, problèmes résolus en vidéo | 7 | 27 problèmes sans numéro, chacun avec un lien vers sa solution vidéo | Aucune | 27 |
+| SN3, série 1 : mouvement harmonique simple | 10 | Partie A : 1 à 13 | Partie B : 1 à 9 | 22 |
+| SN3, série 2 : ondes progressives et stationnaires | 6 | Partie A : 1 à 10 | Partie B : 1 à 6 | 16 |
+| SN3, série 3 : son | 6 | Partie A : 1 à 12 | Partie B : 1 à 7 | 19 |
+| SN3, série 4 : interférence | 13 | Partie 1 : questions 1 à 14 | Partie B : questions 1 à 8 | 22 |
+| SN3, série 5 : diffraction | 6 | Partie A : questions 1 à 10 | Partie B : questions 1 à 10 | 20 |
+| SN3, série 6 : physique quantique | 7 | Partie A : 1 à 14 | Partie B : 1 à 13 | 27 |
+| SN3, série 7 : physique nucléaire | 8 | A01 à A18 | B01 à B10 | 28 |
+| SN3, réponses des problèmes supplémentaires | 5 | Réponses classées par lettre (A à I) puis par numéro; les énoncés ne sont pas dans ce fichier | Aucune | s. o. |
+
+En partie A des séries SN3, les premières questions sont des choix
+multiples dont le corrigé donne la lettre seulement. Total des séries :
+395 questions (SN1 139, SN2 102, SN3 154), plus 52 problèmes
+supplémentaires de SN2.
 
 #### 3.6.3 Collège Vanier, calcul différentiel
 
