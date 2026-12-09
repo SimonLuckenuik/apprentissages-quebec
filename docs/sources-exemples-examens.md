@@ -317,7 +317,7 @@ l'enseignant : ne pas la reprendre.
 #### 3.6.4 Collège Dawson, mathématique
 
 Examens de la [page des examens finaux antérieurs](https://www.dawsoncollege.qc.ca/mathematics/previous-final-exams/)
-absents des fiches. En anglais. Les en-têtes nomment les cours :
+ajoutés aux fiches le 7 décembre 2026. En anglais. Les en-têtes nomment les cours :
 201-SN2-RE (calcul différentiel), 201-SN3-RE (calcul intégral) et
 201-SN4-RE (algèbre linéaire), ainsi que Calculus I, Calculus II et
 Linear Algebra pour les anciens codes 201-NYA, 201-NYB et 201-NYC. La
@@ -326,15 +326,15 @@ ces titres.
 
 | Document | Session | Pages | Questions principales | Corrigé | État |
 | --- | --- | ---: | ---: | --- | --- |
-| [201-SN2-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN2-RE-Winter2025.pdf) | Hiver 2025 | 11 | 15 | Solutions manuscrites superposées à l'énoncé | À convertir |
-| [201-SN3-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN3-RE-Winter2025.pdf) | Hiver 2025 | 16 | 15 | Aucun | À convertir |
-| [201-SN4-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN4-RE-Fall2025.pdf) | Automne 2025 | 15 | 16 | Aucun | À convertir |
-| [201-NYA-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-Science-Fall2023.pdf) | Automne 2023 | 19 | 14 | Solutions manuscrites (scan) | À convertir |
-| [201-NYB-05, Science, version A](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-Science-Winter-2022.pdf) | Hiver 2022 | 19 | 14 | Aucun | À convertir |
-| [201-NYB-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-winter2023.pdf) | Hiver 2023 | 6 | 19 | Réponses finales sous chaque question | À convertir |
-| [201-NYC-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-Winter2025.pdf) | Hiver 2025 | 3 | 19 | Réponses finales à la p. 3 | À convertir |
-| [201-NYC-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-science-Fall2023.pdf) | Automne 2023 | 4 | 10 | Réponses manuscrites à la p. 4 | À convertir |
-| [201-SNC-DW, calcul à plusieurs variables](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SNC-DW-Fall2025.pdf) | Automne 2025 | 20 | 18 | Solutions manuscrites (scan) | À convertir. Cours hors des quatre objectifs obligatoires : vérifier le plan de cours. |
+| [201-SN2-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN2-RE-Winter2025.pdf) | Hiver 2025 | 11 | 15 | Solutions manuscrites superposées à l'énoncé | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-SN3-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN3-RE-Winter2025.pdf) | Hiver 2025 | 16 | 15 | Aucun | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-SN4-RE](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN4-RE-Fall2025.pdf) | Automne 2025 | 15 | 16 | Aucun | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-NYA-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYA-05-Science-Fall2023.pdf) | Automne 2023 | 19 | 14 | Solutions manuscrites (scan) | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-NYB-05, Science, version A](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-Science-Winter-2022.pdf) | Hiver 2022 | 19 | 14 | Solutions manuscrites superposées à l'énoncé | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-NYB-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYB-05-winter2023.pdf) | Hiver 2023 | 6 | 19 | Réponses finales sous chaque question | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-NYC-05](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-Winter2025.pdf) | Hiver 2025 | 3 | 19 | Réponses finales à la p. 3 | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-NYC-05, Science](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-NYC-05-science-Fall2023.pdf) | Automne 2023 | 4 | 10 | Réponses manuscrites à la p. 4 | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md) |
+| [201-SNC-DW, calcul à plusieurs variables](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SNC-DW-Fall2025.pdf) | Automne 2025 | 20 | 18 | Solutions manuscrites (scan) | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md). Cours hors des quatre objectifs obligatoires : vérifier le plan de cours. |
 
 Total : 140 questions principales. Doublons évités : les examens
 201-SN1-RE (automne 2025), 201-SN2-RE (hiver 2026 et automne 2024,

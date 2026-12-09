@@ -141,8 +141,8 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        3. [x] Collège Vanier : test 1 et examen final de calcul
           différentiel (21 questions, solutions manuscrites).
        4. [ ] Collège Dawson : neuf examens de mathématique absents des
-          fiches (140 questions) et trois spécimens de chimie de Sciences
-          de la nature (42 questions).
+          fiches (140 questions, faits) et trois spécimens de chimie de
+          Sciences de la nature (42 questions, à faire).
        5. [ ] Relever la numérotation des séries de physique de John
           Abbott avant de les ficher.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
