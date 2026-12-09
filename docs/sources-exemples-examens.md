@@ -351,9 +351,9 @@ laboratoire, absente du spécimen.
 
 | Document | Pages | Questions principales | Corrigé | État |
 | --- | ---: | ---: | --- | --- |
-| [Chimie générale 202-SN1-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN1-RE-Practice-Final-Exam.pdf) | 22 | 15 | Clé de réponses aux p. 20 à 22 | À convertir |
-| [Chimie des solutions 202-SN2-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN2-RE-Practice-Final-Exam.pdf) | 19 | 13 | Clé de réponses aux p. 17 à 19 | À convertir |
-| [Chimie organique 202-SNU-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Practice-Final-Exam.pdf) | 16 | 14 | [Clé distincte](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Answer-Key.pdf), 8 p. | À convertir |
+| [Chimie générale 202-SN1-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN1-RE-Practice-Final-Exam.pdf) | 22 | 15 | Clé de réponses aux p. 20 à 22. Erreur dans la clé de la question 3 a) ii). | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md) |
+| [Chimie des solutions 202-SN2-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN2-RE-Practice-Final-Exam.pdf) | 19 | 13 | Clé de réponses aux p. 17 à 19 | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md) |
+| [Chimie organique 202-SNU-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Practice-Final-Exam.pdf) | 16 | 14 | [Clé distincte](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Answer-Key.pdf), 8 p. | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-organique.md) |
 | [Mise à niveau, chimie de 5e secondaire 202-001-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-001-RE-Practice-Final-Exam.pdf) | 24 | 32 | Clé de réponses à partir de la p. 20 | Hors Sciences de la nature. Utile pour les préalables de chimie. |
 
 ### 3.7 Pistes à explorer

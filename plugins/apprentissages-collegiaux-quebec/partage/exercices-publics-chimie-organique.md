@@ -6,7 +6,7 @@ associe l’ancien cours 202-DCP au 202-SNU-RE. Vérifie dans le plan de cours
 les mécanismes, les conventions de nomenclature et les outils permis avant de
 choisir une fiche. Liens vérifiés le 6 décembre 2026.
 
-1. Les onze séries corrigées et les deux examens publics sont en anglais.
+1. Les onze séries corrigées et les trois examens publics sont en anglais.
    Chaque ligne correspond à une question principale et emploie la page du
    PDF public. Utilise les opérations et les critères pour préparer une
    variante en français. Change les structures et les données. Pour une
@@ -332,3 +332,28 @@ choisir une fiche. Liens vérifiés le 6 décembre 2026.
 | 7, p. 4-5 | Fais comparer des noyaux par réactivité, nommer un composé et expliquer une substitution aromatique. | Vérifie l’orientation et les contributeurs pertinents. |
 | 8, p. 5-6 | Donne un schéma fictif de séparation d’un mélange volatil puis des chromatogrammes et demande de relier collecte, ionisation et identification. | Distingue l’identité proposée, la séparation observée et la méthode adaptée pour estimer la pureté. |
 | 9, p. 6-7 | Fournis des données fictives de solubilité, un schéma de recristallisation incomplet et des observations après refroidissement. | Justifie le choix du solvant, repère les conditions cohérentes et interprète les observations. |
+
+## Examen de pratique du Collège Dawson
+
+[Examen de pratique 202-SNU-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Practice-Final-Exam.pdf)
+et [clé de réponses](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SNU-RE-Answer-Key.pdf), liens vérifiés le
+7 décembre 2026. Quatorze questions en trois heures, en anglais, sans
+barème. L'examen réel peut comprendre une question de laboratoire, absente
+du spécimen.
+
+| Question | Variante et réponse attendue | Point de correction |
+| --- | --- | --- |
+| 1, p. 2 | Fais repérer des groupes fonctionnels, dessiner des formes de résonance et l'hybride, choisir l'alcène Z. | Flèches qui partent d'un doublet; priorités de Cahn-Ingold-Prelog. |
+| 2, p. 3 | Fais choisir le nom IUPAC de quatre structures parmi des noms proches. | Chaîne principale, numérotation, ordre alphabétique, descripteurs. |
+| 3, p. 4 | Fais dessiner des structures à partir de noms et repérer un acide gras trans et un acide gras saturé. | Vérifie que chaque nom est valide avant de le donner. |
+| 4, p. 5 | Fais repérer les centres chiraux, calculer un pouvoir rotatoire spécifique, interpréter une racémisation, attribuer R ou S. | Concentration en g/mL et longueur en dm. |
+| 5, p. 6 | Fais classer des paires de structures, puis compléter des projections de Fischer et repérer les composés méso. | Plan de symétrie interne. |
+| 6, p. 7 | Fais compter les liaisons sigma et pi, donner hybridations et angles, dessiner des isomères, compléter une structure de Lewis. | Charges formelles et doublets libres. |
+| 7, p. 8 | Fais juger des énoncés sur les acides et bases, repérer acide et base de Lewis, comparer l'acidité et des propriétés physiques. | Stabilité de la base conjuguée. |
+| 8, p. 9 | Fais dessiner des projections de Newman, comparer des cycloalcanes, dessiner les deux chaises d'un cyclohexane disubstitué. | Groupe volumineux en position équatoriale. |
+| 9, p. 10 | Addition d'un acide halogéné à un alcène : type, mécanisme, électrophiles, règle de Markovnikov, stéréochimie, vitesses. | Carbocation le plus stable; mélange racémique. |
+| 10, p. 11 | Indice d'insaturation, structure compatible, meilleures conditions de $, vrai ou faux, preuve mécanistique. | Pas de carbocation dans l'halogénation. |
+| 11, p. 12 | Synthèse à partir d'un dihalogénure, produits de réactions semblables, produits avec stéréochimie. | Équivalents de base et stéréochimie de l'addition. |
+| 12, p. 13 | Produits avec et sans réarrangement, mécanisme d'halogénation, meilleur réactif, état de transition $. | Charges partielles et inversion. |
+| 13, p. 14 | Conformation antipériplanaire pour E2, produit de Zaitsev, mécanisme, comparaisons de vitesses $ et $. | Hydrogène anti au groupe partant. |
+| 14, p. 15 | Synthèse en au plus quatre étapes, réactifs et produits intermédiaires. | Accepte toute voie valide; pas de mécanisme demandé. |

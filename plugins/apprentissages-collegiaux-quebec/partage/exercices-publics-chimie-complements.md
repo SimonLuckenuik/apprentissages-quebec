@@ -2,7 +2,8 @@
 
 Référence interne pour la structure de la matière (0C01) et la chimie des
 solutions (0C02). Les documents du [Collège John Abbott](https://departments.johnabbott.qc.ca/fr/departments/chemistry/)
-emploient les anciens codes 202-NYA et 202-NYB. Confirme les exigences du
+emploient les anciens codes 202-NYA et 202-NYB. Les examens de pratique du
+Collège Dawson portent les codes actuels 202-SN1-RE et 202-SN2-RE. Confirme les exigences du
 plan de cours avant de réutiliser les gabarits. Les variantes sont des
 exercices sur papier avec des données nouvelles. Les critères de correction
 ci-dessous sont des repères pédagogiques. Liens vérifiés le 6 décembre 2026.
@@ -89,3 +90,53 @@ utilise les fiches de structure de la matière.
 | 12, p. 4 | Tableau d’acides avec $K_a$ et concentrations. Comparer les solutions selon la grandeur demandée. | Distingue force de l’acide et effet de la concentration sur le pH. |
 | 13, p. 5 | Tampon et perturbation. Écrire l’équilibre et calculer le pH avec le modèle du cours. | Fais le bilan en moles avant le calcul de pH après ajout. |
 | 14, p. 5 | Courbe de titrage d’un acide faible. Donner les repères et calculer les grandeurs aux étapes demandées. | Distingue zone tampon, équivalence et excès de titrant. |
+
+## Examen de pratique de chimie générale du Collège Dawson
+
+[Examen de pratique 202-SN1-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN1-RE-Practice-Final-Exam.pdf),
+lien vérifié le 7 décembre 2026. Quinze questions en trois heures, en
+anglais, sans barème. Clé de réponses aux p. 20 à 22. L'examen réel
+comprend une question de laboratoire, absente du spécimen. La clé de la
+question 3 a) ii) donne un nom et une formule qui ne correspondent pas au
+composé de l'énoncé : vérifie avant de t'en servir.
+
+| Question | Données et opération | Variante ou rétroaction |
+| --- | --- | --- |
+| 1, p. 2 | Compléter un tableau d'isotopes et d'ions, puis identifier un élément à partir de son ion. | Change les nucléides. Charge de l'ion tirée de la formule du composé. |
+| 2, p. 3 | Six choix sur le tableau périodique : familles, métaux, métalloïdes. | Change les éléments. Demande une justification courte. |
+| 3, p. 4 | Nommer cinq composés et écrire cinq formules : ioniques, moléculaires, acides, hydrates. | Change les composés. Préfixes pour le moléculaire, électroneutralité pour l'ionique. |
+| 4, p. 5 | Composition centésimale, puis formules empirique et moléculaire. | Change les pourcentages. Arrondis seulement à la fin. |
+| 5, p. 6 | Compléter et équilibrer trois équations, choisir un électrolyte fort, classer des solutions selon les moles d'ions. | Change les réactifs. Indices des ions dans le calcul. |
+| 6, p. 7 | Masse molaire d'un gaz, réactif limitant, rendement. | Change les données. Unités de pression et température en kelvins. |
+| 7, p. 8 | Précipitation : équations moléculaire, ionique et ionique nette, ions spectateurs, masses. | Change les sels. Solubilité vérifiée. |
+| 8, p. 9 | Solubilité de sels, puis oxydoréduction : agents, demi-réactions en milieu acide. | Change la réaction. Nombres d'oxydation et bilan de charge. |
+| 9, p. 10 | Transitions de Bohr, longueur d'onde d'un ion hydrogénoïde, énergie et fréquence d'un photon. | Change les niveaux. Facteur ^2$. |
+| 10, p. 11 | Configurations électroniques, ions, nombres quantiques permis. | Change les éléments. Exceptions du cuivre et du chrome. |
+| 11, p. 12 | Tendances périodiques, polarité des liaisons, charges partielles, taille des ions. | Change les éléments. Ions isoélectroniques. |
+| 12, p. 13 | Structures de Lewis, géométries, angles, polarité, résonance et charges formelles. | Change les molécules. Doublets libres. |
+| 13, p. 14 et 15 | Hybridation, liaisons intramoléculaires et intermoléculaires, liaison hydrogène, points d'ébullition. | Change les molécules. Distingue liaison et force intermoléculaire. |
+| 14, p. 16 | Lire un diagramme de phases : régions, point triple, points d'ébullition et de fusion, changements d'état. | Dessine un autre diagramme. Pression normale. |
+| 15, p. 17 et 18 | Énergie de liaison, calorimétrie de dissolution, loi de Hess. | Change les données. Signe de l'enthalpie. |
+
+## Examen de pratique de chimie des solutions du Collège Dawson
+
+[Examen de pratique 202-SN2-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN2-RE-Practice-Final-Exam.pdf),
+lien vérifié le 7 décembre 2026. Treize questions, en anglais, sans
+barème. Clé de réponses aux p. 17 à 19. L'examen réel comprend une question
+de laboratoire, absente du spécimen.
+
+| Question | Données et opération | Variante ou rétroaction |
+| --- | --- | --- |
+| 1, p. 2 | Solution d'acide de concentration et masse volumique connues : molalité, fraction molaire, autres grandeurs. | Change la solution. Base de calcul de 1 L. |
+| 2, p. 3 | Durée de cuisson à une autre température à partir de l'énergie d'activation. | Change le contexte. Équation d'Arrhenius en kelvins. |
+| 3, p. 4 | Loi de vitesse par les vitesses initiales, constante, ordre global. | Change le tableau. Unités de la constante. |
+| 4, p. 5 | Réaction de deuxième ordre : temps pour une fraction, demi-vie, vrai ou faux. | Prends un premier ordre. Loi intégrée correcte. |
+| 5, p. 6 | Équilibre hétérogène : sens de la réaction, constantes d'une équation transformée. | Change les quantités. Solides exclus du quotient. |
+| 6, p. 7 | Vrai ou faux sur les propriétés colligatives, déplacements d'équilibre selon les perturbations. | Change la réaction. Signe de l'enthalpie. |
+| 7, p. 8 | Acide faible à pourcentage de dissociation connu : constante, autre concentration. | Change l'acide. Approximation vérifiée. |
+| 8, p. 9 | Classer des bases et des solutions, pH d'un sel basique. | Change les sels. $ tiré de $. |
+| 9, p. 10 | Masse de sel à ajouter pour obtenir un tampon de pH donné. | Change l'acide et le pH. Henderson-Hasselbalch. |
+| 10, p. 11 et 12 | Titrage d'un acide faible par une base forte divalente : volume, pH en plusieurs points. | Change l'acide et la base. Stœchiométrie de la base divalente. |
+| 11, p. 13 | Précipitation sélective : premier précipité, concentration restante. | Change les sels. Comparer les concentrations seuils, pas les {sp}$. |
+| 12, p. 14 | Signe de l'entropie de processus, température d'ébullition à partir de l'enthalpie et de l'entropie. | Change la substance. Unités J et kJ. |
+| 13, p. 15 | Spontanéité d'une réaction à deux températures à partir de données thermodynamiques. | Change la réaction. $\Delta G = \Delta H - T\Delta S$. |
