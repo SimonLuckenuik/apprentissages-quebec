@@ -39,6 +39,9 @@ Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 
 ## 2. Secondaire 4
 
+Ajouts vérifiés le 10 décembre 2026. Les PDF récupérés sont conservés
+localement dans `documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
+
 ### 2.1 Mathématique (CST, TS, SN)
 
 Les [fiches des simulations](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-simulations-cst-ts-et-sn)
@@ -53,16 +56,21 @@ cahiers de pratique.
 | [Page de la simulation CST](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/examen-du-ministere-mathematiques-secondaire-4-cst-m1535) | Alloprof | 2026 | É, C | Liens vers le cahier et le corrigé. |
 | [Simulation d'examen du ministère, 4e secondaire TS, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1561-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-TS%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence TS. |
 | [Simulation d'examen du ministère, 4e secondaire SN, cahier de l'élève](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1590-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-SN%20%5BCahier%20de%20l%27e%CC%81le%CC%80ve%5D.pdf) | Alloprof | 2026 | É | Séquence SN. |
+| [Corrigé TS](https://cms.alloprof.qc.ca/sites/default/files/2026-07/im1561-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%20Mathe%CC%81matiques%204-TS%20%5BCorrige%CC%81%5D.pdf) et [corrigé SN](https://cms.alloprof.qc.ca/sites/default/files/2026-06/im1590-Simulation%20d%27examen%20du%20ministe%CC%80re%20-%204-SN%20%5BCorrige%CC%81%5D_0.pdf) | Alloprof | 2026 | C | Corrigés des simulations, par section. Les pages TS et SN proposent aussi des exercices interactifs classés par section et par thème. |
+| [Examens finaux de rattrapage 201-016-RE](https://fr.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2024 et 2025 | É, C | Quatre examens en anglais. [Exemple de l'automne 2025](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-016-RE-Fall2025.pdf). Utilise les questions qui correspondent à l'année et à la séquence de l'élève. La banque cible l'algèbre et comprend aussi des notions de niveau supérieur. |
 | [Archives de mathématique, secondaire 4 CST](https://www.itum.qc.ca/wp-content/uploads/2020/05/Archives-math-Secondaire-4-cst-v4-1.pdf) | ITUM | 2020 | L | Liste de cahiers de renforcement par notion, chacun avec sa version corrigée. |
 | [Guide de préparation à l'épreuve de reprise locale, 4e secondaire SN](https://www.cssdd.gouv.qc.ca/wp-content/uploads/2021/06/4SN-Guide-de-preparation-a-lepreuve-de-reprise-locale-2021.pdf) | Centre de services scolaire des Découvreurs | 2021 | L | Notions à revoir par champ, avec des ressources de révision. |
 | [Règles ministérielles pour l'utilisation des calculatrices, 4e secondaire](https://mistral.cssphares.gouv.qc.ca/wp-content/uploads/sites/10/2026/05/Regles-ministerielles-pour-lutilisation-des-calculatrices-4e-sec.pdf) | Centre de services scolaire des Phares | 2026 | L | Matériel permis à l'épreuve, CST et SN. |
 | [Guide à l'intention des parents, mathématique 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_Math_4e_Sec.pdf) | Ministère | 2025 | É | Choix multiple, réponse courte et situations d’application. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-math-4e-sec.md). |
 
-### 2.2 Science et technologie (ST et ATS)
+### 2.2 Sciences (ST, ATS, STE et SE)
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Simulation d'examen du ministère ST, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-05/is1592-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ST%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | [Cinq fiches de questions à réponse construite](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md). Lien vérifié le 6 décembre 2026. |
+| [Simulations ST](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/reviser-et-s-exercer-pour-l-examen-du-ministere-st-s1592) et [simulations ATS](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/reviser-et-s-exercer-pour-l-examen-du-ministere-ats-s1593) | Alloprof | 2026 | É, C | Section A interactive, 15 choix multiples par parcours. Section B en PDF. Pour la section C, les deux pages proposent les mêmes trois objets à analyser, chacun avec animation, dessins et cinq questions. |
+| [Simulation ATS, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-06/is1593-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ATS%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | Quatre réponses construites avec barème et corrigé, sur les marées, les solénoïdes, les circuits électriques et les tolérances dimensionnelles. |
+| [Répertoire STE](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/repertoire-revision-science-quatrieme-secondaire-ste-s1230) et [répertoire SE](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/review-guide-science-secondary-iv-se-s1564) | Alloprof | Sans date confirmée | L | Fiches et liens vers des exercices par notion. |
 | [Informations sur l'examen du ministère ATS et imprimables](https://cms.alloprof.qc.ca/sites/default/files/2026-03/is1612-%5BInformations%20sur%20l%27examen%20du%20ministe%CC%80re%20ATS%5D%20%26%20Imprimables.pdf) | Alloprof | 2026 | L | Durée, matériel fourni, part de l'épreuve dans le résultat. À vérifier sur Québec.ca. |
 | [Guide à l'intention des parents, ST 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ST_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-st-4e-sec.md). |
 | [Guide à l'intention des parents, ATS 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_ATS_4e_Sec.pdf) | Ministère | 2025 | É | Exemples des trois sections et dessin d’un objet technique. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ats-4e-sec.md). |
@@ -80,6 +88,8 @@ cahiers de pratique.
 | [Situation d'apprentissage, la période des référendums, cahier de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2024-08/SAE%CC%81_histoire%20sec.%204%20-%20La%20periode%20des%20referendums_Cahier%20enseignant.pdf) | Alloprof | 2024 | É, C | Tâches sur documents avec réponses attendues. Lien vérifié le 6 décembre 2026. |
 | [La période des référendums : dossier documentaire](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-dossier.pdf), [questionnaire](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-questionnaire.pdf) et [cahier de l'élève corrigé](https://cms.alloprof.qc.ca/sites/default/files/2024-04/sae-periode-referendums-eleve-corrige.pdf) | Alloprof | 2024 | É, C | Les autres pièces de la même situation : un modèle complet de dossier documentaire et de questions, avec les réponses. Liens vérifiés le 6 décembre 2026. |
 | [Activité, la deuxième phase d'industrialisation au Canada, guide de l'enseignant](https://cms.alloprof.qc.ca/sites/default/files/2025-08/iz0297%20-%20La%20deuxie%CC%80me%20phase%20d%E2%80%99industrialisation%20au%20Canada_enseignant.pdf) | Alloprof | 2025 | É, C | Déroulement et réponses. Lien vérifié le 6 décembre 2026. |
+| [Épreuve de révision de 1840 à nos jours](https://documents.recitus.qc.ca/2e-cycle/dossier/epreuve-secondaire-4) | RÉCITUS | Sans date confirmée | É, C | Questions à réponse courte avec rétroaction interactive. La version papier est disponible en [PDF](https://docs.google.com/document/d/1QUg2Lf2k_Hq-ibdFMAgnWbx_LblIix8vlYeNVU-ua4E/export?format=pdf). Vérifie le format de l'épreuve actuelle dans le guide du Ministère. |
+| [Exercices sur les opérations intellectuelles](https://www.alloprof.qc.ca/fr/eleves/bv/histoire/reviser-et-se-preparer-pour-l-examen-du-ministere-d-histoire-secondaire-4-h0012) | Alloprof | Sans date confirmée | L | La fiche donne accès à des exercices par opération, à des méthodes d'analyse et à des outils pour les quatre périodes. |
 
 ### 2.4 Autres matières de 4e secondaire
 
@@ -88,15 +98,16 @@ cahiers de pratique.
 | [Trousse pédagogique de 4e secondaire, semaine du 11 mai 2020](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/4e-secondaire-2020-05-11-bonifi%C3%A9e.pdf) | Site d’une école, Centre de services scolaire des Patriotes | 2020 | É | Français, lecture : extraits de nouvelles et questions de compréhension, sans corrigé. Autres semaines sur le même site. Lien vérifié le 6 décembre 2026. |
 | [Culture et citoyenneté québécoise : trousse du secondaire](https://ccq.cssdd.gouv.qc.ca/) | Centre de services scolaire des Découvreurs et partenaires | 2026 | É, L | Situations d’apprentissage, dossiers documentaires, cadre d’évaluation et grilles génériques. Sources variées : vérifier l’auteur de chaque document. Lien vérifié le 6 décembre 2026. |
 | [Thèmes et concepts de Culture et citoyenneté québécoise, 4e secondaire](https://www.cssmi.qc.ca/app/uploads/2026/02/Tableau_CCQ_4eSecondaire_2024.pdf) | Centre de services scolaire des Mille-Îles | 2024 | L | Thèmes et concepts de l’année, pour situer une activité. Lien vérifié le 6 décembre 2026. |
+| [Grilles de français](https://cybersavoir.cssdm.gouv.qc.ca/evaluation/francais-secondaire/) et [grilles d'anglais, langue seconde](https://cybersavoir.cssdm.gouv.qc.ca/evaluation/anglais-secondaire/) | Centre de services scolaire de Montréal | Sans date confirmée | L | Pour le français, grilles d'écriture et outil de consignation en communication orale. Pour l'anglais, outils d'évaluation des programmes de base et enrichi. |
 
-Recherche du 6 décembre 2026 : aucun examen public de français de
-4e secondaire avec corrigé, ni d’activité d’anglais, langue seconde, de
-4e secondaire avec corrigé.
+La recherche du 10 décembre 2026 n'a pas repéré d'examen complet et
+corrigé en français ou en anglais, langue seconde, pour la 4e secondaire.
 
 ### 2.5 Pistes à explorer
 
-1. Simulation complète ST (sections A et C) et simulation d'histoire sur
-   Alloprof : non trouvées pour l'instant.
+1. En histoire, chercher une simulation publique qui couvre aussi les
+   réponses construites. Pour l'instant, le guide du Ministère fournit les
+   exemples et les grilles de ces sections.
 2. [BAnQ numérique](https://numerique.banq.qc.ca/) conserve des documents
    d'information et des guides du Ministère des années passées. Utile pour
    suivre l'évolution de la forme des épreuves.
@@ -451,29 +462,44 @@ figure dans chaque document.
    Les formatifs de l'examen final de chimie des solutions du Collège
    Jean-de-Brébeuf (hiver 2025) ont des
    [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md).
-   Documents à lire, adresses vérifiées le 10 décembre 2026 (réponse 200),
-   contenu pas encore examiné :
-   1. Marie-Victorin, biologie cellulaire :
-      [questions de préparation à l'évaluation II](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835),
-      [révision de l'examen 2](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/biologie-cellulaire-revision-examen-2/114090845)
-      et [corrigé du laboratoire 6 sur le cycle cellulaire](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/101-sn1-re-corrige-labo-6-cycle-cellulaire/177456837).
-   2. Édouard-Montpetit, biologie cellulaire :
-      [examen formatif sur les chapitres 1 à 4](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-edouard-montpetit/biologie-cellulaire/examen-formatif-sur-les-chapitres-1-a-4/119937471).
-   3. Maisonneuve, chimie des solutions :
-      [corrigé d'examen de fin de session](https://www.studocu.com/fr-ca/document/college-de-maisonneuve/chimie-des-solutions/examen-de-fin-de-semestre-2-corrige-en-chimie-des-solutions-chimie-2eme/135208692).
-   4. Course Hero : pas encore examiné. Chercher par cégep et par cours
-      (ex. « biologie cellulaire », « chimie des solutions »), garder les
-      documents d'enseignants dont l'aperçu public montre des questions,
-      et appliquer les mêmes exclusions qu'à Studocu.
+   Documents lus le 10 décembre 2026 (première page seulement) :
+   1. Fichés dans
+      [exercices-publics-sciences-nature.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md)
+      (section des formatifs de biologie cellulaire) :
+      1. Édouard-Montpetit,
+         [examen formatif sur les chapitres 1 à 4](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-edouard-montpetit/biologie-cellulaire/examen-formatif-sur-les-chapitres-1-a-4/119937471),
+         formatif d'enseignant, questions 1 à 4;
+      2. Marie-Victorin,
+         [questions de préparation à l'évaluation II](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835),
+         questions 1 à 6, auteur incertain.
+   2. Exclus :
+      1. Marie-Victorin,
+         [corrigé du laboratoire 6](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/101-sn1-re-corrige-labo-6-cycle-cellulaire/177456837) :
+         l'aperçu public montre seulement la page titre;
+      2. Marie-Victorin,
+         [révision de l'examen 2](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/biologie-cellulaire-revision-examen-2/114090845) :
+         notes personnelles d'un étudiant, sans questions, avec des
+         erreurs;
+      3. « Maisonneuve »,
+         [corrigé d'examen de fin de session](https://www.studocu.com/fr-ca/document/college-de-maisonneuve/chimie-des-solutions/examen-de-fin-de-semestre-2-corrige-en-chimie-des-solutions-chimie-2eme/135208692) :
+         c'est en fait un examen d'une université algérienne, mal classé.
+   3. Course Hero : les pages de fichier montrent un aperçu public de une
+      ou deux pages; refuse les témoins. Le
+      [corrigé de l'examen 1 de 202-NYB-05, hiver 2021](https://www.coursehero.com/file/216803809/NYB-Test-1-H21-CorrigeLGpdf/)
+      (cégep non nommé, classé à tort sous McGill) est fiché dans
+      [exercices-publics-chimie-complements.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md).
+      Pistes suivantes : les pages de cours 101-SN1-RE de
+      [Montmorency](https://www.coursehero.com/sitemap/schools/62544-C%C3%A9gep-Montmorency/courses/39386151-BIO101-SN1RE/)
+      et 202-NYB de
+      [Bois-de-Boulogne](https://www.coursehero.com/sitemap/schools/62425-C%C3%A9gep-de-Bois-de-Boulogne/courses/19622876-CHM202NYB/)
+      (exercices de révision corrigés, hiver 2022 et 2023), surtout des
+      laboratoires et des notes.
 
-   Méthode : ouvre chaque document dans un navigateur, à quelques secondes
-   d'intervalle. Si la page dit « généré le » ou n'a pas de questions
-   lisibles, note-la comme exclue ici. Sinon, ajoute ses questions à la
-   fiche de la matière (biologie dans
-   [exercices-publics-sciences-nature.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md),
-   chimie des solutions dans
-   [exercices-publics-chimie-complements.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md)),
-   sur le modèle de la section de Brébeuf.
+   Méthode pour un nouveau document : ouvre-le dans un navigateur, à
+   quelques secondes d'intervalle. Si la page dit « généré le » ou n'a pas
+   de questions lisibles, note-la comme exclue ici. Sinon, ajoute ses
+   questions à la fiche de la matière, sur le modèle des sections de
+   Brébeuf et d'Édouard-Montpetit.
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats. Recherche du 7 décembre 2026 : aucune
@@ -536,11 +562,20 @@ compte des nuances de l’extrait.
 
 ## 5. Secondaire 5
 
+### 5.1 Exemples ministériels et fiches existantes
+
+Les [guides publics du Ministère](https://www.quebec.ca/education/prescolaire-primaire-et-secondaire/programmes-formations-evaluation/epreuves-ministerielles-evaluation-apprentissages/epreuves-ministerielles/documents-preparatoires/guides-parents)
+rassemblent les exemples et les grilles des épreuves de langue dans les
+réseaux francophone et anglophone. Lien vérifié le 10 décembre 2026.
+
 | Discipline | Fiches et usages |
 | --- | --- |
 | Français, écriture | [Guide pour les parents et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-fle-5e-sec.md). Repérer le genre, le destinataire et les ressources de préparation avant de créer une situation argumentative originale. |
 | Anglais, langue seconde, base | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-als-base-5e-sec.md). Préparer séparément une interaction et un article d'opinion. |
 | Anglais, langue seconde, enrichi | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-als-enrichi-5e-sec.md). Croiser des sources écrites et audio en vue d'un article informatif. |
+| Anglais, langue d'enseignement | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-ale-5e-sec.md). Pratiquer la réponse à une lecture et la production écrite. |
+| Français, langue seconde, base | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-fls-base-5e-sec.md). Pratiquer l'interaction, la compréhension de lecture et la production écrite. |
+| Français, langue seconde, enrichi | [Guide et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-fls-enrichi-5e-sec.md). Pratiquer l'interaction, la compréhension de lecture et la production écrite selon les tâches du programme enrichi. |
 | Mathématique CST, TS et SN | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-mathematique-secondaire-deuxieme-cycle.md). Choisir une piste d'exploration, puis vérifier la séquence et l'année dans la PDA. |
 | Chimie | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-chimie-secondaire.md). Pratiquer l'interprétation de données de cinétique ou l'analyse documentaire d'un équilibre. |
 | Physique | [Programme et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/programme/pfeq-physique-secondaire.md). Pratiquer l'analyse de données cinématiques ou l'interprétation d'un modèle d'énergie. |
@@ -548,6 +583,29 @@ compte des nuances de l’extrait.
 Le [cahier de rattrapage 201-015-RE du Collège Dawson](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-015-RE-Winter2025.pdf)
 a été vérifié le 6 décembre 2026. Ses [17 fiches de pratique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-révision-des-préalables)
 servent à revoir certains préalables de 5e secondaire selon la séquence.
+
+### 5.2 Examens de rattrapage et activités publiques
+
+Ajouts vérifiés le 10 décembre 2026. Les PDF récupérés sont conservés
+localement dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
+
+| Source | Auteur | Année | Contenu | Remarques |
+| --- | --- | --- | --- | --- |
+| [Examens finaux de rattrapage 201-015-RE](https://fr.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2023 à 2025 | É, C | Quatre examens en anglais, dont celui de l'hiver 2025 déjà fiché. Fonctions et trigonométrie pour revoir des préalables TS et SN. |
+| [Spécimen de chimie de mise à niveau 202-001-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-001-RE-Practice-Final-Exam.pdf) | Collège Dawson | Sans date confirmée | É, C | 32 questions en anglais, clé à partir de la p. 20. Le cours couvre une partie du programme de 5e secondaire. |
+| [Spécimen de physique de mise à niveau 203-001-RE](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/001SampleFinalExam-1.pdf) | Collège Dawson | Sans date confirmée | É, C | Sept problèmes et quinze choix multiples en anglais. Cinématique, dynamique, énergie et optique. Clé des réponses à la p. 15. |
+| [Trousse de la semaine du 25 mai](https://sentiers.cssps.gouv.qc.ca/fileadmin/user_upload/Sites_ecoles/Sentiers/Trousses_p%C3%A9dagogiques/Trousse-5e-sec-2020-05-25.pdf) | École secondaire des Sentiers, Centre de services scolaire des Premières-Seigneuries (hébergement) | 2020 | É, C | Argumentation en français, écoute et lecture en anglais, langue seconde. En mathématique, deux activités avec solutionnaire sur les graphes (CST, p. 8 et 9) et les vecteurs (TS et SN, p. 6 et 7). |
+| [Répertoires par séquence et par matière](https://www.alloprof.qc.ca/fr/eleves/bv/revisions/repertoires-de-revision-secondaire-5-r0011) | Alloprof | Sans date confirmée | L | Révision par notion en français, en mathématique CST, TS et SN, en chimie et en physique. Les répertoires donnent accès à des exemples ou à des exercices selon la notion. |
+| [Préparation à l'écriture en français](https://www.alloprof.qc.ca/fr/eleves/bv/francais/trucs-pour-se-preparer-a-l-examen-de-francais-de-5e-secondaire-t1099) | Alloprof | 2026 | É, L | Défis et conseils pour la feuille de notes, l'argumentation et l'autocorrection de la lettre ouverte. |
+| [Préparation à l'interaction orale](https://www.alloprof.qc.ca/fr/eleves/bv/anglais/secondary-5-ministry-exam-core-c1-oral-evaluation-preparation-a2661) et [à la production écrite](https://www.alloprof.qc.ca/fr/eleves/bv/anglais/secondary-5-ministry-exam-core-c3-written-evaluation-preparation-a2662) | Alloprof | Sans date confirmée | É, L | Anglais, langue seconde, programme de base. Stratégies d'interaction et exemples commentés de composantes d'un article d'opinion. |
+| [Préparation en anglais, programme enrichi](https://www.alloprof.qc.ca/fr/parents/articles/reussir-examens/examen-ministere-anglais-enrichi-5e-secondaire-k1611) | Alloprof | Sans date confirmée | L | Guide sur l'étape préparatoire et l'article informatif, avec ressources de révision. |
+| [Créer de la richesse](https://documents.recitus.qc.ca/2e-cycle/dossier/richesse) | RÉCITUS | Sans date confirmée | É | Dossier et tâches de Monde contemporain sur les disparités de richesse, les indicateurs de développement et les interventions de l'État. |
+
+Pour l'éducation financière, consulte aussi l'activité sur le budget à la
+[section 8](#8-autres-exercices-au-secondaire). La recherche du 10 décembre
+2026 a donné des exemples et des tâches de préparation pour les langues.
+Les examens complets et corrigés repérés concernent des cours de rattrapage
+et de mise à niveau du Collège Dawson.
 
 ## 6. Collégial, autres exercices de formation générale
 

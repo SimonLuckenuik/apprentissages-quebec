@@ -219,11 +219,13 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       Studocu et Course Hero sont permis depuis le 9 décembre 2026
       (règle 5.1 de `docs/sources-exemples-examens.md`). Formatifs de
       chimie des solutions de Brébeuf fichés (première page publique).
-      Reste à lire, sans abonnement : documents de biologie cellulaire
-      de Marie-Victorin et d'Édouard-Montpetit, corrigé d'examen de
-      chimie des solutions de Maisonneuve, puis Course Hero. Les adresses,
-      la méthode et les fiches visées sont à la section 3.7, élément 1,
-      de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
+      Le 10 décembre 2026 : formatifs de biologie cellulaire
+      d'Édouard-Montpetit et de Marie-Victorin et examen 1 de chimie des
+      solutions (Course Hero, hiver 2021) fichés; trois documents exclus.
+      Reste : les pages de cours de Course Hero notées à la section 3.7,
+      élément 1, de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md),
+      avec la méthode et les fiches visées. Aucun examen complet public
+      trouvé à ce jour en biologie ni en chimie des solutions.
    6. [x] Vérifier et récupérer localement les banques de physique
       (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
       chimie (Dawson), avec pages, questions et corrigés.
@@ -239,6 +241,16 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       `exercices-publics-sciences-nature.md` (biologie) et à
       `exercices-publics-chimie-complements.md` (chimie), dans une section
       par document.
+   9. [x] Vérifier et récupérer les sources de 4e secondaire le
+      10 décembre 2026. Ajouter les simulations ST et ATS, les corrigés
+      TS et SN, la révision du RÉCITUS en histoire et les examens de
+      rattrapage du Collège Dawson. Voir la
+      [section 2 du catalogue](docs/sources-exemples-examens.md#2-secondaire-4).
+   10. [x] Vérifier et récupérer les sources de 5e secondaire le
+       10 décembre 2026. Ajouter les examens de rattrapage du Collège
+       Dawson, une trousse d'activités, des ressources de préparation en
+       langue et un dossier de Monde contemporain. Voir la
+       [section 5 du catalogue](docs/sources-exemples-examens.md#5-secondaire-5).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

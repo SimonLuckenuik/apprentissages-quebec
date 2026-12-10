@@ -271,6 +271,23 @@ Les gabarits ci-dessous n’ont pas de barème publié.
 | [Consanguinité et populations insulaires, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | 0B02. Donne trois graphiques fictifs pour des plantes d’une île et du continent, avec fréquences d’allèles, proportions d’homozygotes et points individuels. | Comparer les groupes et expliquer comment le nombre d’homozygotes peut augmenter sans hausse mesurable de la fréquence d’un allèle. Vérifie qu’une différence non significative ne prouve pas une égalité. |
 | Consanguinité et populations insulaires, volet conservation | 0B02. Donne deux scénarios fictifs de restauration de l’habitat et des données simplifiées sur la diversité et les effectifs. | Choisir un scénario et justifier la décision avec deux indices et un suivi mesurable. Exiger une limite liée aux données disponibles. |
 
+### Formatifs de biologie cellulaire déposés sur Studocu (101-SN1-RE)
+
+Documents déposés sur Studocu par des étudiants. Seule la première page
+est lisible sans abonnement : les lignes couvrent cette page seulement.
+L'auteur et le corrigé ne sont pas confirmés : vérifie chaque réponse avec
+le manuel ou le plan de cours. Pages lues le 10 décembre 2026.
+
+| Document et question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| [Examen formatif sur les chapitres 1 à 4, Édouard-Montpetit](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-edouard-montpetit/biologie-cellulaire/examen-formatif-sur-les-chapitres-1-a-4/119937471), consignes | Formatif d'enseignant sur 30 points, à faire en 45 minutes sans notes; corrigé consultable au bureau seulement. | Reprends ce cadre pour une révision chronométrée : temps limité, sans notes, puis correction guidée. |
+| Même formatif, Q1 (1 point) | Choix multiple : repérer la famille de molécules organiques absente de la membrane d'une cellule végétale. | Demande plutôt le rôle de chaque famille présente dans la membrane. Critère : lipides, protéines et glucides membranaires; acides nucléiques ailleurs. |
+| Même formatif, Q2 (1 point) | Choix multiple : nommer l'organite qui hydrolyse une réserve de glucides dans un type de cellule précis. | Change la fonction (détoxication, synthèse de protéines sécrétées). Critère : relier fonction, organite et type cellulaire. |
+| Même formatif, Q3 (1 point) | Choix multiple : choisir l'énoncé vrai parmi cinq énoncés sur la paroi, le cytosquelette, le cholestérol, les protéines membranaires et les ribosomes. | Écris cinq énoncés originaux, dont un seul vrai, et fais corriger les quatre faux. Critère : chaque correction nomme la structure en cause. |
+| Même formatif, Q4 (1 point) | Osmose dans un tube en U avec membrane perméable à l'eau seulement : sens du mouvement net de l'eau selon la tonicité. | Donne les concentrations des deux côtés plutôt que la tonicité. Critère : l'eau va vers la solution hypertonique. |
+| [Questions de préparation à l'évaluation II, Marie-Victorin](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835), Q1 à Q5 | Choix multiples sur la respiration cellulaire : nature du phénomène, lieu, but, organismes concernés, lien avec la ventilation pulmonaire. Thèmes 4 à 6 du cours. | Demande des réponses courtes plutôt qu'un choix. Critère : distinguer respiration cellulaire (mitochondrie, ATP) et ventilation (échange de gaz). |
+| Même document, Q6 | Choix multiple : reconnaître l'équation équilibrée de la respiration aérobie parmi des équations de photosynthèse et de fermentation. | Fais équilibrer l'équation, puis comparer avec la photosynthèse et la fermentation. Critère : coefficients et produits de chaque voie. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)

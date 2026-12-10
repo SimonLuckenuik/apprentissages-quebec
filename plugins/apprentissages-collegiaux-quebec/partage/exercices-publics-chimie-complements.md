@@ -164,3 +164,18 @@ vérifie chaque réponse. Exclus les documents intitulés « Examen final » ou
 | Formatif 4, Q2 | Compléter un tableau pH, pOH et concentrations. | Change les valeurs. Critère : chiffres significatifs des logarithmes. |
 | Formatif 4, Q3 à Q7 | pH d'un acide faible, d'un acide fort, d'une base forte dissoute, d'un mélange de deux solutions. | Change les données. Critère : approximation de l'acide faible vérifiée. |
 | [Formatif 5](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/formatif-examen-final-sn2-constantes-kc-et-equilibres-chimiques/131243484), p. 1 | Expressions de $K_c$, dont solides et liquides; $K_c$ à partir de concentrations; concentrations à l'équilibre par un tableau. | Change les réactions. Critère : phases pures exclues de l'expression. |
+
+## Examen 1 de chimie des solutions, hiver 2021 (Course Hero)
+
+Corrigé d'un examen 202-NYB-05 du 26 février 2021, 6 questions, 1 h 30,
+remise sur LÉA. Le cégep n'est pas nommé dans l'aperçu (Course Hero le
+classe à tort sous McGill). Seules les deux premières pages sont
+lisibles sans abonnement : les lignes couvrent ces pages seulement. Page
+[NYB Test 1 H21 Corrigé](https://www.coursehero.com/file/216803809/NYB-Test-1-H21-CorrigeLGpdf/)
+lue le 10 décembre 2026.
+
+| Question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| Consignes | Points pour les chiffres significatifs et les unités; démarche complète exigée; constantes des gaz et pression atmosphérique fournies. | Annonce les mêmes exigences dans un examen de pratique. Critère : retirer des points pour une unité ou un chiffre significatif manquant. |
+| Q1 a (mise en solution, 10 points pour Q1) | Mélange de deux liquides miscibles dont le volume final est plus petit que la somme : dire si la dissolution est endothermique ou exothermique et l'expliquer par les forces et l'énergie des interactions, en quelques lignes. | Prends un autre couple de liquides ou une hausse de température mesurée. Critère : interactions soluté et solvant plus fortes que celles qu'on brise, donc énergie libérée. |
+| Q1 b (3 points) | Repérer, dans une liste de composés, ceux qui sont insolubles dans l'eau, sans explication. | Donne une liste originale d'ioniques et de moléculaires. Critère : règles de solubilité ou polarité appliquées à chaque composé. |
