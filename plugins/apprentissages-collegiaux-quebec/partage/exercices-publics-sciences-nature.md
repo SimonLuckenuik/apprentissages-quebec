@@ -288,6 +288,53 @@ le manuel ou le plan de cours. Pages lues le 10 décembre 2026.
 | [Questions de préparation à l'évaluation II, Marie-Victorin](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835), Q1 à Q5 | Choix multiples sur la respiration cellulaire : nature du phénomène, lieu, but, organismes concernés, lien avec la ventilation pulmonaire. Thèmes 4 à 6 du cours. | Demande des réponses courtes plutôt qu'un choix. Critère : distinguer respiration cellulaire (mitochondrie, ATP) et ventilation (échange de gaz). |
 | Même document, Q6 | Choix multiple : reconnaître l'équation équilibrée de la respiration aérobie parmi des équations de photosynthèse et de fermentation. | Fais équilibrer l'équation, puis comparer avec la photosynthèse et la fermentation. Critère : coefficients et produits de chaque voie. |
 
+### Biologie 30 de l'Alberta, examen de novembre 2018 (0B01 et 0B02)
+
+Examen de diplôme de 12e année d'Alberta Education, en français, avec la
+clé, les résultats d'apprentissage et le taux de réussite de chaque
+question : [questions rendues publiques 2019](https://www.alberta.ca/system/files/ed-diploma-exam-biology-30-released-materials-2019-french.pdf).
+Le niveau correspond à la fin du secondaire et au début de 101-SN1-RE.
+Les lignes couvrent les unités sur la division cellulaire, la génétique
+et les populations (Q25 à Q48, RN6 à RN12); les unités sur les systèmes
+nerveux, endocrinien et reproducteur sont laissées de côté. Le
+pourcentage entre parenthèses est le taux de réussite publié. Les
+figures (micrographie, caryotype, arbres, cycles de vie, graphiques)
+sont à refaire. Document lu le 10 décembre 2026.
+
+| Question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| Q25 (55,9 %) | Une protéine bactérienne bloque le cycle après la réplication de l'ADN : déduire la quantité de matériel génétique et la présence de cytocinèse. | Bloque le cycle à un autre point de contrôle. Critère : quantité d'ADN selon la phase (G1, G2, après la division). |
+| Q26 (63,9 %) | Micrographie de méristème de racine : nommer la phase qui vient de se terminer dans une cellule désignée. | Dessine des cellules à des phases connues. Critère : repères visuels de chaque phase (chromosomes alignés, séparés, nouvelles enveloppes). |
+| Q27 (73,5 %) | Dénombrement de cellules par phase sur trois sites : tirer la conclusion appuyée par les totaux. | Donne un autre tableau et demande la durée relative des phases. Critère : la proportion de cellules reflète la durée de la phase. |
+| RN6 (57,9 %) | Ordonner quatre événements d'un cycle avec méiose (réplication, enjambement, séparation des homologues, puis des chromatides). | Ajoute la cytocinèse ou la condensation. Critère : distinguer méiose I et méiose II. |
+| Q28 (36,9 %) | Caryotype avec un chromosome en trop : situer la non-disjonction chez l'un ou l'autre parent. | Donne un caryotype original et demande les deux moments possibles. Critère : anaphase, pas métaphase, et méiose I ou II selon les chromatides. |
+| Q29 (66,9 %) | Cycle de vie d'une levure à deux modes : nommer les deux processus marqués sur le schéma. | Change d'organisme (algue, champignon). Critère : changement de ploïdie à chaque flèche. |
+| Q30 (63,3 %) | Cycle de vie d'une plante : nommer le type de division d'un processus et comparer le génome du sporophyte et de l'embryon. | Prends une fougère. Critère : mitose qui conserve le génome. |
+| Q31 (66,6 %) | Trouble autosomique récessif : choisir le croisement test qui prouve qu'une femelle est porteuse. | Change l'espèce et le trouble. Critère : croisement avec un homozygote récessif et proportion attendue. |
+| Q32 (71,3 %) | Trouble autosomique dominant : choisir l'arbre généalogique compatible. | Dessine trois arbres originaux. Critère : un atteint a au moins un parent atteint; transmission égale aux deux sexes. |
+| Q33 (73,2 %) | Probabilité d'un garçon atteint, parent hétérozygote et parent sain. | Change le sexe demandé ou le mode. Critère : produit de la probabilité du sexe et de celle du génotype. |
+| Q34 (49,5 %) | À partir d'une fréquence à la naissance, choisir l'expression de la fréquence de l'allèle dominant. | Donne une autre fréquence. Critère : Hardy-Weinberg, l'allèle rare n'est pas $q^2$ ici. |
+| Q35 (52,9 %) | Épistasie chez le chien à deux gènes : génotypes des parents compatibles avec une portée observée. | Invente un caractère à deux gènes. Critère : un descendant récessif impose un allèle récessif chez chaque parent. |
+| RN7 (73,3 %) | Chat, deux gènes (motif et couleur) : rapport phénotypique d'un croisement donné. | Change les génotypes des parents. Critère : tableau de croisement à deux gènes. |
+| Q36 (61,5 %) | Gène récessif lié à X chez la drosophile : probabilité d'une femelle atteinte. | Demande un mâle atteint. Critère : le père transmet son X à toutes ses filles. |
+| Q37 (64,8 %) | Trois phénotypes de musculature selon le nombre d'allèles mutés : nommer le mode de transmission. | Prends la couleur des fleurs. Critère : hétérozygote intermédiaire, dominance incomplète et non codominance. |
+| Q38 (62,0 %) | Arbre d'une affection récessive liée à X : statut de deux individus. | Dessine un arbre original. Critère : mère d'un fils atteint au moins porteuse. |
+| RN8 (63,5 %) | Groupes sanguins ABO dans une famille : déduire le génotype d'un parent grâce aux enfants, puis la probabilité d'une fille d'un groupe donné. | Change les groupes. Critère : allèles multiples, codominance et facteur 1/2 pour le sexe. |
+| RN9 (59,0 %) | Fréquences d'enjambement entre quatre gènes : déduire l'ordre et la distance entre deux gènes non mesurés. | Donne des fréquences originales. Critère : additivité des distances sur la carte. |
+| RN10 (46,7 %) | Associer quatre contributions historiques à la génétique à leurs scientifiques. | Ajoute d'autres scientifiques (Avery, Hershey et Chase). Critère : expérience associée à chaque nom. |
+| Q39 (56,1 %) | Schéma d'un processus moléculaire : le nommer et le situer dans la cellule. | Schématise la traduction. Critère : brins, enzymes et lieu. |
+| Q40 (67,6 %) | Segment d'ADN de trois codons : séquence d'acides aminés avec un tableau du code. | Donne un segment original et précise s'il s'agit du brin matrice. Critère : transcription complémentaire avant la lecture des codons. |
+| Q41 (86,4 %) | Mutation qui remplace un acide aminé par un autre : choisir le changement de triplet d'ADN possible. | Change les acides aminés. Critère : passage de l'ADN à l'ARNm, puis au codon. |
+| Q42 (70,5 %) | Trouble dû à des mutations nucléaires et mitochondriales : quels gamètes portent quels gènes. | Prends un autre trouble mitochondrial. Critère : ADN mitochondrial transmis par l'ovule. |
+| Q43 (49,5 %) | Préférence des femelles pour un caractère des mâles : facteur en cause et effet sur l'équilibre génétique. | Prends une population réduite par une catastrophe. Critère : accouplement non aléatoire ou dérive, qui perturbent l'équilibre. |
+| RN11 (70,8 %) | Fréquence d'un trouble récessif dans une population : fréquence des hétérozygotes. | Change la fréquence. Critère : $q = \sqrt{q^2}$, puis $2pq$. |
+| RN12 (51,3 %) | Associer quatre énoncés sur une espèce d'arbre à des termes d'écologie (communauté climacique, parasitisme, résistance, succession). | Écris des énoncés originaux sur une forêt québécoise. Critère : définition de chaque terme. |
+| Q44 (66,9 %) | Relation entre une herbe riche en silice et un rongeur qui la mange : nommer la relation. | Prends un insecte et une plante. Critère : relation producteur et consommateur, pas une compétition. |
+| Q45 (65,1 %) | Espèce introduite en compétition avec les espèces indigènes : effet sur leur croissance et type de compétition. | Prends une espèce exotique au Québec. Critère : compétition interspécifique qui réduit la croissance. |
+| Q46 (68,6 %) | Deux effectifs à onze ans d'intervalle : calculer le taux de croissance par tête. | Donne des effectifs originaux. Critère : $(N_f - N_i)/N_i$, avec le signe. |
+| Q47 (51,5 %) | Graphique de croissance d'une population : forme de la courbe et raison. | Trace une courbe originale. Critère : forme sigmoïde liée à la capacité du milieu. |
+| Q48 (60,6 %) | Âge de maturité et nombre de petits : stratégie r ou K et potentiel biotique. | Prends une espèce à fort potentiel. Critère : peu de descendants et soins parentaux pour la stratégie K. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)

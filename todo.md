@@ -235,12 +235,18 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       3.6.5). Reste à écrire aux départements pour confirmer la session :
       démarche à faire par une personne.
    8. [ ] Ficher les questions publiques de Biologie 30 et de Chimie 30
-      de l'Alberta (sections 3.3 et 3.4). Garde les questions qui
-      correspondent aux objectifs 0B01, 0B02 et à la chimie des solutions
-      du devis 200.B1. Ajoute-les à
-      `exercices-publics-sciences-nature.md` (biologie) et à
-      `exercices-publics-chimie-complements.md` (chimie), dans une section
-      par document.
+      de l'Alberta (sections 3.3 et 3.4).
+      1. [x] Examens de novembre 2018 (documents de 2019) : biologie,
+         Q25 à Q48 et RN6 à RN12, dans `exercices-publics-sciences-nature.md`;
+         chimie, équilibres et acides et bases (Q30 à Q44, RN12 à RN16),
+         dans `exercices-publics-chimie-complements.md`. Fait le
+         10 décembre 2026.
+      2. [ ] Autres documents de la même source : Biologie 30 de 2014,
+         Chimie 30 d'août 2016 et les deux recueils d'exemples de
+         questions. Mêmes unités seulement (division cellulaire,
+         génétique, populations; équilibres, acides et bases), sans
+         reprendre une notion déjà fichée. Ajoute une section par
+         document dans les mêmes fichiers.
    9. [x] Vérifier et récupérer les sources de 4e secondaire le
       10 décembre 2026. Ajouter les simulations ST et ATS, les corrigés
       TS et SN, la révision du RÉCITUS en histoire et les examens de

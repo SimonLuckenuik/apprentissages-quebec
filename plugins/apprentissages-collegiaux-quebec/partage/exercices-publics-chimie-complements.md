@@ -179,3 +179,37 @@ lue le 10 décembre 2026.
 | Consignes | Points pour les chiffres significatifs et les unités; démarche complète exigée; constantes des gaz et pression atmosphérique fournies. | Annonce les mêmes exigences dans un examen de pratique. Critère : retirer des points pour une unité ou un chiffre significatif manquant. |
 | Q1 a (mise en solution, 10 points pour Q1) | Mélange de deux liquides miscibles dont le volume final est plus petit que la somme : dire si la dissolution est endothermique ou exothermique et l'expliquer par les forces et l'énergie des interactions, en quelques lignes. | Prends un autre couple de liquides ou une hausse de température mesurée. Critère : interactions soluté et solvant plus fortes que celles qu'on brise, donc énergie libérée. |
 | Q1 b (3 points) | Repérer, dans une liste de composés, ceux qui sont insolubles dans l'eau, sans explication. | Donne une liste originale d'ioniques et de moléculaires. Critère : règles de solubilité ou polarité appliquées à chaque composé. |
+
+## Chimie 30 de l'Alberta, examen de novembre 2018 (équilibres, acides et bases)
+
+Examen de diplôme de 12e année d'Alberta Education, en français, avec la
+clé et les résultats d'apprentissage : [questions rendues publiques 2019](https://www.alberta.ca/system/files/ed-diploma-exam-chimie30-questions-rendues-publiques-2019.pdf).
+Le niveau correspond à la fin du secondaire et aux premières semaines de
+chimie des solutions. Les lignes couvrent les équilibres et les acides et
+bases (Q30 à Q44, RN12 à RN16). La thermochimie, l'électrochimie et la
+chimie organique du même examen sont laissées de côté. Les figures
+(croquis de concentrations, courbe de titrage) sont à refaire. Document
+lu le 10 décembre 2026.
+
+| Question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| Q30 | Équilibre gazeux endothermique : repérer l'observation qui n'indique pas l'équilibre. | Prends un équilibre en solution. Critère : une propriété toujours constante (masse en système fermé) ne prouve rien. |
+| RN12 | Six perturbations d'un équilibre gazeux : choisir celles qui le déplacent vers les réactifs. | Change l'équilibre et le signe de $\Delta H$. Critère : Le Chatelier, catalyseur sans effet, volume selon les moles de gaz. |
+| Q31 | Réacteur rempli des seuls réactifs, $K_c$ très grand : choisir le croquis des concentrations en fonction du temps. | Prends un $K_c$ petit. Critère : sens d'évolution et pentes selon les coefficients. |
+| Q32 | Même système : choisir l'équation en $x$ pour calculer les concentrations à l'équilibre. | Change les quantités initiales. Critère : tableau initial, variation, équilibre avec les coefficients. |
+| Q33 | Concentrations à l'équilibre d'une synthèse gazeuse : calculer $K_c$. | Donne des concentrations originales. Critère : exposants selon les coefficients. |
+| Q34 | Réaction exothermique chauffée : sens du déplacement et effet sur $K_c$. | Prends une réaction endothermique. Critère : seule la température change $K_c$. |
+| RN13 | Concentrations initiales et une concentration à l'équilibre : calculer celle d'un autre réactif. | Change la stœchiométrie. Critère : variation multipliée par le rapport des coefficients. |
+| Q35 | Série d'espèces d'un acide polyprotique : paire conjuguée d'une espèce et espèces amphotères. | Prends l'acide phosphorique. Critère : une paire diffère d'un seul proton. |
+| Q36 | Deux solutions de même pH avec indicateur, dont un tampon : couleur et pH après ajout d'un peu d'acide fort. | Ajoute une base forte. Critère : seul le tampon garde son pH et sa couleur. |
+| RN14 | $K_b$ d'une base conjuguée : calculer $K_a$ de l'acide. | Donne $K_a$ et demande $K_b$. Critère : $K_a K_b = K_w$. |
+| Q37 | Équilibre d'hydrolyse d'un ion basique : moyen d'augmenter la quantité de l'acide conjugué. | Demande de la diminuer. Critère : un acide ajouté consomme $\mathrm{OH^-}$. |
+| Q38 | Choisir l'acide qui, avec un ion basique, donne un équilibre qui favorise les réactifs (tableau des forces relatives). | Change la base. Critère : l'acide le plus fort l'emporte. |
+| Q39 | Formule d'un acide gras insaturé : classe et vitesse de réaction avec le brome. | Prends un composé saturé. Critère : liaisons doubles, addition rapide. |
+| Q40 | Deux produits de détoxication : types de réaction qui les forment. | Choisis d'autres produits. Critère : comparer les formules avant et après. |
+| Q41 | Base faible et sa réaction avec l'eau : nommer les acides de Brønsted-Lowry. | Prends l'ammoniac. Critère : donneur de proton dans chaque sens. |
+| Q42 | Base faible de concentration et $K_b$ connus : calculer $[\mathrm{OH^-}]$. | Change $K_b$. Critère : approximation $x \ll C$ vérifiée. |
+| RN15 | Acide triprotique et ses trois $K_a$ : associer chaque espèce à une description (amphotère, base conjuguée, tampon). | Prends l'acide phosphorique. Critère : $K_a$ le plus grand, base conjuguée la plus faible. |
+| Q43 | Tampon carbonate et hydrogénocarbonate du fond marin : réaction avec l'ion hydronium et effet sur le pH. | Demande la réaction avec $\mathrm{OH^-}$. Critère : la base du tampon consomme l'acide; le pH est maintenu. |
+| RN16 | pH d'une eau de pluie : calculer $[\mathrm{OH^-}]$ en notation scientifique. | Change le pH. Critère : $\mathrm{pOH} = 14 - \mathrm{pH}$ et chiffres significatifs. |
+| Q44 | Courbe de titrage à deux sauts : nature du titrant et de l'échantillon. | Trace une courbe à un saut. Critère : sens de la courbe et nombre de points d'équivalence. |
