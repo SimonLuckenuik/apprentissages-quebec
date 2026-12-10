@@ -213,3 +213,31 @@ lu le 10 décembre 2026.
 | Q43 | Tampon carbonate et hydrogénocarbonate du fond marin : réaction avec l'ion hydronium et effet sur le pH. | Demande la réaction avec $\mathrm{OH^-}$. Critère : la base du tampon consomme l'acide; le pH est maintenu. |
 | RN16 | pH d'une eau de pluie : calculer $[\mathrm{OH^-}]$ en notation scientifique. | Change le pH. Critère : $\mathrm{pOH} = 14 - \mathrm{pH}$ et chiffres significatifs. |
 | Q44 | Courbe de titrage à deux sauts : nature du titrant et de l'échantillon. | Trace une courbe à un saut. Critère : sens de la courbe et nombre de points d'équivalence. |
+
+## Chimie 30 de l'Alberta, examen d'août 2016 (équilibres, acides et bases)
+
+Examen de diplôme de 12e année d'Alberta Education, en français, avec la
+clé : [questions rendues publiques 2017](https://www.alberta.ca/system/files/edu-chimie30-questions-rendues-publiques-2017.pdf).
+Les lignes couvrent les équilibres et les acides et bases (Q32 à Q44,
+RN12 à RN16). Les figures (graphique de concentrations, courbe de
+titrage) sont à refaire. Document lu le 10 décembre 2026.
+
+| Question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| Q32 | À partir d'une expression de $K_c$, retrouver l'équation équilibrée d'une réaction d'oxydoréduction en solution. | Donne une autre expression. Critère : l'eau liquide n'apparaît pas dans l'expression mais compte dans l'équation. |
+| Q33 | Réaction endothermique chauffée : effet sur $K_c$ et sur la concentration d'un réactif. | Refroidis le système. Critère : $K_c$ change seulement avec la température. |
+| RN12 | Concentrations à l'équilibre d'une déshydrogénation gazeuse : calculer $K_c$. | Donne des concentrations originales. Critère : produits sur réactifs, exposants selon les coefficients. |
+| Q34 | Compression lente d'un équilibre gazeux endothermique : sens du déplacement et effet sur une quantité. | Augmente le volume. Critère : déplacement vers le côté qui a le moins de moles de gaz. |
+| Q35 | Tableau initial et une concentration à l'équilibre : déduire deux autres concentrations à l'équilibre. | Change la stœchiométrie. Critère : variations dans le rapport des coefficients. |
+| Q36 | Graphique d'un équilibre de dimérisation : variation d'une concentration et concentration initiale. | Trace un graphique original. Critère : la variation du réactif vaut la moitié de celle du produit. |
+| RN13 | Placer quatre termes dans l'expression de la loi d'équilibre d'un acide faible; plus d'une bonne réponse. | Prends une base faible. Critère : $K_a$, produits au numérateur, eau exclue. |
+| Q37 | Perturbation qui augmente les produits de l'ionisation d'un acide faible. | Demande de les diminuer. Critère : ajouter un réactif ou retirer un produit; un catalyseur et la pression n'agissent pas ici. |
+| Q38 | Ionisation d'un acide faible : nommer les bases de Brønsted-Lowry et une paire conjuguée. | Prends un autre acide. Critère : paire qui diffère d'un seul proton. |
+| RN14 | $K_a$ d'un acide (tableau) : calculer $K_b$ de sa base conjuguée en notation scientifique. | Change l'acide. Critère : $K_b = K_w / K_a$. |
+| RN15 et Q39 | Acide diprotique et ses deux ions : espèce amphiprotique, base et acide conjugués, base conjuguée la plus faible; meilleur donneur et meilleur accepteur. | Prends l'acide sulfureux. Critère : rang des $K_a$ et sens du transfert. |
+| Q40 | Acide faible en solution : comparer la concentration de l'acide et celle de sa base conjuguée. | Prends un acide fort. Critère : ionisation partielle, donc l'acide domine. |
+| RN16 | pH d'une solution d'acide faible de concentration donnée. | Change la concentration. Critère : approximation vérifiée et trois chiffres. |
+| Q41 | Comparer la force de deux acides et de leurs bases conjuguées avec un tableau. | Change les espèces. Critère : acide plus fort, base conjuguée plus faible. |
+| Q42 | Le pH passe d'une valeur à une autre : facteur de changement de l'ion hydronium et nouveau pOH. | Change les valeurs. Critère : un facteur 10 par unité de pH; $\mathrm{pH} + \mathrm{pOH} = 14$. |
+| Q43 | Former un tampon avec un acide triprotique : choisir l'espèce à mélanger et ce à quoi le tampon résiste. | Prends l'acide phosphorique. Critère : paire conjuguée qui diffère d'un proton; le tampon résiste au changement de pH. |
+| Q44 | Courbe de titrage d'un acide polyprotique par une base forte : repérer la région où $[\mathrm{OH^-}] < [\mathrm{H_3O^+}]$, puis dire si un indicateur donné permet de repérer un seul ou les deux points d'équivalence. | Trace une courbe originale avec un autre indicateur. Critère : région où le pH est inférieur à 7; zone de virage comparée à chaque saut. |

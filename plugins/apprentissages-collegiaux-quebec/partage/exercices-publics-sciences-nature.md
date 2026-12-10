@@ -335,6 +335,43 @@ sont à refaire. Document lu le 10 décembre 2026.
 | Q47 (51,5 %) | Graphique de croissance d'une population : forme de la courbe et raison. | Trace une courbe originale. Critère : forme sigmoïde liée à la capacité du milieu. |
 | Q48 (60,6 %) | Âge de maturité et nombre de petits : stratégie r ou K et potentiel biotique. | Prends une espèce à fort potentiel. Critère : peu de descendants et soins parentaux pour la stratégie K. |
 
+### Biologie 30 de l'Alberta, examen de 2014 (0B01 et 0B02)
+
+Questions rendues publiques en 2014 par Alberta Education, en français,
+avec la clé : [document de 2014](https://www.alberta.ca/system/files/edc-biologie30-questions-rendues-publiques-2014-french.pdf).
+Les lignes couvrent la division cellulaire, la génétique et les
+populations (Q24 à Q48, RN4 à RN12). Les questions déjà représentées par
+la section de 2018 sont regroupées. Les figures (cycles de vie, phases,
+arbre généalogique) sont à refaire. Document lu le 10 décembre 2026.
+
+| Question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| Q24 et Q25 | Cycle de vie d'une levure à reproduction asexuée et sexuée : nommer un processus et la ploïdie de deux stades. | Prends une mousse. Critère : la méiose produit des cellules haploïdes, la fécondation rétablit la diploïdie. |
+| Q26 et Q27 | Protéine qui retient les chromatides sœurs jusqu'à leur séparation : phase où elle est retirée, conséquence d'un échec. | Décris une autre protéine du fuseau. Critère : début de l'anaphase; l'échec mène à une non-disjonction. |
+| Q28 | But principal de la méiose chez les organismes à reproduction sexuée. | Demande de comparer avec la mitose en deux phrases. Critère : réduction du nombre de chromosomes. |
+| RN4 | Associer quatre dessins de cellules végétales aux phases de la mitose. | Dessine des cellules animales. Critère : plaque cellulaire chez la plante, sillon chez l'animal. |
+| RN5 | Choisir parmi huit énoncés ceux qui décrivent la méiose. | Écris huit énoncés originaux. Critère : produits, nombre, lieu et identité génétique. |
+| Q29 et Q30 | Cycle de vie d'un papillon à chromosomes sexuels W et Z : caryotype d'un gamète, nom de deux processus. | Prends un oiseau. Critère : gamète haploïde avec un seul chromosome sexuel. |
+| Q31 | Deux hétérozygotes pour un caractère autosomique récessif : probabilité d'une femelle au phénotype récessif. | Change le caractère. Critère : produit de 1/2 et de 1/4. |
+| RN6 | Associer quatre descriptions de transmission à quatre modes (autosomique ou lié à X, récessif ou dominant). | Écris des descriptions originales. Critère : indice décisif de chaque mode. |
+| Q32 et Q33 | Chiens, deux gènes, dont un à dominance incomplète : phénotypes possibles d'un croisement; génotype d'un chien par croisement de contrôle. | Invente deux gènes chez une plante. Critère : traiter chaque gène séparément, puis combiner. |
+| Q34 | Arbre d'une surdité due à deux gènes : repérer l'indice qui prouve l'interaction des gènes. | Dessine un arbre original. Critère : deux parents atteints ont des enfants non atteints (complémentation). |
+| Q35 | Gène d'un trouble situé sur un autosome : conclure sur la fréquence selon le sexe. | Place le gène sur X. Critère : autosomique, donc fréquence égale chez les deux sexes. |
+| RN7 | Carte génétique : distance entre deux gènes non mesurée directement, deux réponses possibles. | Donne des distances originales. Critère : additivité et ambiguïté de l'ordre. |
+| Q36 et Q37 | Enzyme nucléaire qui dégrade l'ARN : première étape touchée; rôle et lieu de l'ARNt. | Prends un inhibiteur du ribosome. Critère : ordre transcription, sortie du noyau, traduction. |
+| RN8 | Schéma d'un processus : nommer deux structures, le processus et le lieu. | Schématise la réplication. Critère : matrice, produit et lieu. |
+| Q38 et Q39 | Délétion de neuf paires de bases : effet sur la longueur de la protéine; substitution de deux bases : codon remplacé. | Change le nombre de bases. Critère : trois bases par codon; décalage seulement si ce n'est pas un multiple de trois. |
+| RN9 | Section de gène de quatre triplets : séquence d'acides aminés avec le tableau du code. | Donne un segment original. Critère : passer par l'ARNm. |
+| Q40 et Q41 | Dépistage viral : outil qui coupe l'ADN, propriété des fragments, principe de l'hybridation sur micropuce. | Décris l'électrophorèse. Critère : enzymes de restriction; appariement de bases complémentaires. |
+| RN10 et Q42 | Fréquence d'un trouble récessif : fréquence de l'allèle; hausse de l'allèle dominant au fil du temps et ce qu'elle prouve. | Change la fréquence. Critère : $q = \sqrt{q^2}$; un changement de fréquence est une évolution. |
+| Q43 | Petits groupes qui fondent des communautés isolées : nommer l'effet. | Décris une population réduite par une épidémie. Critère : effet fondateur et effet d'étranglement. |
+| Q44 et Q45 | Prairie sans pâturage : nom des espèces stables; mécanisme par lequel le pâturage augmente la biodiversité. | Prends une forêt après une coupe. Critère : espèces climaciques; baisse de la compétition pour les espèces dominantes. |
+| Q46 | Insecte, champignon et arbre : nommer deux relations entre espèces. | Choisis trois espèces québécoises. Critère : bénéfice ou tort pour chaque espèce. |
+| Q47 | Prédateur introduit qui réduit une population de poissons : mouvement de population et effet sur la mortalité. | Change d'espèces. Critère : immigration et hausse de la mortalité. |
+| RN11 | Effectif et superficie d'une île : densité de population. | Change les nombres. Critère : effectif divisé par la superficie, en nombre naturel. |
+| RN12 | Deux effectifs à vingt ans d'intervalle : taux de croissance par habitant. | Change les effectifs. Critère : $(N_f - N_i)/N_i$, avec le signe. |
+| Q48 | Espèce qui libère beaucoup d'œufs souvent : type de croissance et forme de la courbe. | Prends une espèce à faible fécondité. Critère : croissance exponentielle et courbe en J. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)

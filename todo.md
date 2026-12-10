@@ -243,7 +243,10 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          10 décembre 2026.
       2. [ ] Autres documents de la même source : Biologie 30 de 2014,
          Chimie 30 d'août 2016 et les deux recueils d'exemples de
-         questions. Mêmes unités seulement (division cellulaire,
+         questions. Biologie 30 de 2014 (Q24 à Q48, RN4 à RN12) et
+         Chimie 30 d'août 2016 (Q32 à Q44, RN12 à RN16) fichés le
+         10 décembre 2026. Restent les deux recueils d'exemples.
+         Mêmes unités seulement (division cellulaire,
          génétique, populations; équilibres, acides et bases), sans
          reprendre une notion déjà fichée. Ajoute une section par
          document dans les mêmes fichiers.
