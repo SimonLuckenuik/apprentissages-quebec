@@ -1,4 +1,6 @@
-# Gabarits de pratique en science et technologie, 4e secondaire
+# Gabarits de pratique en ST et en ATS, 4e secondaire
+
+## ST, section B
 
 Référence interne pour créer des exercices originaux. Les cinq fiches
 décrivent une simulation publique d'Alloprof, section B, avec la place du
@@ -19,3 +21,18 @@ progression en ST et STE dans l'[index des repères](index-reperes.md).
 | 3, p. 4, corrigé p. 9 | Univers matériel et techniques, branchement des instruments et loi d'Ohm. Compléter un schéma par deux appareils, puis calculer l'intensité dans une branche et l'exprimer en ampères. | 1 point par appareil bien placé. Le calcul vaut de 0 à 2 points selon la présence d'une étape pertinente et la justesse du résultat. Distingue la mesure du courant total de celle d'une différence de potentiel aux bornes d'un composant. | Dessine un montage original de résistances. Fais placer un instrument aux bornes d'un composant et un autre en série avec la source. Donne une tension mesurée et demande le courant dans une branche. |
 | 4, p. 5, corrigé p. 10 | Univers matériel, conservation des atomes et de la masse. Fournir une équation non équilibrée et les masses de toutes les substances sauf une. Équilibrer par les coefficients puis calculer la masse manquante en grammes. | 2 points pour l'équation, ou 1 si elle est équilibrée avec une erreur de notation. Le calcul vaut de 0 à 2 selon la démarche et la justesse du résultat. Conserve les indices des formules et établis le bilan des masses avant d'isoler l'inconnue. | Choisis une transformation scolaire différente, fixe des masses cohérentes avec une réaction complète et donne une masse inconnue du côté des réactifs. |
 | 5, p. 6, corrigé p. 11 et 12 | Univers technologique, propriétés des matériaux. Un schéma avec la légende des matières et une liste de propriétés. Pour chacune des deux pièces, choisir une propriété et expliquer son utilité. | 1 point par propriété pertinente et 1 pour chaque lien expliqué avec l'usage. Plusieurs réponses sont défendables. Une caractéristique du matériau doit répondre à une contrainte réelle de la pièce. | Dessine un support mural à deux pièces de matériaux différents. Donne les fonctions des pièces et une liste de propriétés. Fais justifier un choix par pièce. |
+
+## ATS, section B
+
+[Simulation publique d'Alloprof, juin 2026](https://cms.alloprof.qc.ca/sites/default/files/2026-06/is1593-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ATS%20-%20Section%20B%5D.pdf),
+lien vérifié le 10 décembre 2026. Les quatre réponses construites
+mobilisent la compétence « Mettre à profit ses connaissances
+scientifiques et technologiques ». La page 6 donne les formules et
+grandeurs et les pages 7 à 10 présentent le corrigé.
+
+| Question | Notions, matériel et opération | Barème et point de vigilance | Gabarit original |
+| --- | --- | --- | --- |
+| 1, p. 2 | Terre et espace, marées et ressources énergétiques. Compléter un schéma par deux positions possibles d'un astre lors d'une vive-eau, puis donner un avantage et une limite de l'exploitation énergétique des marées. | 4 points. Deux positions valent 2 points, une seule en vaut 1. Chaque effet pertinent vaut 1 point. Distingue la prévisibilité de la production et sa continuité. | Prépare un plan original du système Terre-Lune-Soleil. Fais marquer les positions favorisant une morte-eau, puis évaluer un bénéfice et un coût d'un projet fictif d'énergie marémotrice. |
+| 2, p. 3 | Univers matériel, champ magnétique d'un solénoïde. Comparer deux montages dessinés, justifier le choix du champ le plus intense et indiquer le pôle nord des aiguilles de deux boussoles. | 4 points. Un point pour le choix, un pour l'explication et un par repérage. Pour comparer l'effet du nombre de spires, fixe le courant, la longueur de la bobine et les conditions de mesure. | Dessine deux bobines de même longueur, avec courant égal et densités de spires différentes. Indique le sens conventionnel du courant et fais prévoir la direction des aiguilles et le champ axial le plus intense. |
+| 3, p. 4 | Univers matériel, mesures électriques et loi d'Ohm. Placer deux instruments sur un schéma à branches, puis calculer le courant dans un composant à partir de sa résistance et de la tension à ses bornes. | 4 points. Un point par branchement juste. Le calcul vaut 2 points si la démarche est pertinente et le résultat juste, ou 1 pour une étape pertinente. Distingue le courant de la source et celui de la branche. | Dessine un circuit à deux branches résistives. Fais mesurer la tension d'une résistance et le courant de l'autre branche. Donne une tension observée et demande le courant dans le premier composant, avec son unité. |
+| 4, p. 5 | Univers technologique, cotation et tolérances dimensionnelles. À partir de deux vues et d'une plage de jeu, calculer les limites du diamètre d'une ouverture. Classer un ajustement donné et justifier le choix. | 4 points. Un point par limite. La décision et l'explication valent chacune 1 point. Pour les variantes, précise si le jeu est diamétral ou radial et quels extrêmes doivent être compatibles. | Dessine une glissière et son axe remplaçable. Donne les diamètres extrêmes de l'axe et le jeu diamétral permis. Fais déterminer les diamètres de l'ouverture qui satisfont le jeu pour tous les axes, puis juger un assemblage mesuré. |

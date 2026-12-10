@@ -125,6 +125,10 @@ corrigé en français ou en anglais, langue seconde, pour la 4e secondaire.
 
 ### 2.6 Autres examens blancs et cahiers de pratique
 
+Les fiches couvrent les [examens et exercices de mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-exercices-en-ligne-du-tuteurscientifique),
+les [cahiers d'histoire](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-cahiers-complémentaires-dhistoire)
+et les [exercices de langue de la trousse](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-exercices-de-langue-de-la-trousse-du-25-mai-2020).
+
 Liens vérifiés le 10 décembre 2026. Les huit PDF de cette sélection
 sont conservés dans `documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
 Les exercices du TuteurScientifique et leurs corrections se consultent
@@ -649,6 +653,12 @@ Les examens complets et corrigés repérés concernent des cours de rattrapage
 et de mise à niveau du Collège Dawson.
 
 ### 5.3 Autres examens blancs et exemples publics
+
+Les fiches couvrent les [examens de mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-examens-en-ligne-du-tuteurscientifique),
+les [examens et exercices de chimie](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#chimie-examens-et-démarche-expérimentale-en-ligne),
+les [examens de physique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#physique-examens-en-ligne),
+les [lettres ouvertes](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-lettres-ouvertes-de-pouvoir-des-mots)
+et les [dossiers de Monde contemporain](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-dossiers-de-monde-contemporain-du-récitus).
 
 Liens vérifiés le 10 décembre 2026. Les deux PDF de cette sélection
 sont conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.

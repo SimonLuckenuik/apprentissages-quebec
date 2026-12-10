@@ -276,11 +276,14 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        récupérer les dix PDF. Voir les sections
        [2.6](docs/sources-exemples-examens.md#26-autres-examens-blancs-et-cahiers-de-pratique)
        et [5.3](docs/sources-exemples-examens.md#53-autres-examens-blancs-et-exemples-publics).
-   14. [ ] Ficher les questions et tâches des nouveaux examens blancs et
-       cahiers publics des sections 2.6 et 5.3. Commencer par les
-       cahiers d'histoire et les examens blancs de 4e secondaire, puis
-       les examens de 5e secondaire. Pour les lettres ouvertes, relever
-       les procédés observables et proposer des exemples originaux.
+   14. [x] Ficher les questions et tâches des sections
+       [2.6](docs/sources-exemples-examens.md#26-autres-examens-blancs-et-cahiers-de-pratique)
+       et [5.3](docs/sources-exemples-examens.md#53-autres-examens-blancs-et-exemples-publics),
+       le 10 décembre 2026. En 4e secondaire, couvrir les examens et la
+       série de mathématique, les cahiers d'histoire et les deux séries
+       de langue de la trousse. En 5e secondaire, couvrir les examens
+       et exercices de mathématique, de chimie et de physique, les
+       seize lettres ouvertes et les deux dossiers de Monde contemporain.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

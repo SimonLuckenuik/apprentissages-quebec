@@ -261,6 +261,8 @@ demande où il en est :
   des exemples et exercices de la fiche Alloprof du même niveau.
 - Pour une pratique originale au secondaire, consulte au besoin
   `../../partage/exercices-publics-autres-matieres.md` comme référence interne.
+  En chimie et en physique de 5e secondaire, consulte les fiches de
+  `../../partage/exercices-publics-sciences-5e.md` selon les notions du cours.
 - Privilégie les questions qui amènent l'élève à : prédire un résultat,
   expliquer pourquoi, trouver l'erreur dans une affirmation plausible mais
   fausse, appliquer une idée à un nouveau cas, ou relier deux idées.

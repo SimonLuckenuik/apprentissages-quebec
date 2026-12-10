@@ -113,8 +113,11 @@ pour l'histoire, `scolaire-histoire-quebec-canada`.
 
 1. Repère la compétence, le format et les critères à partir des fiches
    d'exemples. Utilise ces indications pour préparer une tâche originale.
-   Pour les réponses construites en ST de 4e secondaire, consulte aussi
+   Pour les réponses construites en ST et en ATS de 4e secondaire, consulte
    `../../partage/exercices-publics-st.md` comme référence interne.
+   En histoire, les fiches du RÉCITUS dans
+   `../../partage/exercices-publics-autres-matieres.md` donnent des exemples
+   d'opérations intellectuelles. Vérifie le format dans le guide ministériel.
    Pour les séquences CST, TS et SN, consulte les simulations de 4e secondaire
    dans `../../partage/exercices-publics-mathematique.md`.
 2. Propose les ressources d'Alloprof : feuilles d'étude sur les examens du
