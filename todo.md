@@ -131,7 +131,7 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    15. [ ] Ficher les autres banques publiques recensées en mathématique
        et en physique. Poursuivre les exercices par année et par matière
        au secondaire.
-   16. [ ] Convertir en fiches les banques vérifiées le 7 décembre 2026
+   16. [x] Convertir en fiches les banques vérifiées le 7 décembre 2026
        (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
        Le relevé local des pages et des figures est prêt.
        1. [x] Collège Mérici : 30 examens de physique en français,
@@ -145,8 +145,8 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
           de la nature (42 questions).
        5. [x] Relever la numérotation des séries de physique de John
           Abbott avant de les ficher (relevé à la section 3.6.2 :
-          395 questions et 52 problèmes supplémentaires).
-       6. [ ] Ficher les séries de physique de John Abbott à partir du
+          394 questions et 52 problèmes supplémentaires).
+       6. [x] Ficher les séries de physique de John Abbott à partir du
           relevé de la section 3.6.2.
 3. [ ] Compléter [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)
    et faire les fiches de ses exemples.

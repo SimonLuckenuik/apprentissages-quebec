@@ -20,7 +20,9 @@ de programmation ou de démarche scientifique, consulte
 `../../partage/exercices-publics-sciences-nature.md` comme référence interne.
 Pour la mécanique (0P01) et l'électricité et magnétisme (0P02), consulte
 aussi `../../partage/exercices-publics-physique-merici.md`. Pour 0P01 à 0P03,
-consulte `../../partage/exercices-publics-physique-john-abbott.md`.
+consulte `../../partage/exercices-publics-physique-john-abbott.md` pour les
+examens finaux et `../../partage/exercices-publics-physique-john-abbott-series.md`
+pour les séries d'exercices.
 Pour la structure de la matière et la chimie des solutions, utilise au besoin
 `../../partage/exercices-publics-chimie-complements.md`.
 Pour la chimie organique, consulte aussi
