@@ -39,9 +39,9 @@ garde quelques commentaires de révision dans la marge : ignore-les.
 | Question | Opération | Variante originale et critère |
 | --- | --- | --- |
 | 1, p. 1, 1 pt | Lire sur un graphique vitesse et temps les intervalles où le mobile recule. | Change le graphique. Critère : signe de la vitesse, pas de la pente. |
-| 2, p. 1, 1 pt | Décrire l'accélération d'un projectile le long de sa trajectoire. | Demande la vitesse au sommet. Accélération constante, égale à $. |
+| 2, p. 1, 1 pt | Décrire l'accélération d'un projectile le long de sa trajectoire. | Demande la vitesse au sommet. Accélération constante, égale à $g$. |
 | 3, p. 1, 1 pt | Comparer les grandeurs angulaires et tangentielles de deux blocs sur un disque qui accélère. | Change les rayons. Grandeurs angulaires communes; tangentielles proportionnelles au rayon. |
-| 4, p. 2, 1 pt | Choisir la direction de la force gravitationnelle nette exercée par deux planètes. | Change les masses et les distances. Critère : grandeur en /d^2$ de chaque force. |
+| 4, p. 2, 1 pt | Choisir la direction de la force gravitationnelle nette exercée par deux planètes. | Change les masses et les distances. Critère : grandeur en $m/d^2$ de chaque force. |
 | 5, p. 2, 1 pt | Choisir le diagramme des forces d'un bloc retenu sous lequel on tire un autre bloc. | Inverse le bloc tiré. Critère : sens du frottement sur chaque bloc. |
 | 6, p. 2, 1 pt | Choisir où et comment appliquer une force pour un moment de force maximal. | Demande le moment nul. Bras de levier maximal, force perpendiculaire au rayon. |
 | 7, p. 2, 1 pt | Situer le centre de masse d'un objet suspendu au repos. | Change la forme. Le centre de masse est sous le point de suspension. |
@@ -49,7 +49,7 @@ garde quelques commentaires de révision dans la marge : ignore-les.
 | 9, p. 3, 1 pt | Interpréter l'aire sous un graphique force et position. | Prends un graphique force et temps. Aire : travail ici, impulsion là. |
 | 10, p. 3, 1 pt | Trouver l'énergie cinétique après un changement de sens et de vitesse. | Change le facteur. L'énergie cinétique dépend du carré de la vitesse et n'a pas de signe. |
 | 11, p. 3, 1 pt | Déduire le mouvement d'un wagon de l'inclinaison d'un pendule. | Change l'inclinaison. Seule l'accélération se déduit, pas le sens de la vitesse. |
-| 12, p. 3, 1 pt | Comparer $ à l'altitude d'une station en orbite. | Prends un autre satellite. $ diminue avec la distance mais n'est pas nul. |
+| 12, p. 3, 1 pt | Comparer $g$ à l'altitude d'une station en orbite. | Prends un autre satellite. $g$ diminue avec la distance mais n'est pas nul. |
 | 13, p. 3, 1 pt | Prédire quel cylindre roulant arrive en bas d'une pente le premier. | Compare une sphère et un anneau. Critère : moment d'inertie relatif. |
 | 14, p. 4, 1 pt | Choisir la quantité de mouvement finale d'un objet frappé. | Change les vecteurs. Conservation de la quantité de mouvement en deux dimensions. |
 | 15, p. 4, 1 pt | Classer la collision de la question précédente. | Change les vitesses. Critère : comparer l'énergie cinétique avant et après. |
@@ -57,7 +57,7 @@ garde quelques commentaires de révision dans la marge : ignore-les.
 | P1, p. 5, 6 pts | Vitesse initiale et finale en vecteurs : accélération en notation polaire, schéma, déplacement, graphiques de position. | Change les vecteurs et la durée. Critère : quadrant de l'angle. |
 | P2, p. 6, 8 pts | Projectile lancé en hauteur qui atterrit à une distance connue après un temps connu : hauteur de départ. | Change l'angle et les données. Critère : composantes séparées, signe du déplacement. |
 | P3, p. 7, 7 pts | Tambour qui accélère puis ralentit : vitesse angulaire, accélération, tours, accélérations radiale et tangentielle. | Prends un autre appareil. Critère : conversion des tours en radians. |
-| P4, p. 8, 3 pts | Masse suspendue par trois câbles : démontrer une relation entre les tensions et les angles. | Change la relation à démontrer. Critère : équilibre selon $ et $, substitution. |
+| P4, p. 8, 3 pts | Masse suspendue par trois câbles : démontrer une relation entre les tensions et les angles. | Change la relation à démontrer. Critère : équilibre selon $x$ et $y$, substitution. |
 | P5, p. 8, 6 pts | Bloc en rotation sur une table sans frottement : diagramme des forces, rayon, tension. | Change la période. Critère : rayon tiré de la vitesse et de la période. |
 | P6, p. 9, 9 pts | Colis sur une pente tiré par un contrepoids à travers une poulie massive avec frottement : accélération, puissance de la tension. | Change le rapport des masses. Critère : trois équations, poulie en rotation. |
 | P7, p. 10, 8 pts | Bloc lancé sur une pente avec frottement qui comprime un ressort : compression maximale. | Change les données. Critère : bilan d'énergie avec travail du frottement, équation du second degré. |
@@ -125,8 +125,8 @@ avant de dire si elles sont au choix. Le corrigé laisse vide 6 A c).
 | 16, p. 4, 1 pt | Prédire l'interfrange quand l'écart des fentes change, sans approximation des petits angles. | Rends l'angle petit. Critère : validité de l'approximation. |
 | 17, p. 4, 1 pt | Situer un point de diffraction par une fente selon la différence de marche. | Change la différence. Minimums aux multiples entiers. |
 | 18, p. 4, 1 pt | Comparer la puissance rayonnée de deux corps noirs. | Change rayons et longueurs d'onde. Loi de Wien, puis Stefan-Boltzmann. |
-| 19, p. 4, 1 pt | Estimer le nombre de neutrons d'un isotope stable. | Prends un noyau léger. Rapport neutrons et protons selon $. |
-| 20, p. 4, 1 pt | Trouver le noyau final après des désintégrations alpha et bêta. | Change le nombre de désintégrations. Bilan de $ et de $. |
+| 19, p. 4, 1 pt | Estimer le nombre de neutrons d'un isotope stable. | Prends un noyau léger. Rapport neutrons et protons selon $Z$. |
+| 20, p. 4, 1 pt | Trouver le noyau final après des désintégrations alpha et bêta. | Change le nombre de désintégrations. Bilan de $A$ et de $Z$. |
 | P1, p. 5, 8 pts | Oscillateur masse et ressort à partir d'un graphique : pulsation, équation, position, accélération, constante. | Change le graphique. Critère : phase initiale. |
 | P2, p. 6, 8 pts | Pendule sur une autre planète : période, vitesse, gravité, énergie. | Change les données. Critère : petits angles. |
 | P3, p. 7, 8 pts | Onde stationnaire décomposée, onde qui change de corde, intensité sonore triplée. | Change les équations. Critère : fréquence conservée à la jonction, décibels. |
@@ -154,10 +154,10 @@ donne que ii) pour 9 A.
 | 4, p. 2, 1 pt | Situer le point de champ nul entre deux charges égales. | Prends des charges inégales. Plus près de la plus petite. |
 | 5, p. 3, 1 pt | Choisir la direction du champ sur l'axe d'un anneau chargé. | Change le signe. Composantes radiales annulées. |
 | 6, p. 3, 1 pt | Choisir le dessin des lignes de champ d'un dipôle. | Prends deux charges positives. Sens des lignes. |
-| 7, p. 3, 1 pt | Trouver une résistance à partir de puissances égales et de tensions différentes. | Change le rapport.  = V^2/R$. |
-| 8, p. 3, 1 pt | Dire de quoi dépend la vitesse de dérive. | Change la variable. Critère :  = nqAv_d$. |
+| 7, p. 3, 1 pt | Trouver une résistance à partir de puissances égales et de tensions différentes. | Change le rapport. $P = V^2/R$. |
+| 8, p. 3, 1 pt | Dire de quoi dépend la vitesse de dérive. | Change la variable. Critère : $I = nqAv_d$. |
 | 9, p. 4, 1 pt | Comparer deux fils de même longueur à section carrée et ronde. | Change les formes. Critère : aire de la section. |
-| 10, p. 4, 1 pt | Trouver la puissance quand le courant triple. | Change le facteur.  = RI^2$. |
+| 10, p. 4, 1 pt | Trouver la puissance quand le courant triple. | Change le facteur. $P = RI^2$. |
 | 11, p. 4, 1 pt | Choisir la courbe de la puissance d'une résistance variable branchée à une pile réelle. | Demande le maximum. Transfert maximal quand les résistances sont égales. |
 | 12, p. 4, 1 pt | Trouver la fraction de tension après deux constantes de temps. | Change le nombre. Décroissance exponentielle. |
 | 13, p. 4, 1 pt | Choisir le graphique tension et courant de deux résistances en série. | Branche-les en parallèle. Pentes additionnées en série. |

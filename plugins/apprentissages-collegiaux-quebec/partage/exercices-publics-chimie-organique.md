@@ -352,8 +352,8 @@ du spécimen.
 | 7, p. 8 | Fais juger des énoncés sur les acides et bases, repérer acide et base de Lewis, comparer l'acidité et des propriétés physiques. | Stabilité de la base conjuguée. |
 | 8, p. 9 | Fais dessiner des projections de Newman, comparer des cycloalcanes, dessiner les deux chaises d'un cyclohexane disubstitué. | Groupe volumineux en position équatoriale. |
 | 9, p. 10 | Addition d'un acide halogéné à un alcène : type, mécanisme, électrophiles, règle de Markovnikov, stéréochimie, vitesses. | Carbocation le plus stable; mélange racémique. |
-| 10, p. 11 | Indice d'insaturation, structure compatible, meilleures conditions de $, vrai ou faux, preuve mécanistique. | Pas de carbocation dans l'halogénation. |
+| 10, p. 11 | Indice d'insaturation, structure compatible, meilleures conditions de $S_N2$, vrai ou faux, preuve mécanistique. | Pas de carbocation dans l'halogénation. |
 | 11, p. 12 | Synthèse à partir d'un dihalogénure, produits de réactions semblables, produits avec stéréochimie. | Équivalents de base et stéréochimie de l'addition. |
-| 12, p. 13 | Produits avec et sans réarrangement, mécanisme d'halogénation, meilleur réactif, état de transition $. | Charges partielles et inversion. |
-| 13, p. 14 | Conformation antipériplanaire pour E2, produit de Zaitsev, mécanisme, comparaisons de vitesses $ et $. | Hydrogène anti au groupe partant. |
+| 12, p. 13 | Produits avec et sans réarrangement, mécanisme d'halogénation, meilleur réactif, état de transition $S_N2$. | Charges partielles et inversion. |
+| 13, p. 14 | Conformation antipériplanaire pour E2, produit de Zaitsev, mécanisme, comparaisons de vitesses $S_N1$ et $S_N2$. | Hydrogène anti au groupe partant. |
 | 14, p. 15 | Synthèse en au plus quatre étapes, réactifs et produits intermédiaires. | Accepte toute voie valide; pas de mécanisme demandé. |

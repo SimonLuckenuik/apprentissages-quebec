@@ -29,7 +29,7 @@ définition de la dérivée, règles de dérivation.
 
 | Question | Opération | Variante originale et critère |
 | --- | --- | --- |
-| 1, p. 1, 12 pts | Calculer une limite à moins l'infini avec une racine, et une limite à l'infini d'une différence de logarithmes. | Change les fonctions. Critère : $\sqrt{x^2} = \lvert x \rvert$ quand $ est négatif; regrouper les logarithmes. |
+| 1, p. 1, 12 pts | Calculer une limite à moins l'infini avec une racine, et une limite à l'infini d'une différence de logarithmes. | Change les fonctions. Critère : $\sqrt{x^2} = \lvert x \rvert$ quand $x$ est négatif; regrouper les logarithmes. |
 | 2, p. 2 et 3, 16 pts | Calculer quatre limites ou montrer qu'elles n'existent pas : valeur absolue, conjugué, arc tangente. | Change les fonctions. Critère : limites à gauche et à droite pour la valeur absolue; conjugué pour les racines. |
 | 3, p. 4, 12 pts | Trouver les asymptotes verticales en calculant les limites unilatérales infinies. | Change la fonction. Critère : zéros du dénominateur, signe de chaque côté. |
 | 4, p. 5, 12 pts | Trouver deux constantes qui rendent dérivable une fonction définie par morceaux, avec une valeur absolue. | Change les morceaux. Critère : continuité, puis égalité des dérivées au point de jonction. |
@@ -47,7 +47,7 @@ sans points partiels.
 
 | Question | Opération | Variante originale et critère |
 | --- | --- | --- |
-| 1, p. 2 à 4, 15 pts | Calculer cinq limites : quotients avec valeur absolue à gauche et en un point, conjugué, encadrement, forme indéterminée exponentielle. | Change les fonctions. Critère : noter $+\infty$, hBc\infty$ ou « n'existe pas » correctement. |
+| 1, p. 2 à 4, 15 pts | Calculer cinq limites : quotients avec valeur absolue à gauche et en un point, conjugué, encadrement, forme indéterminée exponentielle. | Change les fonctions. Critère : noter $+\infty$, $-\infty$ ou « n'existe pas » correctement. |
 | 2, p. 5, 5 pts | Trouver deux constantes qui rendent continue une fonction à trois morceaux. | Change les morceaux. Critère : deux équations aux deux jonctions. |
 | 3, p. 6, 6 pts | Dériver une fonction par la définition, vérifier avec les règles, écrire la tangente. | Change la fonction. Critère : limite du quotient de Newton bien écrite. |
 | 4, p. 7 et 8, 12 pts | Dériver quatre fonctions sans simplifier : logarithme, exponentielle de base 2, arc sinus, puissance variable, dérivation logarithmique. | Change les fonctions. Critère : dérivation logarithmique pour la puissance variable. |

@@ -109,7 +109,7 @@ difficiles à lire et ne remplacent pas ta propre résolution.
 | 4, p. 3, 5 points | Position d'une particule : vitesse, accélération, accélération quand la vitesse est nulle. | Change la position. Rejette le temps négatif. |
 | 5, p. 3, 5 points | Tangente à une courbe parallèle à une droite donnée. | Change la courbe et la droite. Pente commune, puis point de contact. |
 | 6, p. 4, 12 points | Dériver sans simplifier : produit, quotient de fonctions trigonométriques, arc sinus. | Change les fonctions. Vérifie la dérivée intérieure. |
-| 7, p. 5, 8 points | Dérivée implicite d'une équation, puis dérivation logarithmique d'une puissance variable. | Change les équations. Isole '$ proprement. |
+| 7, p. 5, 8 points | Dérivée implicite d'une équation, puis dérivation logarithmique d'une puissance variable. | Change les équations. Isole $y'$ proprement. |
 | 8, p. 6, 5 points | Taux liés : deux bateaux qui se déplacent à angle droit. | Change les vitesses et l'heure. Positions au même instant. |
 | 9, p. 6, 4 points | Erreur maximale sur l'aire d'un cube par les différentielles. | Prends un volume. Différentielle, pas calcul exact. |
 | 10, p. 7, 8 points | Dériver un logarithme en base quelconque et une combinaison d'exponentielles et de cosécante. | Change les fonctions. Changement de base. |
@@ -367,7 +367,7 @@ sauf pour la question 12.
 | 3, p. 1, 5 points | Vrai ou faux sur l'inversibilité d'une matrice. | Change les hypothèses. Contre-exemple concret. |
 | 4, p. 1, 4 points | Produit de matrices élémentaires. | Change la matrice. |
 | 5, p. 1, 4 points | Trouver une matrice dans une équation avec inverses. | Change l'équation. Ordre des produits. |
-| 6, p. 1, 4 points | Paramètre tel qu'une inconnue prend une valeur, par Cramer. | Change le système. Équation en $. |
+| 6, p. 1, 4 points | Paramètre tel qu'une inconnue prend une valeur, par Cramer. | Change le système. Équation en $t$. |
 | 7, p. 1, 4 points | Déterminant à partir d'une relation avec l'adjointe. | Change la relation. $\det(\operatorname{adj} A) = \det(A)^{n-1}$. |
 | 8, p. 1, 4 points | Valeurs d'un paramètre pour des solutions non triviales. | Change la matrice. Déterminant nul. |
 | 9, p. 2, 4 points | Trouver deux matrices élémentaires qui relient deux matrices. | Change les matrices. Ordre des opérations. |
@@ -427,7 +427,7 @@ manuscrites, sans texte extractible.
 | 11, p. 12, 5 points | Extremums locaux et points de selle. | Change la fonction. Test de la dérivée seconde. |
 | 12, p. 13, 5 points | Extremums sous contrainte par multiplicateurs de Lagrange. | Change la contrainte. Cas du multiplicateur nul. |
 | 13, p. 14, 5 points | Intégrale itérée qui demande d'inverser l'ordre. | Change l'intégrande. Croquis de la région. |
-| 14, p. 15, 5 points | Intégrale double en coordonnées polaires. | Change la région. Facteur $. |
+| 14, p. 15, 5 points | Intégrale double en coordonnées polaires. | Change la région. Facteur $r$. |
 | 15, p. 16, 5 points | Volume d'un tétraèdre. | Change les plans. Bornes de chaque variable. |
 | 16, p. 17, 5 points | Intégrale triple en coordonnées cylindriques entre deux paraboloïdes. | Change les surfaces. Intersection des surfaces. |
 | 17, p. 18, 5 points | Intégrale triple en coordonnées sphériques. | Change la région. Facteur $\rho^2 \sin \phi$. |

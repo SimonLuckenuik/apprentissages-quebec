@@ -110,7 +110,7 @@ composé de l'énoncé : vérifie avant de t'en servir.
 | 6, p. 7 | Masse molaire d'un gaz, réactif limitant, rendement. | Change les données. Unités de pression et température en kelvins. |
 | 7, p. 8 | Précipitation : équations moléculaire, ionique et ionique nette, ions spectateurs, masses. | Change les sels. Solubilité vérifiée. |
 | 8, p. 9 | Solubilité de sels, puis oxydoréduction : agents, demi-réactions en milieu acide. | Change la réaction. Nombres d'oxydation et bilan de charge. |
-| 9, p. 10 | Transitions de Bohr, longueur d'onde d'un ion hydrogénoïde, énergie et fréquence d'un photon. | Change les niveaux. Facteur ^2$. |
+| 9, p. 10 | Transitions de Bohr, longueur d'onde d'un ion hydrogénoïde, énergie et fréquence d'un photon. | Change les niveaux. Facteur $Z^2$. |
 | 10, p. 11 | Configurations électroniques, ions, nombres quantiques permis. | Change les éléments. Exceptions du cuivre et du chrome. |
 | 11, p. 12 | Tendances périodiques, polarité des liaisons, charges partielles, taille des ions. | Change les éléments. Ions isoélectroniques. |
 | 12, p. 13 | Structures de Lewis, géométries, angles, polarité, résonance et charges formelles. | Change les molécules. Doublets libres. |
@@ -134,9 +134,9 @@ de laboratoire, absente du spécimen.
 | 5, p. 6 | Équilibre hétérogène : sens de la réaction, constantes d'une équation transformée. | Change les quantités. Solides exclus du quotient. |
 | 6, p. 7 | Vrai ou faux sur les propriétés colligatives, déplacements d'équilibre selon les perturbations. | Change la réaction. Signe de l'enthalpie. |
 | 7, p. 8 | Acide faible à pourcentage de dissociation connu : constante, autre concentration. | Change l'acide. Approximation vérifiée. |
-| 8, p. 9 | Classer des bases et des solutions, pH d'un sel basique. | Change les sels. $ tiré de $. |
+| 8, p. 9 | Classer des bases et des solutions, pH d'un sel basique. | Change les sels. $K_b$ tiré de $K_a$. |
 | 9, p. 10 | Masse de sel à ajouter pour obtenir un tampon de pH donné. | Change l'acide et le pH. Henderson-Hasselbalch. |
 | 10, p. 11 et 12 | Titrage d'un acide faible par une base forte divalente : volume, pH en plusieurs points. | Change l'acide et la base. Stœchiométrie de la base divalente. |
-| 11, p. 13 | Précipitation sélective : premier précipité, concentration restante. | Change les sels. Comparer les concentrations seuils, pas les {sp}$. |
+| 11, p. 13 | Précipitation sélective : premier précipité, concentration restante. | Change les sels. Comparer les concentrations seuils, pas les $K_{sp}$. |
 | 12, p. 14 | Signe de l'entropie de processus, température d'ébullition à partir de l'enthalpie et de l'entropie. | Change la substance. Unités J et kJ. |
 | 13, p. 15 | Spontanéité d'une réaction à deux températures à partir de données thermodynamiques. | Change la réaction. $\Delta G = \Delta H - T\Delta S$. |
