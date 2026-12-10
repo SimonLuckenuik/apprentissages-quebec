@@ -451,8 +451,29 @@ figure dans chaque document.
    Les formatifs de l'examen final de chimie des solutions du Collège
    Jean-de-Brébeuf (hiver 2025) ont des
    [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md).
-   À lire : biologie cellulaire de Marie-Victorin et d'Édouard-Montpetit,
-   corrigé d'examen de chimie des solutions de Maisonneuve, Course Hero.
+   Documents à lire, adresses vérifiées le 10 décembre 2026 (réponse 200),
+   contenu pas encore examiné :
+   1. Marie-Victorin, biologie cellulaire :
+      [questions de préparation à l'évaluation II](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835),
+      [révision de l'examen 2](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/biologie-cellulaire-revision-examen-2/114090845)
+      et [corrigé du laboratoire 6 sur le cycle cellulaire](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/101-sn1-re-corrige-labo-6-cycle-cellulaire/177456837).
+   2. Édouard-Montpetit, biologie cellulaire :
+      [examen formatif sur les chapitres 1 à 4](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-edouard-montpetit/biologie-cellulaire/examen-formatif-sur-les-chapitres-1-a-4/119937471).
+   3. Maisonneuve, chimie des solutions :
+      [corrigé d'examen de fin de session](https://www.studocu.com/fr-ca/document/college-de-maisonneuve/chimie-des-solutions/examen-de-fin-de-semestre-2-corrige-en-chimie-des-solutions-chimie-2eme/135208692).
+   4. Course Hero : pas encore examiné. Chercher par cégep et par cours
+      (ex. « biologie cellulaire », « chimie des solutions »), garder les
+      documents d'enseignants dont l'aperçu public montre des questions,
+      et appliquer les mêmes exclusions qu'à Studocu.
+
+   Méthode : ouvre chaque document dans un navigateur, à quelques secondes
+   d'intervalle. Si la page dit « généré le » ou n'a pas de questions
+   lisibles, note-la comme exclue ici. Sinon, ajoute ses questions à la
+   fiche de la matière (biologie dans
+   [exercices-publics-sciences-nature.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md),
+   chimie des solutions dans
+   [exercices-publics-chimie-complements.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md)),
+   sur le modèle de la section de Brébeuf.
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats. Recherche du 7 décembre 2026 : aucune

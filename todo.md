@@ -6,6 +6,25 @@ réalisées. Coche un élément quand il est fait (`[x]`) et ajoute-en au besoin
 
 Ordre recommandé : sections 1, 5.1, 5.2, puis 2 à 4.
 
+Pour reprendre un élément sans autre contexte :
+
+1. Les règles de travail sont dans [AGENTS.md](AGENTS.md). Les sommaires
+   suivent [docs/procedure-documents-officiels.md](docs/procedure-documents-officiels.md);
+   les sources d'examens et leurs adresses sont dans
+   [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
+2. Une fiche d'exercices décrit chaque question en ses mots : notion,
+   opération demandée et variante originale, jamais l'énoncé, les nombres
+   ni la réponse (règle 8 de la section 5 de la procédure). Prends pour
+   modèle une fiche existante de `plugins/apprentissages-collegiaux-quebec/partage/`
+   (fichiers `exercices-publics-*.md`).
+3. Les PDF, les clones et le texte extrait ne sont pas dans git. Si un
+   élément parle d'un relevé ou d'un fichier local que tu n'as pas,
+   télécharge de nouveau la source à partir de l'adresse notée, dans
+   `documents-officiels/` (dossier ignoré par git).
+4. Un élément est fait quand le fichier visé est à jour,
+   `pwsh scripts/build.ps1` passe, la source est notée dans
+   `docs/sources-exemples-examens.md` avec sa date et la case est cochée ici.
+
 ## 1. Contenu de référence
 
 Inventaire vérifié le 6 décembre 2026. Les 179 sources recensées ont un PDF
@@ -73,7 +92,10 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          sélectionnées d’explication, de narration et de poésie.
       6. [ ] Poursuivre le relevé des cellules non détaillées, dont les
          autres modes et renvois en français et les autres univers en
-         science.
+         science. Compare le PDF de la PDA avec le sommaire de
+         `partage/reperes/` du même niveau et ajoute les cellules
+         manquantes, avec la notion, l'année et le parcours. Fait quand
+         chaque tableau de la PDA a au moins une ligne dans le sommaire.
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -140,9 +162,22 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
           9 décembre 2026.
        3. [ ] Physique de Simon Vézina (Collège de Maisonneuve, NYA et
           NYB) : choisir un échantillon. La banque CourseGen est exclue
-          pour l'instant.
+          pour l'instant. Adresses à la section 3.2 de
+          [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
+          Prends la synthèse de révision NYA et une révision par chapitre
+          avec solutions, en NYA et en NYB, sans reprendre les notions
+          déjà bien couvertes par les fiches de Mérici et de John Abbott.
+          Mets les fiches dans un nouveau fichier
+          `exercices-publics-physique-maisonneuve.md` et cite-le dans le
+          `SKILL.md` de `collegial-sciences-nature`.
        4. [ ] Archives d'examens du Collège John Abbott hébergées par
           McGill (1997 à 2018) : choisir les examens avec réponses.
+          Adresse à la section 3.1 de
+          [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
+          Deux examens sont déjà fichés (élément 2.14, fichier
+          `exercices-publics-mathematique.md`). Ajoute au plus un examen
+          récent avec réponses par cours (NYA, NYB, NYC) et ajoute ses
+          questions au même fichier.
    16. [x] Convertir en fiches les banques vérifiées le 7 décembre 2026
        (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
        Le relevé local des pages et des figures est prêt.
@@ -164,7 +199,11 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    et faire les fiches de ses exemples.
    1. [x] Premières sources : 4e secondaire et 1re année de Sciences de la
       nature.
-   2. [ ] Autres niveaux et programmes.
+   2. [ ] Autres niveaux et programmes : chercher des sources publiques
+      pour les années et les programmes encore vides dans
+      `docs/sources-exemples-examens.md` (ex. 1re à 3e secondaire par
+      matière, Sciences humaines au collégial), puis les ajouter avec
+      l'adresse vérifiée et la date.
    3. [x] Indexer les fiches déjà disponibles pour la 5e secondaire.
    4. [x] Vérifier de nouvelles sources publiques du collégial en
       mathématique, physique, chimie, biologie, laboratoire et formation
@@ -182,7 +221,9 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       chimie des solutions de Brébeuf fichés (première page publique).
       Reste à lire, sans abonnement : documents de biologie cellulaire
       de Marie-Victorin et d'Édouard-Montpetit, corrigé d'examen de
-      chimie des solutions de Maisonneuve, puis Course Hero.
+      chimie des solutions de Maisonneuve, puis Course Hero. Les adresses,
+      la méthode et les fiches visées sont à la section 3.7, élément 1,
+      de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
    6. [x] Vérifier et récupérer localement les banques de physique
       (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
       chimie (Dawson), avec pages, questions et corrigés.
@@ -192,7 +233,12 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       3.6.5). Reste à écrire aux départements pour confirmer la session :
       démarche à faire par une personne.
    8. [ ] Ficher les questions publiques de Biologie 30 et de Chimie 30
-      de l'Alberta (sections 3.3 et 3.4).
+      de l'Alberta (sections 3.3 et 3.4). Garde les questions qui
+      correspondent aux objectifs 0B01, 0B02 et à la chimie des solutions
+      du devis 200.B1. Ajoute-les à
+      `exercices-publics-sciences-nature.md` (biologie) et à
+      `exercices-publics-chimie-complements.md` (chimie), dans une section
+      par document.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,
