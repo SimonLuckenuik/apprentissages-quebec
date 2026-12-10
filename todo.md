@@ -170,14 +170,14 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
           Mets les fiches dans un nouveau fichier
           `exercices-publics-physique-maisonneuve.md` et cite-le dans le
           `SKILL.md` de `collegial-sciences-nature`.
-       4. [ ] Archives d'examens du Collège John Abbott hébergées par
-          McGill (1997 à 2018) : choisir les examens avec réponses.
-          Adresse à la section 3.1 de
-          [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
-          Deux examens sont déjà fichés (élément 2.14, fichier
-          `exercices-publics-mathematique.md`). Ajoute au plus un examen
-          récent avec réponses par cours (NYA, NYB, NYC) et ajoute ses
-          questions au même fichier.
+          Bloqué le 10 décembre 2026 : certificat du site expiré.
+          Réessayer plus tard.
+       4. [x] Archives d'examens du Collège John Abbott hébergées par
+          McGill (1997 à 2018) : finals NYA de décembre 2015 (19 questions,
+          solutions complètes) et NYB de décembre 2013 (15 questions,
+          réponses numérisées) fichés dans `exercices-publics-mathematique.md`
+          le 10 décembre 2026. Pas d'examen d'algèbre linéaire dans
+          l'archive; les liens vers le site de John Abbott ne répondent plus.
    16. [x] Convertir en fiches les banques vérifiées le 7 décembre 2026
        (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
        Le relevé local des pages et des figures est prêt.
@@ -257,6 +257,30 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Dawson, une trousse d'activités, des ressources de préparation en
        langue et un dossier de Monde contemporain. Voir la
        [section 5 du catalogue](docs/sources-exemples-examens.md#5-secondaire-5).
+   11. [x] Ficher les nouvelles questions des PDF récupérés en 4e
+       secondaire le 10 décembre 2026. Couvertes le même jour :
+       78 questions de rattrapage Dawson, 20 questions d'histoire du
+       RÉCITUS et 4 réponses construites d'Alloprof en ATS. Les cahiers
+       et corrigés CST, TS et SN et la section B en ST avaient déjà
+       leurs fiches. Voir la
+       [section 2 du catalogue](docs/sources-exemples-examens.md#2-secondaire-4).
+   12. [x] Ficher les nouvelles questions et tâches des PDF récupérés en
+       5e secondaire le 10 décembre 2026. Couvertes le même jour :
+       55 questions de mathématique, 32 de chimie et 22 de physique
+       du Collège Dawson, ainsi que les tâches de la trousse du 25 mai
+       2020. Les 17 questions de mathématique de l'hiver 2025 avaient
+       déjà leurs fiches. Voir la
+       [section 5 du catalogue](docs/sources-exemples-examens.md#5-secondaire-5).
+   13. [x] Élargir la recherche en 4e et 5e secondaire le 10 décembre
+       2026. Vérifier les examens blancs et les activités, puis
+       récupérer les dix PDF. Voir les sections
+       [2.6](docs/sources-exemples-examens.md#26-autres-examens-blancs-et-cahiers-de-pratique)
+       et [5.3](docs/sources-exemples-examens.md#53-autres-examens-blancs-et-exemples-publics).
+   14. [ ] Ficher les questions et tâches des nouveaux examens blancs et
+       cahiers publics des sections 2.6 et 5.3. Commencer par les
+       cahiers d'histoire et les examens blancs de 4e secondaire, puis
+       les examens de 5e secondaire. Pour les lettres ouvertes, relever
+       les procédés observables et proposer des exemples originaux.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

@@ -44,6 +44,9 @@ localement dans `documents-officiels/pdf/sources-exemples-examens/4e-secondaire/
 
 ### 2.1 Mathématique (CST, TS, SN)
 
+Les [78 fiches de rattrapage de Dawson](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-examens-de-rattrapage-de-dawson)
+signalent aussi les écarts repérés entre certains énoncés et leurs corrigés.
+
 Les [fiches des simulations](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-simulations-cst-ts-et-sn)
 couvrent les huit questions de chaque séquence. Liens vérifiés le
 6 décembre 2026. La durée et les points indiqués appartiennent aux
@@ -65,6 +68,9 @@ cahiers de pratique.
 
 ### 2.2 Sciences (ST, ATS, STE et SE)
 
+Les [quatre fiches de la section B en ATS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#ats-section-b)
+complètent les fiches ST déjà disponibles.
+
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Simulation d'examen du ministère ST, section B](https://cms.alloprof.qc.ca/sites/default/files/2026-05/is1592-%5BSimulation%20d%27examen%20du%20ministe%CC%80re%20ST%20-%20Section%20B%5D.pdf) | Alloprof | 2026 | É, C | [Cinq fiches de questions à réponse construite](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md). Lien vérifié le 6 décembre 2026. |
@@ -80,6 +86,9 @@ cahiers de pratique.
 | [Campus RÉCIT](https://campus.recit.qc.ca/) | Service national du RÉCIT | À jour | É | Situations d'apprentissage et d'évaluation, tests diagnostiques. Licence à vérifier pour chaque ressource. |
 
 ### 2.3 Histoire du Québec et du Canada
+
+Les [20 fiches de révision du RÉCITUS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-révision-dhistoire-du-récitus)
+suivent les pages, les opérations et le barème du cahier papier.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -114,6 +123,23 @@ corrigé en français ou en anglais, langue seconde, pour la 4e secondaire.
 3. Sites des écoles secondaires et des centres de services scolaires :
    guides de reprise d'été, examens de fin d'étape publiés.
 
+### 2.6 Autres examens blancs et cahiers de pratique
+
+Liens vérifiés le 10 décembre 2026. Les huit PDF de cette sélection
+sont conservés dans `documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
+Les exercices du TuteurScientifique et leurs corrections se consultent
+sur le Web. L'impression à partir de la plateforme passe par un compte.
+
+| Source | Auteur | Année | Contenu | Remarques |
+| --- | --- | --- | --- | --- |
+| [Examen blanc CST](https://www.letuteurscientifique.ca/exercices/cst4-examen-ministeriel) | LeTuteurScientifique | 2026 | É, C | Choix multiples, réponses courtes et situations d'application. Corrigés détaillés et grilles pour les situations. |
+| [Examen blanc SN](https://www.letuteurscientifique.ca/exercices/sn4-revision-examen-ministere) | LeTuteurScientifique | 2026 | É, C | Choix multiples, réponses courtes et situations d'application en algèbre, géométrie et statistique. |
+| [Exposants, radicaux et valeur absolue en TS](https://www.letuteurscientifique.ca/exercices/ts4-puissances-exposants) | LeTuteurScientifique | Sans date confirmée | É, C | Série corrigée par notion, avec calculs et problèmes. |
+| [Établir des liens de causalité à travers la crise d'Octobre](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/etablir-des-liens-de-causalite-a-travers-la-crise-d-octobre-z0403) | Alloprof et Musée de la civilisation | 2026 | É, C | Cahier de 7 pages avec documents historiques et questions. Correction en annexe du guide de 14 pages. |
+| [De Duplessis à la Révolution tranquille](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/de-duplessis-a-la-revolution-tranquille-z0312) | Alloprof | 2025 | É, C | Cahier de 5 pages et guide corrigé de 9 pages. Activité de comparaison des périodes. |
+| [En route vers la réussite, cahiers des compétences 1 et 2](https://histoire.recitus.qc.ca/periode/explorer/activites-et-revision/chapitre/en-route-vers-reussite/activites) | RÉCITUS | Sans date confirmée | É | Trois cahiers récupérés en PDF. Caractériser le mouvement syndical. Interpréter les mouvements migratoires ou la Grande Dépression. La banque contient d'autres cahiers par période. |
+| [Trousse de 4e secondaire, semaine du 25 mai](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/4e-secondaire-2020-05-25-bonifi%C3%A9e.pdf) | Centre de services scolaire des Patriotes | 2020 | É | Exercices sur les types et formes de phrases en français et sur les temps du passé en anglais, langue seconde. Les exercices visés figurent dans le PDF. |
+
 ## 3. Collégial, Sciences de la nature
 
 Les sources comprennent l'ancien devis 200.B0 et des cours rattachés au
@@ -123,9 +149,13 @@ fiches de pratique ajoutées ont été vérifiés le 6 décembre 2026.
 
 ### 3.1 Mathématique
 
-Les [fiches de 112 questions](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md)
-couvrent cinq examens du Collège Dawson et deux examens publics des
-archives de John Abbott. Les quatre objectifs du devis (0M01 à 0M04)
+Les [fiches de 146 questions](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md)
+couvrent cinq examens du Collège Dawson et quatre examens publics des
+archives de John Abbott (NYA 2007 et 2015, NYB 2001 et 2013, ajoutés le
+10 décembre 2026). Les liens de ces archives qui pointent vers le site de
+John Abbott ne répondent plus; seuls les fichiers hébergés par McGill
+restent accessibles. L'archive n'a pas d'examen d'algèbre linéaire. Les quatre objectifs
+du devis (0M01 à 0M04)
 sont couverts. Les pages et les points publiés figurent dans les fiches.
 
 | Source | Auteur | Année | Contenu | Remarques |
@@ -181,6 +211,10 @@ Inventaire à la section 3.6.2.
 | [Document de révision pour le test diagnostique de NYA](https://physique.cmaisonneuve.qc.ca/btardif/NYA/H20-NYA-DocRevTestDiagnostique.pdf) | Collège de Maisonneuve | 2020 | É | Préalables vérifiés en début de session. |
 | [Plan de cours 203-NYB, automne 2025](https://physique.cegeptr.qc.ca/webnyb/pl_nyb_a25.pdf) | Cégep de Trois-Rivières | 2025 | L | Contenu et forme des évaluations. |
 | [Notes d'électricité et magnétisme](https://physique.merici.ca/electricite/Arnaud-em.pdf) | Collège Mérici | récent | É | Notes de cours avec exercices, en français. |
+
+Le 10 décembre 2026, le site de Simon Vézina refuse la connexion
+sécurisée (certificat expiré). Réessaie plus tard; ne contourne pas
+l'avertissement.
 
 ### 3.3 Chimie
 
@@ -586,12 +620,19 @@ servent à revoir certains préalables de 5e secondaire selon la séquence.
 
 ### 5.2 Examens de rattrapage et activités publiques
 
+1. [Mathématique, 55 nouvelles fiches de Dawson](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-autres-examens-de-rattrapage-de-dawson).
+2. [Chimie et physique, 54 fiches de Dawson](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md).
+3. Trousse du 25 mai 2020. Fiches des activités de
+   [mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-activités-de-la-trousse-du-25-mai-2020),
+   de [français et d'anglais](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-activités-de-langue-de-la-trousse-du-25-mai-2020)
+   et de [réflexion sur la justice](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-activité-sur-la-justice-de-la-trousse-du-25-mai-2020).
+
 Ajouts vérifiés le 10 décembre 2026. Les PDF récupérés sont conservés
 localement dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Examens finaux de rattrapage 201-015-RE](https://fr.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2023 à 2025 | É, C | Quatre examens en anglais, dont celui de l'hiver 2025 déjà fiché. Fonctions et trigonométrie pour revoir des préalables TS et SN. |
+| [Examens finaux de rattrapage 201-015-RE](https://fr.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2023 à 2025 | É, C | Quatre examens en anglais. Le document de l'automne 2023 contient les questions et un aide-mémoire. Fonctions et trigonométrie pour revoir des préalables TS et SN. |
 | [Spécimen de chimie de mise à niveau 202-001-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-001-RE-Practice-Final-Exam.pdf) | Collège Dawson | Sans date confirmée | É, C | 32 questions en anglais, clé à partir de la p. 20. Le cours couvre une partie du programme de 5e secondaire. |
 | [Spécimen de physique de mise à niveau 203-001-RE](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/001SampleFinalExam-1.pdf) | Collège Dawson | Sans date confirmée | É, C | Sept problèmes et quinze choix multiples en anglais. Cinématique, dynamique, énergie et optique. Clé des réponses à la p. 15. |
 | [Trousse de la semaine du 25 mai](https://sentiers.cssps.gouv.qc.ca/fileadmin/user_upload/Sites_ecoles/Sentiers/Trousses_p%C3%A9dagogiques/Trousse-5e-sec-2020-05-25.pdf) | École secondaire des Sentiers, Centre de services scolaire des Premières-Seigneuries (hébergement) | 2020 | É, C | Argumentation en français, écoute et lecture en anglais, langue seconde. En mathématique, deux activités avec solutionnaire sur les graphes (CST, p. 8 et 9) et les vecteurs (TS et SN, p. 6 et 7). |
@@ -606,6 +647,28 @@ Pour l'éducation financière, consulte aussi l'activité sur le budget à la
 2026 a donné des exemples et des tâches de préparation pour les langues.
 Les examens complets et corrigés repérés concernent des cours de rattrapage
 et de mise à niveau du Collège Dawson.
+
+### 5.3 Autres examens blancs et exemples publics
+
+Liens vérifiés le 10 décembre 2026. Les deux PDF de cette sélection
+sont conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
+Les examens blancs du TuteurScientifique ont des énoncés et des corrigés
+consultables sur le Web. Leurs barèmes sont ceux de la plateforme.
+
+| Source | Auteur | Année | Contenu | Remarques |
+| --- | --- | --- | --- | --- |
+| [Examen blanc de mathématique CST](https://www.letuteurscientifique.ca/exercices/cst5-epreuve-fin-annee) | LeTuteurScientifique | Sans date confirmée | É, C | Optimisation, graphes, mathématique financière, probabilités et vote. Choix multiples, réponses courtes et situations d'application. |
+| [Examen blanc de mathématique TS](https://www.letuteurscientifique.ca/exercices/ts5-epreuve-fin-annee) | LeTuteurScientifique | Sans date confirmée | É, C | Fonctions, géométrie analytique et optimisation, avec des situations techniques et un corrigé détaillé. |
+| [Examen blanc de mathématique SN](https://www.letuteurscientifique.ca/exercices/sn5-epreuve-fin-annee) | LeTuteurScientifique | Sans date confirmée | É, C | Fonctions, trigonométrie, vecteurs et programmation linéaire. Corrigés des situations d'application avec grille. |
+| [Examen blanc de synthèse en chimie](https://www.letuteurscientifique.ca/exercices/chim5-revision-examen) | LeTuteurScientifique | Sans date confirmée | É, C | Lois des gaz, thermochimie, cinétique et équilibre. Certains approfondissements dépassent le contenu du secondaire. |
+| [Examen blanc de fin d'année en chimie](https://www.letuteurscientifique.ca/exercices/chim5-epreuve-fin-annee) | LeTuteurScientifique | Sans date confirmée | É, C | Choix multiples, réponses construites et problèmes d'analyse. |
+| [Démarche expérimentale en chimie](https://www.letuteurscientifique.ca/exercices/chim5-demarche-experimentale) | LeTuteurScientifique | Sans date confirmée | É, C | Exercices corrigés de préparation au volet pratique, dont l'analyse de données et d'incertitudes. |
+| [Examen blanc de mécanique et d'optique](https://www.letuteurscientifique.ca/exercices/phys5-revision-mecanique) | LeTuteurScientifique | Sans date confirmée | É, C | Problèmes de cinématique, de dynamique, d'énergie et d'optique géométrique. |
+| [Examen blanc de fin d'année en physique](https://www.letuteurscientifique.ca/exercices/phys5-epreuve-fin-annee) | LeTuteurScientifique | Sans date confirmée | É, C | 15 choix multiples, 5 réponses construites et 2 problèmes d'analyse, avec corrigé. |
+| [Exercices de thermochimie de Polybel](https://polybel.cssp.gouv.qc.ca/files/2020/05/Chimie-5e-sec-Corrig%C3%A9-du-4-mai-2020.pdf) | École secondaire Polybel | 2020 | É, C | Corrigé de 4 pages qui contient les questions. Enthalpie, stœchiométrie énergétique et énergie des liaisons. |
+| [Pouvoir des mots, choix du jury 2019](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/pouvoir-mots-2019.pdf) | Ministère | 2019 | L | Seize lettres ouvertes d'élèves et critères de sélection. Exemples de productions en français, langue d'enseignement. |
+| [L'industrie du vêtement et ses conséquences](https://documents.recitus.qc.ca/dossiers/dossier/l-industrie-du-vetement-et-ses-consequences) | RÉCITUS | Sans date confirmée | É | Dossier de Monde contemporain avec tâches d'analyse des impacts sociaux et environnementaux et de recherche de solutions. |
+| [Création de richesse et justice sociale](https://documents.recitus.qc.ca/dossiers/dossier/creation-de-richesse-et-justice-sociale) | RÉCITUS | Sans date confirmée | É | Dossier de Monde contemporain. Identifier les organisations, situer les cas étudiés et rédiger une prise de position. |
 
 ## 6. Collégial, autres exercices de formation générale
 

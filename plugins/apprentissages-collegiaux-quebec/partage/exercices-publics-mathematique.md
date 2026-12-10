@@ -300,6 +300,63 @@ Lien vérifié le 6 décembre 2026.
 | 11 | Donner rayon et intervalle de convergence d’une série entière. | Déplace le centre et impose un test des deux extrémités. |
 | 12 | Donner les premiers termes d’une série de Maclaurin. | Choisis une fonction composée et précise le nombre de termes non nuls attendu. |
 
+### Calcul différentiel, décembre 2015
+
+Le [final 201-NYA-05 de l'automne 2015](https://www.math.mcgill.ca/rags/jacarc/exam15/201-NYA-05-dec2015.pdf)
+compte 19 questions sur 100 points, en anglais, avec une solution
+rédigée pour chaque question à la fin du document. Les questions 14 à 18
+portent sur les primitives, les sommes de Riemann et le théorème
+fondamental, selon l'ancien plan de cours : vérifie que ton cours les
+couvre. Lien vérifié le 10 décembre 2026.
+
+| Question | Données et opération attendue | Variante et rétroaction |
+| --- | --- | --- |
+| 1, 10 points | Cinq limites : forme indéterminée d'un quotient de polynômes, limite latérale infinie, limite à l'infini avec racine, différence de fractions, limite trigonométrique. | Change chaque forme. Vérifie la factorisation, le signe du dénominateur et l'usage de $\lim_{x \to 0} \frac{\sin x}{x} = 1$. |
+| 2, 4 points | Trouver deux paramètres qui rendent continue une fonction à trois morceaux. | Change les morceaux. Vérifie un système de deux équations, une par raccord. |
+| 3, 3 points | Esquisser une fonction qui respecte une liste de valeurs, de limites latérales infinies et une asymptote horizontale. | Donne une liste originale. Vérifie chaque condition sur le croquis. |
+| 4, 4 points | Dériver une racine carrée par la définition, puis vérifier avec les règles. | Prends $\sqrt{x+4}$ ou $1/x$. Vérifie la multiplication par le conjugué. |
+| 5, 1 point | Reconnaître une limite comme une dérivée en un point. | Change la fonction et le point. Vérifie l'identification de $f$ et de $a$. |
+| 6, 3 points | Trouver les points d'une parabole dont la tangente passe par un point extérieur. | Change la parabole et le point. Vérifie l'égalité entre la pente de la sécante et la dérivée. |
+| 7, 4 points | Tangente à une conique en un point, par dérivation implicite. | Change la courbe. Vérifie que le point est sur la courbe. |
+| 8, 15 points | Cinq dérivées sans simplifier : produit trigonométrique et logarithme en base 3, quotient, composition triple, dérivation logarithmique d'une puissance variable, racine d'un quotient. | Change les fonctions. Vérifie la règle de chaîne et la dérivation logarithmique. |
+| 9, 3 points | Prouver qu'une équation cubique a exactement une racine par les théorèmes des valeurs intermédiaires et de Rolle. | Change la cubique. Vérifie l'existence par changement de signe et l'unicité par dérivée de signe constant. |
+| 10, 5 points | Fonction rationnelle à deux termes : asymptotes, croissance, extremums locaux. | Change les coefficients. Vérifie le tableau de signes de la dérivée. |
+| 11, 9 points | Étude complète d'une fonction avec exposant fractionnaire, dérivées fournies : domaine, intersections, asymptotes, croissance, extremums, concavité, inflexion, puis graphique. | Fournis une autre fonction et ses dérivées. Vérifie les points où la dérivée n'existe pas. |
+| 12, 4 points | Extremums absolus d'une cubique sur un intervalle fermé. | Change l'intervalle. Vérifie les bornes et les nombres critiques intérieurs seulement. |
+| 13, 6 points | Optimisation : point de raccordement d'un câble vers deux usines, avec figure. | Change les distances. Vérifie la fonction à optimiser et le domaine. |
+| 14, 3 points | Position à partir de l'accélération et de deux conditions initiales. | Change les conditions. Vérifie les deux constantes d'intégration. |
+| 15, 4 points | Intégrale définie d'un polynôme comme limite de sommes de Riemann, avec la formule de la somme des cubes. | Change le polynôme. Vérifie la largeur des sous-intervalles et le passage à la limite. |
+| 16, 12 points | Quatre intégrales : somme avec exponentielle de base 3, quotient développé, produit trigonométrique simplifié, valeur absolue. | Change les fonctions. Vérifie la simplification avant l'intégration et le découpage de la valeur absolue. |
+| 17, 3 points | Reconnaître une limite de somme comme une intégrale définie. | Change la fonction. Vérifie l'intervalle et la fonction lus dans la somme. |
+| 18, 3 points | Dérivée seconde d'une intégrale dont la borne inférieure est une fonction. | Change les bornes. Vérifie la règle de chaîne sur chaque borne. |
+| 19, 4 points | Quatre énoncés vrai ou faux justifiés : trou ou asymptote, continuité et dérivabilité, primitive, intégrale d'une fonction impaire. | Écris quatre énoncés originaux. Exige un contre-exemple pour chaque énoncé faux. |
+
+### Calcul intégral, décembre 2013
+
+Le [final 201-NYB-05 du 17 décembre 2013](https://www.math.mcgill.ca/rags/jacarc/exam13/201-NYB-05-dec2013.pdf)
+compte 15 questions sur 100 points, en anglais. Les
+[réponses](https://www.math.mcgill.ca/rags/jacarc/exam13/201-NYB-05-dec2013-ans.pdf)
+sont une page numérisée, non lue ici : calcule toi-même chaque réponse
+avant de t'en servir. Liens vérifiés le 10 décembre 2026.
+
+| Question | Données et opération attendue | Variante et rétroaction |
+| --- | --- | --- |
+| 1, 5 points | Valeur exacte d'un cosinus d'arc tangente, puis intégrale qui s'en sert. | Prends un sinus d'arc sinus. Vérifie le triangle de référence. |
+| 2, 25 points | Cinq intégrales : fractions partielles avec facteur quadratique, arc cosinus sur racine (définie), parties après substitution, puissance impaire de sinus sur cosinus, substitution trigonométrique. | Change chaque intégrande. Vérifie le choix de la technique avant le calcul. |
+| 3, 10 points | Deux intégrales impropres : quadratique complétée sur toute la droite, discontinuité à une borne. | Change les intégrandes. Vérifie l'écriture en limite et la conclusion convergente ou divergente. |
+| 4, 9 points | Trois limites : forme zéro fois infini, puissance indéterminée, quotient d'arc tangentes. | Change les formes. Vérifie la transformation avant la règle de L'Hospital. |
+| 5, 5 points | Aire entre deux courbes. | Change les courbes. Vérifie les points d'intersection et quelle courbe est au-dessus. |
+| 6, 4 points | Poser sans évaluer le volume de révolution d'une région entre deux paraboles, autour de l'axe vertical puis d'une droite horizontale. | Change l'axe. Vérifie le rayon de chaque méthode (disques ou coquilles). |
+| 7, 4 points | Longueur d'une courbe logarithmique sur un intervalle. | Change la courbe. Vérifie la simplification de $1 + (y')^2$. |
+| 8, 4 points | Équation différentielle linéaire du premier ordre avec condition initiale. | Change les coefficients. Vérifie le facteur intégrant. |
+| 9, 2 points | Convergence d'une suite avec un arc tangente. | Change la suite. Vérifie la limite de chaque terme. |
+| 10, 12 points | Quatre séries : choisir et justifier un critère (comparaison, intégrale, racine, série géométrique ou divergence). | Change les termes. Exige le nom du critère et ses conditions. |
+| 11, 6 points | Convergence absolue, conditionnelle ou divergence de deux séries alternées. | Change les termes. Vérifie le test sur la série des valeurs absolues d'abord. |
+| 12, 5 points | Série télescopique et série géométrique : convergence et somme. | Change les termes. Vérifie la limite des sommes partielles. |
+| 13, 2 points | Série entière qui converge en un point et diverge en un autre : conclure pour quatre autres valeurs. | Change les deux points. Vérifie ce que le rayon permet de conclure et ce qu'il ne permet pas. |
+| 14, 3 points | Rayon et intervalle de convergence d'une série entière. | Change la série. Vérifie les deux bornes séparément. |
+| 15, 4 points | Série de Taylor d'une fraction autour d'un point : cinq termes, terme général et notation sigma. | Change la fonction et le centre. Vérifie le lien avec une série géométrique. |
+
 ## Algèbre linéaire et géométrie vectorielle (0M04)
 
 [Examen 201-SN4-RE du Collège Dawson, hiver 2026](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN4-RE-Winter2026-1.pdf),
