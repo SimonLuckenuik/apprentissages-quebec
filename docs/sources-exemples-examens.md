@@ -21,9 +21,16 @@ des ajouts figure à la section correspondante.
 4. Note l'année de chaque document : la forme des épreuves change (ex.
    épreuve unique d'histoire depuis juin 2023, nouveau devis 200.B1).
 5. Ajoute une source seulement si elle est publique, sans connexion, et
-   après avoir vérifié que l'adresse répond. Exclus les sites de partage de
-   copies d'élèves (Studocu, CliffsNotes, Scribd) : contenu et droits
-   incertains.
+   après avoir vérifié que l'adresse répond.
+   1. Studocu et Course Hero sont permis depuis le 9 décembre 2026, avec
+      la même approche que pour les cégeps : fiche en ses mots, jamais de
+      copie du contenu. Fiche seulement la partie lisible sans connexion
+      ni abonnement (aperçu public).
+   2. Ces documents sont déposés par des étudiants : l'auteur, la session
+      et l'exactitude du corrigé sont incertains. Note le cégep et le
+      cours déclarés, préfère les examens d'enseignants et vérifie
+      chaque réponse avant de t'en servir.
+   3. Les autres sites de partage (CliffsNotes, Scribd) restent exclus.
 6. Avant de citer une source dans un fichier `partage/`, vérifie de nouveau
    son adresse.
 
@@ -113,9 +120,9 @@ sont couverts. Les pages et les points publiés figurent dans les fiches.
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
 | [Banque d'examens formatifs](https://www.mathsl.org/cam/examens-formatifs/) | Cégep de Saint-Laurent, département de mathématiques | Plusieurs sessions | É, souvent C | En français. Examens déjà utilisés par des enseignants du département, classés en calcul différentiel, calcul intégral et algèbre linéaire, dont plusieurs avec solutionnaire. La meilleure source trouvée en français pour les mathématiques. 38 fichiers, soit 30 examens et 201 questions : [fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique-saint-laurent.md). Liens vérifiés le 9 décembre 2026. |
-| [Cours de calcul différentiel, Sciences de la nature](https://github.com/sylvainberube/cours_cegep_sn_calcul-differentiel) | Cégep de Sherbrooke, dépôt d'un enseignant | Hiver 2025 | É, C | En français. Cours complet : plan, séances, 3 examens et 8 minitests, avec solutions, exercices préparatoires et erreurs communes. Licence MIT : réutilisation permise en citant l'auteur. Lien vérifié le 6 décembre 2026. |
-| [Cours de calcul intégral](https://github.com/sylvainberube/cours_cegep_sla_calcul-integral) | Cégep de Sherbrooke, dépôt d'un enseignant | 2025 | É, C | En français. Exercices, 8 devoirs, examens et deux versions de l'examen final avec solutions. Programme Sciences, lettres et arts : comparer avec le plan de cours de Sciences de la nature. Licence MIT. Lien vérifié le 6 décembre 2026. |
-| [SympyCegep, banque de problèmes intégrateurs en calcul différentiel](https://github.com/marcelie8/SympyCegep) | Dépôt d'un enseignant de cégep | 2024 | É, C | En français. Carnets Python avec une banque de problèmes intégrateurs pour le calcul différentiel en Sciences de la nature. Licence GPL 3.0. Lien vérifié le 6 décembre 2026. |
+| [Cours de calcul différentiel, Sciences de la nature](https://github.com/sylvainberube/cours_cegep_sn_calcul-differentiel) | Cégep de Sherbrooke, dépôt d'un enseignant | Hiver 2025 | É, C | En français. Cours complet : plan, séances, 3 examens et 8 minitests, avec solutions, exercices préparatoires et erreurs communes. Licence MIT : réutilisation permise en citant l'auteur. Examens et minitests : [fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique-depots.md). Liens vérifiés le 9 décembre 2026. |
+| [Cours de calcul intégral](https://github.com/sylvainberube/cours_cegep_sla_calcul-integral) | Cégep de Sherbrooke, dépôt d'un enseignant | 2025 | É, C | En français. Exercices, 8 devoirs, examens et deux versions de l'examen final avec solutions. Programme Sciences, lettres et arts : comparer avec le plan de cours de Sciences de la nature. Licence MIT. Examens de l'hiver 2024 et minitest : [fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique-depots.md). Liens vérifiés le 9 décembre 2026. |
+| [SympyCegep, banque de problèmes intégrateurs en calcul différentiel](https://github.com/marcelie8/SympyCegep) | Dépôt d'un enseignant de cégep | 2024 | É, C | En français. Carnets Python avec une banque de problèmes intégrateurs pour le calcul différentiel en Sciences de la nature. Licence GPL 3.0. Cinq problèmes : [fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique-depots.md). Liens vérifiés le 9 décembre 2026. |
 | [Problèmes d'algèbre linéaire de niveau cégep](https://github.com/yannlamontagne/cegep_linear_algebra_problems) | Dépôt d'un enseignant de cégep | 2016 à 2024 | É | En anglais, en LaTeX. Recueil collaboratif classé par notion. Aucune licence déclarée : modèle seulement. Lien vérifié le 6 décembre 2026. |
 | [Notes de cours de calcul différentiel](https://prof.delbecque.org/wp-content/uploads/2018/08/Notes-calcul-differentiel-final.pdf) | Cégep de Saint-Laurent, page d'un enseignant | 2018 | É | En français. Notes avec exercices. Lien vérifié le 6 décembre 2026. |
 | [Examens finaux antérieurs de mathématique](https://www.dawsoncollege.qc.ca/mathematics/previous-final-exams/) | Collège Dawson | 2019 à 2025 | É, parfois C | En anglais. Calcul différentiel (201-NYA), calcul intégral (201-NYB), algèbre linéaire (201-NYC) et cours des nouveaux codes. |
@@ -436,6 +443,16 @@ figure dans chaque document.
    Trouvé à la place : les questions rendues publiques des examens de
    diplôme de Biologie 30 et de Chimie 30 de l'Alberta, en français, avec
    réponses (sections 3.3 et 3.4).
+   Studocu, permis depuis le 9 décembre 2026 (règle 5.1), se lit avec un
+   navigateur; un script reçoit une réponse 403, puis 429 après quelques
+   pages. Seule la première page d'un document est publique. Les
+   documents intitulés « Examen final » ou « Examen blanc » d'un cégep
+   sont souvent générés par Studocu (« généré le ... ») : exclus-les.
+   Les formatifs de l'examen final de chimie des solutions du Collège
+   Jean-de-Brébeuf (hiver 2025) ont des
+   [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md).
+   À lire : biologie cellulaire de Marie-Victorin et d'Édouard-Montpetit,
+   corrigé d'examen de chimie des solutions de Maisonneuve, Course Hero.
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats. Recherche du 7 décembre 2026 : aucune
@@ -531,7 +548,8 @@ de détail accessible. Liens vérifiés le 6 décembre 2026.
 
 Recherche du 6 décembre 2026 : aucun examen public de philosophie, de
 littérature ni d’anglais, langue seconde, publié par un cégep. Les
-documents trouvés sur Studocu, Course Hero et Scribd sont exclus (règle 5).
+documents trouvés sur Scribd sont exclus (règle 5). Ceux de Studocu et de
+Course Hero sont permis depuis le 9 décembre 2026 (règle 5.1).
 
 ## 7. De la 1re à la 3e secondaire
 

@@ -134,11 +134,13 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        1. [x] Cégep de Saint-Laurent : 30 examens formatifs de 201-NYA,
           201-NYB et 201-NYC, en français (201 questions), le
           9 décembre 2026.
-       2. [ ] Dépôts d'enseignants du Cégep de Sherbrooke (calcul
-          différentiel et intégral) et SympyCegep : vérifier les
-          licences, puis ficher les examens.
+       2. [x] Dépôts d'enseignants du Cégep de Sherbrooke (calcul
+          différentiel et intégral, licence MIT) et SympyCegep (licence
+          GPL 3.0) : examens, minitests et problèmes fichés le
+          9 décembre 2026.
        3. [ ] Physique de Simon Vézina (Collège de Maisonneuve, NYA et
-          NYB) et banque CourseGen : choisir un échantillon.
+          NYB) : choisir un échantillon. La banque CourseGen est exclue
+          pour l'instant.
        4. [ ] Archives d'examens du Collège John Abbott hébergées par
           McGill (1997 à 2018) : choisir les examens avec réponses.
    16. [x] Convertir en fiches les banques vérifiées le 7 décembre 2026
@@ -175,6 +177,12 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       questions publiques de Biologie 30 et de Chimie 30 de l'Alberta,
       en français, avec réponses, ajoutées aux sections 3.3 et 3.4.
       Aucune évaluation pratique de laboratoire avec grille publique.
+      Studocu et Course Hero sont permis depuis le 9 décembre 2026
+      (règle 5.1 de `docs/sources-exemples-examens.md`). Formatifs de
+      chimie des solutions de Brébeuf fichés (première page publique).
+      Reste à lire, sans abonnement : documents de biologie cellulaire
+      de Marie-Victorin et d'Édouard-Montpetit, corrigé d'examen de
+      chimie des solutions de Maisonneuve, puis Course Hero.
    6. [x] Vérifier et récupérer localement les banques de physique
       (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
       chimie (Dawson), avec pages, questions et corrigés.

@@ -140,3 +140,27 @@ de laboratoire, absente du spécimen.
 | 11, p. 13 | Précipitation sélective : premier précipité, concentration restante. | Change les sels. Comparer les concentrations seuils, pas les $K_{sp}$. |
 | 12, p. 14 | Signe de l'entropie de processus, température d'ébullition à partir de l'enthalpie et de l'entropie. | Change la substance. Unités J et kJ. |
 | 13, p. 15 | Spontanéité d'une réaction à deux températures à partir de données thermodynamiques. | Change la réaction. $\Delta G = \Delta H - T\Delta S$. |
+
+## Formatifs de l'examen final de chimie des solutions du Collège Jean-de-Brébeuf, hiver 2025
+
+Formatifs déposés sur Studocu par des étudiants du cours CHI-N02
+(équivalent de 202-SN2-RE). Seule la première page de chaque document est
+lisible sans abonnement : les lignes ci-dessous couvrent cette page
+seulement. L'auteur et l'exactitude des corrigés ne sont pas confirmés :
+vérifie chaque réponse. Exclus les documents intitulés « Examen final » ou
+« Examen blanc » générés par Studocu. Pages lues le 9 décembre 2026.
+
+| Document et question | Opération | Variante originale et critère |
+| --- | --- | --- |
+| [Formatif 1, corrigé](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/corrige-formatif-1-examen-final-sn2-questions-et-reponses/131243533), Q1 | Concentration d'un ion dans une eau naturelle en ppb, en % m/V et en % m/m, avec la masse volumique. | Change l'ion et les données. Critère : conversion de masse et de volume avant le rapport. |
+| Formatif 1, Q2 | Réaction d'ordre 2 : constante, vitesse initiale, concentration après un temps, molécularité d'une réaction élémentaire. | Change la réaction. Critère : loi intégrée d'ordre 2. |
+| Formatif 1, Q3 | Masse molaire par une propriété colligative; pourcentage massique et masse volumique de la solution. | Change le solvant. Critère : molalité, pas molarité. |
+| Formatif 1, Q4 | Réaction d'ordre 1 : vitesse initiale, demi-vie, concentration après un temps, effet d'un inhibiteur. | Change la constante. Critère : demi-vie indépendante de la concentration. |
+| [Formatif 2](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/formatif-2-examen-final-sn2-2025-questions-et-reponses/131243371), Q1 | Expliquer par le principe de Le Chatelier la dissolution d'un carbonate par un acide en récipient ouvert. | Prends un hydroxyde peu soluble. Critère : retrait d'un produit qui déplace l'équilibre. |
+| Formatif 2, Q2 | Mélange de deux solutions : justifier la précipitation par le calcul; équation globale. | Change les sels et les volumes. Critère : concentrations après dilution, comparaison de $Q$ et de $K_{ps}$. |
+| [Formatif 3](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/formatif-3-examen-final-sn2-solutions-tampons-et-titrages/131243389), Q1 | Solution d'un acide faible et de sa base conjuguée : est-ce un tampon, formule de la base, pH, amélioration. Un [corrigé](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/corrige-formatif-examen-final-sn2-h2025-solutions-tampons-et-reactions-redox/131243602) existe. | Change l'acide. Critère : équation de Henderson-Hasselbalch et rapport entre 0,1 et 10. |
+| Formatif 3, Q2 | Choisir parmi quatre acides le meilleur tampon pour un pH donné. | Change le pH visé. Critère : $\mathrm{p}K_a$ le plus proche du pH. |
+| [Formatif 4](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/formatif-4-examen-final-sn2-h2025-calculs-de-ph-et-solutions-acides/131243421), Q1 | Nommer l'acide, la base et leurs conjugués dans quatre équilibres avec l'eau. | Change les espèces amphotères. Critère : transfert du proton. |
+| Formatif 4, Q2 | Compléter un tableau pH, pOH et concentrations. | Change les valeurs. Critère : chiffres significatifs des logarithmes. |
+| Formatif 4, Q3 à Q7 | pH d'un acide faible, d'un acide fort, d'une base forte dissoute, d'un mélange de deux solutions. | Change les données. Critère : approximation de l'acide faible vérifiée. |
+| [Formatif 5](https://www.studocu.com/fr-ca/document/college-jean-de-brebeuf/chimie-des-solutions/formatif-examen-final-sn2-constantes-kc-et-equilibres-chimiques/131243484), p. 1 | Expressions de $K_c$, dont solides et liquides; $K_c$ à partir de concentrations; concentrations à l'équilibre par un tableau. | Change les réactions. Critère : phases pures exclues de l'expression. |

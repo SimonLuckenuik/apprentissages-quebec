@@ -14,7 +14,9 @@ officiels (0M01 à 0M04) sont dans `../../partage/programmes/sciences-nature.md`
 Pour préparer un exercice original adapté au cours, consulte au besoin
 `../../partage/exercices-publics-mathematique.md` comme référence interne.
 Pour des examens formatifs en français de 0M02 à 0M04, consulte
-`../../partage/exercices-publics-mathematique-saint-laurent.md`.
+`../../partage/exercices-publics-mathematique-saint-laurent.md`, et pour des
+examens récents de 0M02 et de 0M03,
+`../../partage/exercices-publics-mathematique-depots.md`.
 Pour le calcul différentiel (0M02), consulte aussi
 `../../partage/exercices-publics-calcul-vanier.md`.
 
