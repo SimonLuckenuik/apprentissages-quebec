@@ -131,6 +131,16 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    15. [ ] Ficher les autres banques publiques recensées en mathématique
        et en physique. Poursuivre les exercices par année et par matière
        au secondaire.
+       1. [x] Cégep de Saint-Laurent : 30 examens formatifs de 201-NYA,
+          201-NYB et 201-NYC, en français (201 questions), le
+          9 décembre 2026.
+       2. [ ] Dépôts d'enseignants du Cégep de Sherbrooke (calcul
+          différentiel et intégral) et SympyCegep : vérifier les
+          licences, puis ficher les examens.
+       3. [ ] Physique de Simon Vézina (Collège de Maisonneuve, NYA et
+          NYB) et banque CourseGen : choisir un échantillon.
+       4. [ ] Archives d'examens du Collège John Abbott hébergées par
+          McGill (1997 à 2018) : choisir les examens avec réponses.
    16. [x] Convertir en fiches les banques vérifiées le 7 décembre 2026
        (section 3.6 de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md)).
        Le relevé local des pages et des figures est prêt.
@@ -161,11 +171,20 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       chimie des solutions, et des spécimens d’évaluation pratique de
       laboratoire avec critères. Recherche du 7 décembre 2026 sans
       résultat public; spécimens en anglais de Dawson pour la chimie.
+      Recherche du 9 décembre 2026 : rien de plus dans les cégeps;
+      questions publiques de Biologie 30 et de Chimie 30 de l'Alberta,
+      en français, avec réponses, ajoutées aux sections 3.3 et 3.4.
+      Aucune évaluation pratique de laboratoire avec grille publique.
    6. [x] Vérifier et récupérer localement les banques de physique
       (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
       chimie (Dawson), avec pages, questions et corrigés.
    7. [ ] Vérifier la session et le code des spécimens sans date de
-      John Abbott et de Dawson auprès des départements.
+      John Abbott et de Dawson auprès des départements. Codes et dates
+      des métadonnées relevés le 9 décembre 2026 (sections 3.3, 3.6.2 et
+      3.6.5). Reste à écrire aux départements pour confirmer la session :
+      démarche à faire par une personne.
+   8. [ ] Ficher les questions publiques de Biologie 30 et de Chimie 30
+      de l'Alberta (sections 3.3 et 3.4).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

@@ -112,7 +112,7 @@ sont couverts. Les pages et les points publiés figurent dans les fiches.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Banque d'examens formatifs](https://www.mathsl.org/cam/examens-formatifs/) | Cégep de Saint-Laurent, département de mathématiques | Plusieurs sessions | É, souvent C | En français. Examens déjà utilisés par des enseignants du département, classés en calcul différentiel, calcul intégral et algèbre linéaire, dont plusieurs avec solutionnaire. La meilleure source trouvée en français pour les mathématiques. Lien vérifié le 6 décembre 2026. |
+| [Banque d'examens formatifs](https://www.mathsl.org/cam/examens-formatifs/) | Cégep de Saint-Laurent, département de mathématiques | Plusieurs sessions | É, souvent C | En français. Examens déjà utilisés par des enseignants du département, classés en calcul différentiel, calcul intégral et algèbre linéaire, dont plusieurs avec solutionnaire. La meilleure source trouvée en français pour les mathématiques. 38 fichiers, soit 30 examens et 201 questions : [fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique-saint-laurent.md). Liens vérifiés le 9 décembre 2026. |
 | [Cours de calcul différentiel, Sciences de la nature](https://github.com/sylvainberube/cours_cegep_sn_calcul-differentiel) | Cégep de Sherbrooke, dépôt d'un enseignant | Hiver 2025 | É, C | En français. Cours complet : plan, séances, 3 examens et 8 minitests, avec solutions, exercices préparatoires et erreurs communes. Licence MIT : réutilisation permise en citant l'auteur. Lien vérifié le 6 décembre 2026. |
 | [Cours de calcul intégral](https://github.com/sylvainberube/cours_cegep_sla_calcul-integral) | Cégep de Sherbrooke, dépôt d'un enseignant | 2025 | É, C | En français. Exercices, 8 devoirs, examens et deux versions de l'examen final avec solutions. Programme Sciences, lettres et arts : comparer avec le plan de cours de Sciences de la nature. Licence MIT. Lien vérifié le 6 décembre 2026. |
 | [SympyCegep, banque de problèmes intégrateurs en calcul différentiel](https://github.com/marcelie8/SympyCegep) | Dépôt d'un enseignant de cégep | 2024 | É, C | En français. Carnets Python avec une banque de problèmes intégrateurs pour le calcul différentiel en Sciences de la nature. Licence GPL 3.0. Lien vérifié le 6 décembre 2026. |
@@ -189,11 +189,13 @@ page du PDF, une variante et un critère de correction.
 | --- | --- | --- | --- | --- |
 | [Examen final 202-NYA, hiver 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2020/09/202-NYA-W2020-Final.pdf) | Collège John Abbott | 2020 | É, C | Chimie générale, en anglais. Corrigé associé aux fiches. |
 | [Examen final 202-NYA, automne 2011](https://dbaril.neocities.org/SN1/NYA_F2011_Final.pdf) | Collège Dawson, page d'un enseignant | 2011 | É | Chimie générale, en anglais. |
-| [Spécimen 202-NYB-05](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/05/Chemistry-202-NYB-05-Sample-Final-ExamV2.pdf) | Collège John Abbott | Sans date dans le PDF | É, C | Questions 16 à 30 et corrigé. Solutions, équilibres, cinétique, oxydoréduction et propriétés colligatives. Comparer avec le plan de cours 202-SN2-RE. |
+| [Spécimen 202-NYB-05](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/05/Chemistry-202-NYB-05-Sample-Final-ExamV2.pdf) | Collège John Abbott | Sans date dans le texte; fichier créé en décembre 2018 et modifié en mai 2021 | É, C | Questions 16 à 30 et corrigé. Solutions, équilibres, cinétique, oxydoréduction et propriétés colligatives. Comparer avec le plan de cours 202-SN2-RE. |
 | [La chimie générale pour les Gee-Gees](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/915/13/La-Chimie-Generale-pour-les-Gee-Gees-1631566136._print.pdf) | Université d'Ottawa, eCampusOntario | Sans date confirmée | É, C | Manuel libre en français : stœchiométrie, liaisons, solutions. Licence CC BY-NC-SA 4.0. Niveau proche de la 1re année de cégep. Lien vérifié le 6 décembre 2026. |
 | [Banque du département de chimie](https://departments.johnabbott.qc.ca/fr/departments/chemistry/) | Collège John Abbott | Plusieurs années | É, C | Examens de chimie générale et des solutions. Examens et séries corrigées de chimie organique 202-SNU-RE ou ancien code 202-DCP. |
 | [Examen 202-NYA, hiver 2009](https://departments.johnabbott.qc.ca/wp-content/uploads/2014/10/202-NYA-05-Final-W09.pdf) | Collège John Abbott | 2009 | É, C | Examen et corrigé distinct. Structure de la matière et thermochimie. |
 | [Examen de pratique 202-NYB, automne 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/02/PracticeNYBFinalF2020.pdf) | Collège John Abbott | 2020 | É, C | Deux heures, questions à choix multiples et à réponse construite. |
+| [Chimie 30, questions rendues publiques, août 2016](https://www.alberta.ca/system/files/edu-chimie30-questions-rendues-publiques-2017.pdf) | Alberta Education | 2017 | É, C | En français, 39 p., clé de correction. Examen de diplôme de 12e année : thermochimie, électrochimie, équilibres et acides et bases. Reproduction permise à des fins éducatives et non lucratives, sauf les extraits de tiers. Utile pour 202-SN2-RE, à un niveau un peu plus bas. |
+| [Chimie 30, questions rendues publiques, novembre 2018](https://www.alberta.ca/system/files/ed-diploma-exam-chimie30-questions-rendues-publiques-2019.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-chimie30-exemples-de-questions.pdf) | Alberta Education | 2019 et 2020 | É, C | En français, 40 p. et 93 p., réponses données. Mêmes thèmes et même licence. |
 
 ### 3.4 Biologie et programme
 
@@ -210,6 +212,7 @@ en intégration et en rédaction de laboratoire.
 | [Introduction à la biologie cellulaire et moléculaire](https://campus-ressources.gouv.qc.ca/pavillonren/item/3538) | Université d’Ottawa | 2023 | L | Manuel libre en français, indexé pour le collégial et l’université. Sert à contextualiser les exercices de biologie cellulaire. |
 | [Régulation du cycle cellulaire](https://www.biointeractive.org/classroom-resources/role-p53-cell-cycle) et [photosynthèse et stress salin](https://www.biointeractive.org/classroom-resources/salt-stress-impacts-photosynthesis-algae) | HHMI BioInteractive | Sans date affichée sur les pages | É | Figures de recherche, questions d’interprétation et guides. En anglais. Adaptation au 0B01 à partir de la tâche et de données fictives. |
 | [Dynamique des populations](https://www.biointeractive.org/classroom-resources/population-dynamics) et [consanguinité et populations insulaires](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | HHMI BioInteractive | Plusieurs années | É | Simulation de croissance et activité d’analyse de figures en anglais. Exercices à associer au 0B02. |
+| [Biologie 30, questions rendues publiques, 2019](https://www.alberta.ca/system/files/ed-diploma-exam-biology-30-released-materials-2019-french.pdf), [2014](https://www.alberta.ca/system/files/edc-biologie30-questions-rendues-publiques-2014-french.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-biologie30-exemples-de-questions-french_0.pdf) | Alberta Education | 2014 à 2019 | É, C | En français, 50, 36 et 101 p., réponses données. Examen de diplôme de 12e année : systèmes nerveux et endocrinien, reproduction, division cellulaire, génétique mendélienne et moléculaire, génétique des populations et écologie. Reproduction permise à des fins éducatives et non lucratives, sauf les extraits de tiers. Seul ensemble complet de questions de biologie en français trouvé; niveau de fin de secondaire, utile pour 101-SN1-RE et 101-SN2-RE. |
 
 ### 3.5 Laboratoire
 
@@ -298,6 +301,14 @@ Aucune session n'est inscrite dans les spécimens.
 Total des spécimens : 102 questions principales distinctes, plus les 17
 questions de la version française SF2.
 
+Dates des spécimens sans session, relevées le 9 décembre 2026 dans les
+métadonnées des PDF (le texte ne donne ni session ni date) : SN1, janvier
+2026 (réponses : décembre 2024); SN3 et ses réponses, mai 2026; NYB, mai
+2025 (réponses : mai 2023). Ces dates indiquent la dernière production du
+fichier, pas la session de l'examen. Le code du cours figure dans chaque
+document. La date d'en-tête HTTP des fichiers du département ne sert à
+rien : le serveur la renouvelle.
+
 Relevé des séries, fait le 9 décembre 2026. Les numéros de problèmes de
 plusieurs séries SN1 ne sortent pas avec `pdftotext`; pdfminer les
 retrouve. Chaque série corrigée donne l'énoncé avant la solution. Les
@@ -385,6 +396,13 @@ Spécimens en anglais, sans date. Chaque document précise que l'examen
 réel comprend ou peut comprendre une question sur le travail de
 laboratoire, absente du spécimen.
 
+Dates relevées le 9 décembre 2026 dans les métadonnées des PDF :
+202-SN1-RE, novembre 2026; 202-SNU-RE et sa clé, décembre 2026;
+202-001-RE, octobre 2026. Le fichier 202-SN2-RE a été produit en 2012 à
+partir d'un examen final NYB de l'hiver 2009, puis modifié en octobre
+2026 : son contenu peut suivre l'ancien programme NYB. Le code du cours
+figure dans chaque document.
+
 | Document | Pages | Questions principales | Corrigé | État |
 | --- | ---: | ---: | --- | --- |
 | [Chimie générale 202-SN1-RE](https://www.dawsoncollege.qc.ca/chemistry/wp-content/uploads/sites/107/202-SN1-RE-Practice-Final-Exam.pdf) | 22 | 15 | Clé de réponses aux p. 20 à 22. Erreur dans la clé de la question 3 a) ii). | [Fiches existantes](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md) |
@@ -413,14 +431,19 @@ laboratoire, absente du spécimen.
    hors Québec ou de plans de cours sans questions. La banque de chimie de
    Dawson (section 3.6.5) comble le manque en anglais pour 202-SN2-RE.
    La page des examens antérieurs de biologie de Dawson n'existe pas
-   (réponse 404).
+   (réponse 404). Recherche du 9 décembre 2026 : toujours aucun examen de cégep en
+   biologie ni en chimie des solutions hors des sites de partage exclus.
+   Trouvé à la place : les questions rendues publiques des examens de
+   diplôme de Biologie 30 et de Chimie 30 de l'Alberta, en français, avec
+   réponses (sections 3.3 et 3.4).
 2. Chercher des évaluations pratiques de laboratoire avec critères publics.
    Les ressources ci-dessus couvrent surtout les gestes, la présentation et
    l’interprétation des résultats. Recherche du 7 décembre 2026 : aucune
    évaluation pratique de cégep avec grille publique. Les grilles trouvées
    visent le volet pratique de chimie de 5e secondaire. Les guides de
    laboratoire de physique de John Abbott (section 3.6.2) n'ont pas de
-   grille de correction.
+   grille de correction. Recherche du 9 décembre 2026 : même constat. Les plans de cours
+   mentionnent des examens de laboratoire, sans grille publique.
 3. Comparer les fiches des séries et examens de chimie organique à un
    plan de cours 202-SNU-RE avant de choisir les thèmes d’une pratique.
 
