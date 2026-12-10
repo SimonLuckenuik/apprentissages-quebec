@@ -80,6 +80,9 @@ Choisissez l'assistant que vous utilisez :
 4. [Google Gemini](plateformes/google-gemini.md) (adultes seulement : un
    parent installe les outils pour son enfant)
 
+Le guide [Les fichiers des versions](plateformes/fichiers-des-versions.md)
+explique chaque fichier à télécharger et à quoi il sert.
+
 Une fois installé, écrivez « Comment utiliser Apprentissages Scolaires
 Québec? » ou, au cégep, « Comment utiliser Apprentissages Collégiaux Québec? ».
 Le nom de la collection aide l'assistant à choisir le bon outil, même si

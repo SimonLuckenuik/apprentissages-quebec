@@ -11,6 +11,31 @@ Comptez environ 10 minutes.
    outils fonctionnent avec les forfaits gratuits et payants.
 2. Chaque outil est un « skill » : un ensemble d'instructions que Claude suit
    pour aider votre enfant. Il y a un fichier par skill.
+3. Deux façons d'installer :
+   1. **Avec un forfait payant** (Pro, Max, Team, Enterprise) : un seul
+      fichier « plugin » installe toute la collection. Suivez la section
+      « Option rapide : installer la collection entière ».
+   2. **Avec tous les forfaits, y compris le gratuit** : un fichier par
+      skill. Suivez les étapes 1 à 4.
+
+Le guide [Les fichiers des versions](fichiers-des-versions.md) explique
+chaque fichier.
+
+## Option rapide : installer la collection entière
+
+1. Ouvrez la [page des versions du projet](https://github.com/SimonLuckenuik/apprentissages-quebec/releases).
+2. Choisissez la version marquée **Latest**. Dans sa section « Assets »,
+   téléchargez :
+   1. `apprentissages-scolaires-quebec.plugin` (primaire et secondaire);
+   2. ou `apprentissages-collegiaux-quebec.plugin` (cégep).
+3. Dans Claude, ouvrez **Personnaliser** (Customize), puis l'onglet
+   **Plugins**.
+4. Choisissez l'option pour téléverser un plugin et sélectionnez le fichier
+   `.plugin`, sans le décompresser ni le renommer.
+5. Passez à l'étape 4 pour essayer.
+
+Les noms des menus peuvent changer un peu selon la version de Claude. Aide
+officielle d'Anthropic : [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude).
 
 ## Étape 1 : télécharger les fichiers
 
@@ -28,7 +53,7 @@ Comptez environ 10 minutes.
 
 Les fichiers qui finissent par `-microsoft-copilot.zip`,
 `-google-gemini.zip` ou `-connaissances.zip` servent à d'autres plateformes.
-Ignorez-les ici.
+Ignorez-les ici. Les fichiers `.plugin` servent à l'option rapide.
 
 ## Étape 2 : activer la création de fichiers
 

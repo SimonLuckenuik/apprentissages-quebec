@@ -1,5 +1,6 @@
 # Vérifie chaque skill de chaque plugin et construit les paquets autonomes pour
-# Claude.ai, ChatGPT, Microsoft 365 Copilot et Google Gemini. Voir CONTRIBUER.md.
+# Claude.ai, ChatGPT, Microsoft 365 Copilot et Google Gemini, ainsi qu'un
+# fichier .plugin par plugin pour l'import manuel dans Claude. Voir CONTRIBUER.md.
 #
 # Dans le dépôt (et dans Claude Code), les références communes restent au
 # niveau du plugin, dans partage/, et les skills les citent par
@@ -7,8 +8,15 @@
 # le script y copie les références communes dans references/ et réécrit les
 # chemins de SKILL.md en conséquence.
 #
-# Usage : pwsh scripts/build.ps1
+# Usage : pwsh scripts/build.ps1 [-Version X.Y.N]
 # Résultat : dossier dist/ (ignoré par git).
+#
+# -Version : numéro écrit dans le plugin.json des paquets .plugin seulement.
+# Le workflow le passe à chaque version publiée. Le plugin.json du dépôt reste
+# sans version (voir CONTRIBUER.md, section 9). Sans -Version, le script lit
+# VERSION et ajoute « .0-local ».
+
+param([string]$Version)
 
 $ErrorActionPreference = 'Stop'
 $racine = Split-Path -Parent $PSScriptRoot
@@ -22,6 +30,15 @@ $LIMITE_SKILL = 20000        # Microsoft 365 Copilot : corps de SKILL.md
 $LIMITE_INSTRUCTIONS = 8000  # GPT personnalisé et agent Copilot : instructions
 $LIMITE_NOM = 64             # format Agent Skills : longueur du nom
 $PREFIXE_PARTAGE = '../../partage/'
+
+if (-not $Version) {
+    $Version = (Get-Content -Raw (Join-Path $racine 'VERSION')).Trim() + '.0-local'
+}
+$Version = $Version.TrimStart('v')
+if ($Version -notmatch '^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$') {
+    Write-Host "ERREUR : version « $Version » invalide (attendu X.Y.N)" -ForegroundColor Red
+    exit 1
+}
 
 # Un plugin par ordre d'enseignement. Préfixe : début obligatoire du nom de
 # chaque skill (voir AGENTS.md). Section : titre obligatoire dans chaque SKILL.md.
@@ -278,6 +295,21 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         Write-Host ("{0,-55} corps {1,6} / {2}   instructions {3,5} / {4}" -f `
             "$($plugin.Name)/$nom", $corps.Length, $LIMITE_SKILL, $texteInstr.Length, $LIMITE_INSTRUCTIONS)
     }
+
+    # 7. Paquet du plugin complet pour l'import manuel dans Claude (.plugin) :
+    # une archive ZIP d'une copie du dossier du plugin, .claude-plugin/plugin.json
+    # à la racine, avec le numéro de version ajouté. ZipFile garde les dossiers
+    # commençant par un point, que Compress-Archive peut omettre sous Linux, et
+    # accepte l'extension .plugin.
+    $copiePlugin = Join-Path $travail "plugin-$($plugin.Name)"
+    Copy-Item -Recurse $plugin.FullName $copiePlugin
+    $manifeste = Join-Path $copiePlugin '.claude-plugin/plugin.json'
+    $json = Get-Content -Raw -Encoding utf8 $manifeste | ConvertFrom-Json
+    $json | Add-Member -Force -NotePropertyName version -NotePropertyValue $Version
+    Write-Texte $manifeste (($json | ConvertTo-Json -Depth 10) + "`n")
+    [System.IO.Compression.ZipFile]::CreateFromDirectory(
+        $copiePlugin, (Join-Path $dist "$($plugin.Name).plugin"),
+        [System.IO.Compression.CompressionLevel]::Optimal, $false)
 }
 
 Remove-Item -Recurse -Force $travail -Confirm:$false
@@ -286,4 +318,4 @@ if ($erreurs.Count -gt 0) {
     $erreurs | ForEach-Object { Write-Host "ERREUR : $_" -ForegroundColor Red }
     exit 1
 }
-Write-Host "Paquets créés dans $dist" -ForegroundColor Green
+Write-Host "Paquets créés dans $dist (version des .plugin : $Version)" -ForegroundColor Green

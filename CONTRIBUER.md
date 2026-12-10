@@ -52,7 +52,9 @@ plateformes/
 plugins/
   apprentissages-scolaires-quebec/     primaire et secondaire, préfixe scolaire-
     .claude-plugin/
-      plugin.json          manifeste du plugin
+      plugin.json          manifeste pour Claude
+    .codex-plugin/
+      plugin.json          manifeste pour ChatGPT et Codex
     partage/               références communes à tous les skills du plugin
       niveau-de-langage.md
       ressources-quebecoises.md
@@ -68,6 +70,7 @@ plugins/
         references/        fichiers propres au skill (facultatif)
   apprentissages-collegiaux-quebec/    collégial, préfixe collegial-
     .claude-plugin/plugin.json
+    .codex-plugin/plugin.json
     partage/
       niveau-de-langage.md
       ressources-quebecoises.md
@@ -133,8 +136,20 @@ Il crée quatre paquets par skill dans `dist/` :
 | `<skill>-google-gemini.zip` | même contenu, `SKILL.md` à la racine | Google Gemini (page Compétences) |
 | `<skill>-connaissances.zip` | Instructions à coller, références à plat (`pfeq.md` ou `programmes.md`) et repères internes regroupés par niveau. | GPT personnalisé, agent Copilot sans skills |
 
-Le `README.md` d'un skill n'est pas inclus dans les paquets : il s'adresse aux
+Le `README.md` d'un skill n'est pas inclus dans ces paquets : il s'adresse aux
 personnes qui consultent le dépôt.
+
+Il crée aussi un paquet par plugin :
+
+| Fichier | Contenu | Usage |
+| --- | --- | --- |
+| `<plugin>.plugin` | archive ZIP du dossier `plugins/<plugin>/` (`.claude-plugin/plugin.json` à la racine, `skills/`, `partage/`), avec un champ `version` ajouté au `plugin.json` de l'archive | import manuel dans Claude (Personnaliser, Plugins), forfaits payants |
+
+`pwsh scripts/build.ps1 -Version 0.1.12` fixe ce numéro. Sans `-Version`, le
+script prend `VERSION` suivi de `.0-local` (ex. `0.1.0-local`).
+
+Le guide public [plateformes/fichiers-des-versions.md](plateformes/fichiers-des-versions.md)
+décrit chaque fichier d'une version. Mets-le à jour si les paquets changent.
 
 ## 4. Installer avec Claude Code
 
@@ -184,6 +199,9 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
 1. Choisir le nom `apprentissages-<ordre>-quebec` et un préfixe de skill
    court (voir [AGENTS.md](AGENTS.md)).
 2. Créer `plugins/<plugin>/.claude-plugin/plugin.json`, sans champ `version`.
+   Créer aussi `plugins/<plugin>/.codex-plugin/plugin.json` avec le même
+   nom, le chemin `./skills/` et l'adresse du site sous
+   `interface.websiteURL`. Renseigner `homepage` dans les deux manifestes.
 3. Ajouter le plugin au tableau `$PLUGINS` de `scripts/build.ps1`, avec son
    préfixe et le titre de sa section d'ouverture.
 4. Créer `scripts/instructions-courtes/<préfixe>.md`.
@@ -262,6 +280,12 @@ produit sa version.
    Code suit alors les commits : les installations voient chaque mise à jour,
    sans qu'on change un numéro. N'ajoute pas ce champ, sinon les utilisateurs
    restent sur l'ancienne copie tant que le numéro ne change pas.
+5. Les fichiers `.plugin`, eux, sont importés à la main : leur `plugin.json`
+   reçoit le numéro de la version (`X.Y.N`, sans le `v`) pour que la personne
+   voie dans Claude quelle version elle a installée. Le workflow calcule le
+   numéro avant la construction et le passe à `build.ps1 -Version`. Hors de
+   `main`, il ajoute `-test` (paquet non publié).
 
 Les guides d'installation du grand public renvoient à la page des versions et
-demandent la version marquée « Latest ».
+demandent la version marquée « Latest ». Les notes de chaque version renvoient
+à [plateformes/fichiers-des-versions.md](plateformes/fichiers-des-versions.md).
