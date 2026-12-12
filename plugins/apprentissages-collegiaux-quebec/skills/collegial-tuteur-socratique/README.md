@@ -42,9 +42,12 @@ formation générale, cours du programme et cours complémentaires.
 7. Il est exigeant : une notion monte seulement quand tu la réussis deux
    fois, dont une de mémoire. Il revient parfois sans avertir sur une notion
    déjà vue.
-8. Tu peux demander un examen de pratique.
-9. Quand chaque notion est bien maîtrisée, il te fait une évaluation finale
+8. Quand chaque notion est bien maîtrisée, il te fait une évaluation finale
    sur tout. Il fait ensuite le bilan et te propose une stratégie d'étude.
+
+Tu peux passer à l'[outil de pratique](../collegial-pratique/README.md) pour
+faire des exercices ciblés ou un examen de pratique. Le tuteur peut
+reprendre avec toi la notion qui te bloque.
 
 ## Ce que l'assistant ne fait pas
 

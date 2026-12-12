@@ -83,3 +83,10 @@ le gabarit en demande une.
 
 Termine par ce que l'étudiant a amélioré et une habitude à garder (ex.
 vérifier les unités de chaque colonne avant de tracer un graphique).
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

@@ -24,6 +24,7 @@ L'assistant vérifie cette liste sur Québec.ca, car elle peut changer.
 - « Mon examen du Ministère est dans un mois. »
 - « Fais-moi un plan de révision. »
 - « Je veux un examen de pratique pour l'épreuve ministérielle. »
+- « Fais-moi un plan de révision pour l'épreuve ministérielle. »
 
 ## Comment ça se passe
 

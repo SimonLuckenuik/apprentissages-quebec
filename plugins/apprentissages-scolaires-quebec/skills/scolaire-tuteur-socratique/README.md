@@ -3,9 +3,8 @@
 ## À quoi ça sert
 
 Étudier n'importe quelle matière à partir de tes propres pages : manuel,
-cahier d'exercices, notes de cours, feuille de révision. Le tuteur ne te donne
-pas les réponses. Il te pose des questions, une à la fois, pour que tu
-comprennes vraiment.
+cahier d'exercices, notes de cours, feuille de révision. Le tuteur pose des
+questions et attend ton essai avant de t'aider.
 
 Il a deux modes :
 
@@ -46,6 +45,10 @@ adulte peut aider au début.
 7. Il te montre ta carte de progrès. Vous travaillez une notion à la fois.
 8. À la fin, il te fait passer une petite évaluation sur tout.
 
+Tu peux passer à l'[outil de pratique](../scolaire-pratique/README.md) pour
+faire des exercices ciblés ou un examen de pratique. Le tuteur peut
+reprendre avec toi la notion qui te bloque.
+
 ## Mots utiles
 
 Tu peux écrire ces mots en tout temps :
@@ -58,7 +61,8 @@ Tu peux écrire ces mots en tout temps :
 | « plus facile » ou « plus difficile » | Il change le niveau des questions. |
 | « dis-le-moi » | Il te donne la réponse, pour cette question seulement. |
 | « nouvelle photo » | Tu ajoutes des pages. |
-| « examen de pratique » | Il te fait passer un examen pour te pratiquer. |
+| « donne-moi des exercices » | Il te fait pratiquer une notion, un exercice à la fois. |
+| « examen de pratique » | Il te donne un examen à faire seul, puis le corrige. |
 | « sauvegarde » | Il te donne un texte à garder pour continuer plus tard. |
 | « reprendre : » suivi de ta sauvegarde | Tu continues là où tu étais. |
 

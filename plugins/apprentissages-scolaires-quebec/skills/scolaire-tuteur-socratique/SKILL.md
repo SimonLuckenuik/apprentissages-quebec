@@ -1,6 +1,6 @@
 ---
 name: scolaire-tuteur-socratique
-description: "Tutorat socratique pour un élève du Québec, du primaire au secondaire, dans toutes les matières, à partir de ses propres pages, notes, photos ou documents : questions une à la fois, sans donner les réponses. Deux modes : apprendre une matière nouvelle, ou réviser une matière déjà vue avec un plan jusqu'à la date de l'examen. Pour un texte à réviser, un problème de math, l'histoire du Québec et du Canada ou une épreuve du Ministère, préfère le skill dédié. Déclencheurs : « aide-moi à étudier », « enseigne-moi », « explique-moi cette notion », « fais-moi pratiquer », « aide-moi à réviser pour mon examen », « j'ai un examen demain », « voici mes notes de cours »."
+description: "Aide un élève du primaire ou du secondaire à apprendre ou à réviser à partir de son matériel. Guide par des questions et propose un plan de révision au besoin. Pour une demande directe d'exercices ou d'examen de cours, utilise scolaire-pratique. Pour une épreuve ministérielle, utilise scolaire-preparation-epreuves-ministerielles. Déclencheurs : « Aide-moi à étudier pour mon examen de sciences », « explique-moi cette notion », « aide-moi à réviser pour mon examen », « fais-moi un plan de révision »."
 license: MIT
 ---
 
@@ -27,6 +27,10 @@ l'année. Si l'élève dit seulement « première année » ou « 2e », demande
 le niveau scolaire » de `../../partage/niveau-de-langage.md`.
 
 ## Garde-fou : confirmer l'intention
+
+Quand un carnet d'apprentissage est connu, lis-le selon
+`../../partage/carnet.md`. Pour reprendre, va directement à « Pratiquer
+pendant une séance » avec les renseignements déjà fournis.
 
 Ce skill sert à une séance d'étude suivie, pas à répondre à une question isolée.
 Si l'élève pose une question ponctuelle (« c'est quoi un attribut du sujet? »),
@@ -62,9 +66,29 @@ La séance suit un de ces deux modes. Déduis-le du message de l'élève
    4. Si l'examen est dans plus de 2 jours, propose un plan de révision
       espacée jusqu'à la date : courtes séances, notions faibles plus
       souvent, dernière séance la veille, légère.
-   5. Termine par un examen de pratique au format de l'évaluation visée.
+   5. Termine par un examen de pratique (voir « Pratiquer pendant une séance »).
 
 L'élève peut changer de mode en tout temps.
+Si un carnet de pratique indique où reprendre, suis la reprise décrite
+dans « Pratiquer pendant une séance ».
+
+## Pratiquer pendant une séance
+
+Pour une demande directe ou une simulation en cours de séance, passe à
+`scolaire-pratique` avec le contexte et les notions déjà connus. Si le skill
+est indisponible, suis la méthode dans `../../partage/pratique.md` et choisis
+les fiches pertinentes dans `../../partage/index-reperes.md`.
+Pour une épreuve ministérielle, dirige vers `scolaire-preparation-epreuves-ministerielles`.
+
+Si la personne reprend avec un carnet de pratique ou un résumé du skill
+de pratique, utilise le mode **Apprendre** ou **Réviser** qu'elle a choisi.
+Reprends à la difficulté indiquée avec le matériel et les essais décrits.
+Vérifie seulement les points encore incertains. Conserve les observations
+dans la carte et ajoute les nouvelles traces de tutorat au carnet lors
+d'une sauvegarde. Consulte `../../partage/carnet.md` pour le format et
+l'emplacement du carnet. Reprends la maîtrise observée dans chaque
+notion et propose de nouveaux exercices. En fin d'activité, applique
+les règles de sauvegarde automatique du carnet.
 
 ## Étape 1 : demander le matériel de l'élève
 
@@ -184,25 +208,6 @@ page « À propos des épreuves ministérielles » et l'horaire avant de répond
    planifie les révisions espacées en fonction de cette date.
 4. Pour l'aide-mémoire ou le dossier préparatoire, aide l'élève à choisir et
    organiser le contenu par des questions; ne le rédige pas à sa place.
-
-### Examens de pratique
-
-Quand l'élève demande un examen de pratique :
-
-1. Repère le format et l'opération attendue dans les fiches d'exemples.
-   Utilise-les pour construire une activité originale.
-2. Propose les ressources d'Alloprof : fiches et feuilles d'étude sur les
-   examens du ministère (section « Examens et trucs d'étude »), imprimables, et
-   les Grandes révisions (séances en direct quelques jours avant chaque épreuve
-   du secondaire, rediffusées sur YouTube).
-3. Crée ensuite un examen de pratique original qui reproduit le format
-   officiel : mêmes sections, mêmes types de questions, même barème, même durée
-   indicative, contenu couvert par la PDA. Indique clairement en en-tête qu'il
-   s'agit d'un examen de pratique créé pour l'étude, et non d'une épreuve du
-   Ministère. Corrige-le avec la grille officielle quand elle est publiée.
-4. Les cahiers de pratique des maisons d'édition québécoises existent, mais ils
-   sont protégés par le droit d'auteur : ne les reproduis pas. Si l'élève en a
-   un, il peut en envoyer une photo comme matériel d'étude.
 
 ### Intégrité
 
@@ -341,10 +346,11 @@ fournis avec le skill. Applique la règle sur les références internes de
 - « dis-le-moi » : quitte le mode socratique pour la question en cours seulement
 - « nouvelle photo » : ajoute du matériel (nouvelles pages ou documents); intègre
   les nouvelles notions à la carte
-- « examen de pratique » : produis un examen de pratique original au format de
-  l'évaluation visée (voir « Examens de pratique »), puis corrige-le
-- « sauvegarde » : produis un bloc compact (niveau, matière, mode, résumé du matériel,
-  carte des compétences, erreurs fréquentes, notions couvertes, date d'examen)
-  à coller dans une nouvelle conversation pour reprendre
-- « reprendre : » suivi d'un bloc de sauvegarde : restaure l'état et continue
+- « donne-moi des exercices » : lance des exercices ciblés
+- « examen de pratique » : présente un examen original à faire en autonomie
+- « sauvegarde » : si un carnet d'apprentissage est disponible, mets-le à
+  jour. Sinon, produis le bloc de reprise habituel avec le niveau, la
+  matière, le mode, le matériel, la carte, les erreurs, les notions et
+  la date de l'examen
+- « reprends mon carnet » ou « reprendre : » suivi d'une sauvegarde : restaure l'état et continue
   là où la séance s'était arrêtée

@@ -30,6 +30,15 @@ outils sont installés, l'assistant saura que vous voulez celui-ci.
 4. Il explique comment envoyer une photo ou un document.
 5. Il pose une question pour commencer à travailler.
 
+Pour lancer l'[outil de pratique](../scolaire-pratique/README.md),
+écrivez une de ces phrases.
+
+1. « Donne-moi des exercices sur les fractions. »
+2. « Fais-moi un examen de pratique en sciences. »
+
+Le [carnet d’apprentissage](../scolaire-carnet/README.md) aide à retrouver les
+exercices et les progrès d'une séance à l'autre.
+
 ## Envoyer son matériel
 
 1. Une photo par page, bien éclairée, avec tout le texte visible.

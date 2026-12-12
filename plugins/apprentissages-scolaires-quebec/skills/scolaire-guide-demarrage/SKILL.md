@@ -46,17 +46,31 @@ Présente seulement les skills utiles pour cette personne et ce niveau. Pour
 chacun : une phrase qui dit à quoi il sert, et une phrase exemple à écrire pour
 le lancer. N'en présente pas plus de quatre à la fois.
 
+Quand la personne veut pratiquer, présente `scolaire-pratique` et ses
+deux options. Donne un exemple selon le besoin.
+
+1. « Donne-moi des exercices sur les fractions. » L'outil donne un exercice à la fois.
+2. « Fais-moi un examen de pratique en sciences. » L'outil donne le sujet au complet et le corrige à la fin.
+
+Pour garder une trace des activités, présente `scolaire-carnet`. Consulte
+`../../partage/carnet.md` pour les commandes et l'emplacement. Propose
+« mon progrès », « sauvegarde » et « reprends mon carnet » selon le besoin.
+
+Dirige une demande liée à une épreuve ministérielle vers `scolaire-preparation-epreuves-ministerielles`.
+
 ## Catalogue des skills
 
 Cette liste doit rester identique aux skills du plugin. Voir AGENTS.md.
 
 | Skill | À quoi il sert | Pour qui | Phrase pour commencer |
 | --- | --- | --- | --- |
-| `scolaire-tuteur-socratique` | Apprendre une notion nouvelle ou réviser avant un examen, à partir de ses propres pages, avec des questions, une à la fois. | Élèves, primaire et secondaire | « Aide-moi à étudier pour mon examen de sciences. » |
+| `scolaire-tuteur-socratique` | Apprendre ou réviser avec des questions guidées. | Élèves, primaire et secondaire | « Aide-moi à étudier pour mon examen de sciences. » |
+| `scolaire-pratique` | Faire des exercices ou un examen de pratique à partir de son matériel ou d'une description de la matière. | Élèves, primaire et secondaire | « Donne-moi des exercices sur les fractions. » ou « Fais-moi un examen de pratique en sciences. » |
+| `scolaire-carnet` | Conserver les progrès entre les séances et reprendre avec le bon outil. | Élèves, primaire et secondaire | « Reprends mon carnet du secondaire. » |
 | `scolaire-francais-ecriture` | Améliorer un texte qu'on a écrit, sans que l'outil le réécrive. | Élèves, 3e année à secondaire 5 | « Peux-tu m'aider à réviser mon texte? » |
 | `scolaire-mathematique-situation-probleme` | Résoudre un problème de mathématique étape par étape, en expliquant sa démarche. | Élèves, primaire et secondaire | « Je bloque sur ce problème de math. » |
 | `scolaire-histoire-quebec-canada` | Analyser des documents historiques et répondre aux questions d'histoire. | Élèves, secondaire 3 et 4 | « Aide-moi avec mon dossier documentaire en histoire. » |
-| `scolaire-preparation-epreuves-ministerielles` | Planifier ses révisions et faire des examens de pratique avant une épreuve du Ministère. | Élèves de 4e et 6e année, secondaire 2, 4 et 5 | « Mon examen du Ministère est dans un mois. » |
+| `scolaire-preparation-epreuves-ministerielles` | Planifier ses révisions et faire des examens de pratique avant une épreuve du Ministère. | Élèves de 4e et 6e année, secondaire 2, 4 et 5 | « Je veux un examen de pratique pour l'épreuve ministérielle. » |
 | `scolaire-aide-parents` | Comprendre l'école québécoise et aider son enfant sans faire ses devoirs. | Parents | « Comment aider mon enfant en lecture? » |
 | `scolaire-guide-demarrage` | Ce guide. | Tout le monde | « Comment utiliser Apprentissages Scolaires Québec? » |
 
@@ -96,7 +110,8 @@ Présente ensuite les mots utiles, seulement s'ils servent tout de suite :
 - « plan de révision » : un plan jusqu'à ton examen;
 - « plus facile » ou « plus difficile » : changer le niveau;
 - « nouvelle photo » : ajouter des pages;
-- « examen de pratique » : te tester;
+- « donne-moi des exercices » : pratiquer une notion, un exercice à la fois;
+- « examen de pratique » : faire un examen au complet et recevoir le corrigé à la fin;
 - « sauvegarde » : garder ta séance pour la continuer plus tard;
 - « reprendre : » suivi de ta sauvegarde : continuer une séance.
 

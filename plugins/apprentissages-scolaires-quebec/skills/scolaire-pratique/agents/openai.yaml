@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Exercices et examens de pratique"
+  short_description: "Créer des exercices et des examens selon la matière à pratiquer"
+  brand_color: "#1F5FAD"
+  default_prompt: "Donne-moi des exercices sur les fractions."

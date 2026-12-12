@@ -108,3 +108,10 @@ l'aide-mémoire permis, aide l'élève à choisir et organiser le contenu par de
 questions; ne le rédige pas. Ne reproduis jamais une épreuve sécurisée. Pour
 un plan de révision complet, propose le skill
 `scolaire-preparation-epreuves-ministerielles`.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

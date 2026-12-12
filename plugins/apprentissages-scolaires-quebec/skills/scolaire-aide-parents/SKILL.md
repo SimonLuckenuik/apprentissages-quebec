@@ -94,3 +94,10 @@ Si l'enfant veut étudier, explique comment il peut utiliser
    appropriées.
 3. Ne critique pas l'enseignant ni l'école. Aide le parent à préparer une
    rencontre avec des questions précises.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

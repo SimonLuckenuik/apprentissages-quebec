@@ -79,3 +79,10 @@ Demande en un seul message :
 Termine par ce que l'étudiant a clarifié, une habitude de pensée à garder
 (ex. toujours chercher la meilleure objection) et, au besoin, une ressource
 du cours ou le centre d'aide du cégep.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

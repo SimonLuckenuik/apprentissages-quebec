@@ -30,6 +30,15 @@ sont installés, l'assistant saura que tu veux celui-ci.
 4. Il explique comment envoyer ton plan de cours et tes notes.
 5. Il pose une question pour commencer à travailler.
 
+Pour lancer l'[outil de pratique](../collegial-pratique/README.md),
+écris une de ces phrases.
+
+1. « Donne-moi des exercices sur les dérivées au cégep. »
+2. « Fais-moi un examen de pratique pour mon cours de psychologie au cégep. »
+
+Le [carnet d’apprentissage](../collegial-carnet/README.md) aide à retrouver les
+exercices et les progrès d'une séance à l'autre.
+
 ## Envoyer son matériel
 
 1. Le plan de cours est le plus utile. Envoie-le si tu peux.

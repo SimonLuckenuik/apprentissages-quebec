@@ -28,7 +28,9 @@ référence, y compris pour l'usage permis de l'intelligence artificielle.
 | Outil | À quoi il sert | Pour qui |
 | --- | --- | --- |
 | [Guide de démarrage](skills/collegial-guide-demarrage/README.md) | Explique comment commencer et quel outil choisir. | Tous les programmes |
-| [Tuteur socratique](skills/collegial-tuteur-socratique/README.md) | Apprendre ou réviser n'importe quel cours à partir de ses notes et du plan de cours. | Tous les programmes |
+| [Tuteur socratique](skills/collegial-tuteur-socratique/README.md) | Apprendre ou réviser avec des questions guidées. | Tous les programmes |
+| [Exercices et examens de pratique](skills/collegial-pratique/README.md) | Pratiquer à partir de ses notes ou d'une description de la matière. | Tous les programmes |
+| [Carnet d'apprentissage](skills/collegial-carnet/README.md) | Retrouver ses progrès et reprendre une séance. | Tous les programmes |
 | [Français et littérature](skills/collegial-francais-litterature/README.md) | Analyser une œuvre et réviser sa dissertation. | Tous les programmes |
 | [Épreuve uniforme de français](skills/collegial-francais-epreuve-uniforme/README.md) | Se préparer à l'épreuve obligatoire pour le diplôme. | Tous les programmes |
 | [Philosophie](skills/collegial-philosophie/README.md) | Comprendre un texte et construire une argumentation. | Tous les programmes |

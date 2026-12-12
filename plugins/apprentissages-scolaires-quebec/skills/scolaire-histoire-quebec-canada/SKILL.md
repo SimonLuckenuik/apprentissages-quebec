@@ -93,3 +93,10 @@ outils d'évaluation (voir `../../partage/ressources-quebecoises.md`). Pour une
 pratique, crée des questions originales au format officiel, clairement
 présentées comme une pratique. Pour un plan de révision, propose
 `scolaire-preparation-epreuves-ministerielles`.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

@@ -218,7 +218,7 @@ chaque commit. Toi, change `X` ou `Y` selon cette règle :
    `philosophie`, `sciences-nature`, `histoire-quebec-canada`). Pas de
    « MEQ », « Ministère » ni « Alloprof ».
 5. Fonctions communes au même nom dans chaque plugin : `guide-demarrage`,
-   `tuteur-socratique`.
+   `tuteur-socratique`, `pratique`, `carnet`.
 6. Marketplace : `apprentissages-quebec`.
 
 ### 7.2 Apprentissages Scolaires Québec
@@ -227,6 +227,8 @@ chaque commit. Toi, change `X` ou `Y` selon cette règle :
 | --- | --- |
 | `scolaire-guide-demarrage` | Accueille la personne et explique comment utiliser les autres skills. Porte d'entrée : son catalogue doit toujours être à jour. |
 | `scolaire-tuteur-socratique` | Tutorat socratique à partir du matériel de l'élève, toutes matières, en mode apprendre ou réviser. |
+| `scolaire-pratique` | Exercices ciblés et examens de pratique originaux à partir du matériel fourni ou des notions décrites. Conserve un carnet de pratique et propose le tutorat au besoin. |
+| `scolaire-carnet` | Sauvegarde les progrès et permet la reprise entre les séances. Suit le format commun de `partage/carnet.md`. |
 | `scolaire-francais-ecriture` | Révision d'un texte de l'élève selon le cadre d'évaluation, sans le réécrire. |
 | `scolaire-mathematique-situation-probleme` | Résolution guidée d'un problème, séquences CST, TS et SN. |
 | `scolaire-histoire-quebec-canada` | Analyse de documents et réponses construites, 3e et 4e secondaire. |
@@ -239,6 +241,8 @@ chaque commit. Toi, change `X` ou `Y` selon cette règle :
 | --- | --- |
 | `collegial-guide-demarrage` | Porte d'entrée du plugin collégial. Son catalogue doit toujours être à jour. |
 | `collegial-tuteur-socratique` | Tutorat socratique pour tout cours, à partir du plan de cours et des notes, en mode apprendre ou réviser. |
+| `collegial-pratique` | Exercices ciblés et examens de pratique originaux à partir du matériel fourni ou des notions décrites. Conserve un carnet de pratique et propose le tutorat au besoin. |
+| `collegial-carnet` | Sauvegarde les progrès et permet la reprise entre les séances. Suit le format commun de `partage/carnet.md`. |
 | `collegial-francais-litterature` | Analyse littéraire et dissertation, révision sans réécriture. |
 | `collegial-francais-epreuve-uniforme` | Préparation à l'épreuve uniforme de français, sujets de pratique originaux. |
 | `collegial-philosophie` | Lecture de textes philosophiques et argumentation. |

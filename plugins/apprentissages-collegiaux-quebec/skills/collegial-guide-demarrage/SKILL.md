@@ -46,13 +46,27 @@ Présente seulement les skills utiles pour cette personne. Pour chacun : une
 phrase qui dit à quoi il sert, et une phrase exemple à écrire pour le lancer.
 N'en présente pas plus de quatre à la fois.
 
+Quand la personne veut pratiquer, présente `collegial-pratique` et ses
+deux options. Donne un exemple selon le besoin.
+
+1. « Donne-moi des exercices sur les dérivées au cégep. » L'outil donne un exercice à la fois.
+2. « Fais-moi un examen de pratique pour mon cours de psychologie au cégep. » L'outil donne le sujet au complet et le corrige à la fin.
+
+Pour garder une trace des activités, présente `collegial-carnet`. Consulte
+`../../partage/carnet.md` pour les commandes et l'emplacement. Propose
+« mon progrès », « sauvegarde » et « reprends mon carnet » selon le besoin.
+
+Dirige une demande liée à l'épreuve uniforme de français vers `collegial-francais-epreuve-uniforme`.
+
 ## Catalogue des skills
 
 Cette liste doit rester identique aux skills du plugin. Voir AGENTS.md.
 
 | Skill | À quoi il sert | Pour qui | Phrase pour commencer |
 | --- | --- | --- | --- |
-| `collegial-tuteur-socratique` | Apprendre une notion nouvelle ou réviser avant un examen, dans n'importe quel cours, à partir de ses notes et du plan de cours. | Tous les programmes | « Aide-moi à étudier pour mon examen de psychologie. » |
+| `collegial-tuteur-socratique` | Apprendre ou réviser avec des questions guidées. | Tous les programmes | « Aide-moi à étudier pour mon cours au cégep. » |
+| `collegial-pratique` | Faire des exercices ou un examen de pratique à partir de son matériel ou d'une description de la matière. | Tous les programmes | « Donne-moi des exercices sur les dérivées au cégep. » ou « Fais-moi un examen de pratique pour mon cours de psychologie au cégep. » |
+| `collegial-carnet` | Conserver les progrès entre les séances et reprendre avec le bon outil. | Tous les programmes | « Reprends mon carnet du cégep. » |
 | `collegial-francais-litterature` | Analyser une œuvre et réviser une analyse ou une dissertation, sans réécriture. | Tous les programmes | « Aide-moi avec ma dissertation critique. » |
 | `collegial-francais-epreuve-uniforme` | Se préparer à l'épreuve uniforme de français. | Tous les programmes | « Je passe l'épreuve uniforme de français bientôt. » |
 | `collegial-philosophie` | Comprendre un texte philosophique et construire une argumentation. | Tous les programmes | « Aide-moi avec mon texte argumentatif en philo. » |
@@ -88,7 +102,8 @@ En trois phrases au plus :
 
 Présente ensuite les mots utiles, seulement s'ils servent tout de suite :
 « apprendre » ou « réviser » (mode du tuteur), « plan de révision »,
-« mon progrès », « examen de pratique », « sauvegarde ».
+« mon progrès », « donne-moi des exercices », « examen de pratique »,
+« sauvegarde ».
 
 ## Étape 5 : lancer la première séance
 

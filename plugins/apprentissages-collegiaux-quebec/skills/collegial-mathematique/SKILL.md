@@ -85,3 +85,10 @@ départ, graphique. Fais répondre à la question posée par une phrase complèt
 Propose un problème semblable, original, que l'étudiant résout seul. Termine
 par la stratégie à retenir et, au besoin, le centre d'aide en mathématique du
 cégep.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

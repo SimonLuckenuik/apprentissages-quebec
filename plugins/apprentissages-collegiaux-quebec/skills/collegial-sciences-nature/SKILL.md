@@ -144,3 +144,10 @@ Demande le guide du projet ou le plan de cours, et suis-le.
 4. Pour relire le rapport, utilise la méthode de
    `collegial-sciences-nature-laboratoire` : commentaires, jamais de
    réécriture.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

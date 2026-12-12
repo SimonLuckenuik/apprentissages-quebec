@@ -88,3 +88,10 @@ structure, maîtrise de la langue.
 Termine par ce que l'étudiant a amélioré lui-même, une stratégie de révision
 à garder et, au besoin, une ressource du CCDMD ou le centre d'aide en
 français du cégep.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

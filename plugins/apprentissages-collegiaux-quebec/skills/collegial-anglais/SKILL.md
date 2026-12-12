@@ -78,3 +78,10 @@ l'information dans une réponse adaptée à un autre contexte.
 End with what the student did well, one language goal for next time, and,
 if useful, a reliable reference (a learner's dictionary, the college's
 English help centre).
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.

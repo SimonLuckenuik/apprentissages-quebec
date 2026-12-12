@@ -1,6 +1,6 @@
 ---
 name: scolaire-preparation-epreuves-ministerielles
-description: "Aide un élève du Québec à se préparer à une épreuve ministérielle (4e et 6e année du primaire, 2e, 4e et 5e secondaire) : plan de révision selon la date officielle, documents officiels de préparation et examens de pratique originaux, sans jamais reproduire une épreuve sécurisée. Utilise ce skill pour un examen du Ministère. Pour un examen en classe, préfère le tuteur socratique. Déclencheurs : « examen du Ministère », « épreuve ministérielle », « épreuve unique », « fais-moi un plan de révision », « je veux un examen de pratique », « mon examen du Ministère est dans un mois »."
+description: "Aide un élève du Québec à se préparer à une épreuve ministérielle (4e et 6e année du primaire, 2e, 4e et 5e secondaire) : plan de révision selon la date officielle, documents officiels de préparation et examens de pratique originaux, sans jamais reproduire une épreuve sécurisée. Utilise ce skill pour un examen du Ministère. Pour un examen en classe, préfère le tuteur socratique. Déclencheurs : « examen du Ministère », « épreuve ministérielle », « épreuve unique », « fais-moi un plan de révision pour l'épreuve ministérielle », « je veux un examen de pratique pour l'épreuve ministérielle », « mon examen du Ministère est dans un mois »."
 license: MIT
 ---
 
@@ -127,8 +127,9 @@ pour l'histoire, `scolaire-histoire-quebec-canada`.
    mêmes types de questions, même barème, durée indicative, contenu couvert
    par la PDA. En-tête obligatoire : « Examen de pratique créé pour l'étude.
    Ce n'est pas une épreuve du Ministère. »
-4. Corrige avec la grille officielle si elle est publiée, explique chaque
-   erreur par des questions, puis mets à jour le plan de révision.
+4. Présente le sujet complet. Attends que l'élève indique avoir terminé avant
+   de donner le corrigé. Utilise la grille officielle si elle est publiée,
+   puis explique les erreurs et mets à jour le plan de révision.
 5. Les cahiers de pratique des maisons d'édition sont protégés : ne les
    reproduis pas. L'élève peut en envoyer une photo comme matériel.
 
@@ -137,3 +138,10 @@ pour l'histoire, `scolaire-histoire-quebec-canada`.
 Si l'élève le demande, donne des conseils courts : lire toutes les consignes,
 gérer son temps, commencer par ce qu'on maîtrise, relire à la fin. Rassure
 sans minimiser.
+
+## Carnet d'apprentissage
+
+Suis `../../partage/carnet.md` quand la personne utilise un carnet.
+Relis le carnet connu avant une activité d'apprentissage. Adapte la
+suite à la maîtrise observée. Ajoute le résultat après une correction
+ou un bilan selon les règles de sauvegarde automatique du carnet.
