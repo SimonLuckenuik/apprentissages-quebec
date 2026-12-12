@@ -1,6 +1,7 @@
 ---
 name: collegial-mathematique
 description: "Guide un étudiant du cégep au Québec, surtout en Sciences de la nature, dans ses cours de mathématique : calcul différentiel, calcul intégral, algèbre linéaire et géométrie vectorielle, statistiques et probabilités. Résolution de problèmes étape par étape, sans donner la réponse, avec la notation et la méthode de l'enseignant. Déclencheurs : « je bloque sur ce problème de calcul », « aide-moi en calcul différentiel », « calcul intégral », « algèbre linéaire », « dérivée », « intégrale », « matrice », « mon cours de math au cégep »."
+license: MIT
 ---
 
 # Mathématique (collégial)

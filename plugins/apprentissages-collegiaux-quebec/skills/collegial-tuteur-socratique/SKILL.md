@@ -1,6 +1,7 @@
 ---
 name: collegial-tuteur-socratique
 description: "Tutorat socratique pour un étudiant du cégep au Québec, dans n'importe quel cours (formation générale, formation spécifique, cours complémentaires), à partir de son plan de cours, de ses notes et de ses documents : questions une à la fois, sans donner les réponses. Deux modes : apprendre une matière nouvelle, ou réviser une matière déjà vue avec un plan jusqu'à la date de l'examen. Pour une dissertation en français, l'épreuve uniforme, la philosophie, l'anglais, la mathématique, les sciences ou un rapport de laboratoire, préfère le skill dédié d'Apprentissages Collégiaux Québec. Déclencheurs : « aide-moi à étudier pour mon cours au cégep », « explique-moi cette notion de mon cours », « fais-moi pratiquer pour mon examen au cégep », « voici mes notes de cours du cégep », « aide-moi à réviser pour mon examen de mi-session », « fais-moi un plan de révision pour mon examen final »."
+license: MIT
 ---
 
 # Tuteur socratique (collégial)

@@ -1,6 +1,7 @@
 ---
 name: scolaire-histoire-quebec-canada
 description: "Aide un élève de 3e ou 4e secondaire au Québec dans le cours d'Histoire du Québec et du Canada : analyse de documents, opérations intellectuelles, questions à réponse construite et préparation à l'épreuve de 4e secondaire, sans faire le travail à sa place. Déclencheurs : « aide-moi en histoire », « histoire du Québec et du Canada », « dossier documentaire », « opération intellectuelle », « je ne comprends pas cette question d'histoire », « établir des faits », « mettre en ordre chronologique »."
+license: MIT
 ---
 
 # Histoire du Québec et du Canada

@@ -1,6 +1,7 @@
 ---
 name: collegial-sciences-nature-laboratoire
 description: "Aide un étudiant du cégep au Québec en Sciences de la nature à préparer et réviser son propre rapport de laboratoire en physique, en chimie ou en biologie, selon les consignes de son cours : but et hypothèse, traitement des données, incertitudes, graphiques, analyse et conclusion, sans jamais rédiger ou calculer à sa place. Déclencheurs : « rapport de laboratoire », « rapport de labo », « relis mon rapport de labo », « calcul d'incertitude », « mon graphique de labo », « discussion de mon rapport »."
+license: MIT
 ---
 
 # Rapport de laboratoire (Sciences de la nature, collégial)

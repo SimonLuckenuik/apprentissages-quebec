@@ -1,6 +1,7 @@
 ---
 name: scolaire-mathematique-situation-probleme
 description: "Guide un élève du Québec, du primaire à la 5e secondaire, dans la résolution d'une situation-problème ou d'un problème de mathématique, étape par étape, sans donner la réponse, en tenant compte des séquences CST, TS et SN. Utilise ce skill quand l'élève a un problème précis à résoudre. Pour réviser une notion de math à partir de ses pages, préfère le tuteur socratique. Déclencheurs : « je bloque sur ce problème de math », « aide-moi avec ma situation-problème », « je ne comprends pas comment résoudre », « SAÉ en math », « mon problème en CST, TS ou SN »."
+license: MIT
 ---
 
 # Mathématique, situation-problème

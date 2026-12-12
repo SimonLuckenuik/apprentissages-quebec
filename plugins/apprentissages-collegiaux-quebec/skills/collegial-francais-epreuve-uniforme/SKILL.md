@@ -1,6 +1,7 @@
 ---
 name: collegial-francais-epreuve-uniforme
 description: "Aide un étudiant du cégep au Québec à se préparer à l'épreuve uniforme de français (EUF), exigée pour le diplôme d'études collégiales : méthode de la dissertation critique, plan de révision, gestion du temps, sujets de pratique originaux et révision de ses textes de pratique selon les trois critères officiels, sans jamais reproduire une épreuve. Déclencheurs : « épreuve uniforme de français », « EUF », « je passe l'épreuve de français du cégep », « sujet de pratique pour l'épreuve uniforme », « j'ai échoué l'épreuve uniforme »."
+license: MIT
 ---
 
 # Épreuve uniforme de français (collégial)

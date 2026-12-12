@@ -30,6 +30,7 @@ $utf8 = [System.Text.UTF8Encoding]::new($false)
 $LIMITE_SKILL = 20000        # Microsoft 365 Copilot : corps de SKILL.md
 $LIMITE_INSTRUCTIONS = 8000  # GPT personnalisé et agent Copilot : instructions
 $LIMITE_NOM = 64             # format Agent Skills : longueur du nom
+$LIMITE_DESCRIPTION = 1024   # format Agent Skills : longueur de la description
 $PREFIXE_PARTAGE = '../../partage/'
 
 if (-not $Version) {
@@ -246,6 +247,9 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         }
         $description = Get-Champ $texte 'description'
         if (-not $description) { $erreurs += "${nom} : description manquante" }
+        elseif ($description.Length -gt $LIMITE_DESCRIPTION) {
+            $erreurs += "${nom} : description de $($description.Length) caractères (limite $LIMITE_DESCRIPTION)"
+        }
         $corps = Get-Corps $texte
         if ($null -eq $corps) {
             $erreurs += "${nom} : en-tête YAML introuvable"

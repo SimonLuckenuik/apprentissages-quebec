@@ -1,6 +1,7 @@
 ---
 name: collegial-guide-demarrage
 description: "Porte d'entrée d'Apprentissages Collégiaux Québec. Accueille un étudiant du cégep, présente les outils de la collection (formation générale et Sciences de la nature) et aide à choisir le bon pour commencer. Utilise ce skill quand la personne nomme Apprentissages Collégiaux Québec, demande comment fonctionnent ces outils, ou veut étudier au cégep sans savoir par où commencer. Si elle décrit déjà une tâche précise (une dissertation, un problème de calcul, un rapport de laboratoire), utilise plutôt le skill de cette tâche. Déclencheurs : « comment utiliser Apprentissages Collégiaux Québec », « Apprentissages Collégiaux Québec, comment ça marche », « quels outils d'Apprentissages Collégiaux Québec existent », « je suis au cégep et je ne sais pas par où commencer »."
+license: MIT
 ---
 
 # Guide de démarrage (collégial)

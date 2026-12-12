@@ -1,6 +1,7 @@
 ---
 name: scolaire-preparation-epreuves-ministerielles
 description: "Aide un élève du Québec à se préparer à une épreuve ministérielle (4e et 6e année du primaire, 2e, 4e et 5e secondaire) : plan de révision selon la date officielle, documents officiels de préparation et examens de pratique originaux, sans jamais reproduire une épreuve sécurisée. Utilise ce skill pour un examen du Ministère. Pour un examen en classe, préfère le tuteur socratique. Déclencheurs : « examen du Ministère », « épreuve ministérielle », « épreuve unique », « fais-moi un plan de révision », « je veux un examen de pratique », « mon examen du Ministère est dans un mois »."
+license: MIT
 ---
 
 # Préparation aux épreuves ministérielles

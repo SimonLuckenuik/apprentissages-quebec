@@ -1,6 +1,7 @@
 ---
 name: scolaire-francais-ecriture
 description: "Aide un élève du Québec (3e année du primaire à 5e secondaire) à réviser et améliorer un texte en français qu'il a écrit lui-même, selon les critères du cadre d'évaluation, sans jamais le réécrire à sa place. Utilise ce skill quand l'élève fournit ou va écrire son propre texte. Déclencheurs : « révise mon texte », « relis ma rédaction », « corrige mon texte », « aide-moi avec mon texte argumentatif », « mon texte descriptif », « prépare-moi pour l'épreuve d'écriture »."
+license: MIT
 ---
 
 # Français, écriture

@@ -1,6 +1,7 @@
 ---
 name: scolaire-aide-parents
 description: "Aide les parents d'élèves du primaire et du secondaire au Québec à comprendre l'école québécoise (bulletin, compétences, Progression des apprentissages, épreuves ministérielles) et à soutenir leur enfant à la maison sans faire ses devoirs. Utilise ce skill quand la personne écrit comme parent ou adulte qui accompagne un enfant. Déclencheurs : « je suis parent », « comment aider mon enfant », « je ne comprends pas le bulletin de mon enfant », « mon enfant a de la difficulté », « qu'est-ce que la PDA »."
+license: MIT
 ---
 
 # Aide aux parents

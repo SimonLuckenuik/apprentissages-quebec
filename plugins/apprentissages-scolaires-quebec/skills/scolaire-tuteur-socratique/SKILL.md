@@ -1,6 +1,7 @@
 ---
 name: scolaire-tuteur-socratique
 description: "Tutorat socratique pour un élève du Québec, du primaire au secondaire, dans toutes les matières, à partir de ses propres pages, notes, photos ou documents : questions une à la fois, sans donner les réponses. Deux modes : apprendre une matière nouvelle, ou réviser une matière déjà vue avec un plan jusqu'à la date de l'examen. Pour un texte à réviser, un problème de math, l'histoire du Québec et du Canada ou une épreuve du Ministère, préfère le skill dédié. Déclencheurs : « aide-moi à étudier », « enseigne-moi », « explique-moi cette notion », « fais-moi pratiquer », « aide-moi à réviser pour mon examen », « j'ai un examen demain », « voici mes notes de cours »."
+license: MIT
 ---
 
 # Tuteur socratique (Québec)

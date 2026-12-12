@@ -1,6 +1,7 @@
 ---
 name: collegial-francais-litterature
 description: "Aide un étudiant du cégep au Québec dans ses cours de français, langue d'enseignement et littérature : lecture et analyse d'œuvres, procédés d'écriture, analyse littéraire, dissertation explicative ou critique, révision de son propre texte selon les critères du cours, sans jamais le réécrire. Utilise ce skill pour un cours de français au collégial (601). Pour préparer l'épreuve uniforme de français, préfère collegial-francais-epreuve-uniforme. Déclencheurs : « aide-moi avec mon analyse littéraire », « ma dissertation critique », « ma dissertation explicative », « mon cours de littérature au cégep », « je ne comprends pas cette œuvre », « révise ma dissertation »."
+license: MIT
 ---
 
 # Français, langue d'enseignement et littérature (collégial)

@@ -8,8 +8,8 @@ Les règles de contenu, de ton et de mise à jour sont dans
 ## 1. Principes techniques
 
 1. Chaque outil est un **skill** au format ouvert Agent Skills : un dossier
-   avec un fichier `SKILL.md` (en-tête YAML `name` et `description`, puis les
-   instructions). Claude, ChatGPT, Microsoft 365 Copilot et Google Gemini
+   avec un fichier `SKILL.md` (en-tête YAML `name`, `description` et
+   `license: MIT`, puis les instructions). Claude, ChatGPT, Microsoft 365 Copilot et Google Gemini
    lisent ce format.
 2. Les skills sont regroupés dans un **plugin** par ordre d'enseignement :
    `apprentissages-scolaires-quebec` (primaire et secondaire) et
@@ -114,7 +114,8 @@ pwsh scripts/build.ps1
 Le script refuse la construction si :
 
 1. le champ `name` d'un skill ne correspond pas au nom de son dossier;
-2. la `description` manque;
+2. la `description` manque ou dépasse 1 024 caractères (limite du format
+   Agent Skills);
 3. le corps de `SKILL.md` dépasse 20 000 caractères (limite de Microsoft
    Copilot);
 4. un fichier cité (`../../partage/...` ou `references/...`) n'existe pas;
@@ -219,7 +220,11 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    Créer aussi `plugins/<plugin>/.codex-plugin/plugin.json` avec le même
    nom, le chemin `./skills/` et l'adresse du site sous
    `interface.websiteURL`. Renseigner `homepage` dans les deux manifestes,
-   et `"license": "MIT"` dans celui de Claude.
+   et `"license": "MIT"` dans celui de Claude, ainsi que `repository`,
+   `documentationUrl` (son `README.md` sur GitHub) et `supportUrl` (les
+   problèmes du projet). Mettre le nom public, avec
+   accents et majuscules, dans `displayName` (Claude) et
+   `interface.displayName` (Codex) : sinon l'interface affiche `name`.
    Copier `LICENSE` de la racine dans le dossier du plugin et écrire son
    `README.md` (grand public, modèle : un plugin existant). Ajouter un
    `logo.svg` (modèle : un plugin existant, autre couleur de fond) et

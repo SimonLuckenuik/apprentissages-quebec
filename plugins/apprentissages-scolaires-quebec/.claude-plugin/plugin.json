@@ -1,14 +1,18 @@
 {
   "name": "apprentissages-scolaires-quebec",
-  "version": "0.1.30",
+  "version": "0.1.31",
+  "displayName": "Apprentissages Scolaires Québec",
   "description": "Outils d'apprentissage en français pour les élèves du primaire et du secondaire au Québec, alignés sur le PFEQ et la Progression des apprentissages.",
   "author": {
     "name": "Simon Luckenuik",
     "url": "https://github.com/SimonLuckenuik"
   },
   "homepage": "https://github.com/SimonLuckenuik/apprentissages-quebec",
+  "repository": "https://github.com/SimonLuckenuik/apprentissages-quebec",
   "license": "MIT",
   "icon": "./logo.svg",
+  "documentationUrl": "https://github.com/SimonLuckenuik/apprentissages-quebec/blob/main/plugins/apprentissages-scolaires-quebec/README.md",
+  "supportUrl": "https://github.com/SimonLuckenuik/apprentissages-quebec/issues",
   "keywords": [
     "quebec",
     "education",

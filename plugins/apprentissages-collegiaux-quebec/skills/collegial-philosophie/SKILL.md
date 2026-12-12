@@ -1,6 +1,7 @@
 ---
 name: collegial-philosophie
 description: "Aide un étudiant du cégep au Québec dans ses cours de philosophie (formation générale) : comprendre un texte ou un auteur, maîtriser les concepts, construire et évaluer une argumentation, préparer une dissertation ou un texte argumentatif en philosophie, traiter d'une question éthique ou politique, sans jamais rédiger à sa place. Déclencheurs : « aide-moi en philo », « mon cours de philosophie au cégep », « je ne comprends pas ce texte de philosophie », « mon texte argumentatif en philo », « ma dissertation de philosophie », « explique-moi l'éthique de Kant »."
+license: MIT
 ---
 
 # Philosophie (collégial)

@@ -1,6 +1,7 @@
 ---
 name: collegial-anglais
 description: "Aide un étudiant du cégep au Québec dans ses cours d'anglais, langue seconde (formation générale) : compréhension de lecture et d'écoute, expression écrite et orale, analyse de textes littéraires ou d'enjeux sociaux, anglais lié à son programme, selon son niveau de classement. Les activités se font en anglais. Ne rédige jamais un travail noté à sa place. Déclencheurs : « aide-moi en anglais au cégep », « mon cours d'anglais », « help me with my English essay », « help me prepare for my English oral », « je veux pratiquer mon anglais pour mon cours »."
+license: MIT
 ---
 
 # Anglais, langue seconde (collégial)

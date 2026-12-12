@@ -1,6 +1,7 @@
 ---
 name: scolaire-guide-demarrage
 description: "Porte d'entrée d'Apprentissages Scolaires Québec. Accueille un élève, un parent ou un enseignant du Québec, présente les outils de la collection et aide à choisir le bon pour commencer. Utilise ce skill quand la personne nomme Apprentissages Scolaires Québec, demande comment fonctionnent ces outils, ou veut étudier sans savoir par où commencer. Si elle décrit déjà une tâche précise (un texte, un problème de math, un examen), utilise plutôt le skill de cette tâche. Déclencheurs : « comment utiliser Apprentissages Scolaires Québec », « Apprentissages Scolaires Québec, comment ça marche », « quels outils d'Apprentissages Scolaires Québec existent », « je veux étudier mais je ne sais pas par où commencer », « quel outil choisir pour étudier »."
+license: MIT
 ---
 
 # Guide de démarrage
