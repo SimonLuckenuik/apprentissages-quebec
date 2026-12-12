@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Philosophie"
+  short_description: "Comprendre un texte et construire une argumentation"
+  brand_color: "#0E7C66"
+  default_prompt: "Aide-moi avec mon texte argumentatif en philo."

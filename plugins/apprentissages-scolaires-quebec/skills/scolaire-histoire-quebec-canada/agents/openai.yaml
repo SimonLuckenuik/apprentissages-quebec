@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Histoire du Québec et du Canada"
+  short_description: "Analyser des documents et répondre aux questions d'histoire"
+  brand_color: "#1F5FAD"
+  default_prompt: "Aide-moi avec mon dossier documentaire en histoire."

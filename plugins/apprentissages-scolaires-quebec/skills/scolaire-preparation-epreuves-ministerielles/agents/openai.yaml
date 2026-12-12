@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Préparation aux épreuves ministérielles"
+  short_description: "Planifier ses révisions et se pratiquer avant un examen du Ministère"
+  brand_color: "#1F5FAD"
+  default_prompt: "Mon examen du Ministère est dans un mois."

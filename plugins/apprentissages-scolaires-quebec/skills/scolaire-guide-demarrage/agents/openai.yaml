@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Guide de démarrage"
+  short_description: "Commencer et choisir le bon outil"
+  brand_color: "#1F5FAD"
+  default_prompt: "Comment utiliser Apprentissages Scolaires Québec?"

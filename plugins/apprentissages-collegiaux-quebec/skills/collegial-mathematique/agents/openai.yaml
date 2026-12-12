@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Mathématique (collégial)"
+  short_description: "Calcul, algèbre linéaire et statistique, étape par étape"
+  brand_color: "#0E7C66"
+  default_prompt: "Je bloque sur ce problème de calcul intégral."

@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Français, écriture"
+  short_description: "Améliorer son propre texte, sans qu'il soit réécrit"
+  brand_color: "#1F5FAD"
+  default_prompt: "Peux-tu m'aider à réviser mon texte?"

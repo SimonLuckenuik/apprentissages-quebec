@@ -278,6 +278,17 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         foreach ($f in Get-ChildItem -Recurse -File $dossier.FullName -Filter *.md) {
             Test-Texte $f.FullName "${nom}/$($f.Name)"
         }
+        # Affichage dans Codex et ChatGPT : agents/openai.yaml avec un nom affiché
+        $openai = Join-Path $dossier.FullName 'agents/openai.yaml'
+        if (-not (Test-Path $openai)) {
+            $erreurs += "${nom} : agents/openai.yaml manquant"
+        } else {
+            Test-Texte $openai "${nom}/agents/openai.yaml"
+            $texteOpenai = Get-Content -Raw -Encoding utf8 $openai
+            if ($texteOpenai -notmatch '(?m)^  display_name: "([^"]{1,64})"\s*$') {
+                $erreurs += "${nom} : agents/openai.yaml sans display_name de 64 caractères au plus"
+            }
+        }
 
         # 3. Skill autonome : sans README, références communes dans references/
         $autonome = Join-Path $travail $nom
@@ -293,6 +304,9 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
 
         # 4. Paquet Claude.ai et ChatGPT : un dossier de premier niveau dans le ZIP
         Compress-Archive -Path $autonome -DestinationPath (Join-Path $dist "$nom.zip")
+
+        # agents/openai.yaml ne sert qu'à Codex et à ChatGPT : retiré ensuite
+        Remove-Item -Recurse -Force (Join-Path $autonome 'agents') -ErrorAction SilentlyContinue
 
         # 5. Paquet Microsoft 365 Copilot (Agent Builder) : SKILL.md à la racine du ZIP
         Compress-Archive -Path (Join-Path $autonome '*') `

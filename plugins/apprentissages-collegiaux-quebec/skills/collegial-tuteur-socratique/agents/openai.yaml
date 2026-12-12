@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Tuteur socratique (collégial)"
+  short_description: "Apprendre ou réviser un cours à partir de ses notes et du plan de cours"
+  brand_color: "#0E7C66"
+  default_prompt: "Aide-moi à étudier pour mon examen de psychologie."

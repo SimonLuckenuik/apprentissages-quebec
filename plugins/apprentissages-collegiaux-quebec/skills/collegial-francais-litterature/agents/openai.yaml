@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Français et littérature"
+  short_description: "Analyser une œuvre et réviser sa dissertation"
+  brand_color: "#0E7C66"
+  default_prompt: "Aide-moi avec ma dissertation critique."

@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Tuteur socratique"
+  short_description: "Apprendre ou réviser une matière à partir de ses pages"
+  brand_color: "#1F5FAD"
+  default_prompt: "Aide-moi à étudier pour mon examen de sciences."

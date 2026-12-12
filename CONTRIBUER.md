@@ -74,6 +74,7 @@ plugins/
       scolaire-<skill>/
         SKILL.md           instructions de l'agent
         README.md          guide d'utilisation (grand public)
+        agents/openai.yaml nom et description affichés dans Codex et ChatGPT
         references/        fichiers propres au skill (facultatif)
   apprentissages-collegiaux-quebec/    collégial, préfixe collegial-
     README.md
@@ -140,7 +141,9 @@ Le script refuse la construction si :
     `.claude/skills/` et dans `.agents/skills/`;
 15. un plugin n'a pas de `LICENSE` ou de `README.md` dans son dossier, ou
     ce `README.md` compte moins de 40 mots hors du code, ou le champ `icon`
-    de son `plugin.json` manque ou vise un fichier absent. Le répertoire Claude
+    de son `plugin.json` manque ou vise un fichier absent;
+16. un skill n'a pas d'`agents/openai.yaml` avec un `display_name` de 64
+    caractères au plus. Le répertoire Claude
     lit seulement le dossier du plugin et refuse une soumission sans ces
     fichiers.
 
@@ -206,7 +209,11 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    autre skill du même plugin) et citer `../../partage/niveau-de-langage.md`.
 4. Placer le contenu long propre au skill dans `references/`, et le contenu
    utile à plusieurs skills dans `partage/`.
-5. Écrire le `README.md` du skill (modèle : un skill existant).
+5. Écrire le `README.md` du skill (modèle : un skill existant) et son
+   `agents/openai.yaml` : `display_name` (nom du tableau des outils de
+   `README.md`, 64 caractères au plus), `short_description`, `brand_color`
+   (couleur du plugin) et `default_prompt` (phrase du catalogue du guide de
+   démarrage). Les paquets Copilot et Gemini ne contiennent pas ce fichier.
 6. Faire les mises à jour liées : voir la liste de [AGENTS.md](AGENTS.md),
    section « Quoi mettre à jour ».
 7. Lancer `pwsh scripts/build.ps1` et les validations de la section 4.
@@ -225,6 +232,10 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    problèmes du projet). Mettre le nom public, avec
    accents et majuscules, dans `displayName` (Claude) et
    `interface.displayName` (Codex) : sinon l'interface affiche `name`.
+   Remplir aussi, dans `interface` du manifeste Codex : `shortDescription`,
+   `longDescription`, `developerName`, `category`, `defaultPrompt` (3
+   phrases au plus, 128 caractères chacune), `brandColor` (couleur du
+   logo), `composerIcon` et `logo` (`./logo.svg`).
    Copier `LICENSE` de la racine dans le dossier du plugin et écrire son
    `README.md` (grand public, modèle : un plugin existant). Ajouter un
    `logo.svg` (modèle : un plugin existant, autre couleur de fond) et

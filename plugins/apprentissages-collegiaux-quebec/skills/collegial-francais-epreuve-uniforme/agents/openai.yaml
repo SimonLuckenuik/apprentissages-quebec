@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Épreuve uniforme de français"
+  short_description: "Se préparer à l'épreuve obligatoire pour le diplôme"
+  brand_color: "#0E7C66"
+  default_prompt: "Je passe l'épreuve uniforme de français bientôt."

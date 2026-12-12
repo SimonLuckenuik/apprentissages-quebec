@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Physique, chimie, biologie et projet"
+  short_description: "Comprendre une notion, résoudre un problème, programmer, réaliser son projet"
+  brand_color: "#0E7C66"
+  default_prompt: "Explique-moi l'équilibre chimique."

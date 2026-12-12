@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Guide de démarrage (collégial)"
+  short_description: "Commencer et choisir le bon outil au cégep"
+  brand_color: "#0E7C66"
+  default_prompt: "Comment utiliser Apprentissages Collégiaux Québec?"

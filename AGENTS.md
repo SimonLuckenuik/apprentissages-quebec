@@ -151,8 +151,8 @@ Avant de terminer un changement, vérifie cette liste. `<préfixe>` vaut
 
 | Si tu changes... | Mets aussi à jour... |
 | --- | --- |
-| un skill (ajout, retrait, nom, rôle) | le catalogue de `<préfixe>-guide-demarrage/SKILL.md`, le `README.md` du skill, le tableau des outils de `README.md`, le tableau de la section 7 ci-dessous |
-| les phrases qui déclenchent un skill (`description`) | la phrase pour commencer dans le catalogue du guide de démarrage et la section « Comment commencer » du `README.md` du skill |
+| un skill (ajout, retrait, nom, rôle) | le catalogue de `<préfixe>-guide-demarrage/SKILL.md`, le `README.md` du skill, son `agents/openai.yaml`, le tableau des outils de `README.md`, le tableau de la section 7 ci-dessous |
+| les phrases qui déclenchent un skill (`description`) | la phrase pour commencer dans le catalogue du guide de démarrage, le `default_prompt` de son `agents/openai.yaml` et la section « Comment commencer » du `README.md` du skill |
 | les commandes d'un skill (ex. « mon progrès ») | le guide de démarrage du plugin (règles du jeu) et le `README.md` du skill |
 | le déroulement d'un skill | la section « Comment ça se passe » de son `README.md` |
 | `partage/niveau-de-langage.md` d'un plugin | relis tous les skills du plugin et leurs `README.md` : ils doivent rester cohérents |

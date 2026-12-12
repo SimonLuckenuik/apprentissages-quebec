@@ -1,6 +1,6 @@
 {
   "name": "apprentissages-collegiaux-quebec",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Outils d'apprentissage en français pour les étudiants du collégial au Québec : formation générale (français, philosophie, anglais) et Sciences de la nature, selon les devis du ministère de l'Enseignement supérieur.",
   "author": {
     "name": "Simon Luckenuik",
@@ -10,6 +10,18 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Apprentissages Collégiaux Québec",
-    "websiteURL": "https://github.com/SimonLuckenuik/apprentissages-quebec"
+    "shortDescription": "Tutorat en français pour les étudiants du cégep au Québec",
+    "longDescription": "Des outils qui aident les étudiants du cégep au Québec en formation générale (français, philosophie, anglais) et en Sciences de la nature, à partir de leur plan de cours et de leurs notes, en posant des questions une à la fois, sans rédiger les travaux notés à leur place.",
+    "developerName": "Simon Luckenuik",
+    "category": "Education",
+    "websiteURL": "https://github.com/SimonLuckenuik/apprentissages-quebec",
+    "defaultPrompt": [
+      "Aide-moi à étudier pour mon examen de psychologie.",
+      "Je passe l'épreuve uniforme de français bientôt.",
+      "Comment utiliser Apprentissages Collégiaux Québec?"
+    ],
+    "brandColor": "#0E7C66",
+    "composerIcon": "./logo.svg",
+    "logo": "./logo.svg"
   }
 }

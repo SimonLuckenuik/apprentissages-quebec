@@ -1,6 +1,6 @@
 {
   "name": "apprentissages-scolaires-quebec",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Outils d'apprentissage en français pour les élèves du primaire et du secondaire au Québec, alignés sur le PFEQ et la Progression des apprentissages.",
   "author": {
     "name": "Simon Luckenuik",
@@ -10,6 +10,18 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Apprentissages Scolaires Québec",
-    "websiteURL": "https://github.com/SimonLuckenuik/apprentissages-quebec"
+    "shortDescription": "Tutorat en français pour le primaire et le secondaire au Québec",
+    "longDescription": "Des outils qui aident les élèves du primaire et du secondaire au Québec à étudier à partir de leurs propres pages, en posant des questions une à la fois, sans faire les devoirs à leur place. Ils suivent le Programme de formation de l'école québécoise et aident aussi les parents.",
+    "developerName": "Simon Luckenuik",
+    "category": "Education",
+    "websiteURL": "https://github.com/SimonLuckenuik/apprentissages-quebec",
+    "defaultPrompt": [
+      "Aide-moi à étudier pour mon examen de sciences.",
+      "Peux-tu m'aider à réviser mon texte?",
+      "Comment utiliser Apprentissages Scolaires Québec?"
+    ],
+    "brandColor": "#1F5FAD",
+    "composerIcon": "./logo.svg",
+    "logo": "./logo.svg"
   }
 }

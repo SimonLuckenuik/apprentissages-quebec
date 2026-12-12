@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Anglais, langue seconde"
+  short_description: "Pratiquer l'anglais selon son niveau"
+  brand_color: "#0E7C66"
+  default_prompt: "Help me prepare for my English oral."

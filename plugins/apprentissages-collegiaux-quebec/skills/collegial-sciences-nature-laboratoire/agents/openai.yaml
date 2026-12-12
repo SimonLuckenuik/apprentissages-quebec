@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Rapport de laboratoire"
+  short_description: "Réviser son rapport de laboratoire selon les consignes du cours"
+  brand_color: "#0E7C66"
+  default_prompt: "Peux-tu relire mon rapport de labo?"

@@ -1,0 +1,6 @@
+# Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
+interface:
+  display_name: "Aide aux parents"
+  short_description: "Comprendre l'école québécoise et aider son enfant"
+  brand_color: "#1F5FAD"
+  default_prompt: "Comment aider mon enfant en lecture?"
