@@ -1,7 +1,8 @@
 {
   "name": "apprentissages-quebec",
   "owner": {
-    "name": "Simon Luckenuik"
+    "name": "Simon Luckenuik",
+    "url": "https://github.com/SimonLuckenuik"
   },
   "metadata": {
     "description": "Plugins d'apprentissage en français pour les élèves et les étudiants du Québec, du primaire au collégial."

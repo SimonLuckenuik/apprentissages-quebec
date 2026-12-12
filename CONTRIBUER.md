@@ -29,10 +29,13 @@ Les règles de contenu, de ton et de mise à jour sont dans
 
 ```
 README.md                  présentation pour le grand public
+LICENSE                    licence MIT
+SECURITY.md                signalement d'un problème de sécurité
 CONTRIBUER.md              ce guide
 AGENTS.md                  contexte et règles de travail (agents et personnes)
 CLAUDE.md                  renvoie à AGENTS.md pour Claude Code
-VERSION                    début du numéro de version (X.Y)
+VERSION                    numéro de version X.Y.Z (Z incrémenté par le hook)
+.githooks/pre-commit       incrémente Z et l'écrit dans les plugin.json
 todo.md                    ce qui reste à couvrir (pistes, à cocher)
 .claude-plugin/
   marketplace.json         catalogue des plugins
@@ -44,6 +47,7 @@ docs/
   organisation-site-quebec-ca.md   où trouver les documents du PFEQ
   procedure-documents-officiels.md téléchargement et sommaires des PDF officiels
   sources-exemples-examens.md      examens et exercices publics trouvés en ligne
+  repertoire-claude.md             soumission au répertoire Claude et revue du droit d'auteur
 plateformes/
   anthropic-claude.md      installation dans Claude (grand public)
   google-gemini.md         installation dans Google Gemini (grand public)
@@ -51,6 +55,8 @@ plateformes/
   openai-chatgpt.md        installation dans ChatGPT (grand public)
 plugins/
   apprentissages-scolaires-quebec/     primaire et secondaire, préfixe scolaire-
+    README.md              présentation du plugin (fiche du répertoire Claude)
+    LICENSE                licence MIT, copie de celle de la racine
     .claude-plugin/
       plugin.json          manifeste pour Claude
     .codex-plugin/
@@ -69,6 +75,8 @@ plugins/
         README.md          guide d'utilisation (grand public)
         references/        fichiers propres au skill (facultatif)
   apprentissages-collegiaux-quebec/    collégial, préfixe collegial-
+    README.md
+    LICENSE
     .claude-plugin/plugin.json
     .codex-plugin/plugin.json
     partage/
@@ -85,6 +93,7 @@ scripts/
   build.ps1                vérifications et paquets
   documents-officiels.py   téléchargement, extraction et vérification des sommaires
   generer-reperes.ps1      index des sommaires et regroupements pour les paquets à plat
+  incrementer-version.ps1  numéro de version, lancé par le hook pre-commit
   instructions-courtes/
     scolaire.md            modèle d'instructions pour GPT et agents Copilot
     collegial.md
@@ -125,7 +134,11 @@ Le script refuse la construction si :
 13. un sommaire de `partage/reperes/` contient un tiret
     cadratin ou demi-cadratin, ou une adresse nue;
 14. un skill de dépôt n'a pas la même copie de `SKILL.md` dans
-    `.claude/skills/` et dans `.agents/skills/`.
+    `.claude/skills/` et dans `.agents/skills/`;
+15. un plugin n'a pas de `LICENSE` ou de `README.md` dans son dossier, ou
+    ce `README.md` compte moins de 40 mots hors du code. Le répertoire Claude
+    lit seulement le dossier du plugin et refuse une soumission sans ces
+    fichiers.
 
 Il crée quatre paquets par skill dans `dist/` :
 
@@ -143,10 +156,10 @@ Il crée aussi un paquet par plugin :
 
 | Fichier | Contenu | Usage |
 | --- | --- | --- |
-| `<plugin>.plugin` | archive ZIP du dossier `plugins/<plugin>/` (`.claude-plugin/plugin.json` à la racine, `skills/`, `partage/`), avec un champ `version` ajouté au `plugin.json` de l'archive | import manuel dans Claude (Personnaliser, Plugins), forfaits payants |
+| `<plugin>.plugin` | archive ZIP du dossier `plugins/<plugin>/` (`.claude-plugin/plugin.json` à la racine, `skills/`, `partage/`), avec le numéro de la version dans le `plugin.json` de l'archive | import manuel dans Claude (Personnaliser, Plugins), forfaits payants |
 
 `pwsh scripts/build.ps1 -Version 0.1.12` fixe ce numéro. Sans `-Version`, le
-script prend `VERSION` suivi de `.0-local` (ex. `0.1.0-local`).
+script prend `VERSION` suivi de `-local` (ex. `0.1.28-local`).
 
 Le guide public [plateformes/fichiers-des-versions.md](plateformes/fichiers-des-versions.md)
 décrit chaque fichier d'une version. Mets-le à jour si les paquets changent.
@@ -198,10 +211,14 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
 
 1. Choisir le nom `apprentissages-<ordre>-quebec` et un préfixe de skill
    court (voir [AGENTS.md](AGENTS.md)).
-2. Créer `plugins/<plugin>/.claude-plugin/plugin.json`, sans champ `version`.
+2. Créer `plugins/<plugin>/.claude-plugin/plugin.json`. Le hook pre-commit
+   y ajoute le champ `version` (section 9).
    Créer aussi `plugins/<plugin>/.codex-plugin/plugin.json` avec le même
    nom, le chemin `./skills/` et l'adresse du site sous
-   `interface.websiteURL`. Renseigner `homepage` dans les deux manifestes.
+   `interface.websiteURL`. Renseigner `homepage` dans les deux manifestes,
+   et `"license": "MIT"` dans celui de Claude.
+   Copier `LICENSE` de la racine dans le dossier du plugin et écrire son
+   `README.md` (grand public, modèle : un plugin existant).
 3. Ajouter le plugin au tableau `$PLUGINS` de `scripts/build.ps1`, avec son
    préfixe et le titre de sa section d'ouverture.
 4. Créer `scripts/instructions-courtes/<préfixe>.md`.
@@ -261,30 +278,43 @@ Le workflow `.github/workflows/construire.yml` s'exécute à chaque poussée sur
 1. valide le marketplace et chaque plugin avec `claude plugin validate`;
 2. lance `scripts/build.ps1`;
 3. conserve les paquets comme artefact « paquets » de l'exécution;
-4. sur une poussée sur `main`, publie une version GitHub numérotée avec les
-   paquets en pièces jointes (section 9).
+4. sur une poussée sur `main`, publie la version GitHub `vX.Y.Z` de
+   `VERSION` avec les paquets en pièces jointes, si son étiquette n'existe
+   pas encore (section 9).
 
-Sur `main`, une construction en cours n'est jamais annulée : chaque poussée
-produit sa version.
+Sur `main`, une construction en cours n'est jamais annulée.
 
 ## 9. Versions
 
-1. Chaque poussée sur `main` dont la construction réussit crée une version
-   GitHub `vX.Y.N`, marquée « Latest », avec une étiquette du même nom.
-   1.1. `X.Y` vient du fichier `VERSION` à la racine (ex. `0.1`).
-   1.2. `N` part de 0 et augmente de 1 à chaque version de la série `X.Y`.
-2. Pour changer de série (ex. de `0.1` à `0.2` ou `1.0`), modifie `VERSION`.
-   La prochaine poussée crée `v0.2.0`.
-3. Ne crée pas d'étiquette `v*` à la main : le workflow les numérote.
-4. `plugin.json` et `marketplace.json` n'ont pas de champ `version`. Claude
-   Code suit alors les commits : les installations voient chaque mise à jour,
-   sans qu'on change un numéro. N'ajoute pas ce champ, sinon les utilisateurs
-   restent sur l'ancienne copie tant que le numéro ne change pas.
-5. Les fichiers `.plugin`, eux, sont importés à la main : leur `plugin.json`
-   reçoit le numéro de la version (`X.Y.N`, sans le `v`) pour que la personne
-   voie dans Claude quelle version elle a installée. Le workflow calcule le
-   numéro avant la construction et le passe à `build.ps1 -Version`. Hors de
-   `main`, il ajoute `-test` (paquet non publié).
+1. Le fichier `VERSION` contient le numéro `X.Y.Z` (ex. `0.1.28`). Le
+   hook pre-commit le recopie dans le `plugin.json` de chaque plugin, pour
+   Claude et pour Codex. `marketplace.json` n'a pas de champ `version`.
+2. `Z` est incrémenté par le hook `.githooks/pre-commit`, à chaque commit.
+   Ne le change jamais à la main.
+   2.1. Active le hook une fois par copie du dépôt :
+        `git config core.hooksPath .githooks` (PowerShell 7 requis).
+        `build.ps1` affiche un avertissement s'il est inactif.
+   2.2. Le hook part du numéro du dernier commit : relancer un commit qui a
+        échoué donne le même numéro. Un `git commit --amend` incrémente
+        encore une fois.
+   2.3. Pour lancer le calcul sans commit :
+        `pwsh scripts/incrementer-version.ps1`.
+3. `X` et `Y` changent selon la règle d'[AGENTS.md](AGENTS.md), section 6.
+   Écris `X.Y.0` dans `VERSION`, dans le commit du changement : le hook
+   garde `Z` à 0.
+4. `build.ps1` vérifie que chaque `plugin.json` porte le numéro de
+   `VERSION`.
+5. Chaque poussée sur `main` dont la construction réussit crée une version
+   GitHub `vX.Y.Z`, marquée « Latest », avec une étiquette du même nom. Si
+   l'étiquette existe déjà (hook inactif), le workflow construit sans
+   publier et affiche un avertissement. Ne crée pas d'étiquette `v*` à la
+   main.
+6. Claude Code et le répertoire Claude installent une mise à jour quand le
+   numéro de `plugin.json` change. Sans le hook, les utilisateurs restent
+   sur l'ancienne copie.
+7. Les fichiers `.plugin` sont importés à la main : leur `plugin.json` porte
+   le numéro de la version, sans le `v`. Hors de `main`, le workflow ajoute
+   `-test` (paquet non publié); en local, `build.ps1` ajoute `-local`.
 
 Les guides d'installation du grand public renvoient à la page des versions et
 demandent la version marquée « Latest ». Les notes de chaque version renvoient

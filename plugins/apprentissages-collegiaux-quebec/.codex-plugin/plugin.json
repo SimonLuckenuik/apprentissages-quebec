@@ -1,8 +1,10 @@
 {
   "name": "apprentissages-collegiaux-quebec",
+  "version": "0.1.29",
   "description": "Outils d'apprentissage en français pour les étudiants du collégial au Québec : formation générale (français, philosophie, anglais) et Sciences de la nature, selon les devis du ministère de l'Enseignement supérieur.",
   "author": {
-    "name": "Simon Luckenuik"
+    "name": "Simon Luckenuik",
+    "url": "https://github.com/SimonLuckenuik"
   },
   "homepage": "https://github.com/SimonLuckenuik/apprentissages-quebec",
   "skills": "./skills/",

@@ -1,8 +1,9 @@
 # Vérifie le marketplace, les plugins et les skills, puis construit les paquets
 # pour Claude, ChatGPT, Microsoft 365 Copilot et Google Gemini, ainsi qu'un
 # fichier .plugin par plugin pour Claude. À chaque poussée sur main,
-# publie une version GitHub numérotée vX.Y.N avec les paquets en pièces
-# jointes : X.Y vient du fichier VERSION, N augmente de 1 à chaque version.
+# publie une version GitHub vX.Y.Z avec les paquets en pièces jointes. Le
+# numéro vient du fichier VERSION, que le hook pre-commit incrémente. Si
+# l'étiquette existe déjà, aucune version n'est publiée.
 
 name: Construire les paquets
 
@@ -26,31 +27,37 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       etiquette: ${{ steps.numero.outputs.etiquette }}
+      publier: ${{ steps.numero.outputs.publier }}
     steps:
       - name: Récupérer le dépôt et ses étiquettes
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
-      # Calculé avant la construction : le numéro est écrit dans le
-      # plugin.json des paquets .plugin. Les exécutions sur main ne se
-      # chevauchent pas (concurrency), donc le numéro reste libre jusqu'à la
-      # publication. Hors de main, le suffixe -test marque un paquet non publié.
-      - name: Calculer le numéro de version
+      # Le numéro vient de VERSION (X.Y.Z, incrémenté par le hook
+      # pre-commit). Il est écrit dans le plugin.json des paquets .plugin.
+      # Hors de main, le suffixe -test marque un paquet non publié. Sur main,
+      # une étiquette déjà existante veut dire que le hook n'a pas tourné :
+      # on construit quand même, mais sans publier.
+      - name: Lire le numéro de version
         id: numero
         run: |
-          base=$(tr -d '[:space:]' < VERSION)
-          if ! [[ "$base" =~ ^[0-9]+\.[0-9]+$ ]]; then
-            echo "::error file=VERSION::le fichier VERSION doit contenir X.Y (ex. 0.1), et non « $base »"
+          version=$(tr -d '[:space:]' < VERSION)
+          if ! [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error file=VERSION::le fichier VERSION doit contenir X.Y.Z (ex. 0.1.28), et non « $version »"
             exit 1
           fi
-          dernier=$(git tag --list "v$base.*" | sed "s/^v$base\.//" | { grep -E '^[0-9]+$' || true; } | sort -n | tail -1)
-          if [ -z "$dernier" ]; then suivant=0; else suivant=$((dernier + 1)); fi
-          etiquette="v$base.$suivant"
+          etiquette="v$version"
+          publier=true
           if [ "$GITHUB_EVENT_NAME" != "push" ] || [ "$GITHUB_REF" != "refs/heads/main" ]; then
             etiquette="$etiquette-test"
+            publier=false
+          elif git rev-parse -q --verify "refs/tags/$etiquette" > /dev/null; then
+            echo "::warning file=VERSION::l'étiquette $etiquette existe déjà : version non publiée (hook pre-commit inactif?)"
+            publier=false
           fi
           echo "etiquette=$etiquette" >> "$GITHUB_OUTPUT"
+          echo "publier=$publier" >> "$GITHUB_OUTPUT"
 
       - name: Installer Node.js
         uses: actions/setup-node@v7
@@ -83,7 +90,7 @@ jobs:
   publier:
     name: Publier une version numérotée
     needs: construire
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: needs.construire.outputs.publier == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write

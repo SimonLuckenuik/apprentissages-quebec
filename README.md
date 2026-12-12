@@ -110,7 +110,21 @@ d'autres outils sont installés.
    ni à Alloprof. Il s'appuie sur leurs documents
    publics.
 
+## Aide et sécurité
+
+1. **Aide** : pour signaler un problème ou poser une question, ouvrez un
+   billet dans les [problèmes du projet sur GitHub](https://github.com/SimonLuckenuik/apprentissages-quebec/issues).
+2. **Sécurité** : pour un problème de sécurité, suivez le
+   [guide de sécurité](SECURITY.md).
+
 ## Contribuer
 
 Vous voulez améliorer un outil ou en proposer un nouveau? Voir
 [CONTRIBUER.md](CONTRIBUER.md).
+
+## Licence
+
+Les outils sont distribués sous la [licence MIT](LICENSE) : vous pouvez les
+utiliser, les copier et les modifier librement, en gardant la mention de
+l'auteur. La licence couvre les textes du projet. Les documents officiels et
+les examens cités par lien appartiennent à leurs auteurs.

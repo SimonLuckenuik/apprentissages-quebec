@@ -8,13 +8,14 @@
 # le script y copie les références communes dans references/ et réécrit les
 # chemins de SKILL.md en conséquence.
 #
-# Usage : pwsh scripts/build.ps1 [-Version X.Y.N]
+# Usage : pwsh scripts/build.ps1 [-Version X.Y.Z]
 # Résultat : dossier dist/ (ignoré par git).
 #
-# -Version : numéro écrit dans le plugin.json des paquets .plugin seulement.
-# Le workflow le passe à chaque version publiée. Le plugin.json du dépôt reste
-# sans version (voir CONTRIBUER.md, section 9). Sans -Version, le script lit
-# VERSION et ajoute « .0-local ».
+# -Version : numéro écrit dans le plugin.json des paquets .plugin. Le workflow
+# passe celui de VERSION, avec « -test » hors de main. Sans -Version, le
+# script lit VERSION et ajoute « -local ». Le plugin.json du dépôt porte le
+# numéro de VERSION, écrit par le hook pre-commit (voir CONTRIBUER.md,
+# section 9).
 
 param([string]$Version)
 
@@ -32,12 +33,20 @@ $LIMITE_NOM = 64             # format Agent Skills : longueur du nom
 $PREFIXE_PARTAGE = '../../partage/'
 
 if (-not $Version) {
-    $Version = (Get-Content -Raw (Join-Path $racine 'VERSION')).Trim() + '.0-local'
+    $Version = (Get-Content -Raw (Join-Path $racine 'VERSION')).Trim() + '-local'
 }
 $Version = $Version.TrimStart('v')
 if ($Version -notmatch '^\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?$') {
-    Write-Host "ERREUR : version « $Version » invalide (attendu X.Y.N)" -ForegroundColor Red
+    Write-Host "ERREUR : version « $Version » invalide (attendu X.Y.Z)" -ForegroundColor Red
     exit 1
+}
+
+# Les manifestes portent le numéro de VERSION. Hors de GitHub Actions, on
+# rappelle d'activer le hook qui l'incrémente.
+& (Join-Path $PSScriptRoot 'incrementer-version.ps1') -Verifier
+if ($LASTEXITCODE -ne 0) { exit 1 }
+if (-not $env:GITHUB_ACTIONS -and (git -C $racine config core.hooksPath) -ne '.githooks') {
+    Write-Host "AVERTISSEMENT : hook pre-commit inactif. Lance : git config core.hooksPath .githooks" -ForegroundColor Yellow
 }
 
 # Un plugin par ordre d'enseignement. Préfixe : début obligatoire du nom de
@@ -131,7 +140,25 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
         continue
     }
     Test-Texte $modele "scripts/instructions-courtes/$prefixe.md"
-    $skills = @(Get-ChildItem -Directory (Join-Path $plugin.FullName 'skills'))
+
+    # Répertoire Claude : README.md d'au moins 40 mots hors du code, qui sert
+    # de description de la fiche, et LICENSE dans le dossier du plugin.
+    $readmePlugin = Join-Path $plugin.FullName 'README.md'
+    if (Test-Path $readmePlugin) {
+        Test-Texte $readmePlugin "$($plugin.Name)/README.md"
+        $texteReadme = [regex]::Replace((Get-Content -Raw -Encoding utf8 $readmePlugin), '(?s)```.*?```', '')
+        $mots = @($texteReadme -split '\s+' | Where-Object { $_ -match '\w' }).Count
+        if ($mots -lt 40) {
+            $erreurs += "$($plugin.Name) : README.md de $mots mots (minimum 40 hors du code)"
+        }
+    } else {
+        $erreurs += "$($plugin.Name) : README.md manquant dans le dossier du plugin"
+    }
+    if (-not (Test-Path (Join-Path $plugin.FullName 'LICENSE'))) {
+        $erreurs += "$($plugin.Name) : LICENSE manquant dans le dossier du plugin"
+    }
+
+    $skills =@(Get-ChildItem -Directory (Join-Path $plugin.FullName 'skills'))
     $partage = Join-Path $plugin.FullName 'partage'
     $aPartage = Test-Path $partage
 

@@ -1,8 +1,10 @@
 {
   "name": "apprentissages-scolaires-quebec",
+  "version": "0.1.29",
   "description": "Outils d'apprentissage en français pour les élèves du primaire et du secondaire au Québec, alignés sur le PFEQ et la Progression des apprentissages.",
   "author": {
-    "name": "Simon Luckenuik"
+    "name": "Simon Luckenuik",
+    "url": "https://github.com/SimonLuckenuik"
   },
   "homepage": "https://github.com/SimonLuckenuik/apprentissages-quebec",
   "skills": "./skills/",

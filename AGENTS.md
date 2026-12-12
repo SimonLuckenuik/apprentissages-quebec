@@ -78,7 +78,8 @@ Règles pour les documents destinés au grand public (`README.md`,
 2. Explique tout terme technique en une phrase (ex. « un skill : un ensemble
    d'instructions que l'assistant suit »), ou évite-le.
 3. Pas de commande, de chemin de fichier ou de détail de construction, sauf le
-   nom d'un fichier à télécharger.
+   nom d'un fichier à télécharger et la ligne `/plugin install` de Claude
+   Code dans le `README.md` d'un plugin (le répertoire Claude la demande).
 4. Applique les repères « Parent ou adulte » de
    `partage/niveau-de-langage.md`.
 
@@ -166,12 +167,37 @@ Avant de terminer un changement, vérifie cette liste. `<préfixe>` vaut
 | l'ajout, le déplacement, le retrait ou le titre d'un sommaire dans `partage/reperes/` | les index des plugins, générés par `pwsh scripts/generer-reperes.ps1` |
 | un élément de [todo.md](todo.md) (fait, ajouté ou abandonné) | la case de cet élément dans `todo.md` |
 | une source d'examens ou d'exercices publics | [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md), avec l'adresse vérifiée et la date |
-| la série de versions (ex. passer à 0.2) | le fichier `VERSION`. Chaque poussée sur `main` publie une version numérotée. N'ajoute pas de `version` dans `plugin.json` ni `marketplace.json` (voir `CONTRIBUER.md`) |
+| les exigences du répertoire Claude, une réponse du formulaire de soumission ou la revue du droit d'auteur | [docs/repertoire-claude.md](docs/repertoire-claude.md) |
+| un changement qui demande un nouveau `X` ou `Y` (section 6.1) | `VERSION` : écris `X.Y.0` dans le même commit. Ne touche jamais `Z` ni le champ `version` des `plugin.json` : le hook pre-commit s'en charge (voir `CONTRIBUER.md`, section 9) |
 
 `scripts/build.ps1` vérifie automatiquement une partie de ces règles : skill
 absent du catalogue du guide de démarrage, `README.md` de skill manquant,
 skill absent du tableau de `README.md`, section d'ouverture manquante, nom de
 skill hors convention ou en double.
+
+### 6.1 Numéro de version
+
+Le numéro est `X.Y.Z`, dans `VERSION`. Le hook pre-commit incrémente `Z` à
+chaque commit. Toi, change `X` ou `Y` selon cette règle :
+
+1. `Y` (`0.1.Z` devient `0.2.0`) : une nouveauté visible par la personne
+   qui utilise les outils.
+   1.1. Ajout, retrait ou nouveau rôle d'un skill.
+   1.2. Nouvelle commande (ex. « mon progrès ») ou nouveau mode.
+   1.3. Déroulement d'un skill changé d'une façon qu'elle remarquera.
+   1.4. Nouvelle discipline, nouveau niveau ou nouvelle plateforme couverts.
+2. `X` (`0.4.Z` devient `1.0.0`) : un changement qui oblige la personne à
+   réinstaller ou à changer ses habitudes.
+   2.1. Ajout, retrait ou renommage d'un plugin.
+   2.2. Renommage d'un skill ou changement de ses phrases de déclenchement
+        principales.
+   2.3. Changement du format ou du nom des paquets produits.
+   2.4. Tant que `X` vaut 0, un changement de ce type fait monter `Y`. Le
+        passage à `1.0.0` se fait seulement à la demande du responsable du
+        dépôt.
+3. Sinon, ne change rien : corrections, sommaires, fiches, liens et
+   documentation ne font monter que `Z`.
+4. Un seul changement de `X` ou de `Y` par série de commits poussés.
 
 ## 7. Plugins, skills et noms
 

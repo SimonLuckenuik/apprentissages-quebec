@@ -1,0 +1,6 @@
+#!/bin/sh
+# Incrémente Z dans VERSION (X.Y.Z) et l'écrit dans les plugin.json.
+# Activation, une fois par copie du dépôt : git config core.hooksPath .githooks
+# Voir CONTRIBUER.md, section 9.
+racine=$(git rev-parse --show-toplevel) || exit 1
+exec pwsh -NoProfile -File "$racine/scripts/incrementer-version.ps1"
