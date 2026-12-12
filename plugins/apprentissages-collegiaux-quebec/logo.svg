@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="titre">
+  <title id="titre">Apprentissages Collégiaux Québec</title>
+  <rect width="512" height="512" rx="112" fill="#0E7C66"/>
+  <!-- Bulle de dialogue : l'assistant pose des questions -->
+  <path d="M206 64h100c50 0 86 34 86 80s-36 80-86 80h-58l-56 44 12-48c-38-10-84-38-84-76 0-46 36-80 86-80z" fill="#F7C548"/>
+  <path d="M222 126c0-24 15-36 34-36s34 12 34 32c0 16-9 24-20 30-9 5-14 11-14 22" fill="none" stroke="#0E7C66" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="200" r="12" fill="#0E7C66"/>
+  <!-- Livre ouvert : le matériel de l'élève -->
+  <path d="M84 318c58-26 114-26 164 6v132c-50-30-106-30-164-6z" fill="#FFFFFF"/>
+  <path d="M428 318c-58-26-114-26-164 6v132c50-30 106-30 164-6z" fill="#FFFFFF"/>
+  <path d="M112 352c38-12 74-10 110 6M112 388c38-12 74-10 110 6M400 352c-38-12-74-10-110 6M400 388c-38-12-74-10-110 6" fill="none" stroke="#0E7C66" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+</svg>

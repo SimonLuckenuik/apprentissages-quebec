@@ -12,7 +12,9 @@ lues le 11 décembre 2026.
    branche `main`. Le répertoire lit seulement ce dossier.
 2. Le dossier du plugin contient `README.md` (plus de 40 mots, fiche du
    répertoire), `LICENSE` (MIT) et `.claude-plugin/plugin.json` avec
-   `version`, `license` et `author` (nom et page GitHub). `build.ps1` vérifie les deux
+   `version`, `license`, `icon` et `author` (nom et page GitHub). Le logo
+   est `logo.svg` : bulle de question et livre ouvert, fond bleu pour le
+   scolaire, vert pour le collégial. Pas de symbole officiel du Québec. `build.ps1` vérifie les deux
    fichiers et le numéro de version.
 3. `claude plugin validate .` et `claude plugin validate plugins/<plugin>`
    passent sans avertissement.

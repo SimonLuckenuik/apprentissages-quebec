@@ -157,6 +157,11 @@ foreach ($plugin in Get-ChildItem -Directory (Join-Path $racine 'plugins')) {
     if (-not (Test-Path (Join-Path $plugin.FullName 'LICENSE'))) {
         $erreurs += "$($plugin.Name) : LICENSE manquant dans le dossier du plugin"
     }
+    # Logo de la fiche du répertoire : champ icon, fichier dans le plugin.
+    $icone = (Get-Content -Raw -Encoding utf8 (Join-Path $plugin.FullName '.claude-plugin/plugin.json') | ConvertFrom-Json).icon
+    if (-not $icone -or -not (Test-Path (Join-Path $plugin.FullName $icone))) {
+        $erreurs += "$($plugin.Name) : champ icon absent de plugin.json ou fichier « $icone » introuvable"
+    }
 
     $skills =@(Get-ChildItem -Directory (Join-Path $plugin.FullName 'skills'))
     $partage = Join-Path $plugin.FullName 'partage'

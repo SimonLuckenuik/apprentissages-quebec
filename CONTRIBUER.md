@@ -57,6 +57,7 @@ plugins/
   apprentissages-scolaires-quebec/     primaire et secondaire, préfixe scolaire-
     README.md              présentation du plugin (fiche du répertoire Claude)
     LICENSE                licence MIT, copie de celle de la racine
+    logo.svg               logo de la fiche du répertoire (champ icon)
     .claude-plugin/
       plugin.json          manifeste pour Claude
     .codex-plugin/
@@ -77,6 +78,7 @@ plugins/
   apprentissages-collegiaux-quebec/    collégial, préfixe collegial-
     README.md
     LICENSE
+    logo.svg
     .claude-plugin/plugin.json
     .codex-plugin/plugin.json
     partage/
@@ -136,7 +138,8 @@ Le script refuse la construction si :
 14. un skill de dépôt n'a pas la même copie de `SKILL.md` dans
     `.claude/skills/` et dans `.agents/skills/`;
 15. un plugin n'a pas de `LICENSE` ou de `README.md` dans son dossier, ou
-    ce `README.md` compte moins de 40 mots hors du code. Le répertoire Claude
+    ce `README.md` compte moins de 40 mots hors du code, ou le champ `icon`
+    de son `plugin.json` manque ou vise un fichier absent. Le répertoire Claude
     lit seulement le dossier du plugin et refuse une soumission sans ces
     fichiers.
 
@@ -218,7 +221,9 @@ claude plugin validate plugins/apprentissages-collegiaux-quebec
    `interface.websiteURL`. Renseigner `homepage` dans les deux manifestes,
    et `"license": "MIT"` dans celui de Claude.
    Copier `LICENSE` de la racine dans le dossier du plugin et écrire son
-   `README.md` (grand public, modèle : un plugin existant).
+   `README.md` (grand public, modèle : un plugin existant). Ajouter un
+   `logo.svg` (modèle : un plugin existant, autre couleur de fond) et
+   `"icon": "./logo.svg"` dans le manifeste de Claude.
 3. Ajouter le plugin au tableau `$PLUGINS` de `scripts/build.ps1`, avec son
    préfixe et le titre de sa section d'ouverture.
 4. Créer `scripts/instructions-courtes/<préfixe>.md`.
