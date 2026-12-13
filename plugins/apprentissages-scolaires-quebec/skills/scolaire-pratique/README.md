@@ -28,15 +28,8 @@ Tu peux aussi écrire la liste de ce que tu veux pratiquer.
 3. **Si tu bloques.** L'outil peut te proposer de réviser ou de reprendre
    les bases avec le tuteur. Tu peux aussi continuer les exercices.
 
-## Retrouver ton progrès
-
-1. Écris « mon progrès » pour voir tes réussites et les notions à revoir.
-2. Si tu as choisi un carnet accessible, tes activités s'y ajoutent
-   automatiquement. Écris « sauvegarde » si tu veux en obtenir une copie.
-3. Pour continuer, dis « reprends mon carnet ». Tu peux aussi joindre une
-   copie ou la coller après « reprendre : ».
-
-Le [carnet d'apprentissage](../scolaire-carnet/README.md) explique où le garder.
+Pour continuer plus tard, retourne dans le même espace d'étude et dis
+« reprenons où on en était ».
 
 Pour préparer une épreuve ministérielle, utilise
 [l'outil de préparation](../scolaire-preparation-epreuves-ministerielles/README.md).

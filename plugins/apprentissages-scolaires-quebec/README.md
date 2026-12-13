@@ -30,7 +30,7 @@ Au primaire, un adulte devrait accompagner l'enfant, surtout au début.
 | [Guide de démarrage](skills/scolaire-guide-demarrage/README.md) | Explique comment commencer et quel outil choisir. | Tout le monde |
 | [Tuteur socratique](skills/scolaire-tuteur-socratique/README.md) | Apprendre ou réviser avec des questions guidées. | Élèves |
 | [Exercices et examens de pratique](skills/scolaire-pratique/README.md) | Pratiquer à partir de ses notes ou d'une description de la matière. | Élèves |
-| [Carnet d'apprentissage](skills/scolaire-carnet/README.md) | Retrouver ses progrès et reprendre une séance. | Élèves |
+| [Reprendre une séance](skills/scolaire-carnet/README.md) | Continuer une activité au bon niveau. | Élèves |
 | [Français, écriture](skills/scolaire-francais-ecriture/README.md) | Améliorer un texte qu'on a écrit soi-même. | Élèves, 3e année à 5e secondaire |
 | [Mathématique, situation-problème](skills/scolaire-mathematique-situation-probleme/README.md) | Résoudre un problème de math étape par étape. | Élèves |
 | [Histoire du Québec et du Canada](skills/scolaire-histoire-quebec-canada/README.md) | Analyser des documents et répondre aux questions d'histoire. | Élèves, 3e et 4e secondaire |

@@ -36,8 +36,7 @@ Pour lancer l'[outil de pratique](../collegial-pratique/README.md),
 1. « Donne-moi des exercices sur les dérivées au cégep. »
 2. « Fais-moi un examen de pratique pour mon cours de psychologie au cégep. »
 
-Le [carnet d’apprentissage](../collegial-carnet/README.md) aide à retrouver les
-exercices et les progrès d'une séance à l'autre.
+Pour continuer lors d'une prochaine visite, consulte l'[outil de reprise](../collegial-carnet/README.md).
 
 ## Envoyer son matériel
 

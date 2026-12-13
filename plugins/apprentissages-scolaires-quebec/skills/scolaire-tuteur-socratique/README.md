@@ -63,8 +63,7 @@ Tu peux écrire ces mots en tout temps :
 | « nouvelle photo » | Tu ajoutes des pages. |
 | « donne-moi des exercices » | Il te fait pratiquer une notion, un exercice à la fois. |
 | « examen de pratique » | Il te donne un examen à faire seul, puis le corrige. |
-| « sauvegarde » | Il te donne un texte à garder pour continuer plus tard. |
-| « reprendre : » suivi de ta sauvegarde | Tu continues là où tu étais. |
+| « reprenons où on en était » | Tu continues là où tu étais. |
 
 ## Ce que le tuteur ne fait pas
 

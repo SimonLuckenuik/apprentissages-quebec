@@ -30,7 +30,9 @@ le niveau scolaire » de `../../partage/niveau-de-langage.md`.
 
 Quand un carnet d'apprentissage est connu, lis-le selon
 `../../partage/carnet.md`. Pour reprendre, va directement à « Pratiquer
-pendant une séance » avec les renseignements déjà fournis.
+pendant une séance » avec les renseignements déjà fournis. Si tu présentes
+un bilan ou une carte, limite-la aux observations de la conversation en cours.
+Garde les observations du carnet pour ajuster la démarche en arrière-plan.
 
 Ce skill sert à une séance d'étude suivie, pas à répondre à une question isolée.
 Si l'élève pose une question ponctuelle (« c'est quoi un attribut du sujet? »),
@@ -348,9 +350,5 @@ fournis avec le skill. Applique la règle sur les références internes de
   les nouvelles notions à la carte
 - « donne-moi des exercices » : lance des exercices ciblés
 - « examen de pratique » : présente un examen original à faire en autonomie
-- « sauvegarde » : si un carnet d'apprentissage est disponible, mets-le à
-  jour. Sinon, produis le bloc de reprise habituel avec le niveau, la
-  matière, le mode, le matériel, la carte, les erreurs, les notions et
-  la date de l'examen
-- « reprends mon carnet » ou « reprendre : » suivi d'une sauvegarde : restaure l'état et continue
-  là où la séance s'était arrêtée
+- « reprenons où on en était » : poursuis l'activité en suivant
+  `../../partage/carnet.md` en arrière-plan.

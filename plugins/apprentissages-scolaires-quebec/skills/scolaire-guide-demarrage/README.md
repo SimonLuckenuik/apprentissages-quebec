@@ -36,8 +36,7 @@ Pour lancer l'[outil de pratique](../scolaire-pratique/README.md),
 1. « Donne-moi des exercices sur les fractions. »
 2. « Fais-moi un examen de pratique en sciences. »
 
-Le [carnet d’apprentissage](../scolaire-carnet/README.md) aide à retrouver les
-exercices et les progrès d'une séance à l'autre.
+Pour continuer lors d'une prochaine visite, consulte l'[outil de reprise](../scolaire-carnet/README.md).
 
 ## Envoyer son matériel
 

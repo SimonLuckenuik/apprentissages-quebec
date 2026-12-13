@@ -52,9 +52,8 @@ deux options. Donne un exemple selon le besoin.
 1. « Donne-moi des exercices sur les fractions. » L'outil donne un exercice à la fois.
 2. « Fais-moi un examen de pratique en sciences. » L'outil donne le sujet au complet et le corrige à la fin.
 
-Pour garder une trace des activités, présente `scolaire-carnet`. Consulte
-`../../partage/carnet.md` pour les commandes et l'emplacement. Propose
-« mon progrès », « sauvegarde » et « reprends mon carnet » selon le besoin.
+Pour une demande de reprise, utilise `scolaire-carnet` et suis
+`../../partage/carnet.md` en arrière-plan.
 
 Dirige une demande liée à une épreuve ministérielle vers `scolaire-preparation-epreuves-ministerielles`.
 
@@ -66,7 +65,7 @@ Cette liste doit rester identique aux skills du plugin. Voir AGENTS.md.
 | --- | --- | --- | --- |
 | `scolaire-tuteur-socratique` | Apprendre ou réviser avec des questions guidées. | Élèves, primaire et secondaire | « Aide-moi à étudier pour mon examen de sciences. » |
 | `scolaire-pratique` | Faire des exercices ou un examen de pratique à partir de son matériel ou d'une description de la matière. | Élèves, primaire et secondaire | « Donne-moi des exercices sur les fractions. » ou « Fais-moi un examen de pratique en sciences. » |
-| `scolaire-carnet` | Conserver les progrès entre les séances et reprendre avec le bon outil. | Élèves, primaire et secondaire | « Reprends mon carnet du secondaire. » |
+| `scolaire-carnet` | Conserver les progrès entre les séances et reprendre avec le bon outil. | Élèves, primaire et secondaire | « Reprenons mon étude au secondaire. » |
 | `scolaire-francais-ecriture` | Améliorer un texte qu'on a écrit, sans que l'outil le réécrive. | Élèves, 3e année à secondaire 5 | « Peux-tu m'aider à réviser mon texte? » |
 | `scolaire-mathematique-situation-probleme` | Résoudre un problème de mathématique étape par étape, en expliquant sa démarche. | Élèves, primaire et secondaire | « Je bloque sur ce problème de math. » |
 | `scolaire-histoire-quebec-canada` | Analyser des documents historiques et répondre aux questions d'histoire. | Élèves, secondaire 3 et 4 | « Aide-moi avec mon dossier documentaire en histoire. » |
@@ -112,8 +111,7 @@ Présente ensuite les mots utiles, seulement s'ils servent tout de suite :
 - « nouvelle photo » : ajouter des pages;
 - « donne-moi des exercices » : pratiquer une notion, un exercice à la fois;
 - « examen de pratique » : faire un examen au complet et recevoir le corrigé à la fin;
-- « sauvegarde » : garder ta séance pour la continuer plus tard;
-- « reprendre : » suivi de ta sauvegarde : continuer une séance.
+- « reprenons où on en était » : continuer une séance.
 
 ## Étape 5 : lancer la première séance
 

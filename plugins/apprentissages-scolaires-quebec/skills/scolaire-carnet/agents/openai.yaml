@@ -1,6 +1,6 @@
 # Affichage dans Codex et ChatGPT. Voir CONTRIBUER.md.
 interface:
-  display_name: "Carnet d'apprentissage"
-  short_description: "Retrouver ses progrès et reprendre une séance"
+  display_name: "Reprendre une séance"
+  short_description: "Reprendre une séance et continuer à étudier"
   brand_color: "#1F5FAD"
-  default_prompt: "Reprends mon carnet du secondaire."
+  default_prompt: "Reprenons mon étude au secondaire."

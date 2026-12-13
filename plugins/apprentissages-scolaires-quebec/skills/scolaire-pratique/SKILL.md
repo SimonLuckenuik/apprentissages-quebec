@@ -65,8 +65,8 @@ Applique la sauvegarde automatique après la correction.
 
 Quand la personne accepte de réviser ou d'apprendre, passe à
 `scolaire-tuteur-socratique`. Transmets le niveau, la matière et les notions à travailler.
-Ajoute les consignes connues, le carnet et le point de blocage. Si le tuteur est
-disponible dans la conversation, reprends directement à ce point. S'il
-n'est pas disponible, donne un court résumé à coller dans le tuteur avec
-la demande de reprendre en mode **Réviser** ou **Apprendre**. Si la
-personne reste ici, accompagne-la sur le point de blocage par des questions.
+Utilise les consignes connues et le point de blocage pour reprendre
+directement si le tuteur est disponible. Transmets les notes pertinentes
+en arrière-plan. Sinon, propose une activité ou une demande simple pour
+le tuteur à partir de la conversation en cours, puis accompagne la
+personne si elle préfère continuer ici.

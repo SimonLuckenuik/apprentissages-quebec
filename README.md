@@ -48,7 +48,7 @@ ministère de l'Enseignement supérieur.
 | [Guide de démarrage](plugins/apprentissages-scolaires-quebec/skills/scolaire-guide-demarrage/README.md) | Explique comment commencer et quel outil choisir. | Tout le monde |
 | [Tuteur socratique](plugins/apprentissages-scolaires-quebec/skills/scolaire-tuteur-socratique/README.md) | Apprendre ou réviser avec des questions guidées. | Élèves |
 | [Exercices et examens de pratique](plugins/apprentissages-scolaires-quebec/skills/scolaire-pratique/README.md) | Pratiquer à partir de ses notes ou d'une description de la matière. | Élèves |
-| [Carnet d'apprentissage](plugins/apprentissages-scolaires-quebec/skills/scolaire-carnet/README.md) | Retrouver ses progrès et reprendre une séance. | Élèves |
+| [Reprendre une séance](plugins/apprentissages-scolaires-quebec/skills/scolaire-carnet/README.md) | Continuer une activité au bon niveau. | Élèves |
 | [Français, écriture](plugins/apprentissages-scolaires-quebec/skills/scolaire-francais-ecriture/README.md) | Améliorer un texte qu'on a écrit soi-même. | Élèves, 3e année à 5e secondaire |
 | [Mathématique, situation-problème](plugins/apprentissages-scolaires-quebec/skills/scolaire-mathematique-situation-probleme/README.md) | Résoudre un problème de math étape par étape. | Élèves |
 | [Histoire du Québec et du Canada](plugins/apprentissages-scolaires-quebec/skills/scolaire-histoire-quebec-canada/README.md) | Analyser des documents et répondre aux questions d'histoire. | Élèves, 3e et 4e secondaire |
@@ -62,7 +62,7 @@ ministère de l'Enseignement supérieur.
 | [Guide de démarrage (collégial)](plugins/apprentissages-collegiaux-quebec/skills/collegial-guide-demarrage/README.md) | Explique comment commencer et quel outil choisir. | Tous les programmes |
 | [Tuteur socratique (collégial)](plugins/apprentissages-collegiaux-quebec/skills/collegial-tuteur-socratique/README.md) | Apprendre ou réviser avec des questions guidées. | Tous les programmes |
 | [Exercices et examens de pratique](plugins/apprentissages-collegiaux-quebec/skills/collegial-pratique/README.md) | Pratiquer à partir de ses notes ou d'une description de la matière. | Tous les programmes |
-| [Carnet d'apprentissage](plugins/apprentissages-collegiaux-quebec/skills/collegial-carnet/README.md) | Retrouver ses progrès et reprendre une séance. | Tous les programmes |
+| [Reprendre une séance](plugins/apprentissages-collegiaux-quebec/skills/collegial-carnet/README.md) | Continuer une activité au bon niveau. | Tous les programmes |
 | [Français et littérature](plugins/apprentissages-collegiaux-quebec/skills/collegial-francais-litterature/README.md) | Analyser une œuvre et réviser sa dissertation. | Tous les programmes |
 | [Épreuve uniforme de français](plugins/apprentissages-collegiaux-quebec/skills/collegial-francais-epreuve-uniforme/README.md) | Se préparer à l'épreuve obligatoire pour le diplôme. | Tous les programmes |
 | [Philosophie](plugins/apprentissages-collegiaux-quebec/skills/collegial-philosophie/README.md) | Comprendre un texte et construire une argumentation. | Tous les programmes |

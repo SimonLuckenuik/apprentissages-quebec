@@ -98,5 +98,5 @@ présentées comme une pratique. Pour un plan de révision, propose
 
 Suis `../../partage/carnet.md` quand la personne utilise un carnet.
 Relis le carnet connu avant une activité d'apprentissage. Adapte la
-suite à la maîtrise observée. Ajoute le résultat après une correction
-ou un bilan selon les règles de sauvegarde automatique du carnet.
+suite à la maîtrise observée. Ajoute les notes utiles et les résultats
+disponibles selon les règles de sauvegarde automatique du carnet.

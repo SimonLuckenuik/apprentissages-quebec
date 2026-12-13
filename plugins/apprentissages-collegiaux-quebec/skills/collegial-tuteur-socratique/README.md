@@ -62,7 +62,7 @@ reprendre avec toi la notion qui te bloque.
    révision » pour recevoir un plan jusqu'à ton examen.
 3. Écris « explique-moi directement » si tu bloques sur une question. Il
    explique, puis reprend les questions.
-4. Écris « sauvegarde » à la fin pour continuer plus tard. Colle le résumé
-   dans une nouvelle conversation après « reprendre : ».
+4. Pour continuer plus tard, retourne dans le même espace d'étude et dis
+   « reprenons où on en était ».
 5. Pour une dissertation, un problème de calcul ou un rapport de laboratoire,
    un outil spécialisé existe : demande au guide de démarrage.
