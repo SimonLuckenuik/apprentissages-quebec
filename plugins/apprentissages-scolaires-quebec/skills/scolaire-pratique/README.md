@@ -28,6 +28,10 @@ Tu peux aussi écrire la liste de ce que tu veux pratiquer.
 3. **Si tu bloques.** L'outil peut te proposer de réviser ou de reprendre
    les bases avec le tuteur. Tu peux aussi continuer les exercices.
 
+Selon les outils disponibles, tu peux répondre directement dans un exercice.
+Tu peux, par exemple, tracer un graphique, placer des points ou choisir un
+élément dans une image.
+
 Pour continuer plus tard, retourne dans le même espace d'étude et dis
 « reprenons où on en était ».
 

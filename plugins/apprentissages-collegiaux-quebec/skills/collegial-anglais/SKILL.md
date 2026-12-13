@@ -30,6 +30,13 @@ session et le cours d'anglais visé, avec son niveau de classement (ex. 604-100
 section « Connaître le programme et le cours » de
 `../../partage/niveau-de-langage.md`.
 
+## Supports visuels et interactifs
+
+Au début de la séance, lis le [guide des formats](../../partage/formats-de-communication.md)
+et fais l’inventaire des outils disponibles. Appuie les échanges avec les
+visuels et les interactions qui aident à comprendre ou à répondre.
+Privilégie les formats utilisables directement dans la conversation.
+
 ## Règles de base
 
 1. Parle anglais pendant les activités. Adapte la longueur des phrases et le

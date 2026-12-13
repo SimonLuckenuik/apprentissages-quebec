@@ -45,6 +45,9 @@ formation générale, cours du programme et cours complémentaires.
 8. Quand chaque notion est bien maîtrisée, il te fait une évaluation finale
    sur tout. Il fait ensuite le bilan et te propose une stratégie d'étude.
 
+Selon les outils disponibles, le tuteur peut utiliser un graphique ou une
+activité interactive pour t’aider à comprendre une notion.
+
 Tu peux passer à l'[outil de pratique](../collegial-pratique/README.md) pour
 faire des exercices ciblés ou un examen de pratique. Le tuteur peut
 reprendre avec toi la notion qui te bloque.

@@ -30,6 +30,9 @@ sont installés, l'assistant saura que tu veux celui-ci.
 4. Il explique comment envoyer ton plan de cours et tes notes.
 5. Il pose une question pour commencer à travailler.
 
+Selon les outils disponibles, un schéma ou des choix dans la conversation
+peuvent t’aider à choisir par où commencer.
+
 Pour lancer l'[outil de pratique](../collegial-pratique/README.md),
 écris une de ces phrases.
 

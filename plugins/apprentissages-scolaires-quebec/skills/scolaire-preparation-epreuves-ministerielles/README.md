@@ -38,6 +38,9 @@ L'assistant vérifie cette liste sur Québec.ca, car elle peut changer.
 5. Il te propose des examens de pratique, puis il t'aide à comprendre tes
    erreurs. Pour une épreuve d'anglais, tu pratiques en anglais.
 
+Selon les outils disponibles, des schémas ou des cartes de révision
+peuvent t’aider à te préparer.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne donne jamais les vraies épreuves du Ministère. Les examens de

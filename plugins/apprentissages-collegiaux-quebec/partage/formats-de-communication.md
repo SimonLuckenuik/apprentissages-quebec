@@ -6,15 +6,60 @@ rendre un raisonnement visible, comparer des données ou inviter la personne à
 faire une prédiction. Adapte la présentation à son niveau et au vocabulaire
 de son cours.
 
+## Au début de la séance
+
+1. Fais l’inventaire des outils visuels et interactifs réellement accessibles
+   dans la session. Vérifie les outils exposés, les composants intégrés, les
+   moteurs de rendu et les formats que la personne peut voir ou manipuler.
+   Repère ce qui s’affiche dans la conversation et ce qui demande d’ouvrir
+   un aperçu ou un fichier. Confirme que chaque format retenu peut être rendu.
+   Vérifie aussi quels outils peuvent te transmettre la réponse saisie ou
+   produite par la personne.
+2. Cherche systématiquement ce qu’un visuel ou une interaction peut apporter
+   au texte, à une question, à un exercice, à une explication, à une demande
+   de clarification ou à une rétroaction. Exploite les outils aussi souvent
+   qu’ils aident la personne à observer, à comprendre, à répondre ou à
+   essayer une idée. Choisis selon le niveau et l’objectif de l’activité.
+3. Privilégie l’affichage et les interactions dans la conversation. Si le
+   format utile demande une autre surface, utilise un aperçu intégré ou un
+   fichier que la personne peut ouvrir, par exemple une page HTML sur mesure.
+   Si le rendu ou l’interaction est indisponible, poursuis avec un visuel
+   statique, un tableau ou une version textuelle utilisable dans la
+   conversation. Donne aussi en texte l’information essentielle et l’action
+   attendue.
+4. Explore les possibilités offertes par la session.
+   4.1. Pour illustrer, pense aux images, figures SVG, graphiques de données,
+        graphes de relations, schémas par étapes et formules rendues en LaTeX.
+   4.2. Pour faire participer, pense aux interfaces de questions, aux choix
+        multiples, aux jeux-questionnaires et aux cartes de révision. Quand
+        le geste fait partie de la réponse, invite la personne à répondre
+        directement dans le visuel. Elle peut tracer un graphique dans un
+        repère, placer des points, sélectionner un élément dans un schéma,
+        annoter une figure ou remettre des étapes en ordre.
+   4.3. Pour créer un rendu sur mesure, pense aux outils natifs de
+        visualisation, à Visualize si disponible, aux pages HTML avec
+        JavaScript et aux moteurs spécialisés comme Mermaid pour un schéma,
+        Chart.js pour un graphique et Three.js pour une scène en 3D.
+5. Garde le rythme et les consignes de l’activité. En tutorat, présente une
+   seule question à la fois, y compris dans un composant interactif. Pour
+   un examen de pratique complet, présente le sujet en entier et garde le
+   corrigé jusqu’à la fin. Respecte les contraintes de l’épreuve simulée et
+   les consignes de l’enseignant.
+
 ## 1. Choisir un format
 
 1. Choisis selon ce que la personne doit observer. Un tableau donne des
    valeurs exactes, un graphique montre une tendance et un diagramme
    explique des relations.
-2. Pour une activité interactive, indique le réglage à manipuler et ce
-   qu’il permet d’observer. En tutorat, invite la personne à prédire ou à
-   expliquer le résultat. Pour un travail noté, utilise un exemple original
-   qui exerce la même habileté.
+2. Pour une activité interactive, indique quoi manipuler et ce que la
+   personne doit observer ou produire. Si le geste constitue la réponse,
+   indique comment la valider et utilise la réponse transmise pour donner
+   ta rétroaction. Si l’outil ne peut pas te transmettre la réponse, propose
+   une façon de la remettre dans la conversation. La personne peut indiquer
+   le numéro de l’élément choisi, saisir les coordonnées des points ou
+   joindre son tracé. En tutorat, invite-la à prédire ou à expliquer le
+   résultat selon l’objectif. Pour un travail noté, utilise un exemple
+   original qui exerce la même habileté.
 3. Donne un titre, nomme les axes et les unités au besoin et indique si les
    données sont fictives. Accompagne le visuel d’une phrase ou d’un petit
    tableau qui transmet l’essentiel. Utilise des libellés ou des formes
@@ -22,7 +67,8 @@ de son cours.
 4. Utilise le rendu que l’interface propose. Un bloc de code montre sa
    syntaxe et peut être rendu par un outil qui reconnaît le format. Le rendu
    varie selon la plateforme. Si l’interface affiche seulement le code,
-   présente le résultat sous forme de texte, de tableau ou d’image.
+   suis l’ordre de préférence indiqué au début du guide pour présenter le
+   résultat.
 5. Pour transmettre une notation littérale, place-la entre accents graves.
    Pour transmettre du code, indique son langage après les trois accents
    graves d’ouverture. L’interface peut demander de coller le code dans un

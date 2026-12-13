@@ -27,6 +27,9 @@ Les parents d'élèves du primaire et du secondaire au Québec.
 4. Au besoin, il vous oriente vers l'enseignant, l'école ou une ressource
    d'aide.
 
+Selon les outils disponibles, un schéma peut vous aider à comprendre les
+étapes proposées.
+
 ## Langue
 
 Si vous ne comprenez ni le français ni l'anglais, écrivez dans votre langue.

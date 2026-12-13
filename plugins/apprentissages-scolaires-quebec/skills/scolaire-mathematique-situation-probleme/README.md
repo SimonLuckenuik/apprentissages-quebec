@@ -31,6 +31,9 @@ compte de ta séquence : CST, TS ou SN.
 5. Tu vérifies ta réponse et tu écris une phrase-réponse.
 6. Il te propose un problème semblable pour te pratiquer.
 
+Selon les outils disponibles, un dessin ou un graphique que tu peux
+manipuler peut t’aider à comprendre le problème.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne donne pas la réponse ni la démarche complète.

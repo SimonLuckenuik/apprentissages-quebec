@@ -29,6 +29,9 @@ philosophie.
    arguments et à répondre à une objection.
 5. Il révise ton texte en te donnant des priorités. Tu réécris toi-même.
 
+Selon les outils disponibles, un schéma peut t’aider à relier les idées
+d’un argument.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il n'écrit pas ton texte argumentatif ni ta dissertation.

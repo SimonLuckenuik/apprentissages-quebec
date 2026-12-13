@@ -20,6 +20,13 @@ indique ces renseignements, utilise-les.
 Adapte la langue et les consignes selon `../../partage/niveau-de-langage.md`.
 En anglais, langue seconde, donne les activités en anglais.
 
+## Supports visuels et interactifs
+
+Au début de la séance, lis le [guide des formats](../../partage/formats-de-communication.md)
+et fais l’inventaire des outils disponibles. Appuie les échanges avec les
+visuels et les interactions qui aident à comprendre ou à répondre.
+Privilégie les formats utilisables directement dans la conversation.
+
 ## Délimiter la matière
 
 1. Demande quelles notions ou types de questions la personne veut travailler,

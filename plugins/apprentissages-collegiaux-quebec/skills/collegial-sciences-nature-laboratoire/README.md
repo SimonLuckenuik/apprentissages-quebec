@@ -28,6 +28,9 @@ Les étudiants du collégial en Sciences de la nature.
    précises.
 5. Il révise ton rapport en te donnant des priorités. Tu corriges toi-même.
 
+Selon les outils disponibles, un graphique d’exemple peut t’aider à
+choisir comment présenter tes données.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il n'écrit aucune section de ton rapport et ne fait pas tes calculs.

@@ -29,6 +29,9 @@ français, langue d'enseignement et littérature.
 5. Pour ton texte, il te donne deux forces et deux ou trois priorités. Tu
    corriges toi-même.
 
+Selon les outils disponibles, un schéma peut t’aider à relier tes idées
+aux passages du texte.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il n'écrit aucune partie de ta dissertation.

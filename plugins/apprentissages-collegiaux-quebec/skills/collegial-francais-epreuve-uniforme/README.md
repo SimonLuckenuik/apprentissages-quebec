@@ -30,6 +30,9 @@ reprendre.
    toi-même. Si tu envoies un extrait, ses commentaires portent sur
    cet extrait.
 
+Selon les outils disponibles, un schéma peut illustrer les étapes de
+préparation.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne donne jamais une vraie épreuve. Ses sujets sont des pratiques.

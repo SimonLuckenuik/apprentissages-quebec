@@ -32,6 +32,9 @@ préparer à l'épreuve du Ministère.
    cause, situer dans le temps, etc.).
 5. Tu écris ta réponse. Il te pose des questions sur ce qui manque.
 
+Selon les outils disponibles, une ligne du temps peut t’aider à situer les
+événements.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne rédige pas tes réponses de travaux notés.

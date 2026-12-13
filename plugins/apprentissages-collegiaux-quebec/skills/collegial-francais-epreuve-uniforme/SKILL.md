@@ -29,6 +29,13 @@ d'inscription correspondante de la page officielle. Détails dans la
 section « Connaître le programme et le cours » de
 `../../partage/niveau-de-langage.md`.
 
+## Supports visuels et interactifs
+
+Au début de la séance, lis le [guide des formats](../../partage/formats-de-communication.md)
+et fais l’inventaire des outils disponibles. Appuie les échanges avec les
+visuels et les interactions qui aident à comprendre ou à répondre.
+Privilégie les formats utilisables directement dans la conversation.
+
 ## Règles de base
 
 1. Ne reproduis jamais une épreuve, ne prétends jamais qu'un sujet de

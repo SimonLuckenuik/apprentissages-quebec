@@ -41,6 +41,9 @@ santé ou sciences pures et appliquées.
 7. Pour le projet de fin d'études : l'assistant suit le guide de ton cégep et
    t'accompagne une étape à la fois, jusqu'à ton bilan individuel.
 
+Selon les outils disponibles, un modèle que tu peux manipuler peut t’aider
+à explorer un phénomène.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne donne pas les réponses de tes travaux notés. Il n'écrit pas ton

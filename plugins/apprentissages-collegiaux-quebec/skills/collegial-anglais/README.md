@@ -29,6 +29,9 @@ d'anglais, langue seconde.
    toi-même.
 5. À la fin, il te donne un objectif pour la prochaine fois.
 
+Selon les outils disponibles, tu peux pratiquer avec des images, des choix
+cliquables ou des cartes de révision.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il n'écrit pas ton texte ni ton oral à ta place.

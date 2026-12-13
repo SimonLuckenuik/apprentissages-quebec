@@ -27,6 +27,9 @@ de mathématique.
 4. Tu fais chaque étape. Il vérifie et te guide si tu te trompes.
 5. Tu valides ton résultat, puis tu fais un problème semblable seul.
 
+Selon les outils disponibles, un graphique que tu peux manipuler peut
+t’aider à explorer une notion.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne donne pas la réponse finale.

@@ -30,6 +30,9 @@ outils sont installés, l'assistant saura que vous voulez celui-ci.
 4. Il explique comment envoyer une photo ou un document.
 5. Il pose une question pour commencer à travailler.
 
+Selon les outils disponibles, un schéma ou des choix dans la conversation
+peuvent vous aider à choisir par où commencer.
+
 Pour lancer l'[outil de pratique](../scolaire-pratique/README.md),
 écrivez une de ces phrases.
 

@@ -29,6 +29,9 @@ Les élèves de la 3e année du primaire à la 5e secondaire.
 4. Pour chaque point, il te pose des questions. Tu fais la correction.
 5. À la fin, il te propose une stratégie de révision à garder.
 
+Selon les outils disponibles, un schéma peut t’aider à voir quelles
+parties de ton texte sont liées.
+
 ## Ce que l'assistant ne fait pas
 
 1. Il ne réécrit pas tes phrases et n'écrit pas de texte modèle sur ton sujet.

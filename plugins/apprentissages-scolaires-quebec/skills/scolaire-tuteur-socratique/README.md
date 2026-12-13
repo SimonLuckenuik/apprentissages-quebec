@@ -45,6 +45,9 @@ adulte peut aider au début.
 7. Il te montre ta carte de progrès. Vous travaillez une notion à la fois.
 8. À la fin, il te fait passer une petite évaluation sur tout.
 
+Selon les outils disponibles, le tuteur peut te montrer un dessin ou te
+faire essayer une activité interactive dans la conversation.
+
 Tu peux passer à l'[outil de pratique](../scolaire-pratique/README.md) pour
 faire des exercices ciblés ou un examen de pratique. Le tuteur peut
 reprendre avec toi la notion qui te bloque.
