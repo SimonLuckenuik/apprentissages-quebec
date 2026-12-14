@@ -189,6 +189,65 @@ le problème numéroté et ses étapes liées.
 | 9 | 10 | Dans un parcours avec pertes et frein élastique, déduire énergie dissipée, rendement, force moyenne et constante minimale, puis tester une décélération limite. | Modélise un chariot de simulation qui descend un rail puis comprime un ressort. Fais comparer les deux seuils et vérifier si les contraintes sont compatibles. |
 | 10 | 10 | Avec focale, taille de l'objet et deux tailles d'image, estimer deux distances, puis calculer une vitesse et la comparer à une limite. | Donne deux photos simulées d'un panneau en translation le long de l'axe optique. Fais utiliser grandissement et relation de conjugaison et interpréter le signe du déplacement. |
 
+## 5e secondaire, problèmes de cinétique chimique
+
+Dix problèmes guidés et corrigés. La série en ligne consultée ne donne
+pas de points par exercice. Les exercices 4, 6 et 9 dépassent le cours
+de base et servent de prolongements. Liens vérifiés le 10 décembre 2026.
+[Série de cinétique](https://www.letuteurscientifique.ca/exercices/chim5-cinetique-problemes)
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Courbe de concentration et pente d’une tangente. Calculer deux vitesses moyennes et une vitesse instantanée, puis les comparer. | Donne une courbe de disparition simulée. Fais distinguer la pente négative et la vitesse de disparition exprimée positivement. |
+| 2 | Bilan d’une réaction et perte de masse d’un système ouvert. Estimer la perte finale, l’avancement relatif et une vitesse moyenne. | Fournis des mesures fictives d’un dégagement de gaz et une équation symbolique. Fais établir la frontière du système et les rapports molaires. |
+| 3 | Récipient fermé, volume et température connus. Relier gaz formé et pression, puis exprimer une vitesse dans deux unités. | Donne des résultats simulés à température et volume constants. Fais distinguer conservation de la masse et variation de pression. |
+| 4 | Demi-vie d’une cinétique d’ordre un. Remplir un tableau, déterminer un temps et calculer la constante avec la relation donnée. | Donne un jeu fictif de décroissance par divisions successives. Fais réfuter l’extinction complète après un nombre fini de demi-vies. |
+| 5 | Trois courbes expérimentales. Comparer les pentes initiales et proposer des causes plausibles d’écarts. | Prépare des courbes avec deux concentrations de départ identiques et une différente. Fais isoler l’effet de chaque variable et distinguer indice et preuve. |
+| 6 | Deux températures et rapport des constantes. Employer la relation d’Arrhenius fournie pour déterminer l’énergie d’activation et étudier l’arrondi. | Propose deux températures absolues pour un modèle fictif. Fais conserver les chiffres intermédiaires dans la différence d’inverses. |
+| 7 | Modèle de variation de vitesse avec la température. Calculer des facteurs et des délais puis discuter l’extrapolation au froid. | Donne des données fictives de dégradation d’un colorant. Fais distinguer le calcul d’un modèle et son domaine de validité. |
+| 8 | Calculer aire et volume d’un solide découpé à plusieurs échelles. Relier surface exposée et fréquence des collisions. | Utilise des cubes de savon comme modèle géométrique. Fais compter les nouvelles faces et vérifier la conservation du volume. |
+| 9 | Mécanisme symbolique en trois étapes. Faire le bilan, identifier les intermédiaires, proposer une loi et la confronter aux données. | Prépare un mécanisme abstrait et des vitesses fictives. Fais éliminer un intermédiaire de l’expression et distinguer compatibilité et démonstration. |
+| 10 | Deux diagrammes énergétiques. Comparer signes et amplitudes d’enthalpie, barrières d’activation et effets d’une catalyse. | Donne deux profils fictifs à même échelle. Fais distinguer vitesse, chaleur de réaction et position de l’équilibre. |
+
+## 5e secondaire, problèmes de réflexion et de réfraction
+
+Dix problèmes guidés corrigés en ligne. La version consultée ne ventile
+pas les points par problème. Utilise des schémas originaux et des rayons
+idéalisés sur papier. [Série de réflexion et de réfraction](https://www.letuteurscientifique.ca/exercices/phys5-optique-reflexion-refraction)
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Frontière liquide-air et deux incidences. Calculer l’angle critique, un angle réfracté et expliquer la disparition du rayon transmis. | Donne deux indices et des incidences de part et d’autre du seuil. Fais définir la normale sur un dessin. |
+| 2 | Couche liquide et miroir horizontal au fond. Suivre deux réfractions et une réflexion, comparer les rayons sortants et calculer leur séparation. | Dessine une cuve de profondeur différente. Fais distinguer le rayon incident, la réflexion de surface et le rayon émergent. |
+| 3 | Lame de verre à faces parallèles. Expliquer le dédoublement, comparer l’intensité et calculer le décalage donné par une relation géométrique. | Propose une plaque transparente et deux trajets. Fais compter les transmissions supplémentaires du second rayon. |
+| 4 | Interface prisme-liquide. Déduire un indice de l’angle critique puis prévoir l’effet d’un changement d’indice. | Donne les mesures d’un réfractomètre fictif. Fais vérifier le sens de propagation permettant la réflexion totale. |
+| 5 | Deux couches d’air modélisant un mirage. Calculer un angle critique et expliquer l’image apparente. | Donne deux indices très proches et un profil en couches. Fais distinguer ce modèle de la variation réelle et continue de l’indice. |
+| 6 | Comparer deux matériaux dans l’air et prévoir le devenir d’un rayon selon l’orientation d’une facette. | Choisis deux indices et un angle situé entre leurs angles critiques. Fais relier le trajet interne à la direction de sortie. |
+| 7 | Miroir incliné et lame horizontale. Construire le trajet, calculer les angles et le décalage dans la lame. | Fournis un schéma inédit en coupe avec une plaque parallèle. Fais tracer une normale distincte pour le miroir et la plaque. |
+| 8 | Trois milieux en couches parallèles. Calculer deux angles puis comparer à un trajet avec le milieu intermédiaire retiré. | Choisis trois indices pour des couches fictives. Fais vérifier la conservation du produit indice-sinus le long d’un trajet transmis. |
+| 9 | Entrée par une face verticale suivie d’une incidence sur un fond horizontal. Trouver le régime et l’intervalle d’entrée associé. | Dessine deux interfaces perpendiculaires. Fais convertir l’angle à la première normale en angle à la seconde avant d’appliquer le seuil. |
+| 10 | Surface liquide et miroir incliné. Enchaîner réflexion, réfraction, changement de normale et test de sortie. | Donne une coupe à angles modifiés. Fais suivre chaque rayon étape par étape et comparer l’incidence finale à l’angle critique. |
+
+## 5e secondaire, démarche expérimentale en physique
+
+Dix tâches sur papier, sur 10 points chacune. Les corrections donnent
+aussi des repères qualitatifs pour la démarche. Les cinq premières
+portent sur des habiletés ciblées et les cinq suivantes combinent les
+étapes. [Série de démarche expérimentale](https://www.letuteurscientifique.ca/exercices/phys5-demarche-experimentale)
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Miroir, disque gradué et série d’angles. Formuler une hypothèse, identifier les variables et expliquer une mesure discordante. | Donne un tableau simulé avec une lecture depuis la surface du miroir. Fais proposer une correction justifiée et une vérification. |
+| 2 | Chariot retenu sur un plan incliné et trois instruments possibles. Prédire une force, choisir une plage de mesure et planifier l’essai. | Fournis des caractéristiques d’instruments différentes. Fais justifier ensemble portée, résolution et réglage de l’inclinaison. |
+| 3 | Deux modes de chronométrage d’une chute. Comparer moyennes, demi-étendues et incertitudes par valeurs extrêmes. | Donne deux séries fictives de temps. Fais distinguer compatibilité avec la valeur de référence et précision. |
+| 4 | Masses et longueurs d’un ressort. Convertir en force et allongement, repérer une anomalie et interpréter la pente. | Simule la mesure d’un ressort différent. Fais justifier le traitement du point discordant et écrire l’unité de la pente. |
+| 5 | Bloc à vitesse constante, faces différentes et masses ajoutées. Interpréter le dynamomètre et conclure avec les incertitudes. | Prépare deux tableaux, l’un à masse fixée et l’autre à aire fixée. Fais comparer les résultats sans confondre les deux facteurs. |
+| 6 | Ruban de minuterie et positions à temps réguliers. Estimer des vitesses, tracer une relation et comparer l’accélération au modèle. | Donne un tableau d’un mobile déjà en mouvement. Fais utiliser une différence centrée et interpréter pente et interception. |
+| 7 | Chariot et masse suspendue, masse totale maintenue. Calculer, tracer accélération selon force et comparer la masse déduite à celle mesurée. | Propose un montage fictif et des mesures. Fais expliquer le transfert des masses et interpréter la pente comme l’inverse de la masse du système. |
+| 8 | Vidéo de rebonds et hauteurs moyennes. Faire le bilan énergétique et tester si la fraction conservée est stable. | Fournis des hauteurs simulées et leurs incertitudes. Fais comparer plusieurs rapports et nommer les formes d’énergie après l’impact. |
+| 9 | Demi-cylindre et couples d’angles. Expliquer la face courbe, tracer les sinus et déduire un indice de la pente. | Fournis une table pour un autre matériau transparent. Fais comparer le quotient des angles et celui des sinus. |
+| 10 | Banc d’optique et distances objet-image. Calculer une distance focale, comparer deux estimations, discuter netteté et grandissement. | Prépare des distances simulées et une zone de netteté. Fais utiliser les inverses sur le graphique et interpréter l’absence d’image sur l’écran si l’objet est trop près. |
+
 ## Physique, spécimen de mise à niveau
 
 [Spécimen de physique et clé](https://www.dawsoncollege.qc.ca/physics/wp-content/uploads/sites/118/001SampleFinalExam-1.pdf),

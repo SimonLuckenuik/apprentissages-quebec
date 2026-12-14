@@ -1,4 +1,4 @@
-# Gabarits de pratique en ST et en ATS, 4e secondaire
+# Gabarits de pratique en ST et en ATS au secondaire
 
 ## ST, section B
 
@@ -36,3 +36,57 @@ grandeurs et les pages 7 à 10 présentent le corrigé.
 | 2, p. 3 | Univers matériel, champ magnétique d'un solénoïde. Comparer deux montages dessinés, justifier le choix du champ le plus intense et indiquer le pôle nord des aiguilles de deux boussoles. | 4 points. Un point pour le choix, un pour l'explication et un par repérage. Pour comparer l'effet du nombre de spires, fixe le courant, la longueur de la bobine et les conditions de mesure. | Dessine deux bobines de même longueur, avec courant égal et densités de spires différentes. Indique le sens conventionnel du courant et fais prévoir la direction des aiguilles et le champ axial le plus intense. |
 | 3, p. 4 | Univers matériel, mesures électriques et loi d'Ohm. Placer deux instruments sur un schéma à branches, puis calculer le courant dans un composant à partir de sa résistance et de la tension à ses bornes. | 4 points. Un point par branchement juste. Le calcul vaut 2 points si la démarche est pertinente et le résultat juste, ou 1 pour une étape pertinente. Distingue le courant de la source et celui de la branche. | Dessine un circuit à deux branches résistives. Fais mesurer la tension d'une résistance et le courant de l'autre branche. Donne une tension observée et demande le courant dans le premier composant, avec son unité. |
 | 4, p. 5 | Univers technologique, cotation et tolérances dimensionnelles. À partir de deux vues et d'une plage de jeu, calculer les limites du diamètre d'une ouverture. Classer un ajustement donné et justifier le choix. | 4 points. Un point par limite. La décision et l'explication valent chacune 1 point. Pour les variantes, précise si le jeu est diamétral ou radial et quels extrêmes doivent être compatibles. | Dessine une glissière et son axe remplaçable. Donne les diamètres extrêmes de l'axe et le jeu diamétral permis. Fais déterminer les diamètres de l'ouverture qui satisfont le jeu pour tous les axes, puis juger un assemblage mesuré. |
+
+## 4e secondaire, tableau périodique dans la trousse du 1er juin 2020
+
+Sélection de onze exercices de révision ST et STE, p. 28 et 29,
+avec réponses p. 30. Aucun barème n’est publié. La même feuille
+figure aussi comme rappel en chimie de 5e secondaire. Utilise la
+règle de l’octet comme modèle dans les cas où elle s’applique,
+et distingue l’atome isolé des propriétés d’une substance.
+Lien vérifié le 10 décembre 2026. [Trousse de 4e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/4e-secondaire-2020-06-01-bonifi%C3%A9e.pdf)
+
+| Question | Notions, matériel et réponse | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1, p. 28 | Lire un numéro atomique pour déterminer le nombre de protons. | Donne la case d’un autre élément et fais distinguer le numéro atomique du nombre de masse. |
+| 2, p. 28 | Déterminer le nombre de niveaux occupés d’un atome neutre d’après sa période. | Donne un élément d’une autre période. Fais repérer la rangée avant de compter les niveaux. |
+| 3, p. 28 | Déterminer le nombre d’électrons de valence d’un élément de groupe principal. | Donne une case d’une autre famille du groupe principal. Fais distinguer électrons de valence et nombre total d’électrons. |
+| 4, p. 28 | Classer un élément comme métal, non-métal ou métalloïde à l’aide du tableau. | Donne trois cases repérées sur un tableau dont la légende indique les catégories. Fais justifier une classification par la position. |
+| 5, p. 28 | Appliquer le modèle de l’octet à une perte d’électrons. | Pour éviter une généralisation sur l’élément original, choisis un métal du groupe principal qui forme couramment un cation simple. Fais relier la perte à la charge. |
+| 6, p. 28 | Déterminer le nombre d’électrons de l’anion représenté dans le modèle de l’octet. | Donne un non-métal et la charge de son ion dans un composé ionique. Fais vérifier le bilan des électrons. |
+| 10, p. 28 | Nommer la particule de charge positive de l’atome. | Donne un schéma de l’atome à légender et fais distinguer charge et position des particules. |
+| 12, p. 28 | Retrouver le nombre d’électrons après la formation d’un cation. | Donne un métal alcalino-terreux différent. Fais comparer le nombre de protons et d’électrons avant et après l’ionisation. |
+| 18, p. 28 | Choisir une paire de familles généralement réactives dans un choix multiple. | Donne quatre paires de familles et précise que la comparaison vise la tendance générale. Fais justifier la réponse par la configuration de valence. |
+| 21, p. 29 | Trouver deux atomes qui ont un même nombre de points dans leur représentation de Lewis. | Donne une liste d’éléments des groupes principaux, avec une seule paire du même groupe. Fais relier le nombre de points à la famille. |
+| 22, p. 29 | Choisir, parmi quatre paires, celle dont les représentations ont le même arrangement de points de valence. | Prépare quatre choix dont un oppose l’hélium à un autre gaz noble. Fais expliciter le cas du duet et éviter un raisonnement fondé uniquement sur le groupe. |
+
+## 1re et 2e secondaire, changements chimiques dans la trousse du 1er juin 2020
+
+La même activité de science et technologie paraît aux p. 30 et 31
+de la trousse de 1re secondaire et aux p. 33 et 34 de celle de
+2e secondaire. Deux formules de recette et deux résultats souhaités
+servent à raisonner sur les agents levants, les substances acides
+ou basiques et les signes d’une transformation chimique. Aucun
+barème n’est indiqué. Liens vérifiés le 10 décembre 2026.
+[Trousse de 1re secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/1re-secondaire-2020-06-01.pdf) ·
+[Trousse de 2e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/2e-secondaire-2020-06-01.pdf)
+
+| Question ou tâche | Notions, matériel et réponse | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| Choix de recette | Associer deux formulations à deux textures et formes attendues. Justifier à l’aide du dossier. | Donne deux fiches comparatives sur la levée d’une pâte. Demande une recommandation par texture et fais distinguer la prédiction de l’observation. |
+| Choix du liquide | Choisir parmi deux liquides pour chaque formulation en fonction de l’agent levant, selon les indications du dossier. | Présente des fiches indiquant le caractère acide ou basique des ingrédients et le rôle des agents levants. Fais expliquer quel indice appuie chaque choix et distingue le dégagement de gaz du pH final. |
+| Vérification facultative | Comparer les résultats de deux essais aux prédictions sur la forme et la texture. | Fournis des photographies originales et des observations comparables. Fais noter une ressemblance et une différence, puis discuter d’une variable à contrôler pour un autre essai. |
+
+## 3e secondaire, masse volumique des liquides
+
+Activité publique de la trousse du 25 mai 2020, p. 24 à 26 du PDF.
+Univers matériel. Travaille la distinction entre masse, volume et masse
+volumique. Le protocole est fourni et les trois réponses sont courtes.
+Le document ne donne ni barème ni corrigé. [Trousse du CSS des Patriotes](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/3e-secondaire-2020-05-25-bonifi%C3%A9e.pdf)
+
+| Question ou tâche | Notions, matériel et réponse | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| Observation, p. 26 | Une manipulation avec trois liquides alimentaires met en évidence des couches. Observer la position des liquides après leur ajout. | Prépare des photos d’une manipulation de démonstration ou un schéma avec légende. Fais relever l’ordre des couches et distinguer ce qui est observé de ce qui est inféré. |
+| Question 1, p. 26 | Identifier le liquide de plus grande masse volumique à partir de l’empilement. | Donne une représentation nette des couches. Ajoute des masses mesurées à volume égal pour vérifier le classement. |
+| Question 2, p. 26 | Identifier le liquide moins dense que le liquide intermédiaire. | Fais comparer chaque couche à une couche repère. Vérifie que l’élève utilise l’ordre relatif demandé. |
+| Question 3, p. 26 | Identifier le liquide de plus grande densité. | Pour comparer à l’eau, donne des masses volumiques dans les mêmes unités. Fais expliquer pourquoi la densité est sans unité et donne le même ordre que la masse volumique pour une référence commune. |

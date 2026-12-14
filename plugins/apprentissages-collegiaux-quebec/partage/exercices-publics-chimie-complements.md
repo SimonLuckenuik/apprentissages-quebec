@@ -241,3 +241,25 @@ titrage) sont à refaire. Document lu le 10 décembre 2026.
 | Q42 | Le pH passe d'une valeur à une autre : facteur de changement de l'ion hydronium et nouveau pOH. | Change les valeurs. Critère : un facteur 10 par unité de pH; $\mathrm{pH} + \mathrm{pOH} = 14$. |
 | Q43 | Former un tampon avec un acide triprotique : choisir l'espèce à mélanger et ce à quoi le tampon résiste. | Prends l'acide phosphorique. Critère : paire conjuguée qui diffère d'un proton; le tampon résiste au changement de pH. |
 | Q44 | Courbe de titrage d'un acide polyprotique par une base forte : repérer la région où $[\mathrm{OH^-}] < [\mathrm{H_3O^+}]$, puis dire si un indicateur donné permet de repérer un seul ou les deux points d'équivalence. | Trace une courbe originale avec un autre indicateur. Critère : région où le pH est inférieur à 7; zone de virage comparée à chaque saut. |
+
+## Chimie 30 de l’Alberta, recueil d’exemples (équilibres, acides et bases)
+
+Le [recueil d’Alberta Education](https://www.alberta.ca/system/files/edc-chimie30-exemples-de-questions.pdf)
+illustre les résultats d’apprentissage de fin du secondaire. La sélection
+couvre des opérations supplémentaires de l’unité D, aux pages imprimées
+54 à 79. `Q` désigne un choix parmi quatre réponses et `RN` une réponse
+numérique. Utilise des données ou des graphiques originaux et adapte le
+niveau au cours de chimie des solutions. Document lu le 13 décembre 2026.
+
+| Question | Matériel et opération | Variante originale et critère |
+| --- | --- | --- |
+| RN4, p. 60 | Diagramme de Venn et liste numérotée d’espèces et de propriétés. Choisir quatre éléments de l’intersection des catégories d’acides et de bases. | Donne un nouveau jeu de propriétés et d’espèces, dont des amphiprotiques. Fais justifier chaque classement par les possibilités de transfert de proton. |
+| Q9, p. 61 | Solution acide et couple conjugué d’un indicateur coloré. Choisir l’équation du transfert de proton et la couleur observée. | Donne un autre indicateur avec sa zone de virage et une solution de pH connu. Fais relier la couleur à la forme majoritaire de l’indicateur. |
+| RN5, p. 66 | Liste de solutions de concentrations et d’identités différentes. Sélectionner trois solutions pour tester l’effet de la concentration initiale sur le $K_a$ mesuré. | Fournis un tableau fictif d’acides faibles à plusieurs concentrations. Fais choisir une série qui fait varier uniquement la concentration et nommer les autres variables à contrôler, dont la température. |
+| Q17, p. 67 | Courbe de titrage d’un acide inconnu par une base forte. Déterminer la force de l’acide et repérer la région tampon. | Trace une courbe originale et délimite plusieurs intervalles. Fais situer la zone tampon avant l’équivalence et expliquer la présence des deux formes conjuguées. |
+| Q20, p. 70 | Équation d’un équilibre de dissolution. Comparer les vitesses des réactions opposées et prévoir l’évolution du pH quand le système reste à l’équilibre. | Donne un graphique fictif des vitesses et un relevé de pH. Fais distinguer une grandeur constante d’une vitesse de réaction nulle. |
+| RN9, p. 73 | Équation d’hydrolyse, $K_b$ et pH. Calculer la concentration de la base à l’équilibre en notation scientifique. | Prends une autre base faible et donne son pH à température connue. Fais déduire les concentrations des produits selon le modèle, puis isoler la concentration de la base dans l’expression de $K_b$. |
+| Q25, p. 74 | Expression et valeur de $K_c$, volume de la cuve et quantités de deux espèces à l’équilibre. Calculer la concentration manquante. | Donne un équilibre gazeux fictif et des quantités en moles. Fais convertir les données en concentrations avant d’isoler l’inconnue, puis vérifier le résultat par substitution. |
+| Q26, p. 76, graphique p. 75 | Courbes de concentration avant et après une perturbation d’un équilibre exothermique. Déduire le changement de température et le sens de variation de $K_c$. | Trace les courbes d’un équilibre endothermique avant et après un changement de température. Fais expliquer le sens du déplacement et distinguer le changement de $K_c$ de celui des concentrations. |
+| Q27, p. 77 | Équation gazeuse, quantité initiale dans une cuve vide et quantité d’un produit à l’équilibre. Calculer $K_c$ en reconstituant la composition du mélange. | Donne une réaction fictive avec des coefficients différents et le volume du récipient. Fais dresser le tableau initial, variation et équilibre avant de calculer $K_c$. |
+| RN12, p. 79 | Équilibre avec une espèce colorée et listes numérotées de perturbations, de directions et d’observations. Justifier un triplet cohérent, avec plusieurs réponses possibles. | Donne un équilibre fictif et la couleur associée à une espèce. Fais choisir une perturbation, en déduire le déplacement et indiquer l’évolution attendue de l’intensité de la couleur. |

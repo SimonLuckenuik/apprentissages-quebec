@@ -24,6 +24,9 @@ aussi `../../partage/exercices-publics-physique-merici.md`. Pour 0P01 à 0P03,
 consulte `../../partage/exercices-publics-physique-john-abbott.md` pour les
 examens finaux et `../../partage/exercices-publics-physique-john-abbott-series.md`
 pour les séries d'exercices.
+Pour choisir une démarche en mécanique ou travailler les fluides et le
+mouvement hélicoïdal, consulte aussi
+`../../partage/exercices-publics-physique-maisonneuve.md`.
 Pour la structure de la matière et la chimie des solutions, utilise au besoin
 `../../partage/exercices-publics-chimie-complements.md`.
 Pour la chimie organique, consulte aussi

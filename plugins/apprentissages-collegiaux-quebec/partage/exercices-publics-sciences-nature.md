@@ -372,6 +372,36 @@ arbre généalogique) sont à refaire. Document lu le 10 décembre 2026.
 | RN12 | Deux effectifs à vingt ans d'intervalle : taux de croissance par habitant. | Change les effectifs. Critère : $(N_f - N_i)/N_i$, avec le signe. |
 | Q48 | Espèce qui libère beaucoup d'œufs souvent : type de croissance et forme de la courbe. | Prends une espèce à faible fécondité. Critère : croissance exponentielle et courbe en J. |
 
+### Biologie 30 de l’Alberta, recueil d’exemples (0B01 et 0B02)
+
+Le [recueil d’Alberta Education](https://www.alberta.ca/system/files/edc-biologie30-exemples-de-questions-french_0.pdf)
+illustre les résultats d’apprentissage de fin du secondaire. La sélection
+couvre des opérations supplémentaires des unités C et D, aux pages imprimées
+55 à 97. `Q` désigne un choix parmi quatre réponses et `RN` une réponse
+numérique. Vérifie les notions et la difficulté à l’aide du plan de cours.
+Document lu le 13 décembre 2026.
+
+| Question | Matériel et opération | Variante originale et critère |
+| --- | --- | --- |
+| Q60, p. 56 | Schéma décrit de transmission des chromosomes sexuels et ploïdie finale donnée. Déduire la composition chromosomique d’un individu triploïde. | Donne un modèle fictif avec la contribution chromosomique de chaque gamète déjà indiquée. Fais compter les jeux chromosomiques et justifier l’identité des chromosomes sexuels. |
+| Q66, p. 60 | Comparaison de chromosomes sexuels partiellement homologues. Relier leur région commune à l’appariement et à la séparation en méiose. | Dessine deux chromosomes qui ne partagent qu’un petit segment. Fais repérer la région qui permet l’appariement et expliquer son rôle dans la séparation des homologues. |
+| Q67, p. 60 | Récit d’un développement à partir d’un ovule non fécondé. Déduire la ploïdie des cellules du descendant après un doublement chromosomique. | Donne la ploïdie initiale d’un ovule dans un cycle fictif. Fais suivre le nombre de jeux chromosomiques avant et après le doublement. |
+| Q68, p. 61 | Cycle de vie végétal annoté. Choisir les deux processus qui augmentent la diversité génétique. | Dessine un cycle végétal original avec quatre flèches numérotées. Fais justifier le rôle de la méiose et celui de la fécondation dans la diversité. |
+| Q70, p. 62 | Génotype à deux locus sur des chromosomes distincts. Compter les combinaisons d’allèles possibles dans les gamètes. | Donne trois locus indépendants, dont un homozygote. Fais énumérer les combinaisons en prenant un seul allèle par locus. |
+| Q72, p. 63 | Comparer des codons d’ARNm et reconnaître une substitution qui crée un codon d’arrêt. | Donne un codon et plusieurs modifications originales à interpréter avec une table du code génétique. Fais distinguer la substitution non-sens du changement d’acide aminé et de la substitution synonyme. |
+| Q79, p. 71 | Proportion combinée de deux bases complémentaires. Calculer la proportion d’une autre base dans un ADN à deux brins. | Donne une proportion originale pour une paire de bases. Fais calculer la part restante et la partager entre les deux bases complémentaires. |
+| Q80, p. 72 | Tableau de propositions sur la structure de l’ADN. Identifier les composantes d’un nucléotide, le squelette et les éléments appariés. | Donne un schéma sans légende et quatre jeux d’étiquettes. Fais distinguer les liaisons du squelette sucre-phosphate des liaisons entre bases des deux brins. |
+| Q81, p. 72 | Courte description d’une protéine régulatrice du développement. Repérer la molécule à laquelle elle se lie et le produit du processus qu’elle amorce. | Dessine un modèle fictif où une protéine est liée près d’un gène. Fais identifier l’ADN comme cible et l’ARN comme produit de la transcription. |
+| Q84, p. 75 | Phénotypes de deux parents et d’un descendant, avec relation de dominance précisée. Reconnaître l’apparition possible d’un nouvel allèle. | Donne une lignée végétale fictive avec un nouveau phénotype dominant chez un descendant de parents récessifs. Fais justifier l’hypothèse de mutation selon le modèle fourni. |
+| Q86, p. 76 | Image de profils de bandes d’ADN d’une enquête simulée. Comparer plusieurs profils et retenir l’interprétation appuyée par les bandes. | Dessine des bandes fictives déjà obtenues pour quatre échantillons. Fais reconnaître deux profils compatibles et préciser ce qu’un profil partiel permet de conclure. |
+| Q88, p. 77 | Étude comparative sur la variation de l’ADN mitochondrial selon l’origine géographique. Identifier le facteur de regroupement des échantillons. | Donne un tableau fictif avec une ligne par région et un indicateur de variation génétique. Fais distinguer le facteur de comparaison de la mesure observée et reconnaître le caractère observationnel de l’étude. |
+| RN23, p. 84 | Effectifs à deux dates. Calculer la variation annuelle moyenne en individus par an. | Donne un déclin fictif sur un nombre d’années différent. Fais diviser la variation signée par la durée et garder l’unité. |
+| Q98, p. 85 | Description d’un trait végétal avantageux en milieu désertique. Expliquer son évolution par le succès reproducteur différentiel. | Décris deux variantes héréditaires d’un trait de floraison et leur succès reproducteur dans un milieu fictif. Fais expliquer comment leur fréquence peut changer entre générations. |
+| RN25, p. 89 | Courbe d’effectif avec régions numérotées. Associer trois régions à des bilans d’entrées et de sorties. | Trace une courbe avec hausse, plateau et baisse. Fais associer à chaque portion le signe de la natalité et de l’immigration moins la mortalité et l’émigration. |
+| Q104, p. 90 | Deux espèces partagent un habitat. Appliquer le principe d’exclusion compétitive à la coexistence observée. | Décris deux oiseaux qui exploitent des ressources différentes dans le même marais. Fais distinguer l’habitat de la niche et justifier la faible compétition interspécifique. |
+| Q106, p. 93 | Comparaison des conditions physiques de plusieurs milieux. Identifier les facteurs qui peuvent contribuer à une diversité plus élevée. | Donne des relevés fictifs de précipitations et de gel dans deux milieux. Fais reconnaître les facteurs abiotiques et relier une différence à une contrainte de survie. |
+| Q110, p. 95 | Contexte de suivi d’une population après un moratoire. Choisir les deux données les plus utiles à une projection de l’effectif. | Propose plusieurs ensembles de données sur une population fictive. Fais repérer l’effectif de départ et le taux de croissance, puis préciser l’hypothèse nécessaire pour le prolonger. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)

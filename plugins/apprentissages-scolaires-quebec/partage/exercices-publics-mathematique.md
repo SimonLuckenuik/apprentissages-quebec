@@ -254,6 +254,174 @@ Les références comme 1a suivent les groupes d'exercices de la plateforme.
 | 9 | Voir la série | Traduire une tolérance en valeur absolue et en intervalle, classer des mesures, comparer deux plages et borner un jeu mécanique. | Donne des limites pour une bague et une tige. Fais inclure les bornes admises, comparer les largeurs et utiliser les extrêmes opposés pour le jeu. |
 | 10 | Voir la série | Avec une loi de débit en puissance fractionnaire, convertir la règle, calculer débit et hauteur, changer d'unité et démontrer deux facteurs d'échelle. | Propose une loi de vidange à exposant rationnel positif. Fais évaluer, inverser et justifier un facteur sans refaire tous les calculs. |
 
+## 4e secondaire, révision CST et SN dans la trousse du 1er juin 2020
+
+Deux séries corrigées, sans barème publié. La série de géométrie CST de
+la 4e secondaire est aussi reprise dans la trousse de 5e secondaire comme
+révision TS4, p. 9 à 22. Les fiches ci-dessous couvrent les deux copies.
+Les numéros de page du tableau sont ceux du PDF de 4e secondaire.
+Liens vérifiés le 10 décembre 2026. [Trousse de 4e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/4e-secondaire-2020-06-01-bonifi%C3%A9e.pdf) ·
+[Trousse de 5e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/5e-secondaire-2020-06-01-bonifi%C3%A9e.pdf)
+
+### CST, géométrie analytique
+
+Les seize exercices sont aux p. 15 à 24 et le corrigé est aux p. 25 à 27.
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1, p. 15 | Placer trois sommets, puis calculer le périmètre du triangle. | Donne trois points dans différents quadrants. Fais calculer chaque longueur et arrondir seulement le résultat final si nécessaire. |
+| 2, p. 16 | Accroissements donnés dans des sens opposés et coordonnées d’un point. Calculer distance, pente et équation. | Donne deux écarts mesurés en sens contraires. Fais harmoniser l’orientation des différences avant de calculer la pente. |
+| 3, p. 16 | Trois affirmations sur les droites verticales et horizontales. Cocher vrai ou faux et justifier. | Donne une équation verticale sous forme générale et une horizontale. Fais distinguer pente nulle et pente non définie. |
+| 4, p. 17 | Calculer un milieu à partir de deux extrémités, puis retrouver une extrémité à partir de l’autre et du milieu. | Choisis des points de coordonnées mixtes. Fais vérifier une extrémité retrouvée par moyenne des coordonnées. |
+| 5, p. 17 | Calculer un point de partage selon un rapport de segments, puis un point situé à une fraction du segment depuis l’autre extrémité. | Donne un rapport non symétrique et une fraction mesurée en sens inverse. Demande d’identifier le point de départ et la fraction du segment entier. |
+| 6, p. 18 | Triangle rectangle dessiné. Trouver l’équation de la droite passant par l’origine et le milieu de l’hypoténuse. | Dessine un triangle rectangle sur un repère. Fais nommer l’hypoténuse, trouver son milieu et utiliser ce point pour calculer la pente. |
+| 7, p. 18 | Deux droites recherchées. Utiliser le parallélisme avec une abscisse à l’origine, puis la perpendicularité avec une ordonnée à l’origine. | Donne des droites sous des formes différentes. Fais préciser l’intersection avec l’axe pertinent avant d’écrire chacune des équations. |
+| 8, p. 19 | Deux sommets consécutifs d’un losange de terrain de sport. Calculer une distance de parcours avec un côté entier et un demi-côté. | Propose un trajet sur un circuit en losange. Fais distinguer la distance parcourue le long des côtés de la distance à vol d’oiseau. |
+| 9, p. 19 | Démarche fournie pour un milieu obtenue par la formule du point de partage. Expliquer le lien entre les deux méthodes. | Présente une démarche où le partage est à mi-chemin. Fais distinguer la fraction du segment entier du rapport entre les deux morceaux. |
+| 10, p. 20 | Segment représenté dans le plan. Placer un point au quart depuis une extrémité, puis un autre selon un rapport donné depuis l’extrémité opposée. | Donne un tracé et deux conventions de partage. Fais indiquer graphiquement le sens de parcours avant le calcul. |
+| 11, p. 21 | Quadrilatère tracé. Calculer les quatre milieux, prouver les deux parallélismes et calculer le nouveau périmètre. | Donne un quadrilatère asymétrique. Fais comparer les pentes des côtés opposés et calculer deux longueurs adjacentes avant le périmètre. |
+| 12, p. 22 | Segment et premier repère intérieur équidistant. Déduire le nombre de repères et les coordonnées de l’un d’eux. | Modélise des balises régulièrement espacées sur un segment. Fais distinguer le nombre d’intervalles du nombre de balises intérieures. |
+| 13, p. 22 | Équation avec coefficients fractionnaires. Isoler l’ordonnée et calculer les deux intersections avec les axes. | Donne une équation de droite à fractions. Fais vérifier chaque point en annulant l’autre coordonnée. |
+| 14, p. 23 | Triangle tracé dans le plan. Écrire les équations des trois droites qui portent ses côtés. | Donne un triangle dont un côté a une pente négative. Fais relever deux points sur chaque droite et vérifier les trois équations sur les sommets. |
+| 15, p. 23 | Règle d’une droite et un point pour chacune des deux nouvelles droites. Trouver une perpendiculaire et une parallèle. | Donne une pente non entière. Fais conserver la pente pour la parallèle et vérifier le produit des pentes pour la perpendiculaire. |
+| 16, p. 24 | Quadrilatère tracé. Vérifier s’il s’agit d’un losange, puis d’un carré. | Trace un losange incliné. Fais comparer les longueurs puis tester un angle droit avec les pentes. |
+
+### SN, fonction partie entière
+
+Les quatre exercices et leurs réponses se trouvent aux p. 12 et 13.
+Chaque ligne regroupe les demandes qui partagent une même règle.
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1, p. 12 | Règle d’une fonction en escalier. Évaluer trois images et déterminer trois ensembles d’antécédents. | Donne une règle affine composée avec une partie entière. Fais transformer l’égalité de palier en une double inégalité et vérifier les extrémités. |
+| 2, p. 12 | Nouvelle règle. Évaluer trois images et trouver les antécédents de trois valeurs, dont une absente de l’image. | Choisis une règle dont les paliers sautent certaines valeurs entières. Fais vérifier l’existence du palier avant de résoudre. |
+| 3, p. 12 et 13 | Évaluer trois images, puis déterminer trois ensembles d’antécédents, dont un vide et des intervalles ouverts à gauche. | Choisis une transformation horizontale de signe négatif. Fais inverser les inégalités à l’étape appropriée et contrôler les crochets par substitution. |
+| 4, p. 13 | Tarif par tranches de superficie. Calculer deux prix, borner la superficie pour un prix fixé et donner trois superficies d’un autre palier. | Modélise la location d’un espace tarifé par tranches. Fais vérifier quelles bornes appartiennent au palier, puis tester trois mesures. |
+
+## 4e secondaire, examens SN4 d’Aide en maths
+
+Trois pratiques de raisonnement mathématique d’Anthony Hart Dionne.
+Chaque édition comprend six choix multiples, des réponses courtes et
+des démarches développées. Les sujets renvoient aux critères de
+l’année sans publier de points par question. Pour les démarches, vérifie
+le choix du modèle, les traces utiles et la validation de la réponse.
+Les liens ont été vérifiés le 10 décembre 2026.
+
+### Édition 2023
+
+[Sujet](https://drive.google.com/file/d/13dzu7FTZ4R0Kagc0xnh2aNz4i-k_I9qy/view) · [Clé de correction](https://drive.google.com/file/d/1PIx5pDfFavorCFh8u-JFtFET9fEv52FN/view)
+
+| Question et page | Format | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1, p. 3 | Choix, 6 options | Tester la perpendicularité d’une droite donnée par ses interceptions et de six droites écrites sous diverses formes. | Prépare une liste où une seule pente n’est pas l’opposé de l’inverse de la pente de référence. Fais normaliser les équations. |
+| 2, p. 3 | Choix, 6 options | Ordonner quatre corrélations de signes mixtes selon leur force. | Donne des coefficients dont la valeur la plus négative est la plus forte. Fais classer par valeur absolue. |
+| 3, p. 4 | Choix, 6 options | Réduire un produit d’expressions rationnelles à un binôme. | Choisis des expressions factorisables dont des facteurs se simplifient entre numérateur et dénominateur. Fais énoncer les restrictions avant simplification. |
+| 4, p. 4 | Choix, 6 options | Trouver le reste d’une division de polynômes à deux lettres. | Construis un dividende comme produit d’un diviseur par un quotient en deux variables, avec un reste de degré inférieur en $x$. Fais vérifier par recomposition. |
+| 5, p. 5 | Choix, 6 options | Choisir la règle d’une parabole à partir de son image, de son intervalle de croissance et d’un point. | Donne un maximum et une abscisse de sommet, puis un autre point. Fais distinguer translation et ouverture. |
+| 6, p. 5 | Choix, 6 options | Identifier, dans une figure de triangles rectangles, le calcul symbolique donnant une longueur par différence. | Dessine deux projections sur un même axe. Fais écrire les deux rapports trigonométriques avant de soustraire. |
+| 7, p. 6 | Réponse courte | Trouver l’intervalle où une parabole en forme canonique est nulle ou négative. | Choisis un minimum négatif et deux zéros distincts. Fais justifier l’inclusion des bornes. |
+| 8, p. 6 | Réponse courte | Déterminer au degré près un angle d’un triangle obtusangle dessiné. | Fournis trois côtés permettant de retrouver l’angle avec la loi des cosinus. Fais attendre la fin pour arrondir. |
+| 9, p. 7 | Réponse courte | Factoriser deux expressions, l’une par regroupement, l’autre par différence de carrés. | Donne un polynôme à quatre termes et une différence de puissances carrées. Fais vérifier si les facteurs se décomposent encore. |
+| 10, p. 7 | Réponse courte | Estimer la corrélation d’un nuage par la méthode du rectangle. | Crée un nuage incliné avec dispersion modérée. Fais justifier le signe et l’estimation. |
+| 11, p. 8 | Démarche | À partir d’une parabole de hauteur avec deux zéros et un point, trouver le temps entre le passage descendant à une fraction du maximum et le retour au sol. | Modélise la hauteur d’une nacelle lors d’un cycle simulé. Fais choisir l’intersection sur la branche descendante et calculer la différence de temps. |
+| 12, p. 10 | Démarche | Déduire une aire triangulaire à partir d’une aire connue et d’une figure à bases colinéaires. | Donne deux triangles de hauteur commune avec longueurs de bases à déduire. Fais établir le rapport d’aires. |
+| 13, p. 12 | Démarche | Réduire la somme d’une fraction rationnelle et du quotient de deux expressions rationnelles. | Compose des expressions dont la factorisation révèle un dénominateur commun. Fais exclure les valeurs qui annulent le diviseur original. |
+| 14, p. 14 | Démarche | Retrouver les dimensions d’une toile à partir de son aire, de sa valeur et d’un coefficient de prix au demi-périmètre. Réévaluer après modification de la base. | Propose un panneau dont le prix dépend de la somme des dimensions. Fais choisir la bonne racine selon l’ordre des dimensions. |
+| 15, p. 16 | Démarche | Prouver à l’aide de coordonnées, d’une équation et d’une longueur qu’un quadrilatère est un trapèze rectangle et qu’un triangle est isocèle. | Donne un plan partiellement coté. Fais établir séparément le parallélisme, l’angle droit et l’égalité des côtés. |
+| 16, p. 18 | Démarche | Émettre une conjecture sur la distance séparant les zéros de deux droites parallèles quand leurs ordonnées à l’origine sont liées. | Choisis deux parallèles obliques avec un autre multiplicateur entre les ordonnées à l’origine. Fais dériver les zéros et prendre la valeur absolue de leur différence. |
+
+### Édition 2024
+
+[Sujet](https://drive.google.com/file/d/1PJ8TnoYA-Q0oj_rvFj15vOTgrwRj_Tx6/view) · [Corrigé détaillé](https://drive.google.com/file/d/1c2urqqyPWFHiESfn2gSHCQEb_UA9ighw/view)
+
+| Question et page | Format | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1, p. 3 | Choix, 6 options | Résoudre une inéquation quadratique dans un contexte d’évolution d’une quantité avec le temps. | Modélise une mesure issue d’une simulation. Fais trouver les seuils puis intersecter avec le domaine temporel. |
+| 2, p. 3 | Choix, 6 options | Identifier la droite de tendance la plus plausible pour un nuage de points. | Prépare un nuage décroissant et des droites candidates. Fais vérifier à la fois le signe de la pente et l’ordonnée à l’origine. |
+| 3, p. 4 | Choix, 6 options | Déterminer la règle d’une droite qui rencontre une autre sur l’axe vertical à partir du graphique et de l’équation de référence. | Dessine deux droites partageant l’interception verticale et donne un deuxième point pour l’inconnue. Fais utiliser uniquement les coordonnées pertinentes. |
+| 4, p. 4 | Choix, 6 options | Choisir l’expression d’une distance entre deux repères à partir de deux triangles rectangles et de longueurs littérales. | Donne deux triangles adjacents. Fais identifier le côté opposé ou adjacent à chaque angle avant de calculer la différence. |
+| 5, p. 5 | Choix, 6 options | Déterminer les deux valeurs possibles du coefficient linéaire d’un trinôme carré parfait. | Fixe les termes carré et constant. Fais développer les deux carrés de binômes pour contrôler le terme croisé. |
+| 6, p. 5 | Choix, 6 options | Identifier la longueur commune à deux rectangles dont les aires sont exprimées par des trinômes. | Construis deux aires partageant un facteur binomial. Fais factoriser et choisir le facteur commun compatible avec les longueurs. |
+| 7, p. 6 | Réponse courte | Déduire un angle d’un triangle à partir d’une aire et des longueurs indiquées. | Donne deux côtés et une aire, puis précise si l’angle est aigu ou obtus. Fais traiter l’ambiguïté du sinus. |
+| 8, p. 6 | Réponse courte | Trouver l’intervalle de décroissance d’une parabole donnée sous forme développée. | Donne une parabole d’ouverture négative. Fais déterminer l’abscisse du sommet puis justifier le côté décroissant. |
+| 9, p. 7 | Réponse courte | Classer quatre nuages du lien linéaire le moins serré au plus serré. | Crée quatre diagrammes à tendances de signes variés. Fais comparer la dispersion autour d’une droite. |
+| 10, p. 7 | Réponse courte | Écrire le système qui représente deux volumes inconnus à partir d’un volume pondéré et d’une masse dissoute totale. | Propose deux lots à concentrations distinctes et des relations cohérentes. Fais définir les inconnues, écrire les deux équations et vérifier les unités. |
+| 11, p. 8 | Démarche | Déterminer un angle obtus dans une figure de quatre triangles imbriqués avec alignement et égalité de segments. | Prépare des triangles adjacents avec mesures suffisantes. Fais obtenir les longueurs ou angles intermédiaires puis vérifier que l’angle final est obtus. |
+| 12, p. 10 | Démarche | Retrouver l’image d’une branche parabolique définie sur un intervalle à partir des points de raccord entre trois fonctions. | Donne des courbes raccordées et des données suffisantes pour retrouver les extrémités et le sommet de la branche centrale. Fais comparer toutes les valeurs candidates. |
+| 13, p. 12 | Démarche | Prouver qu’un quadrilatère sur un repère est un trapèze rectangle à partir d’une droite et de données de position. | Donne certaines coordonnées et une équation. Fais établir les pentes qui prouvent les deux propriétés. |
+| 14, p. 14 | Démarche | Calculer et réduire l’aire d’un trapèze dont les dimensions sont des expressions rationnelles. | Fournis des bases factorisables et une hauteur qui permet une simplification. Fais additionner avec dénominateur commun puis respecter les restrictions. |
+| 15, p. 16 | Démarche | Déterminer le périmètre d’une figure de carrés et d’un rectangle alignés en utilisant son aire totale. | Donne une autre figure composite avec largeur commune. Fais écrire l’équation d’aire, retenir la dimension admissible et compter le contour extérieur. |
+| 16, p. 18 | Démarche | Émettre une conjecture sur le rapport des ouvertures de deux paraboles de même hauteur de sommet et même ordonnée à l’origine, avec abscisses de sommets liées. | Choisis un autre facteur horizontal. Fais égaler les deux valeurs en zéro et examiner les conditions qui autorisent la division. |
+
+### Édition 2025
+
+[Sujet](https://drive.google.com/file/d/1Q97ELK9-lFkdCIchXi3yXiIVE7N8uyfK/view) · [Clé de correction](https://drive.google.com/file/d/1MVVntQVg916AubzSdZEPfMPeRSLeU3t4/view) · [Corrigé annoté](https://drive.google.com/file/d/1B3MSPNU1ZiAWNMOTpj42ewvD0lWZxvA2/view)
+
+| Question et page | Format | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1, p. 3 | Choix, 6 options | Choisir un coefficient de même sens qu’un nuage, mais de force inférieure à un coefficient donné. | Donne un nuage décroissant et six coefficients. Fais appliquer séparément le test du signe et celui de la valeur absolue. |
+| 2, p. 3 | Choix, 6 options | Trouver le reste d’une division d’un polynôme cubique par un quadratique. | Construis une division avec reste linéaire. Fais vérifier que le degré du reste est inférieur à celui du diviseur. |
+| 3, p. 4 | Choix, 6 options | Tester trois égalités entre rapports trigonométriques lus sur trois triangles. | Donne trois triangles rectangles et des angles repérés. Fais associer chaque rapport à ses côtés et comparer les valeurs exactes. |
+| 4, p. 5 | Choix, 6 options | Déduire le signe des paramètres d’une droite de régression à partir d’un tableau à double entrée. | Prépare des classes bivariées dont une diagonale est dominante. Fais esquisser la tendance avant d’interpréter pente et interception. |
+| 5, p. 5 | Choix, 6 options | Additionner deux fractions algébriques aux dénominateurs proportionnels. | Donne deux dénominateurs dont l’un est un multiple de l’autre. Fais ajuster le numérateur et préciser les restrictions. |
+| 6, p. 6 | Choix, 6 options | Retrouver le temps total de deux déplacements à vitesse commune à partir de distances polynomiales. | Choisis deux distances avec facteur de vitesse commun. Fais factoriser puis vérifier l’unité du quotient. |
+| 7, p. 7 | Réponse courte | Trouver un paramètre d’une fonction partie entière en égalant deux images à une abscisse fixée. | Donne deux règles avec paliers et une abscisse qui rend le coefficient cherché déterminable. Fais évaluer les parties entières d’abord. |
+| 8, p. 7 | Réponse courte | Déterminer l’image d’une parabole donnée sous forme développée. | Choisis une ouverture négative. Fais retrouver le sommet et traduire le maximum en notation d’intervalle. |
+| 9, p. 7 | Réponse courte | Résoudre une inéquation stricte quadratique en forme canonique. | Choisis deux racines réelles. Fais tester un point dans chaque zone et exclure les zéros. |
+| 10, p. 8 | Démarche | Compléter une preuve de congruence entre deux triangles d’une figure avec parallélogramme et droites parallèles. | Donne un schéma inédit et un tableau affirmation-justification. Fais associer les côtés et angles correspondants avant de nommer le cas. |
+| 11, p. 10 | Démarche | Combiner une similitude et une relation métrique liée à la hauteur d’un triangle rectangle pour déterminer une longueur. | Donne deux dessins reliés par des longueurs communes. Fais trouver le rapport d’échelle puis identifier les projections sur l’hypoténuse. |
+| 12, p. 12 | Démarche | Déterminer un angle obtus dans une figure avec un triangle rectangle et un milieu. | Compose une figure à étapes où les résultats intermédiaires fixent deux côtés et un angle. Fais séparer les angles calculés et celui demandé. |
+| 13, p. 14 | Démarche | Trouver l’inéquation d’un demi-plan à partir d’un graphique de deux paraboles et de points d’intersection. | Choisis un axe et deux points de frontière obtenus par calcul. Fais établir l’équation puis tester un point du côté ombragé. |
+| 14, p. 16 | Démarche | Prouver qu’un quadrilatère est un trapèze et qu’un triangle adjacent est rectangle isocèle à partir de données cartésiennes. | Dessine deux figures qui partagent un côté. Fais organiser la preuve en parallélisme, perpendicularité et égalité de longueurs. |
+| 15, p. 18 | Démarche | Résoudre deux équations rationnelles pour calibrer puis inverser une conversion par paliers, avec une condition de parité. | Propose un système fictif de conversion de points en récompenses. Fais vérifier restrictions, bornes de palier et valeurs entières admissibles. |
+| 16, p. 20 | Démarche | Émettre une conjecture sur le carré de la pente de la sécante passant par un zéro et le sommet d’une parabole. | Donne une famille de courbes en forme canonique. Fais exprimer la distance horizontale du zéro et vérifier que le carré neutralise le choix du côté. |
+
+## 4e secondaire, deuxième examen blanc SN et logarithmes en TS
+
+### Deuxième examen blanc SN4
+
+[Énoncés et corrigés du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/sn4-examen-ministeriel-2).
+En A, quatre choix par question. En B, réponses courtes. En C, situations
+d’application avec démarche. Les points sont ceux de la pratique publique.
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1a | 4 | Extraire un facteur commun et reconnaître une différence de carrés. | Prépare un binôme dont le facteur commun masque deux carrés parfaits. Propose une factorisation incomplète comme distracteur. |
+| 1b | 4 | Simplifier un produit de fractions algébriques et conserver les exclusions. | Choisis deux dénominateurs dont des facteurs s’annulent dans le produit. Fais relever les exclusions avant de réduire. |
+| 1c | 4 | Résoudre une équation entre deux fractions rationnelles. | Donne des dénominateurs linéaires distincts et fais vérifier la solution dans l’équation initiale. |
+| 2a | 4 | Résoudre une inéquation quadratique large. | Donne une parabole ouverte vers le haut avec deux racines. Fais tester une valeur dans chaque région et justifier l’inclusion des bornes. |
+| 2b | 4 | Déterminer les coordonnées d’un point de partage à partir d’une fraction du segment. | Choisis un segment oblique. Fais distinguer la fraction du segment entier du rapport entre ses deux parties. |
+| 2c | 4 | Appliquer le rapport de similitude au volume de deux solides. | Donne des solides avec un rapport non entier. Utilise comme distracteurs les facteurs linéaire et quadratique. |
+| 3a | 4 | À partir des deux projections sur l’hypoténuse, calculer la hauteur et une cathète. | Donne deux projections inégales. Fais distinguer le produit des projections du produit de l’hypoténuse et d’une projection. |
+| 3b | 4 | Dans le même triangle, déterminer un angle aigu au centième de degré. | Fais sélectionner les deux côtés utiles et vérifier le mode degrés avant d’arrondir. |
+| 4a | 4 | Résoudre un système de deux équations linéaires. | Donne un système qui se prête à la substitution. Fais vérifier le couple dans les deux équations. |
+| 4b | 4 | Trouver la pente et l’ordonnée à l’origine à partir de deux points. | Choisis une droite décroissante et deux points hors des axes. Fais contrôler le signe de la pente et le passage par les deux points. |
+| 5 | 10 | Application I. Déduire une fonction partie entière du graphique d’un tarif par tranche commencée et comparer deux tarifs. | Propose deux tarifs de location par tranches de durées différentes. Fais repérer les sauts, vérifier les tarifs aux bornes et distinguer égalité et avantage strict. |
+| 6 | 10 | Application I. Modéliser une trajectoire parabolique, vérifier un dégagement sur un intervalle et situer le point de chute. | Donne la hauteur initiale et le sommet d’une trajectoire. Fais vérifier les deux bords d’un obstacle et calculer l’ajustement d’une zone de réception. |
+| 7 | 10 | Application II. Égaler le volume d’un cône et d’un cylindre, puis critiquer une affirmation sur l’aire d’un cône agrandi. | Compare deux récipients équivalents de même hauteur et un agrandissement du premier. Fais passer du rapport des volumes au rapport des aires par le facteur linéaire. |
+| 8 | 10 | Application I. Déterminer une bordure de largeur uniforme à partir d’une aire cible, puis vérifier le coût et l’effet d’un plafond budgétaire. | Encadre un panneau rectangulaire avec une bande. Fais ajouter la largeur des deux côtés de chaque dimension et calculer le coût au périmètre extérieur. |
+| 9 | 10 | Application I. Avec deux côtés et l’angle compris, calculer périmètre, aire et coût, puis vérifier deux seuils. | Propose une zone triangulaire avec coûts distincts pour le pourtour et la surface. Fais appliquer la loi des cosinus et vérifier chaque seuil séparément. |
+| 10 | 10 | Application II. Ajuster un modèle médiane-médiane, interpréter la pente et juger deux estimations selon leur position dans le domaine observé. | Donne neuf couples sur le temps de fonctionnement et la consommation d’un appareil. Fais comparer des estimations interne et externe à l’intervalle des données. |
+
+### Logarithmes et changement de base en TS4
+
+[Énoncés et corrigés du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/ts4-calculs-log-exp).
+Chaque ligne suit un exercice numéroté. Reprends les sous-parties dans
+la variante et fixe leur pondération selon le cours.
+
+| Question | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Convertir dans les deux sens entre formes exponentielle et logarithmique, évaluer exactement et justifier l’exclusion de la base un. | Donne des puissances à exposants nul, négatif et fractionnaire. Fais expliquer pourquoi la base un empêche de déterminer un exposant unique. |
+| 2 | Condenser des sommes et différences en un logarithme, puis développer des expressions avec puissances et racines. | Combine coefficients fractionnaires et arguments littéraux positifs. Fais distinguer les rôles de l’argument, du coefficient et de l’exposant. |
+| 3 | Encadrer des logarithmes entre deux entiers et comparer des valeurs de même argument avec différentes bases. | Utilise des bases supérieures à un et un argument supérieur à un. Fais justifier la comparaison avec les puissances et préciser les hypothèses. |
+| 4 | Encadrer, calculer et arrondir par changement de base. Vérifier par exponentiation et démontrer la relation entre deux logarithmes aux rôles inversés. | Donne des arguments de chaque côté de un. Compare les résultats obtenus avec les deux touches logarithmiques et garde les chiffres de garde pour la vérification. |
+| 5 | Justifier l’exclusion des arguments non positifs, résoudre des conditions d’existence et comparer les domaines avant et après condensation. | Propose des arguments linéaires et quadratiques, puis un produit dont les deux facteurs peuvent être négatifs. Fais relever le domaine de l’expression d’origine. |
+| 6 | Démontrer les lois du produit, du quotient, de la puissance et du changement de base à partir de la définition. | Fais traduire deux logarithmes en puissances d’une même base. Demande de nommer la loi des exposants utilisée à chaque étape et de conserver les restrictions. |
+| 7 | Déterminer le nombre de chiffres de puissances et d’un entier voisin d’une puissance. Examiner l’effet de doublements et contrôler une notation scientifique. | Choisis des entiers de part et d’autre d’une puissance de dix. Fais expliquer pourquoi le nombre de doublements pour gagner un chiffre dépend de la valeur initiale et contrôle les arrondis aux seuils. |
+| 8 | Réfuter cinq erreurs sur un quotient, un argument négatif, le carré d’un logarithme, une somme et une valeur logarithmique nulle. | Prépare cinq énoncés faux avec d’autres bases et arguments. Exige un calcul ou un contre-exemple et une règle exacte pour chacun. |
+| 9 | Exploiter une règle exponentielle décroissante avec indice entier. Calculer des diamètres, inverser la règle, comparer des rapports et passer du diamètre à la section. | Imagine des tailles normalisées de tubes. Fais comparer les deux indices entiers voisins, puis établir le facteur d’aire avec le carré du rapport des diamètres. |
+| 10 | Modéliser une recherche par divisions successives, compter les étapes au pire, interpréter l’effet d’un doublement et comparer à un balayage. | Propose un répertoire trié et fixe la convention de comptage. Fais utiliser l’arrondi supérieur à la résolution d’une inéquation et donner un intervalle de tailles pour un nombre d’étapes fixé. |
+
 ## 5e secondaire, autres examens de rattrapage de Dawson
 
 Les trois examens 201-015-RE qui suivent complètent celui de l'hiver 2025
@@ -422,6 +590,118 @@ critères de la variante. Vérifie les notions avec la séquence de l'élève.
 | 9 | 10 | Application II. Avec les coordonnées d'un réseau de sentiers, utiliser les vecteurs, les milieux et les droites pour vérifier trois affirmations géométriques. | Crée un plan de quatre bornes et un point d'intersection. Fais vérifier séparément une relation de direction, de position et de longueur. |
 | 10 | 10 | Application II. Construire un coût moyen rationnel à partir d'un coût total, inverser la règle et juger un énoncé sur sa limite. | Donne trois observations de coûts d'une coopérative. Fais séparer frais fixes et variables, résoudre un seuil et interpréter l'asymptote dans le contexte. |
 
+## 5e secondaire, sudoku algébrique dans la trousse du 1er juin 2020
+
+Douze systèmes de deux équations à résoudre. Les deux valeurs trouvées
+servent à remplir des cases indiquées, puis l’élève complète le sudoku.
+Grille vierge p. 75, systèmes et couples p. 76, grille complétée p. 77
+et démarches p. 78 et 79. Aucun
+barème n’est publié. Lien vérifié le 10 décembre 2026. [Trousse de 5e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/5e-secondaire-2020-06-01-bonifi%C3%A9e.pdf)
+
+| Question | Données, format et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Les deux équations isolent l’ordonnée, avec une pente fractionnaire. Résoudre par comparaison. | Donne deux règles affines de pentes opposées. Fais égaler les expressions, puis écrire le couple. |
+| 2 | Une abscisse est isolée et figure dans une seconde équation linéaire. Résoudre par substitution. | Choisis un système où l’abscisse s’exprime facilement en fonction de l’ordonnée. Fais substituer l’expression entière. |
+| 3 | Deux formes avec variables regroupées, dont un coefficient fractionnaire. Le corrigé utilise la réduction. | Donne deux équations où l’élimination de l’ordonnée demande de multiplier une ligne. Fais vérifier le couple dans les deux équations. |
+| 4 | Une variable apparaît dans les deux membres d’une équation et l’ordonnée est isolée dans l’autre. Résoudre par substitution. | Prépare une substitution précédée d’un signe négatif. Fais conserver les parenthèses à l’insertion. |
+| 5 | Deux multiples différents de l’ordonnée, dont une équation à coefficient fractionnaire. Résoudre par réduction. | Construis deux lignes dont les coefficients d’ordonnée doivent tous deux être multipliés. Fais contrôler l’effet sur les deux membres. |
+| 6 | Une ordonnée isolée et une équation où les coefficients en abscisse ont un dénominateur commun après substitution. | Choisis des fractions à dénominateur commun. Fais regrouper exactement les coefficients avant d’isoler l’abscisse. |
+| 7 | Forme générale dans les deux équations, avec coefficients opposés d’une variable. Résoudre par réduction. | Donne deux équations qu’on peut additionner directement. Fais repérer la variable qui disparaît avant de calculer. |
+| 8 | Deux ordonnées isolées, pentes et constantes fractionnaires. Résoudre par comparaison. | Donne deux dénominateurs distincts. Fais conserver les fractions exactes pendant l’égalisation. |
+| 9 | Termes en abscisse opposés après déplacement d’une constante. Résoudre par réduction. | Place une constante à gauche dans une des équations. Fais réécrire les deux formes avant de les additionner. |
+| 10 | Une règle exprime l’abscisse en fonction de l’ordonnée. La seconde fixe l’abscisse. | Donne l’intersection d’une droite oblique et d’une verticale. Fais repérer laquelle des coordonnées est déjà connue. |
+| 11 | Ordonnée isolée dans la première règle et multiple de l’ordonnée dans l’autre. Résoudre par substitution. | Choisis un multiplicateur qui simplifie une fraction. Fais distribuer le multiplicateur à la constante également. |
+| 12 | Une droite horizontale et une règle oblique sous une autre forme. Résoudre par comparaison. | Donne l’ordonnée constante d’une droite et une équation avec un décalage. Fais confirmer l’intersection en réutilisant l’ordonnée imposée. |
+
+## 5e secondaire, pratiques CST et SN de MathCanada
+
+Les sujets et les corrigés sont consultables en ligne. Les points
+s’appliquent à la question entière. Liens vérifiés le 10 décembre 2026.
+
+### CST, fonctions tarifaires et optimisation
+
+Quatre questions sur 50 points. Durée suggérée de 75 minutes.
+[Pratique CST](https://mathcanada.com/exercices/secondaire-5-cst-stationnement)
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1 | 12 | Calculer trois coûts avec un tarif par unité de durée commencée, dont une durée entière. | Donne un tarif pour l’usage d’un local avec facturation par tranche commencée. Fais vérifier la différence entre une borne exacte et la durée qui la dépasse. |
+| 2 | 12 | Déterminer le point d’égalité de deux tarifs affines et choisir à deux durées. | Compare la location de matériel avec et sans frais fixes. Fais tester un cas de chaque côté de l’intersection. |
+| 3 | 10 | Évaluer une fonction définie par une partie constante et une partie affine. | Propose un forfait d’impressions qui inclut un nombre de pages. Fais identifier le domaine de chaque règle. |
+| 4 | 16 | Exprimer l’aire d’un rectangle de périmètre fixé, l’évaluer en cinq valeurs et choisir la plus grande parmi elles. | Donne des longueurs admissibles pour un enclos fictif. Fais obtenir l’autre dimension par le demi-périmètre et limiter la conclusion aux choix. |
+
+### SN, exponentielle, logarithmes et trigonométrie
+
+Six questions sur 50 points. Durée suggérée de 80 minutes. Le sujet
+demande des valeurs exactes. [Pratique SN](https://mathcanada.com/exercices/secondaire-5-sn-culture-bacterienne)
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1 | 8 | Évaluer un modèle de croissance exponentielle fourni. | Donne la fréquentation initiale d’un site fictif et un facteur de croissance périodique. Vérifie l’identification de la valeur initiale. |
+| 2 | 8 | Résoudre deux équations exponentielles dont l’une a une puissance réciproque comme résultat. | Choisis deux bases entières. Fais réécrire chaque résultat avec la même base en distinguant exposant négatif et base négative. |
+| 3 | 8 | Évaluer un logarithme puis résoudre une équation logarithmique simple. | Donne deux bases distinctes et fais traduire chaque relation en puissance. Vérifie la positivité de l’argument. |
+| 4 | 10 | Modéliser une hausse répétée à pourcentage constant, puis évaluer la quantité. | Donne un effectif fictif et un taux annuel. Fais distinguer la hausse relative du facteur multiplicatif. |
+| 5 | 10 | Trouver le troisième côté d’un triangle avec deux longueurs et l’angle compris. | Propose un triangle oblique et un angle dont le cosinus est connu. Fais écrire la loi des cosinus et conserver le radical exact. |
+| 6 | 6 | Calculer la somme de deux logarithmes de même base et la vérifier par la propriété du produit. | Choisis deux arguments positifs qui sont des puissances de la base. Fais comparer les deux calculs. |
+
+## 5e secondaire, situations-problèmes de compétence 1 en CST, TS et SN
+
+Chaque série présente dix situations-problèmes et des exemples de
+correction selon trois critères. Fais relever les contraintes, mobiliser
+les notions pertinentes et justifier la conclusion. Reprends le niveau de
+complexité et fixe le barème selon le cours.
+
+### CST, situations-problèmes de compétence 1
+
+[Énoncés et corrigés du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/cst5-situations-problemes-c1).
+
+| Tâche | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Deux modèles de bac et un tableau des matériaux. Comparer les coûts de construction et déterminer le nombre de sacs pour remplir le modèle retenu. | Donne un plan de terrasse avec un angle oblique et deux options de rangement. Fais distinguer aire du fond, longueur des bordures et volume utile, puis arrondir les achats vers le haut. |
+| 2 | Garantie prolongée, probabilités de première panne, frais de réparation et compte d’épargne. Comparer les coûts moyens actuels et déterminer un prix d’équilibre. | Compare un abonnement d’entretien avec une réserve placée. Fais convertir les cotes en probabilités et ramener chaque coût à la même date. |
+| 3 | Atelier avec deux produits et deux postes de capacité limitée. Optimiser la production avec et sans une nouvelle machine, puis comparer le surplus au coût financé. | Utilise un atelier d’assemblage avec plusieurs goulots d’étranglement. Fais recalculer le bénéfice net et vérifier le nombre entier de semaines nécessaires pour couvrir le prêt. |
+| 4 | Tâches de montage avec dépendances et deux aléas indépendants. Calculer les durées minimales et comparer des coûts moyens avec et sans protection. | Prépare le montage d’une exposition. Fais reconstruire le chemin critique pour chaque scénario et tenir compte du délai gratuit avant de calculer les frais. |
+| 5 | Bulletins classés et critère de satisfaction fixé. Comparer des modes de scrutin, puis calculer une probabilité et une probabilité conditionnelle. | Donne des profils de vote et une règle de satisfaction fondée sur les rangs. Fais expliciter le résultat de chaque scrutin et changer le dénominateur pour le calcul conditionnel. |
+| 6 | Salle irrégulière et deux types de tables. Déterminer l’aire utile, puis maximiser les places sous contraintes d’espace, de coût et de disponibilité. | Dessine le plan d’une salle de repas. Fais retrancher les surfaces non utilisables, tester des nombres entiers de tables et vérifier la demande prévue. |
+| 7 | Réseau à relier à coût minimal et deux modes de paiement. Déterminer les longueurs manquantes, relier tous les sommets et comparer les valeurs actuelles. | Propose un réseau de conduites avec deux distances à calculer par la loi des cosinus. Fais justifier chaque arête de l’arbre et actualiser les versements au même moment. |
+| 8 | Choisir un projet par vote pondéré, dimensionner la citerne retenue et calculer le premier terme où le fonds couvre le coût. | Donne un vote sur un équipement collectif. Fais calculer la contenance et l’aire totale, éliminer un modèle qui ne franchit pas l’accès et arrondir le délai selon la période de capitalisation. |
+| 9 | Deux emplois, des pourboires observés et un objectif d’épargne. Optimiser un horaire sous contraintes, puis projeter les gains jusqu’à l’échéance. | Prépare un tableau de fréquences de primes horaires et deux horaires combinables. Fais pondérer les gains, contrôler toutes les limites de travail et séparer le revenu du montant futur. |
+| 10 | Graphe de sentiers et citerne cylindrique. Trouver une boucle de longueur minimale couvrant chaque sentier et déterminer si le volume d’eau suffit. | Cartographie des allées d’un parc. Fais repérer les sommets impairs, comparer les chemins à répéter et calculer le volume déposé sur chaque arête une seule fois. |
+
+### TS, situations-problèmes de compétence 1
+
+[Énoncés et corrigés du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/ts5-situations-problemes-c1).
+
+| Tâche | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Fragment circulaire avec deux trous voisins et catalogue de pièces. Déduire le cercle de perçage, l’angle au centre et le nombre de trous pour identifier le modèle. | Donne la corde, la flèche et un écart radial pour une pièce circulaire. Fais distinguer rayon de perçage et rayon extérieur, puis vérifier que le nombre de trous est entier. |
+| 2 | Signal périodique et convertisseur à pas entiers. Vérifier un seuil d’alarme et trouver le réglage entier le plus sensible compatible avec la marge exigée. | Trace une tension sinusoïdale et donne la table de conversion d’un capteur fictif. Fais séparer maximum normal, marge et seuil sur la valeur entière. |
+| 3 | Plan d’entrepôt, déplacements et repère local orienté. Trouver la borne accessible qui satisfait les contraintes de trajet et de distance. | Donne trois déplacements orientés et une cible en coordonnées locales. Fais composer les vecteurs, transformer le repère et vérifier que le segment évite toute zone exclue. |
+| 4 | Ellipse définie par ses foyers et une ficelle, sous un plafond incliné. Déterminer le plus grand modèle qui s’insère. | Propose trois panneaux elliptiques sous une poutre oblique. Fais établir les demi-axes à partir des foyers et tester l’intersection sur le contour entier. |
+| 5 | Relevés de vent et prix d’une gamme de mâts. Construire un modèle logarithmique pour la vitesse et exponentiel pour le prix, puis comparer les options admissibles. | Donne des relevés à deux hauteurs et un catalogue à rapport de prix constant. Fais vérifier le premier entier admissible et comparer son prix sur mesure au modèle standard. |
+| 6 | Thermistance, diviseur de tension et convertisseur. Composer les modèles, retrouver la température de déclenchement et sélectionner un seuil entier. | Prépare les relevés d’un capteur abstrait. Fais suivre le sens de variation de la chaîne, distinguer la borne ouverte du pas de conversion et vérifier deux codes voisins. |
+| 7 | Deux contours à découper, temps d’usinage et contraintes de production. Déterminer le plan hebdomadaire de profit maximal. | Trace un secteur annulaire et une pièce ajourée. Fais convertir les longueurs réellement découpées en temps, établir les contraintes et comparer les solutions entières admissibles. |
+| 8 | Bras articulé et panneau translatable par crans. Vérifier que tout le panneau est accessible et trouver le déplacement minimal de la table. | Donne un domaine de portée annulaire issu de deux segments et d’angles limites. Fais chercher les distances extrêmes sur le panneau et comparer deux crans voisins. |
+| 9 | Conserver le volume d’un flacon en modifiant sa forme. Respecter les contraintes de diamètre, hauteur et aire d’étiquette avec des dimensions discrètes. | Convertis un contenant prismatique en cylindre. Fais exprimer la hauteur en fonction du rayon, croiser les intervalles admissibles et vérifier le diamètre entier retenu. |
+| 10 | Élévation solaire périodique et profil de rangées inclinées. Relier durée d’ombrage et espacement, puis déterminer l’entraxe minimal. | Donne des relevés saisonniers et un profil de modules. Fais relier l’ombre à la tangente, déduire l’espace réellement libre et arrondir l’écart dans le sens qui préserve la contrainte. |
+
+### SN, situations-problèmes de compétence 1
+
+[Énoncés et corrigés du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/sn5-situations-problemes-c1).
+
+| Tâche | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1 | Deux stations donnent un écart de temps d’arrivée. Modéliser une différence de distances, croiser le lieu obtenu avec la route et vérifier une zone d’exclusion. | Propose deux balises acoustiques et un trajet rectiligne. Fais convertir le temps en distance, choisir la branche compatible avec le premier signal et contrôler la distance au point à éviter. |
+| 2 | Données orbitales et coupe géométrique. Estimer l’altitude d’une orbite géostationnaire et vérifier les angles d’élévation de plusieurs stations. | Donne des couples rayon-période et une durée cible. Fais distinguer rayon orbital et altitude, puis calculer un angle de visée mesuré depuis l’horizon local. |
+| 3 | Tableau de concentrations et règle de décroissance après un changement. Ajuster un modèle par morceaux et vérifier une plage de valeurs pendant un intervalle. | Utilise la concentration d’un colorant dans un réservoir. Fais trouver le régime d’approche vers un plafond, raccorder le régime de décroissance et vérifier les bornes avec la monotonie. |
+| 4 | Élévation solaire et coupe d’un mur. Modéliser la hauteur du Soleil, traduire les contraintes d’ombre et vérifier leur compatibilité. | Donne un auvent fictif et deux périodes d’usage. Fais tester la date la plus contraignante, croiser les bornes de profondeur et chiffrer un ajustement si elles sont incompatibles. |
+| 5 | Plan de chargement et contraintes de place, masse et équilibre. Maximiser les recettes avec des variables entières. | Donne deux formats de colis sur les côtés d’une plateforme. Fais traduire une contrainte de moment signé par deux inégalités et justifier l’optimalité parmi les couples entiers. |
+| 6 | Résultats d’essais de résistance et clauses d’un contrat. Modéliser le durcissement, obtenir les dates de franchissement et comparer coût d’accélération et pénalité. | Donne des mesures de durcissement et des modalités fictives. Fais vérifier la qualité du modèle, inverser la règle aux deux seuils et compter les jours entamés. |
+| 7 | Mesures de longueur vibrante et de fréquence, gamme à rapport constant. Déterminer le nombre de frettes permis et vérifier la disponibilité d’une note. | Donne une corde et une longueur de touche fictives. Fais distinguer longueur vibrante et distance au sillet et vérifier le dernier rang entier possible. |
+| 8 | Relation entre fréquence et température absolue et seuil d’audition. Déterminer l’intervalle de températures compatibles avec l’accord. | Donne deux instruments fictifs, une règle de variation et un rapport maximal. Fais examiner le désaccord dans les deux sens et convertir en degrés Celsius à la fin. |
+| 9 | Trajectoire parabolique et orbite circulaire. Déterminer les intersections puis transformer les angles en dates. | Propose une parabole dont le foyer est connu et une orbite idéalisée. Fais vérifier les points dans les deux équations et tenir compte du sens de parcours pour convertir les angles en jours. |
+| 10 | Coupe géométrique avec deux axes, bandes de largeur donnée, zone protégée et angle minimal. Vérifier la configuration et déterminer la rotation minimale admissible. | Sur un plan abstrait, trace deux bandes autour de droites passant par le même point et une zone circulaire à éviter. Fais ajouter la demi-largeur à la marge, puis contrôler à la fois la distance et l’angle après rotation. |
+
 ## 5e secondaire, activités de la trousse du 25 mai 2020
 
 [Trousse publique hébergée par l'école secondaire des Sentiers](https://sentiers.cssps.gouv.qc.ca/fileadmin/user_upload/Sites_ecoles/Sentiers/Trousses_p%C3%A9dagogiques/Trousse-5e-sec-2020-05-25.pdf),
@@ -435,6 +715,168 @@ un solutionnaire. Aucun point n'est indiqué.
 | TS et SN, 2, p. 6 | Un second schéma du même système change la direction de deux forces. Recalculer leurs normes et comparer les deux configurations. | Pour la même enseigne, déplace les points de fixation et fournis les nouveaux angles. Fais comparer les tensions et expliquer la variation avec les composantes. |
 | CST, 1, p. 8 | Tableau de tâches, durées et préalables. Identifier les chemins critiques d'un projet d'organisation. | Donne un réseau de tâches de montage d'une exposition avec deux branches de même durée maximale. Fais justifier les deux chemins suivis et les dépendances. |
 | CST, 2, p. 8 | Calculer la durée minimale du projet dans l'unité du tableau. | Fais calculer la date de fin au plus tôt pour un projet dont des opérations peuvent se dérouler en parallèle. Vérifie que seules les durées de la chaîne déterminante s'additionnent. |
+
+## 1re secondaire, modèle d’examen de MathCanada
+
+Examen blanc de 75 minutes, sur 40 points, sans calculatrice. Le corrigé
+est accessible sur la même page. Les points sont donnés par question.
+Lien vérifié le 10 décembre 2026. [Modèle d’examen](https://mathcanada.com/exercices/secondaire-1-modele-examen)
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1 | 6 | Trois calculs courts sur les entiers. Addition de signes contraires, produit de deux négatifs et quotient de signes contraires. | Prépare trois calculs analogues avec d’autres entiers. Fais justifier le signe de chaque résultat avant de comparer les valeurs. |
+| 2 | 6 | Additionner deux fractions de dénominateurs différents, puis multiplier deux autres fractions et réduire. | Donne des dénominateurs dont l’un est multiple de l’autre pour la somme. Choisis des facteurs simplifiables pour le produit. Fais verbaliser les règles propres à chaque opération. |
+| 3 | 6 | Calculer un pourcentage d’un nombre, puis trouver un prix après une augmentation. | Choisis une quantité mesurée en unités et un prix fictif. Fais distinguer la variation du montant après variation. |
+| 4 | 6 | Résoudre une équation linéaire avec produit et constante, puis vérifier par substitution. | Choisis une équation qui donne une solution entière négative. Demande la vérification dans l’égalité de départ. |
+| 5 | 6 | Dimensions d’un rectangle. Donner le périmètre et l’aire. | Propose les dimensions d’un panneau. Fais calculer la longueur d’une bordure et la surface à peindre, avec les unités appropriées. |
+| 6 | 6 | Consommation et distance à taux constant. Calculer une nouvelle consommation pour une distance plus grande. | Donne la quantité de papier consommée pour un tirage et un nouveau nombre d’exemplaires. Fais expliquer le facteur multiplicatif commun. |
+| 7 | 4 | Quatre résultats, dont deux identiques. Déterminer le mode et la moyenne. | Prépare quatre durées dont la valeur modale diffère de la moyenne. Fais décrire ce que mesure chaque résultat. |
+
+## 1re secondaire, équations et suites dans la trousse du 1er juin 2020
+
+Dix exercices, p. 4 à 6, avec corrigé à partir de la p. 7. Le document
+ne donne pas de points par exercice. Les items d’un même numéro
+pratiquent la même démarche. Lien vérifié le 10 décembre 2026. [Trousse du CSS des Patriotes](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/1re-secondaire-2020-06-01.pdf)
+
+| Question | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1, p. 4 | Associer cinq équations à des solutions proposées. Coefficients et constantes entiers ou fractionnaires. | Donne des équations de formes variées, dont une avec parenthèses. Fais résoudre ou substituer et vérifier l’association. |
+| 2, p. 4 | Retrouver quatre nombres à partir de chaînes d’opérations décrites en mots, dont une division répétée. | Donne un programme de calcul par cas. Fais remonter les étapes en ordre inverse et vérifier avec le programme initial. |
+| 3, p. 4 | Résoudre deux équations pour obtenir deux valeurs, puis évaluer six expressions qui les combinent. | Donne une solution négative et une décimale. Demande des expressions qui distinguent soustraction d’un négatif, produit et division. |
+| 4, p. 4 | Évaluer quatre expressions pour une valeur fixée, dont une avec carré et une avec division. | Choisis une valeur négative et fais écrire les parenthèses à la substitution avant d’appliquer la priorité des opérations. |
+| 5, p. 5 | Compléter une table pour cinq règles. Le terme de rang un est fourni pour chacune. | Donne une règle croissante, une décroissante et une constante parmi cinq règles. Fais indiquer la substitution utilisée pour une case. |
+| 6, p. 5 | Déterminer les cinq premiers termes de quatre suites à partir de leurs règles. | Choisis quatre règles qui donnent des valeurs positives et négatives. Précise que la numérotation commence au rang un. |
+| 7, p. 5 | Apparier quatre suites et quatre règles dont les écarts successifs diffèrent. | Prépare des suites avec pas croissants ou décroissants. Vérifie le premier terme et l’écart avant de confirmer l’association. |
+| 8, p. 5 | Apparier quatre règles et suites de même pas à partir des termes initiaux. | Garde un même coefficient du rang et varie les constantes. Fais calculer un terme test parce que le pas seul ne distingue pas les suites. |
+| 9, p. 6 | Trouver cinq rangs à partir des termes d’une même suite et de sa règle. | Donne une règle affine et cinq termes qui donnent des rangs entiers. Fais vérifier le rang par substitution. |
+| 10, p. 6 | Associer cinq termes isolés à cinq règles en testant leur appartenance. | Construis une liste à appariement unique. Fais rejeter une solution non entière ou non positive pour le rang. |
+
+## 2e secondaire, examens blancs de MathCanada
+
+Sources vérifiées le 10 décembre 2026. La correction se déplie sous
+chaque sujet. Les points sont donnés par question entière.
+
+### Modèle d’examen sur 50 points
+
+Durée suggérée de 75 minutes. La consigne demande de conserver $\pi$
+dans les résultats qui le nécessitent. [Modèle d’examen](https://mathcanada.com/exercices/secondaire-2-modele-examen)
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1 | 8 | Réduire une expression combinant un produit avec parenthèse et des termes semblables. | Choisis un facteur négatif devant une somme. Fais contrôler les signes distribués et regrouper les constantes à part. |
+| 2 | 8 | Résoudre une équation où un facteur multiplie une différence, puis vérifier. | Choisis une équation à solution décimale. Demande de vérifier par substitution ou de comparer deux méthodes de résolution. |
+| 3 | 8 | Calculer la circonférence et l’aire d’un disque à partir de son rayon. | Dessine une plaque circulaire. Demande la longueur de son bord et la surface à recouvrir. Vérifie les unités et l’emploi de $\pi$. |
+| 4 | 8 | Convertir la distance sur une carte en kilomètres à partir d’une échelle exprimée en centimètres. | Donne un segment sur un croquis de randonnée et une échelle numérique. Fais poser la proportion avant de convertir la distance obtenue. |
+| 5 | 6 | Évaluer deux puissances entières, dont une puissance de dix. | Donne une puissance de dix et une de base impaire. Fais expliquer le rôle de l’exposant avec un produit répété. |
+| 6 | 8 | Calculer un rabais en dollars, puis le prix réduit. | Donne le prix d’un livre avant remise et le pourcentage de réduction. Fais contrôler que le prix final est inférieur au prix initial. |
+| 7 | 4 | Calculer la moyenne de quatre valeurs brutes. | Choisis des durées dont la moyenne n’est pas une valeur observée. Fais expliquer pourquoi elle reste entre le minimum et le maximum. |
+
+### Examen de l’étape 1 sur 40 points
+
+Durée suggérée de 60 minutes. Arithmétique, rapports et
+proportionnalité. [Exemple d’examen de l’étape 1](https://mathcanada.com/exercices/secondaire-2-examen-etape-1)
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1 | 6 | Calculer un pourcentage d’une quantité, sans contexte. | Donne un taux décomposable en deux taux usuels. Fais comparer le calcul mental et la multiplication par le décimal correspondant. |
+| 2 | 4 | Former le rapport de deux effectifs et le simplifier. | Donne deux catégories dans un inventaire. Fais respecter l’ordre demandé et diviser les deux termes par un même facteur. |
+| 3 | 8 | Déduire un coût pour une autre masse à partir d’un prix connu et d’un taux constant. | Propose un prix au mètre pour un achat de tissu à déduire. Fais calculer le prix unitaire avant le prix total. |
+| 4 | 8 | À partir du prix initial et de la réduction en pourcentage, calculer le rabais et le prix payé. | Prépare une étiquette fictive et deux cases de réponse, avec unités. Fais vérifier que la somme du prix payé et du rabais redonne le prix initial. |
+| 5 | 8 | Calculer une vitesse moyenne à partir d’une durée et d’une distance, puis extrapoler à vitesse constante. | Modélise le déplacement régulier d’un véhicule fictif sur un parcours. Fais distinguer l’unité de la vitesse de celle de la distance. |
+| 6 | 6 | Comparer deux rapports en montrant les produits croisés. | Donne deux mélanges avec des quantités proportionnelles ou très proches. Fais comparer exactement les produits plutôt que les décimales arrondies. |
+
+## 2e secondaire, dominos algébriques dans la trousse du 1er juin 2020
+
+Douze dominos, dont une carte de fin sans question. Les onze fiches
+suivent l’ordre de la chaîne corrigée. Voir p. 30 à 32. La trousse
+ne donne pas de barème. Lien vérifié le 10 décembre 2026. [Trousse du CSS des Patriotes](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/2e-secondaire-2020-06-01.pdf)
+
+| Question | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1, départ | Traduire et résoudre une somme de deux multiples du même nombre, chacun modifié par une constante. | Écris deux groupes dont les coefficients s’additionnent et dont les constantes ont des signes opposés. Fais délimiter chaque groupe avant de réduire. |
+| 2 | Égaler le multiple d’une somme à une constante. | Choisis un facteur extérieur et une somme contenant l’inconnue. Fais distinguer le multiple d’une somme de l’addition après multiplication. |
+| 3 | Égaler le produit d’une constante et d’une différence à une autre constante. | Donne un contexte avec plusieurs lots identiques contenant chacun une quantité diminuée. Vérifie que la diminution est à l’intérieur du produit. |
+| 4 | Prendre une fraction d’une différence entre une constante et l’inconnue pour obtenir un résultat négatif. | Choisis un écart signé à partager en parts égales. Fais conserver l’ordre dans la soustraction. |
+| 5 | Soustraire d’un multiple de l’inconnue une expression formée d’un produit avec un négatif et d’une somme. | Demande de retirer un résultat de calcul entre parenthèses. Fais simplifier les constantes avant de soustraire. |
+| 6 | Diviser une somme comprenant un multiple de l’inconnue par une différence de constantes. | Donne un numérateur additif et un dénominateur qui exige un calcul. Fais vérifier l’étendue de la division. |
+| 7 | Égaler le double d’une différence à une constante, avec résultat décimal. | Choisis une constante impaire et une différence comprenant l’inconnue. Fais vérifier la solution par substitution. |
+| 8 | Égaler un multiple d’une somme à l’inconnue augmentée d’une constante. | Donne une inconnue des deux côtés et une solution négative. Fais revoir l’étape où les termes en $x$ sont regroupés. |
+| 9 | Égaler un produit de fractions à une fraction d’une puissance. | Donne une puissance entière du côté constant et une fraction de l’inconnue dans le produit. Fais distinguer l’exposant du multiplicateur. |
+| 10 | Relier, dans une équation, un multiple d’une différence avec un carré à une expression linéaire. | Utilise un carré connu, puis place l’inconnue des deux côtés. Fais calculer le carré et traiter le signe devant l’inconnue. |
+| 11 | Retrouver une des trois valeurs à partir de la moyenne et des deux autres valeurs. | Donne la moyenne de trois durées et deux mesures. Fais reconstituer le total avant d’isoler la valeur manquante. |
+
+## 3e secondaire, examen blanc du TuteurScientifique
+
+Source vérifiée le 10 décembre 2026. Examen blanc de 180 minutes,
+corrigé en ligne, sur 100 points. Utilise la partie A pour vérifier des
+réponses finales. Demande une démarche en partie B et une solution
+organisée en partie C. [Examen et corrigé](https://www.letuteurscientifique.ca/exercices/sec3-epreuve-bilan)
+
+### Partie A, réponses courtes
+
+Les 15 items valent 2 points chacun. Le site les regroupe en trois
+exercices. Demande une valeur exacte quand elle est possible.
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| 1a | 2 | Classer cinq nombres réels, dont des radicaux, une fraction et une décimale périodique. | Compose un ensemble avec une racine carrée entière et une racine cubique non entière. Fais simplifier avant de classer. |
+| 1b | 2 | Réunir deux puissances de même base en une seule, puis calculer. Un exposant est négatif. | Choisis une base positive et deux exposants dont la somme est négative. Vérifie la réciproque du résultat de la puissance positive. |
+| 1c | 2 | Multiplier deux nombres en notation scientifique. | Choisis deux coefficients dont le produit dépasse dix. Vérifie l’ajustement conjoint du coefficient et de l’exposant. |
+| 1d | 2 | Calculer une racine cubique d’un entier négatif et encadrer une racine carrée par deux entiers consécutifs. | Choisis l’opposé d’un cube parfait et un nombre entre deux carrés parfaits. Fais expliquer la différence de signe admissible entre les deux racines. |
+| 1e | 2 | Écrire un intervalle semi-ouvert à partir d’une description, puis son complément dans les réels. | Change les bornes et le côté inclus. Vérifie que chaque borne est dans un seul des deux ensembles. |
+| 2a | 2 | Réduire un polynôme à deux variables comportant plusieurs groupes de termes semblables et des constantes. | Compose trois groupes qui diffèrent par un exposant. Fais regrouper par partie littérale complète. |
+| 2b | 2 | Développer et réduire le produit de deux binômes. | Donne deux binômes avec des constantes de signes opposés. Vérifie que chaque terme du premier est distribué aux deux termes du second. |
+| 2c | 2 | Diviser un binôme par un monôme, puis mettre en évidence le facteur commun du numérateur. Les variables sont non nulles. | Choisis deux termes partageant un facteur numérique et littéral. Fais vérifier la factorisation en redéveloppant. |
+| 2d | 2 | Résoudre une équation du premier degré avec une parenthèse et l’inconnue des deux côtés. | Crée une équation à solution fractionnaire. Fais vérifier l’égalité par substitution. |
+| 2e | 2 | Résoudre une inéquation avec un coefficient négatif et écrire l’intervalle. | Fais isoler la variable en divisant par un nombre négatif. Vérifie le sens du signe et l’inclusion de la borne. |
+| 3a | 2 | Déduire la longueur de l’hypoténuse à partir des deux cathètes d’un triangle rectangle. | Donne le dessin coté d’une équerre surdimensionnée. Fais nommer le côté recherché avant d’employer le théorème de Pythagore. |
+| 3b | 2 | Calculer le volume et l’aire latérale exacts d’un cylindre à partir de son rayon et de sa hauteur. | Donne la hauteur et le rayon d’une boîte de rangement. Fais garder $\pi$ et distinguer les unités carrées et cubes. |
+| 3c | 2 | Déduire un rapport de longueurs de deux aires de figures semblables. | Donne les aires de deux logos semblables. Précise le sens du rapport et fais prendre la racine carrée. |
+| 3d | 2 | Calculer la médiane et l’étendue d’une série brute comprenant des valeurs répétées. | Construis une série d’un nombre impair de mesures. Fais trier les données et conserver les répétitions. |
+| 3e | 2 | Convertir le pourcentage d’une catégorie en angle de secteur. | Fournis la part des visites attribuée à une activité. Fais vérifier le rapport à un tour complet. |
+
+### Parties B et C, réponses développées
+
+Chaque exercice vaut 10 points. La partie B demande quatre démarches
+guidées. La partie C demande trois démarches à structurer sans
+sous-questions. Le corrigé présente la démarche et les résultats.
+
+| Question | Points | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- | --- |
+| B4 | 10 | Deux tarifs, avec ou sans montant fixe. Écrire et qualifier les règles, résoudre le système par comparaison, interpréter et tracer les droites. Modifier un montant fixe et réinterpréter. | Propose deux services d’impression d’affiches. Fais indiquer le domaine des quantités et le meilleur tarif de part et d’autre du point d’intersection. |
+| B5 | 10 | Quantité initiale et diminution constante illustrées par un graphique. Trouver la règle, les paramètres, le zéro, le domaine, l’image, le signe, la variation et les extrema. Inverser la relation et vérifier si la réciproque est une fonction. | Modélise la longueur restante d’un rouleau utilisé à rythme constant. Fais limiter le domaine à la situation et échanger les unités dans la réciproque. |
+| B6 | 10 | Volume fixe et débit variable. Écrire la variation inverse, compléter une table, inverser le calcul, étudier l’effet d’un doublement et les propriétés sur les valeurs positives. Égaler deux durées. | Compare les temps de transfert de deux lots à cadence constante. Vérifie le produit invariant et l’absence de valeur à cadence nulle. |
+| B7 | 10 | Cylindre et modèle agrandi. Calculer volume, aire latérale et rapport, puis vérifier les valeurs obtenues par similitude. Utiliser le théorème de Pythagore dans une coupe pour trouver un dépassement. | Donne deux tubes d’emballage semblables et une tige sur la diagonale d’une coupe axiale. Fais repérer le diamètre et distinguer les facteurs $k$, $k^2$ et $k^3$. |
+| C8 | 10 | Dimensions et prix surfacique d’un toit symétrique. Décomposer la section d’un prisme, calculer le volume utile, puis déterminer le coût pour couvrir les deux versants. | Dimensionne un pavillon fictif à toit incliné. Donne un volume cible et un prix par mètre carré. Vérifie que la pente fournit la longueur du versant et que les façades sont exclues du coût. |
+| C9 | 10 | Déterminer le nombre de menus par dénombrement, de duos sans ordre et de gains à partir d’une roue. Estimer le nombre d’un type de gain sur plusieurs tours. | Prépare une journée culturelle qui combine des choix de séances, une paire de bénévoles et un disque à secteurs inégaux. Vérifie quand l’ordre compte et distingue fréquence attendue et résultat certain. |
+| C10 | 10 | Tirage proportionnel par niveau et histogramme. Identifier l’échantillonnage, la classe modale, une proportion, la position médiane et la moyenne estimée. Juger un recrutement sur un réseau social. | Construis un sondage sur la durée des trajets, avec classes et effectifs fictifs. Fais cumuler les effectifs pour repérer la médiane, pondérer les milieux pour la moyenne et expliquer le biais du recrutement proposé. |
+
+## 3e secondaire, lecture de graphiques dans la trousse du 25 mai 2020
+
+Deux séries corrigées, p. 21 à 23 du PDF. Les 18 items portent sur les
+propriétés des fonctions. Aucune pondération par item n’est indiquée.
+Utilise un graphique original par série et demande les unités. [Trousse du CSS des Patriotes](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/3e-secondaire-2020-05-25-bonifi%C3%A9e.pdf)
+
+| Question | Données et opération | Gabarit original et point de vigilance |
+| --- | --- | --- |
+| 1.1 | Courbe périodique de hauteur. Lire la durée d’un cycle. | Modélise la position d’une nacelle et mesure l’écart entre deux sommets consécutifs. |
+| 1.2 | Lire la hauteur initiale de la même courbe. | Fais interpréter l’ordonnée au début du relevé dans les unités du graphique. |
+| 1.3 | Établir l’écart entre les deux hauteurs extrêmes. | Fais calculer l’étendue verticale, puis comparer avec la moitié de cet écart. |
+| 1.4 | Lire la hauteur maximale. | Demande la valeur verticale et fais distinguer le moment où elle est atteinte. |
+| 1.5 | Lire la hauteur minimale. | Donne une courbe dont le minimum est au-dessus du repère zéro. Vérifie la lecture des graduations. |
+| 1.6 | Relever tous les intervalles de croissance. | Fais parcourir de gauche à droite un tracé montrant plusieurs montées, dont une au bord du domaine. |
+| 1.7 | Relever tous les intervalles de décroissance. | Fais décrire l’évolution sur les composantes où la hauteur baisse et relever les bornes en temps. |
+| 1.8 | Chercher si la hauteur reste constante. | Donne une oscillation sans palier. Fais distinguer un sommet instantané d’une immobilité sur un intervalle. |
+| 2.1 | Graphique d’un solde variable. Lire la durée totale du relevé. | Utilise une courbe de bilan d’eau qui commence à un temps non nul. Fais lire l’écart entre les bornes. |
+| 2.2 | Lire le solde initial. | Fais repérer la première ordonnée, même si la courbe atteint ensuite des valeurs supérieures. |
+| 2.3 | Calculer l’écart monétaire entre les extrema. | Donne un bilan qui franchit zéro. Vérifie la soustraction d’un minimum négatif. |
+| 2.4 | Lire le solde maximal. | Prépare un maximum qui apparaît en deux endroits. Demande la valeur et fais distinguer les deux temps correspondants. |
+| 2.5 | Lire le solde minimal. | Donne un creux entre deux graduations. Fais indiquer le signe et le degré de précision de la lecture. |
+| 2.6 | Donner la durée cumulée sans variation du solde. | Construis deux paliers brefs. Fais additionner leurs durées. |
+| 2.7 | Donner les intervalles où le solde est strictement positif. | Fais repérer les portions au-dessus de l’axe horizontal et exclure les zéros de la réponse. |
+| 2.8 | Donner l’intervalle où le solde est strictement négatif. | Construis un creux de part et d’autre d’un minimum. Fais relever les deux intersections qui bornent le creux. |
+| 2.9 | Donner les intervalles de croissance du solde. | Fais repérer une montée qui commence sous zéro. Vérifie que croissance et signe sont traités séparément. |
+| 2.10 | Donner les intervalles de décroissance du solde. | Prépare deux descentes séparées par un palier. Fais relever les deux intervalles au lieu de tout fusionner. |
 
 ## 1re à 3e secondaire, exemples de révision
 

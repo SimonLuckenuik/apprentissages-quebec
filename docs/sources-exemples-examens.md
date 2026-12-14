@@ -144,6 +144,56 @@ sur le Web. L'impression à partir de la plateforme passe par un compte.
 | [En route vers la réussite, cahiers des compétences 1 et 2](https://histoire.recitus.qc.ca/periode/explorer/activites-et-revision/chapitre/en-route-vers-reussite/activites) | RÉCITUS | Sans date confirmée | É | Trois cahiers récupérés en PDF. Caractériser le mouvement syndical. Interpréter les mouvements migratoires ou la Grande Dépression. La banque contient d'autres cahiers par période. |
 | [Trousse de 4e secondaire, semaine du 25 mai](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/4e-secondaire-2020-05-25-bonifi%C3%A9e.pdf) | Centre de services scolaire des Patriotes | 2020 | É | Exercices sur les types et formes de phrases en français et sur les temps du passé en anglais, langue seconde. Les exercices visés figurent dans le PDF. |
 
+### 2.7 Exercices complémentaires de la trousse du 1er juin 2020
+
+Lien vérifié le 10 décembre 2026. La [trousse publique bonifiée de 4e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/4e-secondaire-2020-06-01-bonifi%C3%A9e.pdf)
+du Centre de services scolaire des Patriotes est conservée dans
+`documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
+
+| Sélection du document | Contenu | Fiches |
+| --- | --- | --- |
+| Ponctuation et temps verbaux, p. 2 à 11 | É. Neuf exercices, dont cinq en anglais avec points par exercice. | [Français et anglais, langue seconde](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-ponctuation-et-temps-verbaux-dans-la-trousse-du-1er-juin-2020) |
+| SN et CST, p. 12 à 27 | É, C. Quatre exercices sur les fonctions partie entière et seize problèmes de géométrie analytique. | [Mathématique CST et SN](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-révision-cst-et-sn-dans-la-trousse-du-1er-juin-2020) |
+| ST et STE, p. 28 à 30 | É, C. Onze exercices sélectionnés sur la classification périodique, les ions et la notation de Lewis. | [Science et technologie](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#4e-secondaire-tableau-périodique-dans-la-trousse-du-1er-juin-2020) |
+
+### 2.8 Examens SN et cahier de synthèse en histoire
+
+Les [48 fiches des examens SN4](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-examens-sn4-daide-en-maths)
+et les [22 fiches du cahier d’histoire](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-cahier-de-synthèse-de-1840-à-1896)
+suivent l’ordre des questions et des tâches.
+
+Liens et PDF vérifiés le 10 décembre 2026. Les neuf PDF, corrigés et
+document de référence compris, sont conservés dans
+`documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
+
+| Source | Organisme | Édition | Contenu |
+| --- | --- | --- | --- |
+| [Pratique SN4 2023](https://drive.google.com/file/d/13dzu7FTZ4R0Kagc0xnh2aNz4i-k_I9qy/view) et [solutionnaire](https://drive.google.com/file/d/1PIx5pDfFavorCFh8u-JFtFET9fEv52FN/view) | Aide en maths, Anthony Hart Dionne | 2023 | É, C. Sujet de 19 p., 16 questions. Le solutionnaire donne les réponses sur une page. |
+| [Pratique SN4 2024](https://drive.google.com/file/d/1PJ8TnoYA-Q0oj_rvFj15vOTgrwRj_Tx6/view) et [corrigé détaillé](https://drive.google.com/file/d/1c2urqqyPWFHiESfn2gSHCQEb_UA9ighw/view) | Aide en maths, Anthony Hart Dionne | 2024 | É, C. Sujet de 19 p., 16 questions. Corrigé annoté. |
+| [Pratique SN4 2025](https://drive.google.com/file/d/1Q97ELK9-lFkdCIchXi3yXiIVE7N8uyfK/view), [solutionnaire](https://drive.google.com/file/d/1MVVntQVg916AubzSdZEPfMPeRSLeU3t4/view) et [corrigé détaillé](https://drive.google.com/file/d/1B3MSPNU1ZiAWNMOTpj42ewvD0lWZxvA2/view) | Aide en maths, Anthony Hart Dionne | 2025 | É, C. Sujet de 21 p., 16 questions. Le corrigé détaillé est numérisé. La clé d’une page est extractible. |
+| [Révision de la période 1840 à 1896](https://documents.recitus.qc.ca/2e-cycle/dossier/revision-1840-1896) et [cahier de l’élève](https://docs.google.com/document/d/1paLwTRdFCIxKiZkLn5t2Iy5AIcjjpfDp0bsxzXOVk8c/export?format=pdf) | RÉCIT univers social | Sans date indiquée | É. Cahier de 23 p. sur la formation du régime fédéral canadien, avec six volets et opérations intellectuelles. |
+
+En ST, le [dossier de révision des trois univers](https://pasyoscience.com/st-e/revision-ste/)
+donne accès à une [synthèse de 51 pages](https://pasyoscience.com/wp-content/uploads/2015/05/RevisionSTtroisUnivers.pdf)
+et à des explications vidéo. Utiliser ce document comme aide-mémoire.
+
+### 2.9 Examen blanc, logarithmes et cahiers de synthèse en histoire
+
+Les fiches couvrent [l’examen blanc SN et les logarithmes en TS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-deuxième-examen-blanc-sn-et-logarithmes-en-ts)
+ainsi que les [trois cahiers de synthèse en histoire](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-cahiers-de-synthèse-de-1896-à-nos-jours).
+
+Liens vérifiés le 11 décembre 2026. Les exercices de mathématique se
+consultent en ligne. Les trois cahiers d’histoire sont conservés dans
+`documents-officiels/pdf/sources-exemples-examens/4e-secondaire/`.
+
+| Source | Organisme | Discipline | Contenu |
+| --- | --- | --- | --- |
+| [Deuxième examen blanc SN4](https://www.letuteurscientifique.ca/exercices/sn4-examen-ministeriel-2) | LeTuteurScientifique | Mathématique SN | É, C. 16 questions corrigées, soit six à choix multiple, quatre à réponse courte et six situations d’application. |
+| [Logarithmes et changement de base, TS4](https://www.letuteurscientifique.ca/exercices/ts4-calculs-log-exp) | LeTuteurScientifique | Mathématique TS | É, C. Dix exercices corrigés sur les propriétés et le domaine des logarithmes, les estimations et le changement de base. |
+| [Révision de la période 1896 à 1945](https://documents.recitus.qc.ca/2e-cycle/dossier/revision-1896-1945) et [cahier de 25 p.](https://docs.google.com/document/d/1nSnpOQ0aABaYogE0zxqFRV_wgBH4UtLwcM9q0zrj-mA/export?format=pdf) | RÉCIT univers social | Histoire du Québec et du Canada | É. Six volets sur la politique canadienne, l’immigration, la vie économique, les changements sociaux, la Grande Dépression et la Seconde Guerre mondiale. |
+| [Révision de la période 1945 à 1980](https://documents.recitus.qc.ca/dossiers/dossier/revision-1945-1980) et [cahier de 22 p.](https://docs.google.com/document/d/1l6U0hjk0yqVEmEkSB0C0hTaiHlcL0R_EKzoNPNwd-Y0/export?format=pdf) | RÉCIT univers social | Histoire du Québec et du Canada | É. Six volets sur la population, la période duplessiste, la Révolution tranquille, le néonationalisme, la culture et les mouvements sociaux. |
+| [Révision de 1980 à nos jours](https://documents.recitus.qc.ca/2e-cycle/dossier/revision-1980-a-nos-jours) et [cahier de 15 p.](https://docs.google.com/document/d/1SvSu53CEplMGe9olh8gHGgVuzM0PB6oSQ1LX8oWOKTA/export?format=pdf) | RÉCIT univers social | Histoire du Québec et du Canada | É. Quatre volets sur le statut politique du Québec, sa place dans le monde, sa population et sa culture, ainsi que les revendications sociales. |
+
 ## 3. Collégial, Sciences de la nature
 
 Les sources comprennent l'ancien devis 200.B0 et des cours rattachés au
@@ -203,12 +253,14 @@ Inventaire à la section 3.6.2.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
-| [Physique NYA de Simon Vézina : notes, exercices, révisions et solutions](https://physique.cmaisonneuve.qc.ca/svezina/nya/nya.html) | Collège de Maisonneuve | à jour | É, C | Mécanique, en français. Très complet. |
-| [Physique NYB de Simon Vézina](https://physique.cmaisonneuve.qc.ca/svezina/nyb/nyb.html) | Collège de Maisonneuve | à jour | É, C | Électricité et magnétisme, en français. |
+| [Physique NYA de Simon Vézina, exercices et révisions](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/exercice_nya.html) | Collège de Maisonneuve | Plusieurs années | É, C | Mécanique, en français. Lien vérifié le 13 décembre 2026. |
+| [Physique NYB de Simon Vézina, exercices et révisions](https://physique.cmaisonneuve.qc.ca/svezina/nyb/exercice_nyb/exercice_nyb.html) | Collège de Maisonneuve | Plusieurs années | É, C | Électricité et magnétisme, en français. Lien vérifié le 13 décembre 2026. |
 | [CourseGen, banque de questions de physique](https://github.com/JoMeloche/cours_cegep_physique/tree/main/questions) | Dépôt d'un enseignant de cégep | 2026 | É, C | En français. Environ 3 500 fichiers de questions pour 203-SN1-RE, 203-SN2-RE et 203-SN3-RE, avec gabarits d'examens et solutions générées. Licence MIT. Dépôt créé en novembre 2026 : vérifie l'exactitude de chaque question avant usage. Lien vérifié le 6 décembre 2026. |
 | [Mécanique : examens et solutions](https://www.physique.merici.ca/mecanique/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions des exercices de chaque chapitre. La meilleure source trouvée pour la forme des examens de physique au cégep en français. Inventaire des 15 examens à la section 3.6.1. Lien vérifié le 7 décembre 2026. |
 | [Électricité et magnétisme : examens et solutions](https://www.physique.merici.ca/electricite/) | Collège Mérici | 2022 à 2026 | É, C | En français. Trois examens par année et solutions de chaque chapitre. Inventaire des 15 examens à la section 3.6.1. Lien vérifié le 7 décembre 2026. |
 | [Synthèse de révision NYA, profil sciences pures](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Synthese_NYA_Revision_Pure.pdf) | Collège de Maisonneuve | Sans date confirmée | L | Tableau de stratégies de résolution et de formules, en français. |
+| [NYA, chapitre 5, fluides](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Chapitre_5_Problemes_preparatoires.pdf) et [corrigé sur la pression](https://physique.cmaisonneuve.qc.ca/svezina/nya/exercice_nya/Chapitre_5_Variation_de_pression_dans_un_ascenseur.pdf) | Simon Vézina, Collège de Maisonneuve | Automne 2014 selon l’index | É, C | Trois problèmes. Corrigé sur la pression consulté. Les deux autres corrigés sont référencés dans l’index NYA, mais leurs PDF directs n’ont pas pu être ouverts lors de la vérification du 13 décembre 2026. |
+| [NYB, chapitre 4, champ magnétique](https://physique.cmaisonneuve.qc.ca/svezina/nyb/exercice_nyb/Chapitre_4_Problemes_preparatoires.pdf) et [corrigé](https://physique.cmaisonneuve.qc.ca/svezina/nyb/exercice_nyb/Chapitre_4_Champ_magnetique_dans_un_cone.pdf) | Simon Vézina, Collège de Maisonneuve | Été 2010 selon l’index | É, C | Mouvement hélicoïdal dans une enceinte qui se rétrécit. Liens vérifiés le 13 décembre 2026. |
 | [Devoir NYA, une cloueuse pneumatique](https://physique.cmaisonneuve.qc.ca/svezina/nya/devoir_nya/NYA_Devoir-Chap_3.10-Une_cloueuse_pneumatique.pdf) | Collège de Maisonneuve | récent | É | Exemple de problème en contexte. |
 | [Révision de secondaire 5 pour la physique NYA](https://physique.cmaisonneuve.qc.ca/svezina/nya/note_nya/Physique_NYA-Revision_de_secondaire_5.pdf) | Collège de Maisonneuve | récent | É | Préalables mathématiques. Utile pour le passage du secondaire au cégep. |
 | [Liste d'exercices pour l'examen 2 de NYA](https://physique.cmaisonneuve.qc.ca/btardif/NYA/H20-NYA-ListeExercices-Examen2.pdf) | Collège de Maisonneuve | 2020 | L | Renvoie au manuel. |
@@ -216,9 +268,9 @@ Inventaire à la section 3.6.2.
 | [Plan de cours 203-NYB, automne 2025](https://physique.cegeptr.qc.ca/webnyb/pl_nyb_a25.pdf) | Cégep de Trois-Rivières | 2025 | L | Contenu et forme des évaluations. |
 | [Notes d'électricité et magnétisme](https://physique.merici.ca/electricite/Arnaud-em.pdf) | Collège Mérici | récent | É | Notes de cours avec exercices, en français. |
 
-Le 10 décembre 2026, le site de Simon Vézina refuse la connexion
-sécurisée (certificat expiré). Réessaie plus tard; ne contourne pas
-l'avertissement.
+Le 13 décembre 2026, les deux index, la synthèse et les PDF indiqués pour
+les chapitres retenus ont pu être consultés. Voir les
+[fiches de physique du Collège de Maisonneuve](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-maisonneuve.md).
 
 ### 3.3 Chimie
 
@@ -251,7 +303,13 @@ page du PDF, une variante et un critère de correction.
 | [Examen 202-NYA, hiver 2009](https://departments.johnabbott.qc.ca/wp-content/uploads/2014/10/202-NYA-05-Final-W09.pdf) | Collège John Abbott | 2009 | É, C | Examen et corrigé distinct. Structure de la matière et thermochimie. |
 | [Examen de pratique 202-NYB, automne 2020](https://departments.johnabbott.qc.ca/wp-content/uploads/2021/02/PracticeNYBFinalF2020.pdf) | Collège John Abbott | 2020 | É, C | Deux heures, questions à choix multiples et à réponse construite. |
 | [Chimie 30, questions rendues publiques, août 2016](https://www.alberta.ca/system/files/edu-chimie30-questions-rendues-publiques-2017.pdf) | Alberta Education | 2017 | É, C | En français, 39 p., clé de correction. Examen de diplôme de 12e année : thermochimie, électrochimie, équilibres et acides et bases. Reproduction permise à des fins éducatives et non lucratives, sauf les extraits de tiers. Utile pour 202-SN2-RE, à un niveau un peu plus bas. |
-| [Chimie 30, questions rendues publiques, novembre 2018](https://www.alberta.ca/system/files/ed-diploma-exam-chimie30-questions-rendues-publiques-2019.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-chimie30-exemples-de-questions.pdf) | Alberta Education | 2019 et 2020 | É, C | En français, 40 p. et 93 p., réponses données. Mêmes thèmes et même licence. L'examen de novembre 2018 a des [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md) pour les équilibres et les acides et bases (Q30 à Q44, RN12 à RN16), le 10 décembre 2026. L'examen d'août 2016 (Q32 à Q44, RN12 à RN16) aussi, le même jour. |
+| [Chimie 30, questions rendues publiques, novembre 2018](https://www.alberta.ca/system/files/ed-diploma-exam-chimie30-questions-rendues-publiques-2019.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-chimie30-exemples-de-questions.pdf) | Alberta Education | 2019 et 2020 | É, C | En français, 40 p. et 93 p., réponses données. Les deux documents comprennent une clé. L'examen de novembre 2018 a des [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md) pour les équilibres et les acides et bases (Q30 à Q44, RN12 à RN16), le 10 décembre 2026. L'examen d'août 2016 (Q32 à Q44, RN12 à RN16) aussi, le même jour. |
+
+Le recueil de Chimie 30 de 2020 a été consulté le 13 décembre 2026.
+Les [dix fiches complémentaires de l’unité D](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md#chimie-30-de-lalberta-recueil-dexemples-équilibres-acides-et-bases)
+couvrent des opérations sur les équilibres, les acides et les bases.
+Le recueil réserve l’autorisation de reproduction aux éducateurs de
+l’Alberta et exclut les extraits de tiers.
 
 ### 3.4 Biologie et programme
 
@@ -268,7 +326,13 @@ en intégration et en rédaction de laboratoire.
 | [Introduction à la biologie cellulaire et moléculaire](https://campus-ressources.gouv.qc.ca/pavillonren/item/3538) | Université d’Ottawa | 2023 | L | Manuel libre en français, indexé pour le collégial et l’université. Sert à contextualiser les exercices de biologie cellulaire. |
 | [Régulation du cycle cellulaire](https://www.biointeractive.org/classroom-resources/role-p53-cell-cycle) et [photosynthèse et stress salin](https://www.biointeractive.org/classroom-resources/salt-stress-impacts-photosynthesis-algae) | HHMI BioInteractive | Sans date affichée sur les pages | É | Figures de recherche, questions d’interprétation et guides. En anglais. Adaptation au 0B01 à partir de la tâche et de données fictives. |
 | [Dynamique des populations](https://www.biointeractive.org/classroom-resources/population-dynamics) et [consanguinité et populations insulaires](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | HHMI BioInteractive | Plusieurs années | É | Simulation de croissance et activité d’analyse de figures en anglais. Exercices à associer au 0B02. |
-| [Biologie 30, questions rendues publiques, 2019](https://www.alberta.ca/system/files/ed-diploma-exam-biology-30-released-materials-2019-french.pdf), [2014](https://www.alberta.ca/system/files/edc-biologie30-questions-rendues-publiques-2014-french.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-biologie30-exemples-de-questions-french_0.pdf) | Alberta Education | 2014 à 2019 | É, C | En français, 50, 36 et 101 p., réponses données. Examen de diplôme de 12e année : systèmes nerveux et endocrinien, reproduction, division cellulaire, génétique mendélienne et moléculaire, génétique des populations et écologie. Reproduction permise à des fins éducatives et non lucratives, sauf les extraits de tiers. Seul ensemble complet de questions de biologie en français trouvé; niveau de fin de secondaire, utile pour 101-SN1-RE et 101-SN2-RE. L'examen de novembre 2018 a des [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md) pour la division cellulaire, la génétique et les populations (Q25 à Q48, RN6 à RN12), le 10 décembre 2026. L'examen de 2014 (Q24 à Q48, RN4 à RN12) aussi, le même jour. |
+| [Biologie 30, questions rendues publiques, 2019](https://www.alberta.ca/system/files/ed-diploma-exam-biology-30-released-materials-2019-french.pdf), [2014](https://www.alberta.ca/system/files/edc-biologie30-questions-rendues-publiques-2014-french.pdf) et [exemples de questions](https://www.alberta.ca/system/files/edc-biologie30-exemples-de-questions-french_0.pdf) | Alberta Education | 2014 à 2019 | É, C | En français, 50, 36 et 101 p., réponses données. Examen de diplôme de 12e année : systèmes nerveux et endocrinien, reproduction, division cellulaire, génétique mendélienne et moléculaire, génétique des populations et écologie. Les conditions de reproduction figurent dans chaque document. Seul ensemble complet de questions de biologie en français trouvé; niveau de fin de secondaire, utile pour 101-SN1-RE et 101-SN2-RE. L'examen de novembre 2018 a des [fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md) pour la division cellulaire, la génétique et les populations (Q25 à Q48, RN6 à RN12), le 10 décembre 2026. L'examen de 2014 (Q24 à Q48, RN4 à RN12) aussi, le même jour. |
+
+Le recueil de Biologie 30 porte la mention de droit d’auteur de 2016.
+Il a été consulté le 13 décembre 2026. Les [18 fiches complémentaires des unités C et D](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#biologie-30-de-lalberta-recueil-dexemples-0b01-et-0b02)
+couvrent la division cellulaire, la génétique et les populations. Le recueil
+réserve l’autorisation de reproduction aux éducateurs de l’Alberta et exclut
+les extraits de tiers.
 
 ### 3.5 Laboratoire
 
@@ -680,6 +744,66 @@ consultables sur le Web. Leurs barèmes sont ceux de la plateforme.
 | [L'industrie du vêtement et ses conséquences](https://documents.recitus.qc.ca/dossiers/dossier/l-industrie-du-vetement-et-ses-consequences) | RÉCITUS | Sans date confirmée | É | Dossier de Monde contemporain avec tâches d'analyse des impacts sociaux et environnementaux et de recherche de solutions. |
 | [Création de richesse et justice sociale](https://documents.recitus.qc.ca/dossiers/dossier/creation-de-richesse-et-justice-sociale) | RÉCITUS | Sans date confirmée | É | Dossier de Monde contemporain. Identifier les organisations, situer les cas étudiés et rédiger une prise de position. |
 
+### 5.4 Exercices complémentaires de la trousse du 1er juin 2020
+
+Lien vérifié le 10 décembre 2026. La [trousse publique bonifiée de 5e secondaire](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/5e-secondaire-2020-06-01-bonifi%C3%A9e.pdf)
+du Centre de services scolaire des Patriotes est conservée dans
+`documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
+
+| Sélection du document | Contenu | Fiches |
+| --- | --- | --- |
+| Argumentation et billet de blogue, p. 2 et 3, 71 et 72 | É. Sept questions ou tâches en français et six en anglais, langue seconde. | [Français et anglais, langue seconde](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-argumentation-et-billet-de-blogue-dans-la-trousse-du-1er-juin-2020) |
+| Projet de budget, p. 45 | É. Deux questions sur la situation financière prévue après le secondaire. | [Éducation financière](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-projet-de-budget-dans-la-trousse-du-1er-juin-2020) |
+| Sudoku algébrique, p. 73 à 79 | É, C. Douze systèmes linéaires, grille et démarches corrigées. | [Mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-sudoku-algébrique-dans-la-trousse-du-1er-juin-2020) |
+
+La trousse de 5e reprend aussi les exercices de géométrie analytique
+et de classification périodique fichés en [section 2.7](#27-exercices-complémentaires-de-la-trousse-du-1er-juin-2020).
+
+### 5.5 Pratiques et dossiers documentaires supplémentaires
+
+Les fiches couvrent la [mathématique CST et SN](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-pratiques-cst-et-sn-de-mathcanada),
+la [cinétique chimique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-problèmes-de-cinétique-chimique),
+la [réflexion et la réfraction](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-problèmes-de-réflexion-et-de-réfraction),
+la [démarche expérimentale en physique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-démarche-expérimentale-en-physique),
+l’[éducation financière](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-activités-déducation-financière-de-loffice)
+et le [monde contemporain](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-tensions-et-interventions-internationales-au-récitus).
+
+Liens vérifiés le 10 décembre 2026. Les huit PDF consultés sont
+conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
+Les exercices de mathématique, de physique et de chimie se consultent
+en ligne.
+
+| Source | Organisme | Discipline | Contenu |
+| --- | --- | --- | --- |
+| [Le stationnement, CST5](https://mathcanada.com/exercices/secondaire-5-cst-stationnement) | MathCanada | Mathématique CST | É, C. Quatre questions sur 50 points. Fonctions tarifaires, comparaison de règles et optimisation d’aire. |
+| [Exponentielle et trigonométrie, SN5](https://mathcanada.com/exercices/secondaire-5-sn-culture-bacterienne) | MathCanada | Mathématique SN | É, C. Six questions sur 50 points. Croissance, logarithmes et loi des cosinus. |
+| [Réflexion et réfraction](https://www.letuteurscientifique.ca/exercices/phys5-optique-reflexion-refraction) | LeTuteurScientifique | Physique | É, C. Dix problèmes d’examen avec démarches corrigées. |
+| [Démarche expérimentale en physique](https://www.letuteurscientifique.ca/exercices/phys5-demarche-experimentale) | LeTuteurScientifique | Physique | É, C. Dix tâches corrigées sur papier. Analyse de mesures, incertitudes, choix d’instruments et conclusion. |
+| [Problèmes de cinétique](https://www.letuteurscientifique.ca/exercices/chim5-cinetique-problemes) | LeTuteurScientifique | Chimie | É, C. Dix problèmes de lecture de résultats expérimentaux et de vitesse de réaction. La série signale certains prolongements vers le cégep. |
+| [Ta carte de crédit](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/carte-credit) | Office de la protection du consommateur | Éducation financière | É, C. Sept questions, dont une mise en situation avec plusieurs sous-questions. [Cahier de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Ta_carte_de_credit_eleve2.pdf) · [Corrigé de 7 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Ta_carte_de_credit_corrige_corrige5.pdf) |
+| [Ta première voiture](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/premiere-voiture/) | Office de la protection du consommateur | Éducation financière | É, C. Cinq questions, dont une analyse de dossier sur l’achat d’occasion. [Cahier de 8 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Ta_premiere_voiture_fiche-eleve.pdf) · [Corrigé de 8 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Ta_premiere_voiture_fiche-corrige.pdf) |
+| [Dossier de crédit](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/dossier-credit/) | Office de la protection du consommateur | Éducation financière | É, C. Scénarios à analyser sur les effets de comportements financiers. [Cahier de 3 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/PDF_interactifs/dossier_credit_eleve-interactif.pdf) · [Corrigé de 3 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/3dossier_credit_corrige.pdf) |
+| [Ingérence et non-ingérence](https://documents.recitus.qc.ca/dossiers/dossier/tensions-et-conflits2) | RÉCIT univers social | Monde contemporain | É. Analyse comparée de cas et chronologie de l’Afghanistan. [Cahier de 16 p.](https://docs.google.com/document/d/1-hUMv_n1veyH7r_YlhkdAdzgZ3n_JF8WnqfLigZ6TXU/export?format=pdf) |
+| [Interventions internationales et rôle de l’ONU](https://documents.recitus.qc.ca/documents/dossier/tensions-et-conflits) | RÉCIT univers social | Monde contemporain | É. Causes des tensions, fonctionnement de l’ONU et analyse d’une étude de cas. [Cahier de 11 p.](https://docs.google.com/document/d/1TTNjrveY4l7WzZ88fqhYdkYaStjCpJvV7q-qzjnvooE/export?format=pdf) |
+
+### 5.6 Situations-problèmes et activités de consommation
+
+Les fiches couvrent les [situations-problèmes en CST, TS et SN](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-situations-problèmes-de-compétence-1-en-cst-ts-et-sn)
+et les [trois activités de l’Office](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-téléphonie-marketing-et-pratiques-commerciales).
+
+Liens vérifiés le 11 décembre 2026. Les situations-problèmes se consultent
+en ligne. Les six PDF de l’Office de la protection du consommateur sont
+conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/`.
+
+| Source | Organisme | Discipline | Contenu |
+| --- | --- | --- | --- |
+| [Situations-problèmes de compétence 1, CST5](https://www.letuteurscientifique.ca/exercices/cst5-situations-problemes-c1) | LeTuteurScientifique | Mathématique CST | É, C. Dix tâches corrigées qui combinent notamment l’optimisation, les graphes, les probabilités et la mathématique financière. |
+| [Situations-problèmes de compétence 1, TS5](https://www.letuteurscientifique.ca/exercices/ts5-situations-problemes-c1) | LeTuteurScientifique | Mathématique TS | É, C. Dix tâches corrigées en contexte technique. Elles mobilisent les fonctions et la géométrie dans des problèmes de conception, de fabrication ou de mesure. |
+| [Situations-problèmes de compétence 1, SN5](https://www.letuteurscientifique.ca/exercices/sn5-situations-problemes-c1) | LeTuteurScientifique | Mathématique SN | É, C. Dix tâches corrigées sur la modélisation, dont des applications des fonctions et de la trigonométrie. |
+| [Le contrat de téléphonie cellulaire](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/contrat-cellulaire/) | Office de la protection du consommateur | Éducation financière | É, C. Quatre mises en situation sur les modalités d’un contrat et les frais. [Cahier de 4 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/PDF_interactifs/Contrat_cellulaire_fiche_eleve-inter_final.pdf) · [Corrigé de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Contrat_cellulaire_corrige3.pdf) |
+| [Le marketing d’influence](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/marketing-influence/) | Office de la protection du consommateur | Éducation financière | É, C. Analyser deux publications fictives à l’aide d’un dossier documentaire, puis créer une publication. [Cahier de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_fiche_eleve.pdf) · [Corrigé de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_corrige.pdf) |
+| [Trouve les pratiques interdites](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/pratiques-interdites) | Office de la protection du consommateur | Éducation financière | É, C. Repérer huit pratiques dans une circulaire fictive et justifier chaque repérage à l’aide du dossier documentaire. [Cahier de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_fiche-eleve.pdf) · [Corrigé de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_corrige.pdf) |
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -709,6 +833,41 @@ Les [fiches de mathématique](../plugins/apprentissages-scolaires-quebec/partage
 décrivent six exemples résolus sélectionnés dans deux aide-mémoire
 d'Alloprof. Les liens vers les deux niveaux figurent avec les fiches.
 Liens vérifiés le 6 décembre 2026.
+
+### 7.1 Examens blancs et activités de 3e secondaire
+
+Liens vérifiés le 10 décembre 2026. Les quatre PDF consultés sont
+conservés dans `documents-officiels/pdf/sources-exemples-examens/3e-secondaire/`.
+L’examen blanc de mathématique et son corrigé se consultent en ligne.
+
+| Source | Organisme | Date | Contenu | Fiches |
+| --- | --- | --- | --- | --- |
+| [Épreuve bilan de mathématique](https://www.letuteurscientifique.ca/exercices/sec3-epreuve-bilan) | LeTuteurScientifique | Sans date indiquée | É, C. Quinze réponses courtes, quatre questions guidées et trois situations d’application. | [Examen blanc](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#3e-secondaire-examen-blanc-du-tuteurscientifique) |
+| [Épreuve de familiarisation en histoire](https://documents.recitus.qc.ca/dossiers/dossier/epreuve-secondaire-3) | RÉCIT univers social | Cahiers sans date indiquée. C1 conforme au modèle de septembre 2022. | É. Un cahier de 17 questions courtes et deux cahiers de questions à développement, avec grilles d’évaluation. | [Questions d’histoire](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#3e-secondaire-familiarisation-en-histoire-du-québec-et-du-canada) |
+| [Trousse bonifiée du 25 mai](https://dumontbruno.cssp.gouv.qc.ca/files/2020/05/3e-secondaire-2020-05-25-bonifi%C3%A9e.pdf) | Centre de services scolaire des Patriotes | 25 mai 2020 | É, C pour les graphiques. Sélection d’activités directement lisibles dans le PDF. | [Mathématique](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#3e-secondaire-lecture-de-graphiques-dans-la-trousse-du-25-mai-2020), [français](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#3e-secondaire-lecture-et-écriture-dans-la-trousse-du-25-mai-2020), [science et technologie](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#3e-secondaire-masse-volumique-des-liquides), [histoire](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#3e-secondaire-occupation-du-territoire-dans-la-trousse-du-25-mai-2020) |
+
+### 7.2 Examens blancs et activités de 1re secondaire
+
+Liens vérifiés le 10 décembre 2026. La trousse est conservée dans
+`documents-officiels/pdf/sources-exemples-examens/1re-secondaire/`.
+
+| Source | Organisme | Date | Contenu | Fiches |
+| --- | --- | --- | --- | --- |
+| [Modèle d’examen de mathématique](https://mathcanada.com/exercices/secondaire-1-modele-examen) | MathCanada | Sans date indiquée | É, C. Sept questions, 40 points. | [Modèle d’examen](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#1re-secondaire-modèle-dexamen-de-mathcanada) |
+| [Trousse bonifiée du 1er juin](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/1re-secondaire-2020-06-01.pdf) | Centre de services scolaire des Patriotes | 1er juin 2020 | É, C pour les équations et les suites. Sélection en mathématique, en géographie et en science et technologie. | [Équations et suites](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#1re-secondaire-équations-et-suites-dans-la-trousse-du-1er-juin-2020), [parc national](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#1re-secondaire-parc-national-dans-la-trousse-du-1er-juin-2020), [changements chimiques](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#1re-et-2e-secondaire-changements-chimiques-dans-la-trousse-du-1er-juin-2020) |
+
+### 7.3 Examens blancs et activités de 2e secondaire
+
+Liens vérifiés le 10 décembre 2026. La trousse est conservée dans
+`documents-officiels/pdf/sources-exemples-examens/2e-secondaire/`.
+
+| Source | Organisme | Date | Contenu | Fiches |
+| --- | --- | --- | --- | --- |
+| [Modèle d’examen de mathématique](https://mathcanada.com/exercices/secondaire-2-modele-examen) et [examen de l’étape 1](https://mathcanada.com/exercices/secondaire-2-examen-etape-1) | MathCanada | Sans date indiquée | É, C. Sept questions sur 50 points, puis six questions sur 40 points. | [Examens blancs](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#2e-secondaire-examens-blancs-de-mathcanada) |
+| [Trousse bonifiée du 1er juin](https://dumontbruno.cssp.gouv.qc.ca/files/2020/06/2e-secondaire-2020-06-01.pdf) | Centre de services scolaire des Patriotes | 1er juin 2020 | É, C pour les dominos et les arbres syntaxiques. Sélection en mathématique, en français, en anglais et en science et technologie. | [Dominos algébriques](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#2e-secondaire-dominos-algébriques-dans-la-trousse-du-1er-juin-2020), [arbres syntaxiques et recette](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#2e-secondaire-arbres-syntaxiques-et-recette-dans-la-trousse-du-1er-juin-2020), [changements chimiques](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#1re-et-2e-secondaire-changements-chimiques-dans-la-trousse-du-1er-juin-2020) |
+
+Pour le français écrit de 2e secondaire, les [fiches du guide aux parents](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-fle-2e-sec.md#fiches-des-tâches-publiques-p-9-à-20)
+couvrent déjà un exemple de production descriptive et justificative.
 
 ## 8. Autres exercices au secondaire
 

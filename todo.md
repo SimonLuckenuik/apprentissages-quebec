@@ -160,18 +160,13 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
           différentiel et intégral, licence MIT) et SympyCegep (licence
           GPL 3.0) : examens, minitests et problèmes fichés le
           9 décembre 2026.
-       3. [ ] Physique de Simon Vézina (Collège de Maisonneuve, NYA et
-          NYB) : choisir un échantillon. La banque CourseGen est exclue
-          pour l'instant. Adresses à la section 3.2 de
-          [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md).
-          Prends la synthèse de révision NYA et une révision par chapitre
-          avec solutions, en NYA et en NYB, sans reprendre les notions
-          déjà bien couvertes par les fiches de Mérici et de John Abbott.
-          Mets les fiches dans un nouveau fichier
-          `exercices-publics-physique-maisonneuve.md` et cite-le dans le
-          `SKILL.md` de `collegial-sciences-nature`.
-          Bloqué le 10 décembre 2026 : certificat du site expiré.
-          Réessayer plus tard.
+       3. [x] Physique de Simon Vézina (Collège de Maisonneuve, NYA et
+          NYB), le 13 décembre 2026. Ficher la synthèse NYA, les fluides
+          du chapitre 5 de NYA et le mouvement hélicoïdal du chapitre 4
+          de NYB. Vérifier les deux exercices de débit par calcul, leurs
+          corrigés directs étant inaccessibles. Voir les
+          [fiches de Maisonneuve](plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-physique-maisonneuve.md),
+          citées dans `collegial-sciences-nature`.
        4. [x] Archives d'examens du Collège John Abbott hébergées par
           McGill (1997 à 2018) : finals NYA de décembre 2015 (19 questions,
           solutions complètes) et NYB de décembre 2013 (15 questions,
@@ -234,22 +229,20 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       des métadonnées relevés le 9 décembre 2026 (sections 3.3, 3.6.2 et
       3.6.5). Reste à écrire aux départements pour confirmer la session :
       démarche à faire par une personne.
-   8. [ ] Ficher les questions publiques de Biologie 30 et de Chimie 30
+   8. [x] Ficher les questions publiques de Biologie 30 et de Chimie 30
       de l'Alberta (sections 3.3 et 3.4).
       1. [x] Examens de novembre 2018 (documents de 2019) : biologie,
          Q25 à Q48 et RN6 à RN12, dans `exercices-publics-sciences-nature.md`;
          chimie, équilibres et acides et bases (Q30 à Q44, RN12 à RN16),
          dans `exercices-publics-chimie-complements.md`. Fait le
          10 décembre 2026.
-      2. [ ] Autres documents de la même source : Biologie 30 de 2014,
+      2. [x] Autres documents de la même source : Biologie 30 de 2014,
          Chimie 30 d'août 2016 et les deux recueils d'exemples de
          questions. Biologie 30 de 2014 (Q24 à Q48, RN4 à RN12) et
          Chimie 30 d'août 2016 (Q32 à Q44, RN12 à RN16) fichés le
-         10 décembre 2026. Restent les deux recueils d'exemples.
-         Mêmes unités seulement (division cellulaire,
-         génétique, populations; équilibres, acides et bases), sans
-         reprendre une notion déjà fichée. Ajoute une section par
-         document dans les mêmes fichiers.
+         10 décembre 2026. Les deux recueils d'exemples ont été fichés le
+         13 décembre 2026. Les 18 fiches de biologie et les 10 fiches
+         de chimie complètent les mêmes unités dans les mêmes fichiers.
    9. [x] Vérifier et récupérer les sources de 4e secondaire le
       10 décembre 2026. Ajouter les simulations ST et ATS, les corrigés
       TS et SN, la révision du RÉCITUS en histoire et les examens de
@@ -287,6 +280,48 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        de langue de la trousse. En 5e secondaire, couvrir les examens
        et exercices de mathématique, de chimie et de physique, les
        seize lettres ouvertes et les deux dossiers de Monde contemporain.
+   15. [x] Repérer les sources publiques et ficher les questions et tâches
+       de 3e secondaire, le 10 décembre 2026. Couvrir l’examen blanc
+       de mathématique, les trois cahiers du RÉCITUS et les activités
+       sélectionnées de la trousse du 25 mai 2020. Voir la
+       [section 7.1 du catalogue](docs/sources-exemples-examens.md#71-examens-blancs-et-activités-de-3e-secondaire).
+   16. [x] Repérer et ficher les exemples et examens publics de 1re secondaire,
+       le 10 décembre 2026. Couvrir l’examen blanc de mathématique et
+       les activités retenues sur les équations et les suites, les parcs
+       nationaux et les changements chimiques. Voir la
+       [section 7.2 du catalogue](docs/sources-exemples-examens.md#72-examens-blancs-et-activités-de-1re-secondaire).
+   17. [x] Repérer et ficher les exemples et examens publics de 2e secondaire,
+       le 10 décembre 2026. Couvrir les deux examens blancs de mathématique
+       et les activités retenues sur les dominos algébriques, les arbres
+       syntaxiques, la recette en anglais et les changements chimiques
+       communs aux deux années. Voir la
+       [section 7.3 du catalogue](docs/sources-exemples-examens.md#73-examens-blancs-et-activités-de-2e-secondaire).
+   18. [x] Compléter les fiches de 4e et 5e secondaire avec les trousses
+       publiques du 1er juin 2020, le 10 décembre 2026. En 4e, ajouter
+       40 fiches en mathématique, science et technologie, français et
+       anglais. En 5e, ajouter 27 fiches en mathématique, français,
+       anglais et éducation financière. Voir les sections
+       [2.7](docs/sources-exemples-examens.md#27-exercices-complémentaires-de-la-trousse-du-1er-juin-2020)
+       et [5.4](docs/sources-exemples-examens.md#54-exercices-complémentaires-de-la-trousse-du-1er-juin-2020).
+   19. [x] Élargir la recherche en 4e et 5e secondaire le 10 décembre 2026.
+       Vérifier les examens, exercices et cahiers, puis conserver 17 PDF
+       en cache. Voir les sections
+       [2.8](docs/sources-exemples-examens.md#28-examens-sn-et-cahier-de-synthèse-en-histoire)
+       et [5.5](docs/sources-exemples-examens.md#55-pratiques-et-dossiers-documentaires-supplémentaires).
+   20. [x] Ficher les nouvelles questions et tâches des sections
+       [2.8](docs/sources-exemples-examens.md#28-examens-sn-et-cahier-de-synthèse-en-histoire)
+       et [5.5](docs/sources-exemples-examens.md#55-pratiques-et-dossiers-documentaires-supplémentaires).
+       Le 10 décembre 2026, ajouter 70 fiches en 4e secondaire pour
+       les trois examens SN4 et le cahier d’histoire, puis 89 fiches
+       en 5e secondaire pour les dix ressources de pratique.
+   21. [x] Ajouter 11 ressources publiques distinctes le 11 décembre 2026.
+       Vérifier les liens et conserver les neuf PDF en cache. Voir les
+       sections [2.9](docs/sources-exemples-examens.md#29-examen-blanc-logarithmes-et-cahiers-de-synthèse-en-histoire)
+       et [5.6](docs/sources-exemples-examens.md#56-situations-problèmes-et-activités-de-consommation).
+   22. [x] Ficher les questions et les tâches des nouvelles sources des
+       sections [2.9](docs/sources-exemples-examens.md#29-examen-blanc-logarithmes-et-cahiers-de-synthèse-en-histoire)
+       et [5.6](docs/sources-exemples-examens.md#56-situations-problèmes-et-activités-de-consommation),
+       en commençant par la 4e secondaire, puis la 5e secondaire.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,
