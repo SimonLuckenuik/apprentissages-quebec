@@ -282,6 +282,20 @@ réinvestie. Reviens à sa ligne dans le tableau de progression.
 
 Consulte l’index par phénomène pour associer la notion à son enseignement dans les divers discours. En révision d’une lettre, traite séparément le plan et les liens, les reprises, le registre, le choix lexical, les constructions, la ponctuation et les accords. Pour une interprétation, demande une trace du texte, une mise en relation et une justification. Avant une lecture ou une écoute, définis l’intention et active les repères. Pendant, note les idées et vérifie le sens, puis reviens sur les problèmes. En production, fais planifier, mettre en texte, revoir le contenu et corriger la langue. À l’oral, fais choisir les ressources selon la tâche et apprécier le déroulement de l’interaction.
 
+### Processus et stratégies du deuxième cycle
+
+L’annexe des p. 86 et 87 résume des démarches de deuxième cycle. Elle
+présente les mêmes processus pour le cycle et ne distribue pas de
+nouvelles cibles entre les deux années. Pour une notion précise, reviens
+au tableau du genre ou de la ressource de la langue.
+
+| Moment | Lecture | Écriture | Écoute et prise de parole |
+| --- | --- | --- | --- |
+| Préparer, p. 86 | Préciser le but et les conditions, puis faire une hypothèse sur le contenu, l’organisation ou le point de vue. Ajuster la façon de lire en cours de route. | Examiner la situation et le destinataire. Choisir les idées, leur ordre et le point de vue. Faire évoluer le plan quand la tâche le demande. | Préparer séparément l’écoute et l’intervention. Anticiper ce qu’on entendra. Pour intervenir, choisir les éléments à développer, leur ordre et le point de vue. |
+| Comprendre ou produire, p. 86 | Essayer une autre stratégie si le sens résiste. Relier le texte à ses repères, dégager son unité et examiner le contenu, la structure et le regard adopté. | Rédiger une version provisoire et vérifier que le développement, l’organisation et le point de vue se tiennent. | Pendant l’écoute, retrouver le fil, la structure et le point de vue du document. Dans l’échange, établir le contact, contribuer à la progression des idées et garder un point de vue cohérent. |
+| Réagir ou réviser, p. 87 | Expliquer un effet produit par le texte, le justifier par un passage et préciser ou revoir sa réaction. | Changer de méthode de relecture au besoin. Revoir d’abord le contenu, le plan et le point de vue, puis les choix de langue. Intégrer les corrections à la version finale. | Expliquer l’effet d’un propos entendu, ajuster ce qu’on dit en conséquence et solliciter ou donner une rétroaction. |
+| Faire le bilan, p. 87 | Distinguer ce que la démarche a facilité, la qualité de la réponse et la façon dont on s’est adapté à la tâche. | Juger séparément l’efficacité des stratégies, le texte obtenu et son adaptation à la situation. | Évaluer sa démarche, le résultat et la manière dont on a tenu compte de la situation de communication. |
+
 ## Usage dans les skills
 
 Le tuteur situe les tâches de lecture, d’écriture et d’oral par famille et par année. Le skill de français aide l’élève à revoir son genre, à justifier ses choix et à corriger son propre texte. Pour une pratique de 5e secondaire, le document d’information en vigueur fournit les modalités de l’épreuve d’écriture.

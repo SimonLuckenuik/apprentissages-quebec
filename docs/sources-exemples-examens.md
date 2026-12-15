@@ -311,6 +311,14 @@ couvrent des opérations sur les équilibres, les acides et les bases.
 Le recueil réserve l’autorisation de reproduction aux éducateurs de
 l’Alberta et exclut les extraits de tiers.
 
+Un [examen blanc intégral en français](https://www.letuteurscientifique.ca/exercices/chimie-nyb-examen-synthese)
+du TuteurScientifique couvre la cinétique, l’équilibre, les acides et les
+bases, la solubilité et l’oxydoréduction. Il s’agit d’une pratique corrigée
+portant le code 202-NYB. Les
+[12 fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md#examen-blanc-de-chimie-des-solutions-en-français)
+font préciser les thèmes avec le plan de cours. Lien vérifié le 14 décembre
+2026.
+
 ### 3.4 Biologie et programme
 
 Les [fiches de pratique](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#biologie-cellulaire-évolution-et-écologie-0b01-et-0b02)
@@ -334,6 +342,16 @@ couvrent la division cellulaire, la génétique et les populations. Le recueil
 réserve l’autorisation de reproduction aux éducateurs de l’Alberta et exclut
 les extraits de tiers.
 
+Le [module sur la respiration cellulaire](https://www.biointeractive.org/classroom-resources/cellular-respiration-hub)
+et son [cahier d’activités](https://www.biointeractive.org/sites/default/files/media/file/2026-04/CellRespirationHub-StudentWS-act.pdf)
+de HHMI BioInteractive sont en anglais. Les
+[sept fiches de synthèse](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#respiration-cellulaire-analyse-de-modèles-0b01)
+reprennent des opérations du cahier en variant les schémas, cas et données.
+Liens vérifiés le 14 décembre 2026. La page des
+[formatifs de Sainte-Anne](https://moodle.sainteanne.ca/course/section.php?id=8663)
+affiche des titres, mais les fichiers vérifiés n’ont pas pu être consultés
+directement.
+
 ### 3.5 Laboratoire
 
 Des [gabarits de révision de rapport](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#rédaction-dun-rapport-de-laboratoire)
@@ -344,6 +362,11 @@ s’appuient sur des résultats, figures et protocoles fictifs.
 | [Le rapport de laboratoire](https://ameliofrancais.ccdmd.qc.ca/ressources/107/le-rapport-de-laboratoire) | CCDMD | Sans date confirmée | É | Exercices écrits, grille de révision et exemple commenté, en français. |
 | [Les gestes de la science](https://ccdmd.qc.ca/ressources/les-gestes-de-la-science/) | CCDMD et Collège Lionel-Groulx | Version 2.0 | L | Démonstrations d’instruments. Point de départ pour des activités de lecture de mesures et de justification du choix de matériel. |
 | [Guide de rédaction scientifique](https://departments.johnabbott.qc.ca/wp-content/uploads/2019/06/John-Abbott-College-Science-Style-Guide_revised-June-2018.pdf) | Collège John Abbott | 2018 | L | Exemples de figures, résultats, méthode et discussion, en anglais. |
+| [Grille d’appréciation du travail en laboratoire](https://techno.cegepmontpetit.ca/wp-content/uploads/sites/21/2020/06/Grille-dappr%C3%A9ciation-du-travail-en-laboratoire.docx) | Cégep Édouard-Montpetit | Sans date indiquée | L | Modèle générique en français, avec sept critères cotés de 0 à 2. Il vise notamment la préparation, l’utilisation des instruments, l’autonomie et la contribution à l’équipe. Lien vérifié le 14 décembre 2026. |
+| [Laboratoire par enquête en physique](https://eductive.ca/ressource/laboratoire-par-enquete-en-physique-des-laboratoires-plus-engageants-et-plus-utiles/) | Éductive, Catherine Rhéaume, pratique de Rhys Adams au Cégep Vanier | 2022 | L | Retour d’expérience sur quatre situations d’enquête et sur la rétroaction écrite, par les pairs ou en discussion. Aucun barème publié dans le récit. Lien vérifié le 14 décembre 2026. |
+
+Les [gabarits de travail en laboratoire](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#travail-en-laboratoire-et-enquête-en-physique)
+relient ces critères et ces situations à des exercices originaux.
 
 ### 3.6 Banques vérifiées le 7 décembre 2026
 
@@ -590,12 +613,14 @@ figure dans chaque document.
       [corrigé de l'examen 1 de 202-NYB-05, hiver 2021](https://www.coursehero.com/file/216803809/NYB-Test-1-H21-CorrigeLGpdf/)
       (cégep non nommé, classé à tort sous McGill) est fiché dans
       [exercices-publics-chimie-complements.md](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md).
-      Pistes suivantes : les pages de cours 101-SN1-RE de
-      [Montmorency](https://www.coursehero.com/sitemap/schools/62544-C%C3%A9gep-Montmorency/courses/39386151-BIO101-SN1RE/)
-      et 202-NYB de
-      [Bois-de-Boulogne](https://www.coursehero.com/sitemap/schools/62425-C%C3%A9gep-de-Bois-de-Boulogne/courses/19622876-CHM202NYB/)
-      (exercices de révision corrigés, hiver 2022 et 2023), surtout des
-      laboratoires et des notes.
+   4. Vérification du 14 décembre 2026 :
+      1. [Page 202-NYB de Bois-de-Boulogne](https://www.coursehero.com/sitemap/schools/62425-C%C3%A9gep-de-Bois-de-Boulogne/courses/19622876-CHM202NYB/).
+         Les aperçus de la [feuille de cinétique de l’hiver 2023](https://www.coursehero.com/file/196745574/Exercices-cinetique-H23-chimiepdf/)
+         et de l’[atelier sur les concentrations de l’hiver 2024](https://www.coursehero.com/file/240932343/H2024-NYB-Atelier-sur-les-unit%C3%A9s-de-concentration-Reponsespdf/)
+         ont donné [cinq fiches](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md#exercices-de-chimie-des-solutions-du-cégep-de-bois-de-boulogne).
+      2. La page 101-SN1-RE de Montmorency sur Course Hero n’a pas pu
+         être ouverte. L’[aperçu d’un exercice du cours 101-ESH-05 sur Studocu](https://www.studocu.com/fr-ca/document/college-montmorency/structure-et-fonctionnement-du-vivant/2-exercices-cellule-et-transports-membranaires/77641029)
+         a donné [une fiche sur les transports membranaires](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#exercice-de-transport-membranaire-du-collège-montmorency).
 
    Méthode pour un nouveau document : ouvre-le dans un navigateur, à
    quelques secondes d'intervalle. Si la page dit « généré le » ou n'a pas
@@ -610,6 +635,10 @@ figure dans chaque document.
    laboratoire de physique de John Abbott (section 3.6.2) n'ont pas de
    grille de correction. Recherche du 9 décembre 2026 : même constat. Les plans de cours
    mentionnent des examens de laboratoire, sans grille publique.
+   Le 14 décembre 2026, un modèle public d’observation du travail en
+   laboratoire du Cégep Édouard-Montpetit et un récit d’activités du Cégep
+   Vanier ont été ajoutés à la section 3.5. Il reste à trouver un spécimen
+   d’épreuve pratique collégiale accompagné de sa propre grille.
 3. Comparer les fiches des séries et examens de chimie organique à un
    plan de cours 202-SNU-RE avant de choisir les thèmes d’une pratique.
 
@@ -804,6 +833,18 @@ conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/
 | [Le marketing d’influence](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/marketing-influence/) | Office de la protection du consommateur | Éducation financière | É, C. Analyser deux publications fictives à l’aide d’un dossier documentaire, puis créer une publication. [Cahier de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_fiche_eleve.pdf) · [Corrigé de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_corrige.pdf) |
 | [Trouve les pratiques interdites](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/pratiques-interdites) | Office de la protection du consommateur | Éducation financière | É, C. Repérer huit pratiques dans une circulaire fictive et justifier chaque repérage à l’aide du dossier documentaire. [Cahier de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_fiche-eleve.pdf) · [Corrigé de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_corrige.pdf) |
 
+### 5.7 Physique et anglais, langue seconde
+
+L’[examen blanc de physique du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/phys5-epreuve-fin-annee)
+propose 15 choix multiples, cinq réponses construites et deux problèmes
+d’analyse avec corrigés et barèmes. Les
+[22 fiches](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-examen-blanc-de-physique-du-tuteurscientifique)
+couvrent la mécanique et l’optique. Lien vérifié le 14 décembre 2026.
+
+Les [trois activités originales d’anglais](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-pratiques-originales-danglais-langue-seconde)
+s’appuient sur les formats décrits dans les repères du Ministère pour le
+programme de base et le programme enrichi.
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -821,6 +862,9 @@ de détail accessible. Liens vérifiés le 6 décembre 2026.
 | [À quoi ressemble un texte argumentatif](https://clg.qc.ca/wp-content/uploads/2022/11/A_quoi_ressemble_un_texte_argumentatif.pdf) et [petit lexique de philo](https://clg.qc.ca/wp-content/uploads/2022/11/Petit_lexique_de_philo.pdf) | Collège Lionel-Groulx | L | Structure attendue en philosophie : thèse, arguments, objection, conclusion. Liens vérifiés le 6 décembre 2026. |
 | [L’analyse et la dissertation en littérature](https://cegepgim.ca/zoneetudiante/wp-content/uploads/Analyse-et-dissertation_20240814.pdf) | Cégep de la Gaspésie et des Îles | É | Structure et style de l’analyse littéraire (environ 700 mots en 601-101) et de la dissertation, avec exemples. Lien vérifié le 6 décembre 2026. |
 | [Writer’s Toolkit for College Students : Science](https://ccdmd.qc.ca/ressources/writers-toolkit-for-college-students-science/) | CCDMD | É | En anglais. Rédaction scientifique pour les étudiants anglophones ou en anglais, langue seconde, en sciences. Lien vérifié le 6 décembre 2026. |
+| [Deuxième exemple de repérage](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1698947608-comp_text_epr_06EUF_Contenu_V2.pdf) | CCDMD | L | Monologue annoté, sélection des preuves et lien avec le plan. Trois gabarits. Lien vérifié le 14 décembre 2026. |
+| [La démarche socratique](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/douze_hommes_en_colere_0.pdf) | CCDMD, Cinéphilo | É | Dix questions sur le doute, les sophismes et l’examen des raisons. Les variantes utilisent des délibérations originales. Lien vérifié le 14 décembre 2026. |
+| [Liste de révision d’un essai](https://learningcentre.ccdmd.qc.ca/pdf/essaywriting_checklist.pdf) | CCDMD, Learning Centre | L | Critères en anglais pour l’organisation, l’unité du paragraphe et la révision. Trois variantes adaptables à l’anglais, langue seconde. Lien vérifié le 14 décembre 2026. |
 
 Recherche du 6 décembre 2026 : aucun examen public de philosophie, de
 littérature ni d’anglais, langue seconde, publié par un cégep. Les
@@ -884,3 +928,17 @@ vérifiés le 6 décembre 2026.
 | [Dossiers d’histoire et de géographie](https://documents.recitus.qc.ca/dossiers) et [recherche et veille médiatique](https://www.recitus.qc.ca/ressources/secondaire/publication/recherche-et-veille-mediatique) | Histoire, 3e et 4e. Monde contemporain, 5e | É. Analyse documentaire et comparaison de sources. Utiliser les dossiers publics sans connexion. |
 | [Établir son budget personnel](https://www.recitus.qc.ca/ressources/secondaire/publication/budget) et [enseigner Culture et citoyenneté québécoise](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/enseigner-le-cours-de-culture-et-citoyennete-quebecoise-au-secondaire-z0227) | Éducation financière, 5e. Culture et citoyenneté québécoise, secondaire | É pour le budget et L pour le guide d’accompagnement. |
 | [Outils pour apprécier au secondaire](https://www.recitarts.ca/fr/ressources/dossier-4-arts-competence-apprecier/article/outils-pour-apprecier-au-secondaire) et [programme d’éducation physique et à la santé](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-education-physique-secondaire-deuxieme-cycle.pdf#page=23) | Arts et éducation physique, secondaire | L. Démarche d’appréciation en arts et compétence de planification en éducation physique. |
+
+## 9. Collégial, Sciences humaines
+
+Le [devis 300.A1](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/300-A1-science-humaine.pdf#page=26)
+décrit la compétence 0ME3. Les [fiches d’analyse quantitative](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md#analyse-quantitative-en-sciences-humaines-0me3)
+portent sur la collecte, le traitement et l’interprétation des données.
+Le plan de cours précise les notions à travailler. Liens vérifiés le
+14 décembre 2026.
+
+| Source | Organisme | Contenu |
+| --- | --- | --- |
+| [Examen blanc de méthodes quantitatives](https://www.letuteurscientifique.ca/exercices/mq-examen-synthese) | LeTuteurScientifique | É, C. Dix exercices corrigés d’après le cours 360-300, sur 100 points. Échantillonnage, statistiques descriptives, indices, inférence et lecture critique. Les dix questions principales ont une fiche. |
+| [Quantitative Analysis](https://ccdmd.qc.ca/en/resources/quantitative-analysis/) | CCDMD | L. Présentation de modules d’apprentissage en anglais, conçus pour le cours obligatoire d’analyse quantitative du programme 300.A1. |
+| [Bringing QM to Life](https://quantitative.ccdmd.qc.ca/) | CCDMD | É. Situations de recherche en anglais et jeux de données. Les guides de l’enseignant sont à accès protégé selon la page d’accueil. |

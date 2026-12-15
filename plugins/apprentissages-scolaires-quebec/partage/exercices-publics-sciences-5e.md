@@ -283,3 +283,35 @@ la p. 15.
 | II.13 | 14 | 2 | Choix multiple, 4 choix graphiques. Choisir le trajet d'un rayon passant par deux points après réflexion sur un miroir plan. | Déplace la source et le point d'arrivée devant un miroir de sorte qu'une seule trajectoire respecte la loi de réflexion. Fais comparer les angles à la normale. |
 | II.14 | 14 | 2 | Choix multiple, 5 choix. Déduire la nature, l'orientation et la taille relative d'une image à partir d'un tracé de rayons dans une lentille convergente. | Place l'objet hors du foyer puis dessine le faisceau transmis. Prépare une image réduite ou agrandie et fais justifier chaque propriété par le dessin. |
 | II.15 | 14 | 2 | Choix multiple, 5 choix. Déterminer quels types de lentilles peuvent former une image virtuelle d'un objet réel. | Donne un scénario de loupe et un autre de lentille divergente. Fais identifier la position de l'objet pour laquelle une lentille convergente donne une image virtuelle. |
+
+## 5e secondaire, examen blanc de physique du TuteurScientifique
+
+Le [sujet corrigé en ligne](https://www.letuteurscientifique.ca/exercices/phys5-epreuve-fin-annee)
+regroupe 22 questions dans dix exercices. Il propose 2 h 30 sur 100 points.
+Le barème ci-dessous est celui de cette pratique. Vérifie les notions
+et le format selon le cours de l’élève. Lien vérifié le 14 décembre 2026.
+
+| Question | Opération | Gabarit original et rétroaction |
+| --- | --- | --- |
+| 1a, 4 points | Calculer la vitesse vectorielle moyenne sur un trajet fermé. | Donne deux boucles fictives. Fais distinguer distance et déplacement entre les extrémités du parcours. |
+| 1b, 4 points | Lire la distance à partir d’un graphique vitesse-temps. | Trace des segments à vitesse positive et fais décomposer l’aire en figures simples. |
+| 1c, 4 points | Trouver la durée d’une chute à partir du repos. | Utilise un objet lâché près d’un repère. Fais préciser le sens de l’axe vertical et choisir le temps positif. |
+| 1d, 4 points | Déterminer la portée d’une balle dirigée horizontalement. | Donne une balle qui quitte une table. Fais trouver la durée de chute à partir de la hauteur, puis la distance horizontale. |
+| 1e, 4 points | Comparer masse et poids dans deux champs gravitationnels. | Donne une masse et les intensités du champ sur deux astres fictifs. Fais donner à chaque grandeur son unité. |
+| 2a, 4 points | Trouver un frottement à partir d’un ralentissement. | Donne les vitesses initiale et finale d’un palet et la durée écoulée. Fais déduire l’accélération et préciser le sens de la force. |
+| 2b, 4 points | Isoler le frottement dans un bilan de forces horizontal. | Donne la traction et l’accélération d’un chariot. Fais distinguer la force nette de la traction. |
+| 2c, 4 points | Comparer les forces réciproques et les accélérations. | Utilise deux chariots de masses différentes en interaction. Fais nommer le corps sur lequel agit chaque force. |
+| 2d, 4 points | Expliquer la direction initiale d’un mouvement quand la contrainte circulaire cesse. | Utilise une bille dans une rainure circulaire qui débouche sur une surface plane. Fais distinguer direction tangentielle et direction radiale. |
+| 2e, 4 points | Calculer le travail d’une force oblique. | Dessine un chariot tiré obliquement sur un trajet horizontal. Fais choisir la projection utile et distinguer travail d’une force et travail net. |
+| 3a, 4 points | Évaluer l’énergie mécanique dissipée entre deux positions. | Donne les hauteurs et vitesses d’un mobile à deux repères. Fais comparer les bilans d’énergie avec une référence commune. |
+| 3b, 4 points | Déduire l’angle d’incidence à partir des rayons incident et réfléchi. | Dessine un faisceau réfléchi vers un écran. Fais placer la normale et définir l’angle mesuré. |
+| 3c, 4 points | Calculer l’angle de réfraction à une interface. | Donne les deux indices et l’angle à la normale. Fais prévoir qualitativement le changement de direction avant le calcul. |
+| 3d, 4 points | Prévoir une réflexion totale interne. | Choisis deux milieux transparents. Fais vérifier le sens de passage et comparer l’incidence à l’angle critique. |
+| 3e, 4 points | Déterminer position, nature, sens et taille relative de l’image donnée par une lentille divergente. | Propose une lentille et un objet réel. Fais contrôler la convention de signes et comparer le calcul au tracé. |
+| 4, 4 points | Analyser les phases d’accélération et de vitesse constante à partir d’un graphique. | Donne un nouveau graphique et une distance cible. Fais justifier la pente, les aires et le temps associé à chaque phase. |
+| 5, 4 points | Trouver une résultante à deux dimensions, puis la force qui la compense en mouvement uniforme. | Dessine deux tractions sur un objet flottant fictif. Fais donner les composantes, un angle orienté et une justification d’équilibre dynamique. |
+| 6, 4 points | Calculer la puissance utile, le rendement et la consommation totale. | Fournis les données d’un mécanisme de levage de maquette. Fais distinguer puissance et énergie, puis convertir les joules en kilowattheures. |
+| 7, 4 points | Lire une constante de rappel sur un graphique, trouver l’énergie élastique et déduire une vitesse après une conversion partielle. | Propose un chariot de démonstration comprimant un ressort. Fais identifier la pente et l’aire pertinentes, puis appliquer le rendement à l’énergie. |
+| 8, 4 points | Situer et caractériser l’image d’une source éloignée donnée par un miroir concave. | Propose un montage optique fictif sur papier. Fais justifier l’approximation des rayons parallèles, puis déduire la taille relative et la nature de l’image. |
+| 9, 10 points | Relier un bilan d’énergie, un frottement moyen et une condition d’arrêt avec un ressort. | Donne un chariot miniature dont la vitesse est connue avant l’arrêt. Fais séparer la portion dissipative et la compression, mesurer la distance le long du trajet et comparer la décélération calculée à une limite fictive donnée. |
+| 10, 10 points | Déduire deux distances objet de la taille de deux images formées par une lentille, puis trouver une vitesse à partir du déplacement entre les prises. | Fournis les données d’une caméra fixe qui photographie un chariot se déplaçant le long de son axe. Fais préciser les signes du grandissement et distinguer durée d’exposition et intervalle entre deux images. |

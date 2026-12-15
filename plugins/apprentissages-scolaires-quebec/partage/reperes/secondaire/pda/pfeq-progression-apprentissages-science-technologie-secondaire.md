@@ -202,6 +202,31 @@ Les acquis réinvestis dans les deux cours sont présentés plus haut.
 3. En ST, repère alimentation, conduction, isolation, protection, commande et conversion d’énergie. En STE, lis la résistance par code de couleurs, décris circuit imprimé, types d’interrupteurs, condensateur et diode.
 4. Relie traction, compression, torsion, flexion et cisaillement au choix des matériaux. Compare métaux, plastiques, céramiques et composites et les traitements protecteurs. En STE, explique l’effet des traitements thermiques et le choix d’un façonnage lié au matériau. Relie cahier des charges, gamme, mesure et contrôle. Les procédés de biotechnologie sont étudiés par leur fonction et leur usage.
 
+### Cellules du langage graphique et des systèmes
+
+Le langage graphique relève surtout d’acquis à mobiliser dans un objet
+ou un système. Les quatre cellules de maîtrise propres à STE portent
+sur la lecture d’un dessin d’ensemble, deux aspects de la vue éclatée
+et les tolérances dimensionnelles.
+
+| Opération | ST | STE | Page PDF |
+| --- | :---: | :---: | ---: |
+| Reconnaître et réaliser un schéma qui explique le fonctionnement, les actions et les mouvements d’un objet. En relever les pièces fonctionnelles et les machines simples | R | R | 35 |
+| Reconnaître et produire un schéma qui montre comment les pièces sont assemblées. Repérer les constituants, les liaisons et les guidages | R | R | 35 |
+| Choisir entre les schémas selon ce qu’on veut montrer et coder les mouvements usuels | R | R | 36 |
+| Décomposer une forme en tracés et distinguer les traits de contour, d’axe et de dimension | R | R | 36 |
+| Choisir une projection adaptée, lire plusieurs vues et représenter une forme simple en vues multiples ou en isométrie | R | R | 36 |
+| Lire un dessin d’ensemble portant sur un objet composé de quelques pièces | · | M | 36 |
+| Choisir et interpréter une échelle. Distinguer les représentations et esquisser un objet simple | R | R | 36 |
+| Décrire ce qui permet de reconnaître une vue éclatée | · | M | 36 |
+| Justifier l’usage d’une vue éclatée dans un dossier technique ou pour un assemblage | · | M | 36 |
+| Expliquer ce que révèle une coupe, lire une pièce coupée et dessiner une coupe simple | R | R | 36 |
+| Expliquer les conventions de cotation et relever les dimensions utiles à la fabrication | R | R | 37 |
+| Interpréter l’écart permis autour de la dimension prescrite pour une fabrication | · | M | 37 |
+| Repérer des mouvements et des machines simples, expliquer les effets d’une force et comparer qualitativement des leviers | R | R | 37 |
+| Délimiter un système, décrire sa fonction et le rôle de ses composantes. Repérer entrées, sorties, traitement et contrôle | R | R | 37 |
+| Relier les formes d’énergie au système et y repérer une conversion | R | R | 37 |
+
 ### Cellules des fonctions mécaniques et électriques
 
 Chaque colonne vise la 4e secondaire. Le point médian marque une cellule

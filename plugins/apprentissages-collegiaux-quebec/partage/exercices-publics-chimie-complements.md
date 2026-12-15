@@ -180,6 +180,46 @@ lue le 10 décembre 2026.
 | Q1 a (mise en solution, 10 points pour Q1) | Mélange de deux liquides miscibles dont le volume final est plus petit que la somme : dire si la dissolution est endothermique ou exothermique et l'expliquer par les forces et l'énergie des interactions, en quelques lignes. | Prends un autre couple de liquides ou une hausse de température mesurée. Critère : interactions soluté et solvant plus fortes que celles qu'on brise, donc énergie libérée. |
 | Q1 b (3 points) | Repérer, dans une liste de composés, ceux qui sont insolubles dans l'eau, sans explication. | Donne une liste originale d'ioniques et de moléculaires. Critère : règles de solubilité ou polarité appliquées à chaque composé. |
 
+## Exercices de chimie des solutions du Cégep de Bois-de-Boulogne
+
+Les aperçus publics sur Course Hero couvrent une question de
+[cinétique](https://www.coursehero.com/file/196745574/Exercices-cinetique-H23-chimiepdf/)
+et deux conversions commentées dans un
+[atelier sur les concentrations](https://www.coursehero.com/file/240932343/H2024-NYB-Atelier-sur-les-unit%C3%A9s-de-concentration-Reponsespdf/).
+Liens vérifiés le 14 décembre 2026. Aucun barème n’est indiqué.
+
+| Question | Matériel et opération | Variante originale et rétroaction |
+| --- | --- | --- |
+| Cinétique, 1a | Équation et tableau d’essais avec trois concentrations initiales. Déduire les ordres partiels à partir des vitesses initiales. | Construis un tableau où un premier couple d’essais isole un réactif et où les autres couples font varier deux concentrations à la fois. Fais réutiliser l’ordre déjà trouvé pour isoler les autres. |
+| Cinétique, 1b | Écrire la loi de vitesse à partir des ordres obtenus. | Donne un jeu original d’ordres partiels, dont un ordre zéro. Fais associer chaque exposant au bon réactif et préciser la définition de la vitesse employée. |
+| Cinétique, 1c | Calculer la constante de vitesse et déterminer ses unités. | Donne les données d’un essai et une loi de vitesse. Fais distinguer la vitesse de formation de l’espèce mesurée de la vitesse normalisée de la réaction, puis vérifier les unités à partir de l’ordre global. |
+| Concentrations, exemple de conversion, p. 2 | Pourcentage massique, masse volumique de la solution et masse molaire du soluté. Convertir en concentration molaire volumique. | Choisis un autre soluté courant et des données fictives. Fais choisir une masse de solution de référence, puis convertir la masse de soluté en moles et la masse de solution en litres. |
+| Concentrations, exercice 1, p. 2 | Concentration molaire volumique, masse volumique de la solution et masse molaire du soluté. Convertir en molalité. | Donne un volume de référence et des données fictives pour une solution aqueuse. Fais soustraire la masse de soluté de la masse de solution et exprimer la masse du solvant en kilogrammes. |
+
+## Examen blanc de chimie des solutions en français
+
+Le [sujet corrigé du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/chimie-nyb-examen-synthese)
+porte le code 202-NYB. Il comporte douze exercices répartis en quatre
+parties de 25 points. Utilise-le pour créer une pratique originale liée
+à 0C02. Vérifie la portée du plan de cours avant d’inclure la façon
+d’approcher l’équilibre, la relation de Van ’t Hoff, les potentiels hors
+conditions standard ou la thermodynamique. Lien vérifié le 14 décembre 2026.
+
+| Exercice | Données et opérations | Variante originale et rétroaction |
+| --- | --- | --- |
+| A1, a à d | Réaction réversible simple, constantes de vitesse et état initial. Déduire la constante d’équilibre, calculer l’état final et le temps de demi-approche, puis examiner l’effet d’un catalyseur. | Donne un système fictif du premier ordre dans les deux sens. Fais appliquer le bilan de matière et justifier que la catalyse modifie les deux vitesses en préservant leur rapport à température fixe. |
+| A2, a à e | Profil énergétique et variation de température. Trouver la barrière inverse, comparer les facteurs d’accélération et déterminer l’effet sur l’équilibre. | Donne une réaction fictive endothermique et deux températures en kelvins. Fais vérifier le signe de la différence des barrières et distinguer l’évolution de chaque vitesse de celle du rendement. |
+| A3, a à d | Concentrations initiales et constante d’équilibre. Déterminer le sens, calculer les concentrations finales, puis analyser l’ajout d’un produit. | Fournis un équilibre symétrique et des données qui donnent une racine physiquement admissible unique. Fais comparer le quotient à la constante avant et après l’ajout et préciser à quel moment les vitesses sont inégales. |
+| B4, a à d | Deux équilibres d’ionisation successifs et deux solides susceptibles de précipiter. Relier la concentration de l’anion à l’acidité, comparer les quotients aux constantes de solubilité et raisonner sur la sélectivité. | Donne un modèle fictif avec un acide diprotique et deux sels idéalisés. Fais établir la dépendance en fonction de l’acidité, ordonner les seuils théoriques et préciser les hypothèses du modèle. |
+| B5, a à e | Deux hydroxydes à stœchiométries différentes. Prédire la précipitation à deux pH imposés, estimer les concentrations restantes et apprécier la séparation. | Fournis des valeurs fictives pour deux cations. Fais vérifier si chaque solide peut se former avant d’appliquer sa relation de solubilité et justifier pourquoi la comparaison des constantes seules est insuffisante. |
+| B6, a à e | Titrage d’un acide faible par une base forte. Trouver le volume et le pH à l’équivalence, choisir un indicateur et apprécier l’écart associé à un mauvais choix. | Donne une courbe de titrage originale et les intervalles de virage de trois indicateurs. Fais rattacher le pH à l’hydrolyse de l’espèce majoritaire et situer le virage par rapport au saut de pH. |
+| C7, a à e | Électrode et sel peu soluble en présence d’un ion commun. Relier la concentration de l’ion métallique au potentiel et distinguer potentiel mesuré et potentiel standard d’un autre couple. | Donne un couple fictif et précise l’état de référence. Fais combiner la loi de solubilité et l’équation de Nernst, puis expliquer pourquoi une activité ionique contrôlée rend le potentiel reproductible. |
+| C8, a à e | Données de thermodynamique et électrolyse. Trouver le signe de l’énergie libre à deux températures, le seuil de changement de signe, la charge électrique et l’énergie du procédé idéal. | Donne un bilan sur papier et des nombres fictifs. Fais préciser l’hypothèse de valeurs de $\Delta H^\circ$ et $\Delta S^\circ$ constantes, utiliser la stœchiométrie des électrons et convertir les joules en kilowattheures. |
+| C9, a à e | Bilan d’une pile à combustible et comparaison à une machine thermique idéale. Équilibrer les demi-équations, calculer la tension standard et comparer les limites de rendement. | Donne des bilans fictifs et fixe les frontières des deux systèmes. Fais distinguer travail électrique maximal et chaleur échangée, puis utiliser la température absolue pour le rendement de la machine thermique. |
+| D10, a à e | Observations qualitatives et pH d’une solution de sel. Croiser les indices, repérer un résultat non discriminant, expliquer l’hydrolyse et identifier le sel. | Donne une matrice d’observations simulées et trois identités possibles. Fais éliminer les possibilités à l’aide d’indices indépendants et vérifier si le modèle d’hydrolyse est compatible avec le pH donné. |
+| D11, a à e | Traitement théorique de l’eau par précipitation et neutralisation. Trouver un seuil, estimer la fraction éliminée, établir un bilan thermique et discuter une hausse additionnelle du pH. | Donne un échantillon fictif et impose les conditions du modèle. Fais séparer la neutralisation de l’acide du calcul de solubilité et préciser quelles données permettraient de prévoir l’effet d’une variation de température. |
+| D12, a à e | Cinq affirmations à discuter sur la catalyse, la dilution, le pH neutre, la comparaison de solubilités et le lien entre chaleur de réaction et vitesse. | Rédige cinq affirmations originales et fournis les données nécessaires. Fais corriger chaque généralisation par un calcul ou un contre-exemple. Utilise $K_w$ à la température donnée et compare des solubilités molaires en tenant compte des coefficients. |
+
 ## Chimie 30 de l'Alberta, examen de novembre 2018 (équilibres, acides et bases)
 
 Examen de diplôme de 12e année d'Alberta Education, en français, avec la

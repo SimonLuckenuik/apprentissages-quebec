@@ -288,6 +288,36 @@ le manuel ou le plan de cours. Pages lues le 10 décembre 2026.
 | [Questions de préparation à l'évaluation II, Marie-Victorin](https://www.studocu.com/fr-ca/document/college-denseignement-general-et-professionnel-marie-victorin/biologie-cellulaire/sn1-questions-de-preparation-a-levaluation-ii/177456835), Q1 à Q5 | Choix multiples sur la respiration cellulaire : nature du phénomène, lieu, but, organismes concernés, lien avec la ventilation pulmonaire. Thèmes 4 à 6 du cours. | Demande des réponses courtes plutôt qu'un choix. Critère : distinguer respiration cellulaire (mitochondrie, ATP) et ventilation (échange de gaz). |
 | Même document, Q6 | Choix multiple : reconnaître l'équation équilibrée de la respiration aérobie parmi des équations de photosynthèse et de fermentation. | Fais équilibrer l'équation, puis comparer avec la photosynthèse et la fermentation. Critère : coefficients et produits de chaque voie. |
 
+### Respiration cellulaire, analyse de modèles (0B01)
+
+Le [module Cellular Respiration Hub](https://www.biointeractive.org/classroom-resources/cellular-respiration-hub)
+de HHMI BioInteractive propose des schémas, des animations et un
+[cahier public en anglais](https://www.biointeractive.org/sites/default/files/media/file/2026-04/CellRespirationHub-StudentWS-act.pdf).
+La sélection regroupe les questions par opération. Travaille à partir
+de modèles et de données fictifs, selon la profondeur prévue au cours.
+Liens vérifiés le 14 décembre 2026.
+
+| Repère du cahier | Opération de pratique | Gabarit original et rétroaction |
+| --- | --- | --- |
+| Q1 à Q5, p. 1 et 2 | Distinguer métabolisme, oxydation et réduction. Relier les échanges à l’échelle de la cellule aux étapes et aux compartiments intracellulaires. | Donne un schéma original d’une cellule avec deux frontières, la membrane plasmique et l’enveloppe mitochondriale. Fais classer les intrants, les produits et les substances qui circulent entre les étapes. |
+| Q6 à Q9, p. 2 | Repérer les produits de la glycolyse et établir le bilan net de l’ATP en tenant compte de la réduction du coenzyme. | Fournis un diagramme de flux partiellement étiqueté. Fais distinguer l’ATP consommé, l’ATP formé et le bilan net, puis indiquer le devenir des électrons retirés du substrat. |
+| Q10 à Q20, p. 3 et 4 | Relier le pyruvate à l’acétyl-CoA et au cycle. Suivre le carbone et les électrons dès leur libération dans des produits différents. | Donne deux schémas originaux avec des marqueurs de type carbone et électron. Fais associer la perte de carbone à une décarboxylation et le transfert d’électrons aux transporteurs réduits. |
+| Q21 à Q29, p. 4 et 5 | Situer chaîne respiratoire et ATP synthase. Expliquer la formation du gradient, le rôle de l’accepteur final et le couplage avec la synthèse d’ATP. | Présente un modèle fictif de membrane mitochondriale avec valeurs relatives de concentration et de charge. Fais expliquer dans quel sens les protons tendent à se déplacer, puis relier ce flux à la production d’ATP. |
+| Q30 à Q32, p. 6 | Relier structure et hydrolyse de l’ATP à ses fonctions cellulaires. | Donne des cartes représentant une molécule d’ATP, ses produits d’hydrolyse et deux tâches cellulaires. Fais justifier l’ordre des cartes et expliquer le couplage avec une tâche qui demande de l’énergie. |
+| Q33 à Q37, p. 6 et 7 | Réunir les étapes dans un schéma de synthèse et distinguer l’usage direct de l’oxygène de la libération du dioxyde de carbone. | Fais compléter un nouveau schéma sans bilan numérique imposé. Demande une flèche par transfert et une annotation qui distingue la libération du carbone du transfert final d’électrons. |
+| Q38 à Q42, p. 7 et 8 | Transférer le modèle à la production de chaleur, aux liens entre voies métaboliques et au devenir du pyruvate quand l’oxygène manque. | Fournis un tableau fictif comparant la disponibilité d’oxygène et les formes oxydée et réduite d’un coenzyme. Fais expliquer le rôle de la régénération du coenzyme pour la poursuite de la glycolyse et préciser les limites du modèle. |
+
+### Exercice de transport membranaire du Collège Montmorency
+
+L’[aperçu public de la feuille du cours 101-ESH-05](https://www.studocu.com/fr-ca/document/college-montmorency/structure-et-fonctionnement-du-vivant/2-exercices-cellule-et-transports-membranaires/77641029)
+montre une activité de 2022-2023 sur les transports membranaires. Elle
+peut servir de repère pour 0B01 si le plan de cours couvre ces mécanismes.
+Lien vérifié le 14 décembre 2026. Aucun barème n’est indiqué dans l’aperçu.
+
+| Tâche | Matériel et opération | Variante originale et rétroaction |
+| --- | --- | --- |
+| Exercice 1, aperçu public | Schéma numéroté d’une membrane et tableau à compléter. Associer à chaque passage le mécanisme, le type de substance, le sens du déplacement, le rôle éventuel d’une protéine et le caractère actif ou passif. | Dessine une autre membrane avec des symboles distincts pour l’eau, les ions et les vésicules. Fais expliquer le sens du flux à partir du gradient pertinent. Pour le cotransport, fais préciser quel gradient fournit l’énergie et quelle substance se déplace contre son gradient. |
+
 ### Biologie 30 de l'Alberta, examen de novembre 2018 (0B01 et 0B02)
 
 Examen de diplôme de 12e année d'Alberta Education, en français, avec la
@@ -449,3 +479,42 @@ les conventions du cours.
 | Guide John Abbott, discussion, p. 6 et 7 | Donne une valeur mesurée, une valeur de référence et leurs incertitudes avec la convention du cours. | Comparer selon cette convention, expliquer une limite qui agit sur le résultat et proposer une amélioration ciblée. Vérifie le lien entre la limite, l’effet attendu et le sens de l’écart. |
 | CCDMD, pipette et burette | Fournis deux fiches d’instruments, leur capacité ou graduation et un volume fictif à mesurer ou à délivrer. | Justifier le choix pour un volume fixe ou variable, inscrire les unités et appliquer la règle d’incertitude du cours. Pour une lecture de burette, calculer la différence entre les deux relevés. |
 | CCDMD, spectrophotomètre et loi de Beer | Fournis des données fictives d’étalonnage, un blanc et une absorbance d’échantillon au-delà de la plage étalonnée. | Distinguer signal de fond et résultat, vérifier si une interpolation est possible et expliquer comment obtenir un résultat dans la plage. |
+
+## Travail en laboratoire et enquête en physique
+
+Utilise des observations et des données fictives pour préparer les gestes,
+la prise de décisions et la discussion scientifique. Pour un cours réel,
+demande la grille et les consignes de l’enseignant avant de commenter la
+démarche. Appuie chaque rétroaction sur un comportement décrit, une mesure
+ou une justification fournie par l’étudiant.
+
+### Critères d’observation en laboratoire
+
+La [grille d’appréciation du travail en laboratoire](https://techno.cegepmontpetit.ca/wp-content/uploads/sites/21/2020/06/Grille-dappr%C3%A9ciation-du-travail-en-laboratoire.docx)
+du Cégep Édouard-Montpetit fournit trois niveaux, de 0 à 2, pour chacun
+des sept critères. Elle vise le travail pendant une séance. La grille
+ne précise ni expérience ni discipline. Lien vérifié le 14 décembre 2026.
+
+| Critère de la grille | Mise en situation originale | Point de rétroaction proposé |
+| --- | --- | --- |
+| Préparation | Donne une consigne fictive de mesure et la liste de ce que deux personnes ont préparé avant la séance. | Fais repérer les préparatifs qui répondent à la consigne et expliquer l’effet d’un oubli sur le début de la séance. |
+| Engagement dans l’activité | Fournis un court relevé des actions d’un membre de l’équipe avant et pendant la collecte de données. | Fais appuyer le jugement sur une action liée à l’objectif du laboratoire et proposer une contribution précise. |
+| Utilisation des instruments | Présente des lectures fictives faites avec deux instruments de résolutions différentes. | Demande quel instrument répond à la précision recherchée et fais vérifier le zéro, les unités ou la lecture selon l’instrument. |
+| Respect des règles de fonctionnement en groupe | Donne des règles de partage du montage et le déroulement fictif d’un essai perturbé par une intervention simultanée. | Fais associer le problème à une règle convenue et décrire comment se coordonner au prochain essai. |
+| Participation à la discussion d’équipe | Donne deux explications possibles pour une mesure inhabituelle et un court échange entre partenaires. | Fais proposer une intervention qui s’appuie sur la mesure, sollicite un point de vue ou aide à départager les explications. |
+| Autonomie | Décris un écart entre une mesure attendue et la valeur affichée. Donne les vérifications permises dans la consigne. | Fais expliquer dans quel ordre vérifier les causes possibles et à quel moment demander une validation à l’enseignant. |
+| Reconnaissance de son apport et de celui de la collaboration | Présente un carnet fictif où les partenaires ont tour à tour relevé et vérifié des mesures. | Fais nommer une contribution personnelle et une contribution de l’équipe, puis expliquer leur effet sur la qualité des données. |
+
+### Situations d’enquête en physique au Cégep Vanier
+
+Le [récit pédagogique publié par Éductive](https://eductive.ca/ressource/laboratoire-par-enquete-en-physique-des-laboratoires-plus-engageants-et-plus-utiles/)
+décrit quatre activités dans un cours d’ondes, optique et physique moderne.
+Le récit indique des productions et des formes de rétroaction. Il ne
+publie aucun barème. Lien vérifié le 14 décembre 2026.
+
+| Activité décrite | Tâche et trace de travail | Gabarit original et rétroaction |
+| --- | --- | --- |
+| Oscillations d’un système masse-ressort | Définir une méthode, recueillir des données et comparer les choix de l’équipe à une démarche déduite de données de référence. | Donne deux séries de mesures simulées. Fais repérer la variable modifiée dans chacune, les facteurs contrôlés et une amélioration possible de la méthode. |
+| Pendule simple | Tester les facteurs qui influent sur la période, puis analyser des données de référence dans un rapport individuel révisé avec les pairs. | Donne deux jeux de données fictifs qui n’ont pas la même dispersion. Fais justifier lequel permet de mieux isoler un facteur, puis proposer une révision du graphique ou de la conclusion. |
+| Ondes stationnaires | Étudier des modes de résonance dans une corde ou un tuyau et expliquer les choix expérimentaux après l’activité. | Donne des schémas et fréquences fictives pour deux longueurs de corde à tension constante. Fais relier les modes au nombre de ventres et justifier une comparaison avec le même mode. |
+| Projet de conception acoustique | Formuler sa propre question, choisir une expérience et relier ses résultats à une décision de conception présentée dans un rapport. | Propose un dispositif fictif qui doit produire deux sons distincts. Fais formuler une question testable, préciser la mesure à obtenir et expliquer comment le résultat guiderait un choix de conception. |

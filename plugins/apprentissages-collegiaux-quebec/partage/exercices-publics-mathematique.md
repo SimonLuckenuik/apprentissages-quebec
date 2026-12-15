@@ -40,6 +40,36 @@ annotées. Il ne donne pas de grille détaillée d'attribution partielle.
 | 19, p. 10, 8 points | Petit échantillon de mesures et population supposée normale. Tester une moyenne avec variance inconnue. | Fournis des gains de rendement pour une série d'essais. Demande un test $t$ unilatéral, la région de rejet et une conclusion prudente. |
 | 20, p. 11, 8 points | Tableau de fréquences observées. Tester l'indépendance de deux variables catégorielles. | Croise deux catégories de montage et trois catégories de qualité. Calcule les effectifs attendus, vérifie les conditions, puis mobilise $\chi^2$ et les degrés de liberté. |
 
+## Analyse quantitative en sciences humaines (0ME3)
+
+Le [devis de Sciences humaines 300.A1](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/300-A1-science-humaine.pdf#page=26)
+situe l’analyse quantitative dans la démarche de recherche. Utilise les
+fiches pour travailler le choix d’une méthode, le calcul et la portée de
+l’interprétation. Le plan de cours détermine les notions à retenir.
+
+### Examen blanc de méthodes quantitatives
+
+L’[examen blanc du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/mq-examen-synthese)
+est en français et porte le code 360-300. Il propose dix exercices
+corrigés de dix points chacun pour une durée suggérée de trois heures.
+Plusieurs questions demandent un calcul et une justification. Vérifie les
+résultats de chaque variante et choisis les questions selon le plan de
+cours, notamment pour la cote R et la taille d’effet. Liens vérifiés le
+14 décembre 2026.
+
+| Question | Matériel et opération | Gabarit original et rétroaction |
+| --- | --- | --- |
+| 1, a à e | Questionnaire et variables de plusieurs types. Proposer des indicateurs mesurables, classer leurs échelles, recoder un énoncé inversé, juger la moyenne de codes de catégories, comparer deux températures et interpréter la stabilité des réponses. | Prépare un questionnaire fictif sur l’accès aux services d’un campus. Fournis un énoncé à recoder et deux mesures de nature différente. Fais justifier le résumé approprié pour chaque variable, le sens du recodage et la différence entre fidélité temporelle et validité. |
+| 2, a à e | Population divisée en strates et marge cible. Calculer la taille d’échantillon, appliquer la correction de population finie, répartir les répondants entre les strates, prévoir les invitations et vérifier la marge d’un sous-groupe. | Utilise les clientèles de trois bibliothèques fictives. Fais arrondir les tailles minimales vers le haut, conserver le total lors de la répartition et distinguer les invitations des réponses. Si une strate doit être surreprésentée, fais expliquer quand pondérer les résultats d’ensemble. |
+| 3, a à e | Tableau d’effectifs avec intervalles de longueurs différentes. Calculer les densités, comparer deux histogrammes, estimer la moyenne à partir des centres de classes et la médiane par interpolation, puis décrire la distribution. | Donne une distribution fictive du temps de déplacement en classes fermées d’amplitudes différentes. Fais relier l’aire des rectangles aux effectifs et interpréter les deux résumés comme des estimations dépendantes du regroupement. |
+| 4, a à e | Résultats individuels, moyennes et écarts-types de groupe, paramètres d’une formule de cote R et unités des cours. Standardiser une note, estimer son rang centile sous une hypothèse de normalité, comparer deux groupes, pondérer les cours et interpréter un écart de cotes. | Fournis deux distributions théoriques et la formule utilisée dans le cours. Fais distinguer cote standardisée, rang centile et moyenne pondérée. Demande ce que permet de dire un écart entre deux scores et quelle interprétation en rapport serait injustifiée. |
+| 5, a à e | Série de prix, de montants d’aide et d’indices de prix. Calculer des indices à base commune, comparer les évolutions, convertir un montant en dollars constants, estimer un taux annuel composé et déterminer l’ajustement nécessaire pour préserver le pouvoir d’achat. | Prends un tarif de transport et la contribution fictive qui le couvre en partie. Fais diviser les facteurs de variation pour obtenir la hausse réelle, compter les intervalles annuels et distinguer le montant nominal du montant ajusté. |
+| 6, a à e | Tableau croisé. Choisir le dénominateur des taux, calculer les effectifs attendus, vérifier les conditions du test, interpréter le khi-deux, repérer la cellule qui contribue le plus et calculer le V de Cramér. | Croise le mode d’accès à un service fictif avec le résultat d’une démarche. Fais distinguer les effectifs observés et attendus, interpréter la valeur $p$ selon le seuil et commenter séparément la force de l’association. |
+| 7, a à e | Sondage binaire, sous-groupe et deuxième sondage indépendant. Construire un intervalle pour une proportion, recalculer la marge du sous-groupe, analyser l’écart des deux réponses complémentaires, comparer les vagues et appliquer une correction de population finie. | Donne deux enquêtes fictives sur une décision de campus. Fais distinguer l’écart entre réponses complémentaires d’un même sondage et la différence de proportions entre échantillons indépendants. Fais justifier les hypothèses d’échantillonnage et exprimer les écarts en points de pourcentage. |
+| 8, a à e | Intervention offerte à un groupe sélectionné pour un résultat initial faible. Nommer le devis, estimer la remontée attendue sans intervention, juger le gain observé, améliorer le devis, puis estimer la marge d’un écart et une taille d’effet. | Utilise des scores simulés avant et après une activité d’accompagnement. Donne les moyennes, écarts-types et la corrélation nécessaires à la prédiction. Fais distinguer régression vers la moyenne, incertitude de l’écart entre groupes et taille d’effet standardisée. |
+| 9, 1 à 5 | Cinq affirmations fondées sur un khi-deux, une marge d’erreur, des indices de prix, un gain après intervention et un histogramme. Identifier l’erreur, refaire le calcul pertinent et reformuler chaque conclusion. | Rédige cinq affirmations originales et fournis les données nécessaires à chacune. Fais vérifier la taille d’effet, la marge du sous-groupe, le facteur de hausse réelle, le devis et la densité d’une classe. Si une classe est ouverte, fais préciser pourquoi une largeur doit être justifiée avant de calculer sa densité. |
+| 10, a à e | Rapport sur une intervention à participation volontaire et sondage de satisfaction. Reconnaître le biais de sélection, calculer une taille d’association, repérer les réponses manquantes, juger la pertinence de la fréquentation et rédiger une conclusion nuancée. | Prépare un bilan fictif de service communautaire avec des données sur la participation, la satisfaction et le résultat visé. Fais préciser quels résultats sont observés, qui a répondu et ce qu’il faudrait comparer pour étudier un effet causal. |
+
 ## Calcul différentiel (0M02)
 
 [Examen 201-SN2-RE du Collège Dawson, hiver 2026](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN2-RE-Winter2026.pdf),

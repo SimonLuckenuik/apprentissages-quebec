@@ -96,6 +96,9 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          `partage/reperes/` du même niveau et ajoute les cellules
          manquantes, avec la notion, l'année et le parcours. Fait quand
          chaque tableau de la PDA a au moins une ligne dans le sommaire.
+         Le 14 décembre 2026, détailler le langage graphique et les
+         systèmes des p. 35 à 37 en ST et STE, ainsi que les processus
+         de lecture, d’écriture et d’oral du 2e cycle en français.
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -199,6 +202,9 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       `docs/sources-exemples-examens.md` (ex. 1re à 3e secondaire par
       matière, Sciences humaines au collégial), puis les ajouter avec
       l'adresse vérifiée et la date.
+      Le 14 décembre 2026, ajouter une première sélection en analyse
+      quantitative pour les Sciences humaines, dont dix fiches d’examen
+      blanc. Voir la [section 9](docs/sources-exemples-examens.md#9-collégial-sciences-humaines).
    3. [x] Indexer les fiches déjà disponibles pour la 5e secondaire.
    4. [x] Vérifier de nouvelles sources publiques du collégial en
       mathématique, physique, chimie, biologie, laboratoire et formation
@@ -217,10 +223,17 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
       Le 10 décembre 2026 : formatifs de biologie cellulaire
       d'Édouard-Montpetit et de Marie-Victorin et examen 1 de chimie des
       solutions (Course Hero, hiver 2021) fichés; trois documents exclus.
-      Reste : les pages de cours de Course Hero notées à la section 3.7,
-      élément 1, de [docs/sources-exemples-examens.md](docs/sources-exemples-examens.md),
-      avec la méthode et les fiches visées. Aucun examen complet public
-      trouvé à ce jour en biologie ni en chimie des solutions.
+      Le 14 décembre 2026 : cinq fiches de chimie à partir des aperçus
+      de Bois-de-Boulogne et une fiche sur les transports membranaires
+      à partir d’un aperçu de Montmorency. Voir la [section 3.7](docs/sources-exemples-examens.md#37-pistes-à-explorer).
+      Le 14 décembre 2026 : ajouter sept gabarits d’observation à partir
+      de la grille générique d’Édouard-Montpetit et quatre situations
+      d’enquête du Cégep Vanier. Voir la [section 3.5](docs/sources-exemples-examens.md#35-laboratoire).
+      Le 14 décembre 2026, ajouter un examen blanc complet en français
+      de chimie des solutions, publié par un site de tutorat, et des
+      fiches sur la respiration cellulaire. Restent un examen complet
+      public en français de biologie, un examen de chimie des solutions
+      publié par un cégep et des spécimens d’épreuve pratique avec grille.
    6. [x] Vérifier et récupérer localement les banques de physique
       (Mérici, John Abbott), de mathématique (Vanier, Dawson) et de
       chimie (Dawson), avec pages, questions et corrigés.
@@ -322,6 +335,11 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        sections [2.9](docs/sources-exemples-examens.md#29-examen-blanc-logarithmes-et-cahiers-de-synthèse-en-histoire)
        et [5.6](docs/sources-exemples-examens.md#56-situations-problèmes-et-activités-de-consommation),
        en commençant par la 4e secondaire, puis la 5e secondaire.
+   23. [x] Ajouter le 14 décembre 2026 des pratiques en ST et ATS de 4e
+       secondaire, en physique et en anglais de 5e secondaire, ainsi que
+       des fiches de chimie des solutions, de biologie et de formation
+       générale au collégial. Voir les sections 3.3, 3.4, 5.7 et 6 du
+       [catalogue](docs/sources-exemples-examens.md).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

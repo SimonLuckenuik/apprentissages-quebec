@@ -225,6 +225,57 @@ Pour chaque fiche, fais repérer le procédé, expliquer son effet et évaluer l
 | p. 34 et 35 | Adresse directe, passage des décisions publiques à l'action des individus et reprise de la question directrice pour conclure. | Propose une lettre sur la réduction du bruit urbain. Fais articuler règlement public et comportements individuels, puis répondre à la question initiale en conclusion. |
 | p. 36 et 37 | Métaphore de la menace en ouverture, interrogation sur l'efficacité de la science et exemples concrets menant à une question sur la décision publique. | Fais comparer deux innovations qui réduisent le gaspillage alimentaire. Demande une image originale, une limite documentée et une question politique découlant des exemples. |
 
+### 5e secondaire, pratiques originales d’anglais, langue seconde
+
+Vérifie le programme et la tâche visée. Consulte les repères
+[du programme de base](reperes/secondaire/document-information/di-als-base-5e-sec.md)
+et [du programme enrichi](reperes/secondaire/document-information/di-als-enrichi-5e-sec.md).
+Donne les consignes et la rétroaction en anglais. Fais travailler une
+tâche à la fois et laisse à l’élève la formulation de ses idées.
+
+#### Programme de base, discussion et article d’opinion
+
+Utilise un contexte fictif commun. Pour l’oral, attends la première réponse
+avant de faire réagir à l’idée opposée. Pour l’écrit, donne seulement la
+consigne et la situation, puis recueille le brouillon de l’élève.
+
+> Your school has one room that stays open at lunch. Some students want
+> a quiet study space. Others want a place to work with friends. The
+> school can try one plan for a month before making a decision.
+
+| Tâche | Consigne à donner | Rétroaction après la réponse |
+| --- | --- | --- |
+| Interaction orale | “Which plan would you try first, and why? Ask me a question about my view. After I answer, explain one point you agree with or want to challenge.” | Cherche une réaction liée au propos précédent, une raison développée et une relance pertinente. |
+| Article d’opinion | “Write an opinion article of about 225 words for your school’s online magazine. Should the lunch room be a quiet space or a place for group work? Give reasons and develop them for readers who may disagree.” | Vérifie la position, le développement et l’enchaînement des raisons, l’adaptation aux lecteurs et la clarté de la langue. |
+
+#### Programme enrichi, article informatif avec réinvestissement
+
+Présente les deux premières sources à lire. Lis ou fais écouter la
+troisième source si un support audio est disponible. Après la préparation,
+donne l’angle d’écriture. Les trois sources et leurs données sont fictives.
+
+> **Source A. Library pilot.** A town library kept one room open later for
+> four weeks. The staff counted 72 visits after the usual closing time.
+> They counted visits, so one person could appear more than once.
+>
+> **Source B. Student survey.** Of 40 students who answered an online
+> survey, 26 said they would use a room open after school. Several wrote
+> that their last bus left before the new closing time.
+>
+> **Source C. Interview script.** “Some students tell me they need a quiet
+> place right after class. On days when they have a late bus, they can
+> stay. Others can’t use the room unless the hours match their ride home.”
+
+> Write a feature article of about 400 words for a community youth
+> newsletter. Explain how a town could decide whether longer library
+> hours would improve access for students. Use information from the
+> sources and explain what the available evidence can tell readers.
+
+Commente séparément le réinvestissement des sources et la rédaction.
+Dans le premier volet, vérifie l’angle, la reformulation, le lien entre les
+sources et la distinction entre visites, personnes et intentions. Dans
+le second, vérifie l’organisation, l’adaptation au public et la formulation.
+
 ## Géographie, histoire et monde contemporain
 
 | Source et niveau | Données et tâche | Variante originale et rétroaction |

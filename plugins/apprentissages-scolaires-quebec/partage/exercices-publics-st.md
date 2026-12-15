@@ -37,6 +37,19 @@ grandeurs et les pages 7 à 10 présentent le corrigé.
 | 3, p. 4 | Univers matériel, mesures électriques et loi d'Ohm. Placer deux instruments sur un schéma à branches, puis calculer le courant dans un composant à partir de sa résistance et de la tension à ses bornes. | 4 points. Un point par branchement juste. Le calcul vaut 2 points si la démarche est pertinente et le résultat juste, ou 1 pour une étape pertinente. Distingue le courant de la source et celui de la branche. | Dessine un circuit à deux branches résistives. Fais mesurer la tension d'une résistance et le courant de l'autre branche. Donne une tension observée et demande le courant dans le premier composant, avec son unité. |
 | 4, p. 5 | Univers technologique, cotation et tolérances dimensionnelles. À partir de deux vues et d'une plage de jeu, calculer les limites du diamètre d'une ouverture. Classer un ajustement donné et justifier le choix. | 4 points. Un point par limite. La décision et l'explication valent chacune 1 point. Pour les variantes, précise si le jeu est diamétral ou radial et quels extrêmes doivent être compatibles. | Dessine une glissière et son axe remplaçable. Donne les diamètres extrêmes de l'axe et le jeu diamétral permis. Fais déterminer les diamètres de l'ouverture qui satisfont le jeu pour tous les axes, puis juger un assemblage mesuré. |
 
+## 4e secondaire, activités originales par parcours
+
+Valide d’abord le parcours. Utilise le [repère ST et STE](reperes/secondaire/pda/pfeq-progression-apprentissages-science-technologie-secondaire.md)
+ou le [repère ATS et SE](reperes/secondaire/pda/pfeq-progression-apprentissages-applications-technologiques-scientifiques-secondaire.md)
+pour vérifier la notion. Donne la situation sans son critère de correction.
+
+| Parcours et notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| ST, circulation océanique | Deux bassins sont à la même température. L’eau de surface du bassin A contient plus de sel que celle du bassin B. Un apport d’eau douce atteint la surface du bassin A sans changer sa température. Prévois comment la masse volumique et la tendance de l’eau de surface à s’enfoncer changent. | Fais relier la baisse de salinité à la baisse de masse volumique. Pour juger si une eau s’enfonce effectivement, fais comparer sa masse volumique à celle de l’eau située dessous. |
+| ST, systèmes et ressources énergétiques | Une source fournit $600\ \mathrm{kJ}$ à un système qui livre $420\ \mathrm{kJ}$ utiles. Une autre fournit $750\ \mathrm{kJ}$ et en livre $480\ \mathrm{kJ}$. Compare les rendements et explique comment le choix change si on veut maximiser l’énergie utile livrée. | Les rendements sont de $70\ \%$ et de $64\ \%$. Fais distinguer un pourcentage de l’énergie totale utile et repérer le système qui répond à chacun des critères. |
+| ATS, principe de Pascal | Une maquette de presse hydraulique a deux pistons de sections différentes. La section du piston de sortie est trois fois celle du piston d’entrée. Néglige les pertes et la différence de hauteur. Quel piston reçoit la plus grande force? Quel piston parcourt la plus grande distance pour déplacer le même volume de liquide? | Fais conserver la pression et le volume déplacé. Pour un effort moteur donné, la sortie exerce une plus grande force sur une plus petite distance. |
+| ATS, transformation du mouvement | Une trappe doit monter brièvement puis redescendre à chaque tour du moteur. Choisis entre deux roues dentées en prise et une came avec tige guidée et ressort de rappel. Explique le mouvement de la tige et le rôle du ressort. | Fais distinguer une transmission de rotation d’une transformation en translation intermittente. Le ressort garde la tige en contact avec le profil et permet son retour. |
+
 ## 4e secondaire, tableau périodique dans la trousse du 1er juin 2020
 
 Sélection de onze exercices de révision ST et STE, p. 28 et 29,
