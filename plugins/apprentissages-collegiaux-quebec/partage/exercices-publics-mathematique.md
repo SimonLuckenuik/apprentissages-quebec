@@ -40,6 +40,27 @@ annotées. Il ne donne pas de grille détaillée d'attribution partielle.
 | 19, p. 10, 8 points | Petit échantillon de mesures et population supposée normale. Tester une moyenne avec variance inconnue. | Fournis des gains de rendement pour une série d'essais. Demande un test $t$ unilatéral, la région de rejet et une conclusion prudente. |
 | 20, p. 11, 8 points | Tableau de fréquences observées. Tester l'indépendance de deux variables catégorielles. | Croise deux catégories de montage et trois catégories de qualité. Calcule les effectifs attendus, vérifie les conditions, puis mobilise $\chi^2$ et les degrés de liberté. |
 
+### Exploration des données et régression au Collège Vanier
+
+Le [laboratoire de statistique 201-SN1-RE du Collège Vanier](https://euclid.vaniercollege.qc.ca/~maks/H25_SN1/Clex/H25_HTH_Lab1.pdf#page=1)
+de l’hiver 2025 propose quatre tâches sur l’échantillonnage et cinq sur
+la régression. Il demande un court compte rendu et des captures de
+différentes configurations. Prépare des données originales. Un
+tableur ou le calcul sur papier permet de faire ces variantes.
+Lien vérifié le 15 décembre 2026.
+
+| Tâche originale | Situation de pratique et rétroaction |
+| --- | --- |
+| Variation des moyennes (données 1, p. 1) | Donne les temps de réponse de douze capteurs fictifs et deux groupes de positions. Fais prélever trois échantillons de quatre mesures dans chaque groupe. Vérifie que la comparaison porte sur la variation des moyennes, avec la même taille d’échantillon. |
+| Dispersion de deux échantillons (données 2, p. 1) | Compare les séries $8,9,11,12$ et $6,8,12,14$ en secondes. Elles ont la même moyenne de $10\ \mathrm{s}$, mais les écarts-types d’échantillon sont d’environ $1{,}83$ et $3{,}65\ \mathrm{s}$. Fais relier cette différence aux écarts à la moyenne. |
+| Proximité de la moyenne de population (données 3, p. 2) | Donne une population finie fictive de six mesures $2,3,4,7,8,12$. Demande de choisir trois mesures dont la moyenne correspond exactement à celle de la population. Une solution est $3,7,8$. Fais expliquer pourquoi cet accord sur une moyenne ne garantit pas la représentativité. |
+| Effet d’une sélection orientée (données 4, p. 2) | Avec la même population, fais former l’échantillon de trois mesures de moyenne la plus élevée. La moyenne de $7,8,12$ vaut $9$, contre $6$ pour la population. Fais justifier le choix et préciser le biais de sélection. |
+| Influence sur la pente et l’ordonnée (régression 1, p. 2) | Pars des points $(0,1)$, $(1,2)$ et $(2,3)$. Remplace le dernier par $(2,5)$ et recalcule la droite des moindres carrés. La pente passe de $1$ à $2$ et l’ordonnée à l’origine de $1$ à $2/3$. Fais vérifier que la droite passe par le point moyen. |
+| Distance à la droite et position horizontale (régression 2, p. 2) | Donne cinq points groupés et un point isolé. Déplace ce dernier d’abord verticalement vers la droite ajustée, puis éloigne-le horizontalement du groupe. Fais distinguer un grand résidu d’une position horizontale susceptible de modifier fortement la droite. |
+| Dispersion et coefficient de détermination (régression 3, p. 2) | Donne deux nuages simulés de pente similaire, avec des dispersions verticales différentes. Fais comparer leurs valeurs de $R^2$ à l’aide du tableur et préciser ce qu’elles disent de l’ajustement linéaire. |
+| Stabilité d’une prédiction (régression 4, p. 2) | Calcule la valeur prédite en $x=1$ avant et après le déplacement de la tâche sur la pente. Les prédictions sont $2$ et $8/3$. Demande pourquoi elles changent alors que le point observé en $x=1$ est le même. |
+| Relation non linéaire (régression 5, p. 2) | Trace les points $(-2,4)$, $(-1,1)$, $(0,0)$, $(1,1)$ et $(2,4)$. La droite ajustée est horizontale à $y=2$. Fais décrire la structure des résidus et proposer une famille de modèles qui représente la courbure. |
+
 ## Analyse quantitative en sciences humaines (0ME3)
 
 Le [devis de Sciences humaines 300.A1](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/300-A1-science-humaine.pdf#page=26)

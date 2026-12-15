@@ -74,6 +74,12 @@ cahiers de pratique.
 | [Règles ministérielles pour l'utilisation des calculatrices, 4e secondaire](https://mistral.cssphares.gouv.qc.ca/wp-content/uploads/sites/10/2026/05/Regles-ministerielles-pour-lutilisation-des-calculatrices-4e-sec.pdf) | Centre de services scolaire des Phares | 2026 | L | Matériel permis à l'épreuve, CST et SN. |
 | [Guide à l'intention des parents, mathématique 4e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/guides-parents/Guide_parents_Math_4e_Sec.pdf) | Ministère | 2025 | É | Choix multiple, réponse courte et situations d’application. [Sommaire et fiches](../plugins/apprentissages-scolaires-quebec/partage/reperes/secondaire/guide-parents/guide-parents-math-4e-sec.md). |
 
+Le [répertoire CST de 4e secondaire d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-4e-secondaire-cst-m1003)
+comprend des ressources sur la corrélation et la régression. Les
+[quatre tâches originales](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#4e-secondaire-corrélation-et-droite-de-mayer-en-cst)
+font tracer un nuage, construire une droite de Mayer et délimiter
+une prédiction. Lien vérifié le 15 décembre 2026.
+
 ### 2.2 Sciences (ST, ATS, STE et SE)
 
 Les [quatre fiches de la section B en ATS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#ats-section-b)
@@ -82,6 +88,11 @@ complètent les fiches ST déjà disponibles.
 Les [activités originales par parcours](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#4e-secondaire-activités-originales-par-parcours)
 comprennent trois pratiques d’analyse de données sur la densité d’une
 population, la productivité primaire et le choix d’un instrument.
+
+La [fiche ST et ATS sur la section C](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#st-et-ats-analyse-technologique-de-la-section-c)
+regroupe les trois simulations d’Alloprof et propose un objet fictif
+avec cinq questions inédites sur ses systèmes mécanique et électrique.
+Liens vérifiés le 15 décembre 2026.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -235,6 +246,12 @@ John Abbott ne répondent plus; seuls les fichiers hébergés par McGill
 restent accessibles. L'archive n'a pas d'examen d'algèbre linéaire. Les quatre objectifs
 du devis (0M01 à 0M04)
 sont couverts. Les pages et les points publiés figurent dans les fiches.
+
+Le [laboratoire 201-SN1-RE du Collège Vanier](https://euclid.vaniercollege.qc.ca/~maks/H25_SN1/Clex/H25_HTH_Lab1.pdf#page=1)
+de l’hiver 2025 porte sur l’exploration des données et la régression
+linéaire. Les [neuf gabarits correspondants](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md#exploration-des-données-et-régression-au-collège-vanier)
+sont rédigés en français et exploitent des données originales. Lien
+vérifié le 15 décembre 2026.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -423,6 +440,11 @@ s’appuient sur des résultats, figures et protocoles fictifs.
 
 Les [gabarits de travail en laboratoire](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#travail-en-laboratoire-et-enquête-en-physique)
 relient ces critères et ces situations à des exercices originaux.
+
+Le [guide sur le rapport de laboratoire du CCDMD](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1696430615-Genres_07Lerapportdelaboratoire_V2.pdf#page=9)
+offre des repères de rédaction. Les
+[quatre tâches de révision](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#relire-les-résultats-et-la-discussion-dun-rapport-de-physique)
+utilisent un relevé de physique fictif. Lien vérifié le 15 décembre 2026.
 
 ### 3.6 Banques vérifiées le 7 décembre 2026
 
@@ -757,6 +779,15 @@ compte des nuances de l’extrait.
 | Hébert, décembre 2015 | Mettre en balance deux sentiments dans le regard d’un personnage. | Fais peser fascination et inquiétude dans le regard d’un personnage devant une ville inconnue. |
 | Baudelaire, décembre 2007 | Évaluer l’importance d’un effet esthétique et le rôle des images dans un poème. | Fais juger si la décrépitude domine un poème original consacré à une gare abandonnée. |
 
+### 4.3 Introduire et conclure
+
+L’[exercice de synthèse du CCDMD sur l’introduction et la conclusion](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1697492684-diss_ex4_Exercice_4_V2.pdf#page=9)
+propose un corrigé et des repères de relecture. Les
+[quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#introduction-et-conclusion-de-la-dissertation-critique)
+utilisent un plan fictif pour travailler le sujet, l’annonce du plan,
+le bilan de l’argumentation et l’ouverture. Lien vérifié le 15 décembre
+2026.
+
 ## 5. Secondaire 5
 
 ### 5.1 Exemples ministériels et fiches existantes
@@ -946,6 +977,23 @@ d’Alloprof présentent des fiches sur la tangente et sa réciproque. Les
 portent sur la lecture d’une règle, le tracé et le choix des solutions
 sur un intervalle. Liens vérifiés le 15 décembre 2026.
 
+### 5.9 Mathématique, procédures de vote en CST
+
+La [fiche sur les procédures de vote](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/les-procedures-de-vote-m1415)
+et l’[aide-mémoire de 5e secondaire en CST](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/aide-memoire-mathematiques-5e-secondaire-c-m1523/)
+d’Alloprof présentent plusieurs règles de choix social. Les
+[cinq exercices originaux](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-comparer-des-procédures-de-vote-en-cst)
+font comparer des résultats et reconnaître un cycle de préférences.
+Liens vérifiés le 15 décembre 2026.
+
+### 5.10 Mathématique, chemin critique en CST
+
+La [fiche d’Alloprof sur le chemin critique](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/le-chemin-critique-m1419)
+présente la planification de tâches parallèles. Les
+[quatre exercices originaux](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-chemin-critique-et-délais-en-cst)
+font comparer la durée d’un projet et ses chemins critiques selon
+différentes durées de tâche. Lien vérifié le 15 décembre 2026.
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -991,6 +1039,15 @@ L’article de [Correspondance du CCDMD sur la communication orale](https://corr
 sert de repère pour [quatre tâches d’exposé informatif](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#exposé-informatif-lié-au-programme-4efp).
 Elles visent le 4EFP, objectif de français de la formation générale
 propre au programme. Lien vérifié le 15 décembre 2026.
+
+Le CCDMD et le Cégep du Vieux Montréal proposent
+[Resources for ESL B-Block](https://ccdmd.qc.ca/ressources/resources-for-esl-b-block/)
+pour les cours destinés aux étudiants en arts. Le
+[cahier sur le graphisme](https://esl-arts.ccdmd.qc.ca/pdf/16_Graphic_Design_What_Skills_Will_I_Learn_as_a_Graphic_Designer.pdf)
+est public et corrigé. Les
+[cinq tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#anglais-du-bloc-b-lire-une-commande-en-arts-visuels)
+portent sur une courte commande et une réponse en anglais. Liens
+vérifiés le 15 décembre 2026.
 
 ## 7. De la 1re à la 3e secondaire
 

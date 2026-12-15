@@ -55,6 +55,39 @@ pour vérifier la notion. Donne la situation sans son critère de correction.
 | ST, productivité primaire | En dix jours et sur une même surface, deux parcelles de même espèce et sans perte de biomasse passent de $80$ à $120\ \mathrm{g}$ et de $160$ à $185\ \mathrm{g}$ de biomasse sèche. Compare leur production moyenne par jour et leur biomasse finale. | La première produit en moyenne $4\ \mathrm{g}$ par jour, la seconde $2{,}5\ \mathrm{g}$ par jour. La seconde conserve la plus grande biomasse finale. Fais expliquer quelle mesure répond à chaque question. |
 | ATS, choix de l’instrument | Un axe doit avoir un diamètre de $8{,}0$ à $8{,}2\ \mathrm{mm}$. Choisis entre une règle graduée au millimètre et un pied à coulisse dont l’affichage varie par pas de $0{,}01\ \mathrm{mm}$ et dont l’incertitude est de $\pm0{,}02\ \mathrm{mm}$. Une lecture de $8{,}21\ \mathrm{mm}$ permet-elle de trancher? | La règle est trop peu précise. La lecture au pied à coulisse donne un intervalle de $8{,}19$ à $8{,}23\ \mathrm{mm}$ qui chevauche la limite. Fais proposer une mesure plus précise avant de décider. |
 
+## ST et ATS, analyse technologique de la section C
+
+La [page de révision ST d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/reviser-et-s-exercer-pour-l-examen-du-ministere-st-s1592)
+présente trois simulations partagées avec ATS. Chaque page associe une
+vidéo, des dessins techniques et un questionnaire interactif. Liens
+vérifiés le 15 décembre 2026.
+
+| Simulation | Ce que l’élève peut observer |
+| --- | --- |
+| [Carrousel](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-carrousel-s1611) | Vue éclatée de l’ensemble et du circuit. La vidéo montre le fonctionnement mécanique et électrique, puis le démontage. |
+| [Distributeur à moulée](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-distributeur-a-moulee-s1595) | Dessins des deux systèmes. Le questionnaire propose notamment de reconnaître le schéma électrique correspondant à l’objet. |
+| [Grille-pain à convoyeur](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/le-grille-pain-a-convoyeur-s1596) | Présentation vidéo, dessins et exercice pour suivre le déplacement d’un objet dans le convoyeur. |
+
+Utilise ensuite cette pratique originale sur papier. Valide le parcours
+et choisis les questions selon les notions vues en classe. Présente le
+fonctionnement et la consigne de la question sans dévoiler la rétroaction.
+
+Une maquette fictive transporte des cartes vers un bac. Quand
+l’interrupteur est fermé, une pile alimente un moteur. La petite poulie
+de l’arbre du moteur entraîne par une courroie ouverte une grande poulie.
+Cette grande poulie est solidaire d’un rouleau qui entraîne le tapis. Deux
+rails fixes bordent le tapis et empêchent les cartes de glisser sur le
+côté. La petite poulie mesure $20\ \mathrm{mm}$ de diamètre et la grande
+$60\ \mathrm{mm}$. Suppose une courroie sans glissement.
+
+| Question | Rétroaction après la réponse |
+| --- | --- |
+| Trace le schéma de principe mécanique de la maquette et indique les mouvements du moteur, du rouleau et d’une carte sur la partie droite du tapis. | Repère les rotations du moteur et du rouleau, puis la translation de la carte. Fais placer la courroie entre les deux poulies. |
+| Quel est le rôle des rails? Explique la différence entre leur action et celle du tapis. | Les rails guident la carte latéralement. Le tapis la fait avancer. |
+| Compare le sens et la vitesse de rotation des deux poulies. Si le moteur tourne à $90\ \mathrm{tr/min}$, trouve la vitesse de la grande poulie. | Les deux poulies tournent dans le même sens. Pour un tour de la grande poulie, la courroie parcourt trois fois le périmètre de la petite. La grande tourne donc à $30\ \mathrm{tr/min}$. |
+| Dessine le circuit avec la pile, l’interrupteur et le moteur. Indique ce qui arrive quand l’interrupteur s’ouvre. | Les trois composants appartiennent à une seule boucle. Quand elle s’ouvre, le courant cesse de circuler et le moteur n’est plus alimenté. |
+| Le moteur continue de tourner, le tapis s’arrête et le rouleau ne tourne plus. La courroie est détendue. Quelle partie du système le relevé invite-t-il à examiner? | Fais localiser la rupture de la transmission entre le moteur qui tourne et le rouleau arrêté. La courroie peut glisser. Demande quelle observation permettrait de confirmer ce diagnostic. |
+
 ## 4e secondaire, tableau périodique dans la trousse du 1er juin 2020
 
 Sélection de onze exercices de révision ST et STE, p. 28 et 29,

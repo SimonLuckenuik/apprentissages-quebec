@@ -579,6 +579,27 @@ les conventions du cours.
 | CCDMD, pipette et burette | Fournis deux fiches d’instruments, leur capacité ou graduation et un volume fictif à mesurer ou à délivrer. | Justifier le choix pour un volume fixe ou variable, inscrire les unités et appliquer la règle d’incertitude du cours. Pour une lecture de burette, calculer la différence entre les deux relevés. |
 | CCDMD, spectrophotomètre et loi de Beer | Fournis des données fictives d’étalonnage, un blanc et une absorbance d’échantillon au-delà de la plage étalonnée. | Distinguer signal de fond et résultat, vérifier si une interpolation est possible et expliquer comment obtenir un résultat dans la plage. |
 
+### Relire les résultats et la discussion d’un rapport de physique
+
+Le [guide Le rapport de laboratoire du CCDMD](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1696430615-Genres_07Lerapportdelaboratoire_V2.pdf#page=9)
+présente aux p. 8 et 9 des critères pour choisir la présentation des
+résultats et les relier à l’hypothèse dans la discussion. Utilise les
+extraits fictifs comme pratique sur papier. Pour une rétroaction sur un
+rapport de cours, applique la grille de l’enseignant. Lien vérifié le
+15 décembre 2026.
+
+Un relevé simulé associe des masses de $50$, $100$ et $150\ \mathrm{g}$
+à des allongements moyens d’un ressort de $5$, $10$ et $14\ \mathrm{mm}$.
+La moyenne correspond à trois lectures pour chaque masse. L’hypothèse
+propose une relation de proportionnalité sur cette plage.
+
+| Élément | Situation de pratique et rétroaction |
+| --- | --- |
+| Présenter les mesures | Un brouillon contient trois phrases répétitives et un tableau dont les en-têtes sont « Masse » et « Résultat ». Demande quelles informations garder dans le tableau et quelle observation faire ressortir dans le texte. Vérifie la présence des unités et de la nature de la mesure. |
+| Donner un titre autonome | Le graphique s’intitule « Figure 1. Essai ». Demande d’indiquer les deux variables et, si nécessaire, le nombre de lectures dans le titre ou la légende. Vérifie qu’un lecteur comprend ce qui a été représenté avec le graphique seul. |
+| Distinguer observation et interprétation | Le brouillon dit que « l’allongement double lorsque la masse double » et que le modèle est « parfaitement confirmé ». Fais repérer la comparaison qui donne un doublement et vérifier aussi la troisième valeur. Avec le même rapport, on prévoirait $15\ \mathrm{mm}$ à $150\ \mathrm{g}$. |
+| Préciser la portée d’une conclusion | Une phrase attribue tout l’écart à une erreur de lecture. Fais demander les répétitions et la précision de l’instrument avant de retenir cette explication. Vérifie que la conclusion répond sur la plage mesurée et propose une vérification qui éclairerait l’écart. |
+
 ## Travail en laboratoire et enquête en physique
 
 Utilise des observations et des données fictives pour préparer les gestes,

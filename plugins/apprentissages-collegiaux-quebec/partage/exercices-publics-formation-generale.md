@@ -52,6 +52,29 @@ vérifié le 14 décembre 2026.
 | Citation et explication, p. 8 et 12 à 14 | Donne un bref extrait original et une phrase d’analyse à compléter. Fais choisir le passage minimal qui soutient l’idée et expliquer le procédé après l’avoir intégré à la phrase. |
 | Cohérence du paragraphe, p. 16 et 17 | Propose un paragraphe fictif qui change d’idée après sa première preuve. Fais repérer la rupture, puis demander à l’étudiant de décider où déplacer la phrase ou comment la relier à l’idée principale. |
 
+### Introduction et conclusion de la dissertation critique
+
+L’[exercice de synthèse du CCDMD sur l’introduction et la conclusion](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1697492684-diss_ex4_Exercice_4_V2.pdf#page=9)
+propose une démarche de rédaction et de relecture pour l’épreuve
+uniforme de français. Utilise le plan fictif ci-dessous pour une
+pratique originale. Demande à la personne d’écrire ses propres phrases
+avant de commenter. Lien vérifié le 15 décembre 2026.
+
+Sujet fictif. Les deux scènes suivantes montrent-elles la même forme
+d’entraide? Dans la première, une voisine offre son aide spontanément
+après une panne. Dans la seconde, les membres d’un groupe s’entraident
+en suivant un tour de rôle établi. Le plan retient un point commun,
+la réponse à un besoin, puis une différence, la manière dont l’aide
+s’organise. La position retenue reconnaît l’entraide dans les deux
+scènes et distingue ses formes.
+
+| Point travaillé | Consigne originale et rétroaction |
+| --- | --- |
+| Poser la question, p. 4 | Dans un brouillon qui pose la question « Les deux scènes parlent-elles d’aide? », demande de retrouver ce que le sujet exige de comparer. Fais conserver l’objet précis, la forme de l’entraide. |
+| Annoncer le plan, p. 4 | Fais écrire une annonce des deux parties. Vérifie l’ordre, l’axe commun à chaque comparaison et la correspondance avec le développement prévu. |
+| Répondre et faire la synthèse, p. 8 et 9 | Un brouillon conclut que « les scènes sont identiques ». Fais retrouver la distinction entre les formes d’entraide. Demande de lui donner du poids en reprenant un élément de chacune des deux parties du plan. |
+| Choisir une ouverture et relire, p. 8 et 9 | Le brouillon s’ouvre sur « la société d’aujourd’hui ». Fais choisir une question plus précise, par exemple la transition de l’aide spontanée vers une organisation collective. Fais relire la conclusion pour vérifier le lien avec la réponse et la clarté des reprises. |
+
 ### Exposé informatif lié au programme (4EFP)
 
 Le [devis de Sciences de la nature](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf)
@@ -201,6 +224,30 @@ et choisis une ou deux tâches d’après le niveau indiqué au plan de cours.
 | Distinguer deux types d’appui | “Which text reports how many people used the library late? Which text reports a preference?” Fais distinguer une fréquentation observée d’une préférence déclarée. |
 | Vérifier la portée d’un chiffre | “Someone says that 80% of all students want later hours. Does the survey support that statement? Explain.” Fais identifier les 50 répondants comme groupe de référence et le recrutement limité aux personnes qui fréquentaient la bibliothèque. |
 | Réagir en citant un détail | “Would you extend the trial? Support your recommendation with one detail from each text and suggest one thing to measure next.” Accepte des choix différents si les appuis sont exacts et la mesure proposée répond à une limite des données. |
+
+### Anglais du bloc B, lire une commande en arts visuels
+
+[Resources for ESL B-Block](https://ccdmd.qc.ca/ressources/resources-for-esl-b-block/)
+est une ressource du CCDMD et du Cégep du Vieux Montréal destinée aux
+étudiants en arts. Le [cahier de lecture sur le graphisme](https://esl-arts.ccdmd.qc.ca/pdf/16_Graphic_Design_What_Skills_Will_I_Learn_as_a_Graphic_Designer.pdf)
+illustre un format avec vocabulaire en contexte et questions corrigées.
+Donne la commande fictive ci-dessous pour une pratique originale. Liens
+vérifiés le 15 décembre 2026.
+
+> Our student gallery opens a photo show in two weeks. We need a poster
+> for the hallway and a square image for social media. Both designs must
+> show the opening date, the gallery name and the room number. The
+> hallway poster should be easy to read from a few steps away. Please
+> send a first draft on Tuesday. We can choose the colours together on
+> Thursday.
+
+| Opération | Consigne et rétroaction |
+| --- | --- |
+| Relever les éléments communs | “What information must appear in both designs?” Vérifie que les trois renseignements communs sont relevés. |
+| Distinguer les supports | “Which design needs to be read from a distance? Explain why that matters for the layout.” Cherche une justification liée au lieu et à la lisibilité du texte. |
+| Interpréter un mot selon le contexte | “What does ‘first draft’ mean here? Which detail tells you the design can still change?” Fais relier la version provisoire au choix des couleurs prévu jeudi. |
+| Demander une précision | “Write one question to clarify a missing detail before Tuesday.” Accepte par exemple une demande de dimensions pour l’affiche ou de format de fichier. Vérifie que le renseignement manque réellement. |
+| Répondre à la commande | “Write a short reply confirming what you will send on Tuesday and asking your question.” Vérifie la concision, l’échéance et le ton. Demande un premier essai avant la rétroaction. |
 
 ## Éducation physique
 

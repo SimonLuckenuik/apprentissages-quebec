@@ -371,6 +371,15 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Gouvernement responsable en histoire de 4e (Assemblée nationale),
        angle critique en physique de 5e (Alloprof), cycle cellulaire en
        0B01 et exposé informatif en 4EFP (CCDMD).
+   30. [x] Relever les simulations de la section C d’Alloprof et ajouter
+       cinq questions en ST et ATS ainsi que cinq exercices de vote en
+       CST de 5e secondaire. Ajouter aussi neuf gabarits en statistique
+       (Vanier) et cinq tâches d’anglais du bloc B (CCDMD), le
+       15 décembre 2026.
+   31. [x] Ajouter le 15 décembre 2026 quatre tâches par volet.
+       Corrélation et droite de Mayer en CST de 4e, chemin critique
+       en CST de 5e (Alloprof), révision d’un rapport de physique et
+       introduction et conclusion pour l’EUF (CCDMD).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

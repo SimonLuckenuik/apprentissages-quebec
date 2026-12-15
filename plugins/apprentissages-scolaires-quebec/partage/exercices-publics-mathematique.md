@@ -63,6 +63,25 @@ réelle dans le document ministériel de l'année visée.
 | 8 | CST, p. 12 et 13. TS, p. 11 et 12 | Série de données et second modèle exponentiel. Recommander un choix à une valeur fixée. Le changement de variable du modèle est donné par pas unitaire en CST et par un pas plus grand en TS. | Compare deux modes de production pour un volume donné. Fais construire une tendance pour le premier, calculer le second au même volume puis justifier le choix avec les unités. |
 | 8 | SN, p. 11 et 12 | Série de données et modèle du second degré. Dire quel choix convient selon l'intervalle de la variable. | Compare deux modèles de coûts, dont un quadratique. Fais repérer la ou les vitesses de bascule et vérifier un point dans chaque intervalle pertinent. |
 
+## 4e secondaire, corrélation et droite de Mayer en CST
+
+Le [répertoire CST de 4e secondaire d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-4e-secondaire-cst-m1003)
+regroupe les exercices sur les nuages de points et les méthodes de
+régression. Utilise ici la méthode de Mayer si elle a été vue en classe.
+Lien vérifié le 15 décembre 2026.
+
+Une serre fictive compare la durée quotidienne d’éclairage $x$, en
+heures, et la croissance hebdomadaire $y$, en millimètres. Les six
+couples mesurés sont $(1,13)$, $(2,17)$, $(3,18)$, $(4,20)$, $(5,23)$ et
+$(6,29)$. Donne la série et une consigne à la fois.
+
+| Notion | Consigne et rétroaction |
+| --- | --- |
+| Nuage de points | Place les six couples dans le plan et décris la tendance. Vérifie les unités sur les axes et fais préciser que les valeurs observées augmentent avec la durée d’éclairage. |
+| Droite de Mayer | Sépare la série ordonnée en deux groupes de trois, puis calcule le point moyen de chaque groupe et la règle de la droite qui les relie. Les points moyens sont $(2,16)$ et $(5,24)$. La règle est $y=\frac{8}{3}x+\frac{32}{3}$. |
+| Interpolation et extrapolation | Calcule les estimations à $3{,}5$ et à $8$ heures. La règle prévoit respectivement $20$ et $32\ \mathrm{mm}$. Fais préciser que $8$ heures dépasse la plage observée et que la tendance pourrait y changer. |
+| Corrélation et explication | Une équipe affirme que la durée d’éclairage est la seule cause des écarts de croissance. Demande ce que montre le nuage et quel facteur vérifier, par exemple l’arrosage ou la température. Fais décrire la comparaison qui aiderait à isoler l’effet de l’éclairage. |
+
 ## 4e secondaire, examens de rattrapage de Dawson
 
 Le cours 201-016-RE est un cours collégial de rattrapage. Choisis, avec
@@ -659,6 +678,54 @@ Liens vérifiés le 15 décembre 2026.
 | Règle à partir de repères | Une branche croissante a pour asymptotes $x=-1$ et $x=3$. Son centre est $(1,-2)$ et elle passe par $(2,1)$. Trouve une règle $g(x)=a\tan(b(x-h))+k$ avec $b>0$. | Les deux asymptotes consécutives donnent une période de 4, donc $b=\pi/4$. Le centre fixe $h=1$ et $k=-2$. Le point $(2,1)$ donne $a=3$. Fais vérifier la règle avec un point et une asymptote. |
 | Angle et contexte | Dans un modèle de pente, $\tan(\theta)=3/8$, où $\theta$ est compris entre $0$ et $\pi/2$. Trouve $\theta$ en degrés et explique pourquoi un autre angle qui donne la même tangente est rejeté. | L’angle vaut environ $20{,}6^\circ$. Fais relier l’intervalle au contexte et vérifier le mode de la calculatrice. |
 | Solution sur un intervalle | Résous $\tan(x)=1$ pour $0\leq x<2\pi$. Explique le rôle de la réponse de la calculatrice. | Les solutions sont $\pi/4$ et $5\pi/4$. La valeur principale donne $\pi/4$ et la période $\pi$ permet de trouver l’autre solution dans l’intervalle. |
+
+## 5e secondaire, comparer des procédures de vote en CST
+
+La [fiche d’Alloprof sur les procédures de vote](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/les-procedures-de-vote-m1415)
+et l’[aide-mémoire CST](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/aide-memoire-mathematiques-5e-secondaire-c-m1523/)
+présentent les méthodes du choix social. Les profils ci-dessous sont
+fictifs. Adapte le pointage de Borda à la convention vue en classe.
+Liens vérifiés le 15 décembre 2026.
+
+Une école choisit une activité pour une journée thématique. Les options
+sont un atelier photo (A), une exposition (B) et un spectacle (C).
+
+| Nombre de bulletins | Premier choix | Deuxième choix | Troisième choix |
+| ---: | --- | --- | --- |
+| 40 | A | B | C |
+| 34 | B | C | A |
+| 26 | C | B | A |
+
+| Méthode | Situation de pratique et rétroaction |
+| --- | --- |
+| Majorité et pluralité | Trouve le seuil de majorité absolue et le résultat à la pluralité. Sur 100 bulletins, il en faut au moins 51 pour la majorité absolue. A arrive en tête des premiers choix avec 40 bulletins. |
+| Borda | Applique le barème 3, 2, 1. Les totaux sont de 180 points pour A, 234 pour B et 186 pour C. Fais contrôler que la somme des trois scores est de 600. |
+| Élimination | Indique quels bulletins sont redistribués et à quelle option. C quitte le scrutin au premier tour. Ses 26 bulletins passent à B, qui gagne avec 60 voix. |
+| Condorcet | Compare les options deux à deux. B devance A par 60 contre 40, puis C par 74 contre 26. B est gagnant de Condorcet. Fais marquer une seule préférence par bulletin dans chaque duel. |
+| Cycle de préférences | Donne un second scrutin avec 12 bulletins A, B, C, 11 bulletins B, C, A et 10 bulletins C, A, B. Demande s’il existe un gagnant de Condorcet. A bat B par 22 contre 11, B bat C par 23 contre 10, et C bat A par 21 contre 12. Fais expliquer pourquoi aucune option ne bat les deux autres. |
+
+## 5e secondaire, chemin critique et délais en CST
+
+La [fiche d’Alloprof sur le chemin critique](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/le-chemin-critique-m1419)
+présente la recherche de la durée minimale d’un projet avec tâches
+parallèles. Donne le tableau fictif ci-dessous pour préparer une
+journée d’échange de livres. Lien vérifié le 15 décembre 2026.
+
+| Tâche | Durée en heures | Tâches préalables |
+| --- | ---: | --- |
+| A, classer les livres | 3 | Aucune tâche |
+| B, préparer les tables | 4 | Aucune tâche |
+| C, étiqueter les livres | 5 | A |
+| D, disposer les tables | 2 | B |
+| E, installer les livres et la signalisation | 4 | C et D |
+| F, vérifier l’installation | 1 | E |
+
+| Notion | Consigne et rétroaction |
+| --- | --- |
+| Représenter les dépendances | Dessine deux chemins qui se rejoignent à E et indiquent les durées. Vérifie que A et B peuvent partir ensemble et que E attend les deux chemins. |
+| Durée minimale | Calcule le temps nécessaire si chaque tâche commence dès que possible. Les deux chemins complets durent 13 et 11 heures. Le chemin critique est A, C, E, F et le projet dure 13 heures. |
+| Marge et chemin critique | D dure deux heures de plus que prévu. Qu’est-ce qui change? Les deux chemins durent désormais 13 heures. Le projet conserve sa durée et les deux chemins deviennent critiques. |
+| Choisir une accélération | Reviens aux durées initiales. Compare une réduction de deux heures sur B et une réduction de trois heures sur C. Accélérer B laisse la durée à 13 heures. Accélérer C la ramène à 11 heures, car le chemin par B et D devient le plus long. |
 
 ## 5e secondaire, situations-problèmes de compétence 1 en CST, TS et SN
 
