@@ -33,6 +33,14 @@ des ajouts figure à la section correspondante.
    3. Les autres sites de partage (CliffsNotes, Scribd) restent exclus.
 6. Avant de citer une source dans un fichier `partage/`, vérifie de nouveau
    son adresse.
+7. Choisis d’abord les références du Québec qui correspondent au niveau,
+   au parcours ou au code du cours. Utilise Québec.ca pour les attentes
+   officielles, puis cherche les exemples dans les écoles, les centres
+   de services scolaires, les cégeps, le CCDMD, le RÉCIT et Alloprof.
+   Une source hors Québec peut compléter une notion précise si les sources
+   québécoises accessibles couvrent mal cette notion. Indique alors le
+   système d’origine, les écarts de niveau ou de format et le repère
+   québécois qui valide l’arrimage.
 
 Colonnes des tableaux : **Contenu** dit s'il y a un énoncé (É), un corrigé
 (C) ou seulement des consignes ou une liste d'exercices (L).
@@ -70,6 +78,10 @@ cahiers de pratique.
 
 Les [quatre fiches de la section B en ATS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#ats-section-b)
 complètent les fiches ST déjà disponibles.
+
+Les [activités originales par parcours](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#4e-secondaire-activités-originales-par-parcours)
+comprennent trois pratiques d’analyse de données sur la densité d’une
+population, la productivité primaire et le choix d’un instrument.
 
 | Source | Auteur | Année | Contenu | Remarques |
 | --- | --- | --- | --- | --- |
@@ -308,6 +320,7 @@ page du PDF, une variante et un critère de correction.
 Le recueil de Chimie 30 de 2020 a été consulté le 13 décembre 2026.
 Les [dix fiches complémentaires de l’unité D](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md#chimie-30-de-lalberta-recueil-dexemples-équilibres-acides-et-bases)
 couvrent des opérations sur les équilibres, les acides et les bases.
+Pour le format collégial, pars des spécimens des cégeps québécois.
 Le recueil réserve l’autorisation de reproduction aux éducateurs de
 l’Alberta et exclut les extraits de tiers.
 
@@ -351,6 +364,17 @@ Liens vérifiés le 14 décembre 2026. La page des
 [formatifs de Sainte-Anne](https://moodle.sainteanne.ca/course/section.php?id=8663)
 affiche des titres, mais les fichiers vérifiés n’ont pas pu être consultés
 directement.
+
+Les [six activités originales sur la variation des caractères](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#variation-des-caractères-entre-milieux-0b02)
+sont arrimées au [cours 101-SN2-RE du Cégep de Saint-Hyacinthe](https://www.cegepsth.qc.ca/cours_2024/101-sn2-re/)
+et à l’objectif 0B02 du [devis ministériel de Sciences de la nature](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf)
+(p. 20). Le scénario utilise des mesures fictives d’oiseaux du sud du
+Québec. La [description des habitats de Québec.ca](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/habitats-fauniques/evaluation-qualite-habitats)
+situe les caractéristiques du milieu. Liens vérifiés le 15 décembre 2026.
+
+Pour approfondir le choix de graphiques et l’effet de la taille sur les
+comparaisons, l’[activité sur les anoles de HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/graphing-body-traits-lizards-different-habitats)
+est un complément méthodologique en anglais provenant des États-Unis.
 
 ### 3.5 Laboratoire
 
@@ -642,6 +666,16 @@ figure dans chaque document.
 3. Comparer les fiches des séries et examens de chimie organique à un
    plan de cours 202-SNU-RE avant de choisir les thèmes d’une pratique.
 
+### 3.8 Programmation en sciences
+
+Le cours public 420-SN1 du Cégep Édouard-Montpetit propose des exercices
+sur les [fonctions](https://info.cegepmontpetit.ca/420-SN1/cours/rencontre3)
+et les [données tabulaires](https://info.cegepmontpetit.ca/420-SN1/cours/rencontre11),
+avec des pistes de correction. Les
+[huit gabarits de programmation en sciences](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#fonctions-et-traitement-de-données-en-python-0f01)
+portent sur les traces, la réutilisation de fonctions, le contrôle des
+données et les résumés par groupe. Liens vérifiés le 14 décembre 2026.
+
 ## 4. Collégial, épreuve uniforme de français
 
 La [page d’exemples du Ministère](https://www.quebec.ca/education/cegeps-colleges-prives/epreuve-langue/francais/exemples-sujets-redaction)
@@ -833,7 +867,7 @@ conservés dans `documents-officiels/pdf/sources-exemples-examens/5e-secondaire/
 | [Le marketing d’influence](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/marketing-influence/) | Office de la protection du consommateur | Éducation financière | É, C. Analyser deux publications fictives à l’aide d’un dossier documentaire, puis créer une publication. [Cahier de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_fiche_eleve.pdf) · [Corrigé de 14 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/Marketing_influence_corrige.pdf) |
 | [Trouve les pratiques interdites](https://www.opc.gouv.qc.ca/zone-enseignants/liste-activites/activite/pratiques-interdites) | Office de la protection du consommateur | Éducation financière | É, C. Repérer huit pratiques dans une circulaire fictive et justifier chaque repérage à l’aide du dossier documentaire. [Cahier de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_fiche-eleve.pdf) · [Corrigé de 6 p.](https://cdn.opc.gouv.qc.ca/media/documents/zone_enseignants/pratiques_interdites_corrige.pdf) |
 
-### 5.7 Physique et anglais, langue seconde
+### 5.7 Physique, chimie et pratique de l’écriture
 
 L’[examen blanc de physique du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/phys5-epreuve-fin-annee)
 propose 15 choix multiples, cinq réponses construites et deux problèmes
@@ -844,6 +878,21 @@ couvrent la mécanique et l’optique. Lien vérifié le 14 décembre 2026.
 Les [trois activités originales d’anglais](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-pratiques-originales-danglais-langue-seconde)
 s’appuient sur les formats décrits dans les repères du Ministère pour le
 programme de base et le programme enrichi.
+
+La [série de stœchiométrie des gaz](https://www.letuteurscientifique.ca/exercices/chim5-gaz-stoechiometrie)
+du TuteurScientifique fournit dix exercices corrigés sur les quantités,
+les pressions partielles et la composition des mélanges. Les
+[dix fiches](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-stœchiométrie-des-gaz)
+proposent des variantes sur papier. Lien vérifié le 14 décembre 2026.
+
+La [pratique de lettre ouverte](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-lettre-ouverte-avec-dossier-fictif)
+comprend un dossier fictif et une consigne d’environ 500 mots.
+
+Les [quatre activités d’interprétation de données](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-interprétation-de-données-en-chimie)
+font travailler la cinétique, l’équilibre chimique et la comparaison de
+résultats simulés. Le [répertoire de révision de 5e secondaire d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/chimie/repertoire-de-revision-en-chimie-c1052)
+permet de choisir les fiches et les exercices sur la cinétique et l’équilibre
+selon la notion. Lien vérifié le 15 décembre 2026.
 
 ## 6. Collégial, autres exercices de formation générale
 
@@ -860,11 +909,13 @@ de détail accessible. Liens vérifiés le 6 décembre 2026.
 | [Learning Centre](https://ccdmd.qc.ca/ressources/learning-centre/) | CCDMD | L | Répertoire de matériel d’anglais, dont des activités de langue seconde. Sélectionner selon le niveau du cours. |
 | [Philo-aide](https://ccdmd.qc.ca/ressources/philo-aide/) | CCDMD | L | Vidéos sur la rédaction du texte argumentatif du premier cours de philosophie. Lien vérifié le 6 décembre 2026. |
 | [À quoi ressemble un texte argumentatif](https://clg.qc.ca/wp-content/uploads/2022/11/A_quoi_ressemble_un_texte_argumentatif.pdf) et [petit lexique de philo](https://clg.qc.ca/wp-content/uploads/2022/11/Petit_lexique_de_philo.pdf) | Collège Lionel-Groulx | L | Structure attendue en philosophie : thèse, arguments, objection, conclusion. Liens vérifiés le 6 décembre 2026. |
-| [L’analyse et la dissertation en littérature](https://cegepgim.ca/zoneetudiante/wp-content/uploads/Analyse-et-dissertation_20240814.pdf) | Cégep de la Gaspésie et des Îles | É | Structure et style de l’analyse littéraire (environ 700 mots en 601-101) et de la dissertation, avec exemples. Lien vérifié le 6 décembre 2026. |
+| [L’analyse et la dissertation en littérature](https://cegepgim.ca/zoneetudiante/wp-content/uploads/Analyse-et-dissertation_20240814.pdf) | Cégep de la Gaspésie et des Îles | L | Guide avec exemples. Cinq gabarits pour les dissertations explicative et critique, le plan et l’usage des citations. Lien vérifié le 14 décembre 2026. |
 | [Writer’s Toolkit for College Students : Science](https://ccdmd.qc.ca/ressources/writers-toolkit-for-college-students-science/) | CCDMD | É | En anglais. Rédaction scientifique pour les étudiants anglophones ou en anglais, langue seconde, en sciences. Lien vérifié le 6 décembre 2026. |
 | [Deuxième exemple de repérage](https://ameliofrancais.ccdmd.qc.ca/storage/amelioration-du-francais/ressources/1698947608-comp_text_epr_06EUF_Contenu_V2.pdf) | CCDMD | L | Monologue annoté, sélection des preuves et lien avec le plan. Trois gabarits. Lien vérifié le 14 décembre 2026. |
 | [La démarche socratique](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/douze_hommes_en_colere_0.pdf) | CCDMD, Cinéphilo | É | Dix questions sur le doute, les sophismes et l’examen des raisons. Les variantes utilisent des délibérations originales. Lien vérifié le 14 décembre 2026. |
+| [La liberté et le déterminisme](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/la_matrice_0.pdf) | CCDMD, Cinéphilo | É | Cinq gabarits de comparaison et de discussion de conceptions de l’être humain, à partir d’une sélection de questions. Lien vérifié le 14 décembre 2026. |
 | [Liste de révision d’un essai](https://learningcentre.ccdmd.qc.ca/pdf/essaywriting_checklist.pdf) | CCDMD, Learning Centre | L | Critères en anglais pour l’organisation, l’unité du paragraphe et la révision. Trois variantes adaptables à l’anglais, langue seconde. Lien vérifié le 14 décembre 2026. |
+| [The Language and Reading Companion](https://ccdmd.qc.ca/ressources/the-language-and-reading-companion/) et [livre numérique](https://larc.ccdmd.qc.ca/) | CCDMD, Collège de Maisonneuve | É | Textes accompagnés d’une narration et d’activités de compréhension. [Cinq tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#lecture-et-réaction-à-un-texte-en-anglais) pour lire, comparer et réagir à deux textes. Liens vérifiés le 15 décembre 2026. |
 
 Recherche du 6 décembre 2026 : aucun examen public de philosophie, de
 littérature ni d’anglais, langue seconde, publié par un cégep. Les

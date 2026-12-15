@@ -19,5 +19,8 @@ d'abord [index.md](index.md), dans le même dossier.
 - [Programme d'études (Programme d'études du 1er cycle)](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-science-technologie-premier-cycle-secondaire.pdf)
 - [Programme d'études (Programme d'études du 2e cycle)](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-science-technologie-deuxieme-cycle-secondaire.pdf)
 - [Progression des apprentissages](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-science-technologie-secondaire.pdf)
+  Aux p. 44 à 47, les colonnes ST et STE distinguent les techniques
+  réinvesties, celles que l’élève doit maîtriser et celles qu’il apprend
+  avec de l’aide. Lien du PDF vérifié le 15 décembre 2026.
 - [Cadre d'évaluation des apprentissages (Cadre d'évaluation des apprentissages (1er cycle))](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/cadres-evaluation/secondaire/francais/PFEQ-cadre-evaluation-science-technologie-premier-cycle-secondaire.pdf)
 - [Cadre d'évaluation des apprentissages (Cadre d’évaluation des apprentissages (2e cycle))](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/cadres-evaluation/secondaire/francais/PFEQ-cadre-evaluation-science-technologie-deuxieme-cycle-secondaire.pdf)

@@ -284,6 +284,44 @@ la p. 15.
 | II.14 | 14 | 2 | Choix multiple, 5 choix. Déduire la nature, l'orientation et la taille relative d'une image à partir d'un tracé de rayons dans une lentille convergente. | Place l'objet hors du foyer puis dessine le faisceau transmis. Prépare une image réduite ou agrandie et fais justifier chaque propriété par le dessin. |
 | II.15 | 14 | 2 | Choix multiple, 5 choix. Déterminer quels types de lentilles peuvent former une image virtuelle d'un objet réel. | Donne un scénario de loupe et un autre de lentille divergente. Fais identifier la position de l'objet pour laquelle une lentille convergente donne une image virtuelle. |
 
+## 5e secondaire, stœchiométrie des gaz
+
+La [série corrigée du TuteurScientifique](https://www.letuteurscientifique.ca/exercices/chim5-gaz-stoechiometrie)
+propose dix exercices. Les gabarits servent à des calculs sur papier, avec
+des données ou des modèles fictifs. Choisis les notions selon le cours.
+Lien vérifié le 14 décembre 2026.
+
+| Exercice | Données et opération | Variante originale et rétroaction |
+| --- | --- | --- |
+| 1 | Équation équilibrée et volumes à température et pression communes. Déduire les volumes échangés à partir des coefficients pour les espèces gazeuses. | Donne une transformation fictive avec des espèces symboliques. Fais justifier les rapports à partir du volume molaire commun et reconnaître le cas où un produit est liquide. |
+| 2 | Convertir volume, masse et quantité de matière dans deux conditions de référence et à une autre température ou pression. | Donne des conditions chiffrées au lieu d’un sigle seul. Fais convertir en kelvins, choisir une valeur cohérente de $R$ et retrouver le volume molaire. |
+| 3 | Calculer la pression totale, les pressions partielles et les fractions molaires. Prédire l’effet de retirer un constituant. | Utilise trois gaz inertes et un récipient fictif de volume fixe à température constante. Fais distinguer la variation de la pression totale de celle de la pression partielle d’un gaz restant. |
+| 4 | Corriger une pression mesurée dans un mélange contenant de la vapeur d’eau. Calculer quantité, masse et erreur si on omet la correction. | Fournis une lecture simulée et la pression de vapeur à la température donnée. Fais vérifier le sens du biais sur la quantité de gaz sec. |
+| 5 | Relier vitesses d’effusion et masses molaires. Utiliser un rapport et distinguer le modèle d’effusion d’un modèle simplifié de déplacement. | Donne des taux d’effusion fictifs pour deux gaz inertes. Fais associer le bon ordre des masses aux taux et préciser les conditions qui rendent la comparaison valable. |
+| 6 | Trouver le réactif limitant et calculer le changement de pression à volume et température fixés dans un modèle entièrement gazeux. | Donne une équation fictive et des quantités qui laissent un réactif en excès. Fais calculer la composition finale avant d’expliquer la variation du nombre total de moles. |
+| 7 | Utiliser les pressions partielles initiales pour vérifier les proportions stœchiométriques et déduire la pression puis la quantité du produit. | Donne une transformation gazeuse symbolique sans excès. Fais expliquer pourquoi les pressions peuvent être comparées comme les quantités de matière à température et volume communs. |
+| 8 | Comparer l’effet d’un changement de pression totale sur les pressions partielles, à composition constante. | Utilise une simulation de mélange dans un récipient et donne deux pressions totales. Fais montrer que le pourcentage d’un gaz peut rester constant alors que sa pression partielle change. |
+| 9 | Combiner la stœchiométrie, la vapeur d’eau et la loi des gaz parfaits pour comparer des volumes mesurés à deux températures. | Donne une quantité de gaz sec déjà déterminée et deux jeux de mesures simulées. Fais séparer l’effet de la température de l’effet de la pression de vapeur sur le volume calculé. |
+| 10 | Retrouver la composition d’un mélange binaire à partir de sa masse et de son état gazeux, puis calculer les fractions molaires et les pressions partielles. | Donne deux masses molaires, la masse totale et le nombre total de moles déductible du gaz parfait. Fais vérifier la positivité des quantités, le bilan de masse et la somme des pressions partielles. |
+
+## 5e secondaire, interprétation de données en chimie
+
+Situe les notions dans la [progression québécoise de chimie](reperes/secondaire/pda/pfeq-progression-apprentissages-chimie-secondaire.md).
+Le [répertoire de révision de chimie de 5e secondaire d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/chimie/repertoire-de-revision-en-chimie-c1052)
+donne des rappels sur les vitesses de réaction et l’équilibre. Lien vérifié
+le 15 décembre 2026.
+
+Les données ci-dessous sont fictives. Présente seulement la situation au
+départ. Dans chaque cas, fais distinguer l’observation, le modèle utilisé
+et la conclusion que les données permettent de soutenir.
+
+| Notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Cinétique et vitesse moyenne | Dans une simulation, la concentration d’un réactif vaut $0{,}80$, $0{,}52$ puis $0{,}36\ \mathrm{mol/L}$ aux temps $0$, $20$ et $40\ \mathrm{s}$. Compare les vitesses moyennes de disparition et dis ce que les mesures permettent d’affirmer sur l’évolution de la vitesse. | Les vitesses moyennes sont de $0{,}014$ et $0{,}0080\ \mathrm{mol/(L\cdot s)}$. Fais expliquer que la diminution des moyennes entre deux intervalles laisse ouverte la forme exacte de la courbe. |
+| Perturbation d’un équilibre | Pour le modèle $A\rightleftharpoons B$, les concentrations d’équilibre de A et de B sont de $0{,}30$ et $0{,}60\ \mathrm{mol/L}$. Un ajout de A à température et volume fixes porte sa concentration à $0{,}60\ \mathrm{mol/L}$ au moment du mélange. Au nouvel équilibre, on mesure $0{,}40\ \mathrm{mol/L}$ de A et $0{,}80\ \mathrm{mol/L}$ de B. Détermine le sens du déplacement et indique quelles mesures comparer. | Compare le nouvel équilibre à l’état juste après l’ajout. La baisse de A et la hausse de B, de $0{,}20\ \mathrm{mol/L}$ chacune, indiquent un déplacement net vers la formation de B. La concentration finale de A demeure supérieure à sa valeur d’origine. |
+| Équilibre dynamique | Dans une simulation fermée de $A\rightleftharpoons B$, les concentrations restent stables pendant trois intervalles. Le compteur du modèle enregistre respectivement 40, 39 et 42 passages de A vers B, et les mêmes nombres de B vers A. Explique la stabilité des concentrations. | Les vitesses moyennes des deux sens sont égales sur chacun des intervalles. Fais distinguer le bilan net nul et les transformations qui continuent dans les deux sens. |
+| Mesure et unités | Deux méthodes donnent des variations d’enthalpie molaires de $(-24\pm3)\ \mathrm{kJ/mol}$ et $(-28\pm2)\ \mathrm{kJ/mol}$ pour la même transformation. Un étudiant affirme que les mesures se contredisent. Compare les intervalles et explique ce qu’ils permettent de conclure. | Les intervalles $[-27,-21]$ et $[-30,-26]\ \mathrm{kJ/mol}$ se recoupent de $-27$ à $-26\ \mathrm{kJ/mol}$. Fais expliquer que les mesures sont compatibles selon ce critère et que les deux appuient une transformation exothermique. |
+
 ## 5e secondaire, examen blanc de physique du TuteurScientifique
 
 Le [sujet corrigé en ligne](https://www.letuteurscientifique.ca/exercices/phys5-epreuve-fin-annee)

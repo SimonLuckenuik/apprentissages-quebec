@@ -99,6 +99,11 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          Le 14 décembre 2026, détailler le langage graphique et les
          systèmes des p. 35 à 37 en ST et STE, ainsi que les processus
          de lecture, d’écriture et d’oral du 2e cycle en français.
+         Détailler aussi le langage graphique et les systèmes aux
+         p. 31, 32 et 34 en ATS et SE.
+         Le 15 décembre 2026, compléter les repères de 4e secondaire
+         pour les techniques de dessin, de fabrication et de laboratoire
+         en ST et STE (p. 44 à 47).
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -340,6 +345,17 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        des fiches de chimie des solutions, de biologie et de formation
        générale au collégial. Voir les sections 3.3, 3.4, 5.7 et 6 du
        [catalogue](docs/sources-exemples-examens.md).
+   24. [x] Ajouter le 14 décembre 2026 deux exercices de dessin technique
+       en ATS, dix fiches sur les gaz et une lettre ouverte en 5e
+       secondaire, huit gabarits de programmation en sciences et dix
+       de littérature et de philosophie en formation générale.
+   25. [x] Ajouter le 15 décembre 2026 trois activités d’analyse de données
+       en ST et ATS, quatre en chimie de 5e secondaire, six en évolution
+       (0B02) et cinq de lecture en anglais, langue seconde, au cégep.
+   26. [x] Préciser la priorité des sources québécoises dans le catalogue.
+       Arrimer les activités de chimie de 5e secondaire à Alloprof, et
+       celles en évolution au cours 101-SN2-RE et aux repères sur les
+       habitats du Québec.
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

@@ -169,10 +169,20 @@ réinvestissement dans la colonne de 4e secondaire.
 
 | Opération | ATS | SE | Page PDF |
 | --- | --- | --- | --- |
+| Utiliser un schéma pour expliquer le fonctionnement ou la construction et retrouver les pièces, les liaisons et les guidages | R | R | 31 et 32 |
+| Choisir le type de schéma adapté à ce qu’on cherche à montrer | M | R | 32 |
+| Représenter une translation, une rotation ou un mouvement hélicoïdal par son symbole | M | R | 32 |
+| Reconnaître les tracés et les traits d’un dessin, interpréter les projections et représenter une pièce simple en vues multiples ou en isométrie | R | R | 32 |
+| Choisir une échelle, interpréter un dessin à l’échelle et expliquer ce que montre une vue éclatée | R | R | 32 |
 | Lire ou produire une coupe simple, distinguer coupe et section, expliquer les sections sorties ou rabattues | R | R | 33 |
 | Lire les cotes nécessaires à la fabrication et décrire une tolérance | R | R | 33 |
 | Expliquer les tolérances dont dépend le fonctionnement de l'objet | M | R | 33 |
 | Associer les développements à la fabrication à partir d'une feuille et tracer le développement d'un solide | M | R | 33 |
+| Décrire la fonction d’ensemble d’un système, ses entrées, ses sorties, ses procédés et le rôle de ses composantes | R | R | 34 |
+| Repérer une transformation d’énergie dans le système et expliquer le rôle d’une liaison ou d’un guidage | R | R | 34 |
+| Caractériser et choisir les liaisons en fonction du mouvement souhaité, puis juger l’assemblage | M | R | 34 |
+| Expliquer pourquoi une liaison limite certains mouvements d’une pièce | M | R | 34 |
+| Associer liaison, guidage, étanchéité ou lubrification aux parties qui remplissent ces fonctions | R | R | 34 |
 | Justifier un type de liaison ou de guidage et discuter les effets de l'adhérence et du frottement | M | R | 35 |
 | Repérer les transmissions et transformations, décrire leurs composants et caractériser leur vitesse ou leur réversibilité | R | R | 35 |
 | Justifier le mécanisme choisi pour transmettre ou transformer le mouvement | M | R | 35 |

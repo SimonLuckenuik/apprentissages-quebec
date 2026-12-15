@@ -225,6 +225,37 @@ Pour chaque fiche, fais repérer le procédé, expliquer son effet et évaluer l
 | p. 34 et 35 | Adresse directe, passage des décisions publiques à l'action des individus et reprise de la question directrice pour conclure. | Propose une lettre sur la réduction du bruit urbain. Fais articuler règlement public et comportements individuels, puis répondre à la question initiale en conclusion. |
 | p. 36 et 37 | Métaphore de la menace en ouverture, interrogation sur l'efficacité de la science et exemples concrets menant à une question sur la décision publique. | Fais comparer deux innovations qui réduisent le gaspillage alimentaire. Demande une image originale, une limite documentée et une question politique découlant des exemples. |
 
+### 5e secondaire, lettre ouverte avec dossier fictif
+
+Utilise le [repère public de l’épreuve d’écriture](reperes/secondaire/document-information/di-fle-5e-sec.md)
+pour situer la tâche. Les trois documents, la municipalité et les données
+ci-dessous sont fictifs. Donne le dossier avant la question d’écriture.
+
+1. **Fiche du service des loisirs.** La bibliothèque a testé l’ouverture
+   du dimanche pendant quatre semaines. Le compteur a enregistré 80
+   entrées les dimanches et 120 les samedis. Il compte les entrées. Une
+   même personne peut donc être comptée plusieurs fois.
+2. **Note de la responsable du budget.** L’ouverture du dimanche coûte
+   180 $ par semaine en temps de travail. La bibliothèque peut poursuivre
+   l’essai durant huit semaines en utilisant son budget d’activités. Il
+   faudrait alors déplacer un atelier et reporter l’achat de nouveaux jeux.
+3. **Compte rendu d’une rencontre de jeunes.** Plusieurs élèves préfèrent
+   travailler en équipe le dimanche. D’autres disent préférer un soir de
+   semaine parce que l’autobus dessert peu leur quartier la fin de semaine.
+   La rencontre a réuni les jeunes qui s’étaient inscrits à l’avance.
+
+> La municipalité devrait-elle maintenir l’ouverture de la bibliothèque
+> le dimanche? Rédige une lettre ouverte d’environ 500 mots pour le journal
+> local. Défends ta position et appuie ton raisonnement sur des éléments du
+> dossier. Explique les limites des données qui comptent pour ta décision.
+
+Pour préparer l’écriture, fais choisir une position, relever deux appuis
+et examiner une objection. Après la rédaction, fais réviser d’abord
+l’adaptation au lectorat et la progression des idées. Fais ensuite choisir
+une difficulté de langue à corriger dans le brouillon. Un commentaire sur
+les données doit distinguer les entrées du nombre de personnes et tenir
+compte du recrutement des participants à la rencontre.
+
 ### 5e secondaire, pratiques originales d’anglais, langue seconde
 
 Vérifie le programme et la tâche visée. Consulte les repères

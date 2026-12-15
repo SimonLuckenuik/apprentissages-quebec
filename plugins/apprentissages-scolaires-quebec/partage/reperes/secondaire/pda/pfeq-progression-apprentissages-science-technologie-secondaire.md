@@ -261,14 +261,29 @@ Trace et lis un plan, choisis la représentation, l’instrument et l’échelle
 
 | Opération | ST | STE | Page PDF |
 | --- | :---: | :---: | ---: |
+| Pour le dessin, choisir la vue de face, tracer en plein les arêtes visibles et en pointillé celles qui sont cachées, puis inscrire les dimensions hors tout | R | R | 44 |
+| Lire un plan en reliant les vues aux faces et les tracés aux arêtes | R | R | 44 |
 | Choisir une vue qui rend l'objet compréhensible et y indiquer les renseignements de fonctionnement ou de construction | M | R | 44 |
-| Utiliser l'instrument approprié pour une projection ou une perspective et travailler avec les machines-outils en sécurité | M | R | 45 |
+| Distinguer par la couleur les pièces d’un schéma, retrouver les mesures réelles, appliquer l’échelle et coter les vues orthogonales | R | R | 44 |
+| Tracer un schéma avec des instruments de dessin comme la règle et l’équerre | R | R | 45 |
+| Réaliser une projection ou une perspective avec les instruments de dessin, et se servir des machines-outils en sécurité | M | R | 45 |
+| Travailler avec les outils à main en sécurité, lire l’unité et la graduation en position correcte, placer l’instrument sur des repères fiables et reporter les marques sur le matériau | R | R | 45 |
+| Choisir le matériau et le procédé, tracer des repères, immobiliser la pièce, puis la façonner par sciage, perçage, ponçage ou limage | R | R | 45 |
+| Dénuder, épisser et souder à l’étain | M | R | 45 |
+| Finir les pièces métalliques par meulage, polissage, martelage ou ciselage | M | R | 45 |
+| Finir les faces et les arêtes, puis choisir un fini. Pour l’assemblage, tracer des repères, maintenir les joints collés pendant la prise, adapter le trou à la fixation et fraiser pour une vis à tête plate | R | R | 45 |
+| Rassembler les pièces et la quincaillerie, choisir les outils et repérer l’ordre ou la position des pièces avant de démonter | R | R | 45 |
 | Choisir et relier les composants électriques en suivant leur schéma | M | R | 46 |
 | Sélectionner et placer les composants électroniques selon le schéma | · | M | 46 |
 | Vérifier les dimensions d'une pièce fabriquée avec les spécifications, une règle, un gabarit ou un pied à coulisse | M | R | 46 |
+| Fabriquer une pièce en mobilisant les techniques adaptées | M | R | 46 |
 | Utiliser le matériel et manipuler les produits de laboratoire en respectant les règles de sécurité | I | M | 46 |
+| Séparer un mélange par sédimentation, décantation ou filtration, et séparer les constituants d’une solution aqueuse par évaporation ou distillation | R | R | 46 |
+| Aménager un milieu qui répond aux caractéristiques de l’habitat, comme un aquarium ou un terrarium | R | R | 46 |
+| Se placer correctement pour lire un instrument et mesurer une masse, le volume d’un liquide ou d’un solide insoluble, ou une température | R | R | 46 |
 | Se servir correctement d'un instrument de mesure et prélever des échantillons selon le besoin | M | R | 47 |
 | Utiliser le pied à coulisse dans la liste des techniques scientifiques de mesure | · | M | 47 |
+| Utiliser un instrument d’observation, préparer une solution avec un soluté solide ou en diluant une solution concentrée | R | R | 47 |
 | Répéter une mesure pour tester la fidélité, contrôler la justesse et choisir selon la sensibilité | · | M | 47 |
 | Estimer les erreurs liées à l'instrument, à la personne et au milieu et exprimer le résultat avec une précision cohérente | · | M | 47 |
 

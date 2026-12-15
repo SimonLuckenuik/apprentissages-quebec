@@ -231,7 +231,10 @@ avec un modèle explicite.
 ## Biologie cellulaire, évolution et écologie (0B01 et 0B02)
 
 Les [descriptions de cours du Cégep de Saint-Laurent](https://www.cegepsl-qc.ca/programmes/sciences-de-la-nature/grille-de-cours-sciences-pures-et-appliquees/index.html)
-situent les disciplines dans le programme. Les exemples choisissent des
+situent les disciplines dans le programme. Privilégie les gabarits liés
+aux cours et aux ressources du Québec dans cette section. Au besoin,
+utilise les banques hors Québec comme compléments pour une notion précise.
+Les exemples ci-dessous choisissent des
 questions ouvertes de [génétique mendélienne](https://openstax.org/books/biology-2e/pages/12-critical-thinking-questions),
 de [génétique des populations](https://openstax.org/books/biology-2e/pages/19-critical-thinking-questions)
 et d'[écologie](https://openstax.org/books/biology-2e/pages/44-critical-thinking-questions)
@@ -432,6 +435,37 @@ Document lu le 13 décembre 2026.
 | Q106, p. 93 | Comparaison des conditions physiques de plusieurs milieux. Identifier les facteurs qui peuvent contribuer à une diversité plus élevée. | Donne des relevés fictifs de précipitations et de gel dans deux milieux. Fais reconnaître les facteurs abiotiques et relier une différence à une contrainte de survie. |
 | Q110, p. 95 | Contexte de suivi d’une population après un moratoire. Choisir les deux données les plus utiles à une projection de l’effectif. | Propose plusieurs ensembles de données sur une population fictive. Fais repérer l’effectif de départ et le taux de croissance, puis préciser l’hypothèse nécessaire pour le prolonger. |
 
+### Variation des caractères entre milieux (0B02)
+
+Le [cours Écologie et évolution (101-SN2-RE) du Cégep de Saint-Hyacinthe](https://www.cegepsth.qc.ca/cours_2024/101-sn2-re/)
+situe la sélection naturelle, la variation et la parenté évolutive dans
+le programme de Sciences de la nature. Pour décrire les milieux, appuie-toi
+sur les [critères d’évaluation de la qualité des habitats au Québec](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/habitats-fauniques/evaluation-qualite-habitats),
+dont la composition et la structure de la végétation. Liens vérifiés le
+15 décembre 2026.
+
+Dans cet exercice original, un relevé simulé compare des oiseaux de
+clairières herbacées et de boisés feuillus du sud du Québec. Chaque ligne
+donne la moyenne de plusieurs individus d’une espèce fictive.
+
+| Espèce fictive | Milieu | Longueur du corps (mm) | Longueur de l’aile (mm) |
+| --- | --- | ---: | ---: |
+| A | Clairière | 100 | 65 |
+| B | Clairière | 120 | 84 |
+| C | Clairière | 140 | 105 |
+| D | Boisé | 150 | 81 |
+| E | Boisé | 180 | 108 |
+| F | Boisé | 200 | 130 |
+
+| Opération | Situation de pratique et rétroaction |
+| --- | --- |
+| Définir l’unité d’observation | Fais compter les observations utilisables dans le tableau et choisir les variables pour comparer les milieux. Il y a six moyennes d’espèce. Le nombre total d’individus demeure inconnu. |
+| Examiner l’effet de la taille | Fais tracer la longueur de l’aile en fonction de celle du corps, avec un symbole par milieu. Fais vérifier si les tailles corporelles se chevauchent entre milieux avant de comparer des ailes chez des oiseaux de même taille. |
+| Comparer les mesures brutes | Demande la moyenne non pondérée des longueurs d’aile dans chaque milieu. Elle est de $84{,}7\ \mathrm{mm}$ en clairière et de $106{,}3\ \mathrm{mm}$ en boisé, arrondies au dixième. Fais préciser qu’il s’agit de moyennes d’espèces et que les espèces du boisé sont aussi plus grandes. |
+| Comparer les longueurs relatives | Fais calculer le rapport aile/corps pour chaque espèce, puis tracer les six points groupés par milieu. Au centième près, les moyennes des rapports sont de $0{,}70$ en clairière et $0{,}60$ en boisé. Les deux groupes partagent la valeur $0{,}65$. Fais expliquer l’inversion par rapport aux longueurs brutes. |
+| Vérifier une hypothèse du modèle | Fais expliquer pourquoi la division par la longueur du corps peut laisser un effet de taille si les deux longueurs ne sont pas proportionnelles. Propose d’ajouter des espèces de tailles comparables dans les deux milieux et de vérifier comment le rapport varie avec la taille. |
+| Délimiter l’interprétation évolutive | Fais formuler une conclusion limitée aux espèces observées et proposer une explication à vérifier. Demande quelles données sur la parenté, l’hérédité du caractère ou le succès reproducteur permettraient d’étayer une hypothèse de sélection naturelle. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)
@@ -447,6 +481,27 @@ du plan de cours.
 | 0F01, simuler un phénomène | Donne un modèle mathématique simple de refroidissement avec deux jeux de paramètres. Demande de choisir les entrées, de simuler l'évolution et de comparer les courbes. | Distinguer le modèle scientifique et l'algorithme. Tester d'abord un cas dont le résultat est connu, puis interpréter le résultat dans le contexte. |
 | 0NTC, conception | Une équipe veut comparer l'évolution de la température dans deux microclimats. Fais préciser question, mesures disponibles, variables et apport d'au moins deux disciplines. | Vérifier la faisabilité, la méthode et les limites avant le calcul. Au besoin, travailler uniquement sur des données simulées. |
 | 0NTC, réalisation et communication | Donne un journal d'équipe fictif, des graphiques et une difficulté de mesure. Fais préparer un bilan de méthode puis un plan de présentation. | Vérifier que la conclusion reflète la qualité des données, que chaque discipline sert l'analyse et que les contributions sont documentées. |
+
+### Fonctions et traitement de données en Python (0F01)
+
+Les activités publiques du cours de programmation en sciences du Cégep
+Édouard-Montpetit comprennent une rencontre sur les
+[fonctions](https://info.cegepmontpetit.ca/420-SN1/cours/rencontre3) et une
+sur les [données tabulaires](https://info.cegepmontpetit.ca/420-SN1/cours/rencontre11),
+avec des exercices et des pistes de correction. Garde les bibliothèques
+et conventions permises par le plan de cours. Adapte les tâches avec de
+nouvelles données. Liens vérifiés le 14 décembre 2026.
+
+| Activité de référence | Gabarit original | Rétroaction |
+| --- | --- | --- |
+| Portée des variables | Donne un court programme fictif avec un paramètre et une variable extérieure de même nom. Fais prédire les valeurs avant et après l’appel. | Demande quelle valeur est visible dans chaque contexte et à quel moment elle est liée au nom. |
+| Trace d’appels | Donne un programme qui appelle deux fois une fonction avec des entrées distinctes et n’utilise qu’une des valeurs renvoyées. Fais compléter une trace. | Vérifie l’ordre des appels, les données reçues par la fonction et la conservation de la valeur dans le code appelant. |
+| Conversion et fonction de calcul | Propose une fonction qui convertit des durées expérimentales de secondes en minutes. Demande un exemple calculé à la main et un cas limite. | Fais préciser l’unité de l’entrée et celle du résultat. Distingue la valeur renvoyée de l’affichage. |
+| Réutilisation de fonctions | Demande une fonction qui calcule une aire et une seconde qui s’en sert pour convertir une masse déposée en masse par unité de surface. | Fais décider où vérifier que l’aire est positive et quel calcul doit rester concentré dans une seule fonction. |
+| Importation et inspection | Fournis un fichier CSV fictif avec deux types attendus et une erreur de saisie. Fais repérer le problème avant de calculer des statistiques. | Demande une vérification du nombre de lignes, des types et des valeurs absentes. Fais expliquer pourquoi une colonne de mesures peut avoir été lue comme du texte. |
+| Filtrage et ordre des résultats | Donne un relevé fictif de sites, périodes et valeurs. Fais choisir les lignes d’une période qui dépassent un seuil, puis les trier et exporter deux colonnes. | Fais vérifier quel cas tombe exactement sur le seuil et si l’export contient seulement les champs demandés. |
+| Agrégation par groupe | Fournis des mesures provenant de deux appareils qui n’ont pas le même nombre de relevés. Fais produire une moyenne et un effectif pour chaque appareil. | Fais expliquer le regroupement, la portée de chaque moyenne et l’intérêt d’afficher les effectifs à côté des résultats. |
+| Données absentes et doublons | Fournis des lignes identiques et des répétitions légitimes distinguées par leur identifiant d’essai. Fais proposer une règle de traitement pour les valeurs absentes et les doublons. | Fais documenter quelles lignes comptent et pourquoi. Vérifie les effectifs avant et après traitement, puis l’effet du choix sur le résumé. |
 
 ## Rédaction d'un rapport de laboratoire
 

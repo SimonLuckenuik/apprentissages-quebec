@@ -8,6 +8,12 @@ plan de cours avant de réutiliser les gabarits. Les variantes sont des
 exercices sur papier avec des données nouvelles. Les critères de correction
 ci-dessous sont des repères pédagogiques. Liens vérifiés le 6 décembre 2026.
 
+Pour préparer une évaluation québécoise, choisis d’abord une fiche du
+cours ou une pratique de John Abbott, Dawson, Jean-de-Brébeuf ou
+Bois-de-Boulogne, selon le plan de cours. Les fiches de Chimie 30 de
+l’Alberta peuvent servir à revoir une notion précise après avoir vérifié
+le niveau et les conventions.
+
 ## Fiches de nomenclature en solution
 
 | Document | Gabarit original | Rétroaction |

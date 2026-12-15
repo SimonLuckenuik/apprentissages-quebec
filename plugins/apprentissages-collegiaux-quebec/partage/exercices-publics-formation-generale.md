@@ -36,6 +36,22 @@ le 14 décembre 2026.
 | Sélection de preuves | Donne deux pistes d’interprétation et plusieurs passages pertinents à des degrés différents. Fais choisir un passage par piste, puis justifier pourquoi il éclaire mieux l’idée qu’un autre. |
 | Notes et plan de développement | Fais regrouper les annotations sous deux idées, relier un procédé à son effet et repérer l’endroit où chaque preuve servirait dans un plan. Vérifie la cohérence du lien entre preuve, interprétation et question. |
 
+### Littérature, dissertation explicative et dissertation critique
+
+Le [guide Analyse et dissertation du Cégep de la Gaspésie et des Îles](https://cegepgim.ca/zoneetudiante/wp-content/uploads/Analyse-et-dissertation_20240814.pdf)
+distingue les attentes des cours de littérature et montre comment construire
+un texte et intégrer des citations. Les gabarits ci-dessous suivent ces
+opérations. Reprends l’étendue et les conventions du plan de cours. Lien
+vérifié le 14 décembre 2026.
+
+| Travail | Gabarit original et rétroaction |
+| --- | --- |
+| Dissertation explicative, p. 3 et 7 à 9 | Donne un court récit original et demande d’expliquer comment un changement de lieu agit sur la tension. Fais formuler deux idées qui répondent à la question, puis relier un fait d’écriture à son effet pour chaque idée. |
+| Dissertation critique, p. 3 et 7 | Présente deux extraits originaux où un personnage change d’avis. Demande si le changement traduit la même forme d’autonomie dans les deux cas. Fais examiner une ressemblance et une différence avant de choisir la position à défendre. |
+| Organisation du texte, p. 5 à 7 | Donne un plan fictif où l’introduction annonce deux idées dans un ordre différent du développement. Fais repérer le décalage et faire choisir l’ordre qui sert le mieux la démonstration. |
+| Citation et explication, p. 8 et 12 à 14 | Donne un bref extrait original et une phrase d’analyse à compléter. Fais choisir le passage minimal qui soutient l’idée et expliquer le procédé après l’avoir intégré à la phrase. |
+| Cohérence du paragraphe, p. 16 et 17 | Propose un paragraphe fictif qui change d’idée après sa première preuve. Fais repérer la rupture, puis demander à l’étudiant de décider où déplacer la phrase ou comment la relier à l’idée principale. |
+
 ## Philosophie
 
 Le [complément sur le raisonnement de Philo-aide](https://philo-aide.ccdmd.qc.ca/complements/philo-aide-complement-06_final.pdf)
@@ -70,6 +86,22 @@ sans dépendre du visionnement. Lien vérifié le 14 décembre 2026.
 | 9, p. 4 | Évaluer si la discussion améliore le jugement. Donne le relevé d’un débat avant et après plusieurs objections. Fais relever une idée corrigée et une incertitude qui subsiste. |
 | 10, p. 4 | Défendre une thèse dans un texte de 200 à 250 mots. Propose de discuter des conditions dans lesquelles un désaccord aide à prendre une meilleure décision. Fais vérifier la solidité d’une raison et le traitement d’une objection. |
 
+### L’être humain, liberté et déterminisme (4PH1)
+
+La [fiche de Cinéphilo sur la liberté et le déterminisme](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/la_matrice_0.pdf)
+présente plusieurs conceptions à partir de scènes de cinéma. Les activités
+suivantes reprennent certaines opérations à partir de cas fictifs autonomes.
+Présente les conceptions selon les textes du cours. Lien vérifié le
+14 décembre 2026.
+
+| Repère | Opération et gabarit original |
+| --- | --- |
+| Exercices 1 et 2, p. 3 | Comparer une issue jugée inévitable et une action qui participe à une chaîne causale. Donne les explications de deux personnes qui se préparent à un événement. Fais préciser ce que chacune croit pouvoir changer et pourquoi. |
+| Exercice 3, Q4 à Q11, p. 4 | Repérer une explication déterministe et la comparer à une thèse sur le choix. Donne deux explications d’une décision fictive, l’une liée à des habitudes acquises et l’autre à une délibération. Fais distinguer les prémisses et les conclusions. |
+| Exercice 3, Q12 à Q15, p. 4 | Examiner l’idée qu’on peut gagner en liberté en comprenant ce qui nous détermine. Donne le cas d’une personne qui reconnaît la pression de son groupe. Fais expliquer ce que cette prise de conscience change dans l’analyse de sa décision. |
+| Exercice 4, sélection Q18 à Q26, p. 4 et 5 | Examiner le rapport entre connaissance anticipée, causes et responsabilité. Donne un cas fictif où un observateur prédit une décision. Fais distinguer le fait de prévoir un choix du fait de le causer et rattacher la distinction à la conception étudiée. |
+| Exercice 7, Q42 à Q47, p. 6 | Défendre une position sur la liberté à l’aide d’une conception philosophique. Propose un choix fait sous une forte contrainte sociale. Fais formuler une thèse, un argument rattaché à un texte du cours et une objection fondée sur le cas. |
+
 ## Anglais, langue seconde
 
 [A Listening Companion, description du CCDMD](https://ccdmd.qc.ca/ressources/a-listening-companion/)
@@ -97,6 +129,35 @@ Lien vérifié le 14 décembre 2026.
 | Thèse et organisation, p. 2 | “Underline your main claim. For each paragraph, explain in one sentence how it helps the reader follow that claim.” Vérifie la cohérence du plan et demande à l’étudiant de choisir une modification. |
 | Unité du paragraphe et appui, p. 2 et 3 | “Highlight one example that supports the paragraph and one sentence that may distract the reader. Explain your choices.” Cherche un lien concret entre l’exemple, son explication et l’idée principale. |
 | Révision ciblée, p. 3 et 4 | “Read your revised paragraph aloud. Mark one place where the reader could lose track of the idea. Revise that spot, then check punctuation.” Compare la clarté avant et après et laisse l’étudiant expliquer la correction. |
+
+### Lecture et réaction à un texte en anglais
+
+[The Language and Reading Companion](https://ccdmd.qc.ca/ressources/the-language-and-reading-companion/),
+du CCDMD et du Collège de Maisonneuve, associe des textes à une narration,
+à des définitions et à des activités de compréhension. Son
+[livre numérique](https://larc.ccdmd.qc.ca/) est accessible en ligne.
+Liens vérifiés le 15 décembre 2026.
+
+Pour une pratique autonome, donne les deux textes originaux ci-dessous
+et choisis une ou deux tâches d’après le niveau indiqué au plan de cours.
+
+> The campus library tested a later closing time for four weeks. On
+> Tuesdays and Thursdays, an average of 24 students were still in the
+> library after 8 p.m. The library committee suggested extending the
+> trial to see whether demand would stay high outside exam season.
+
+> A student survey invited people who visited the library during the
+> trial to answer one question. Forty out of 50 respondents wanted later
+> hours. The survey did not collect responses from students who studied
+> elsewhere.
+
+| Opération | Consigne originale et rétroaction |
+| --- | --- |
+| Repérer deux faits | “On which days did the library track late visits? What was the average number of students after 8 p.m.?” Fais répondre en une phrase et retrouver le passage qui justifie les deux éléments. |
+| Reformuler l’idée principale | “In your own words, explain what the committee proposed and why.” Vérifie que la réponse relie la prolongation de l’essai au besoin de mesurer la demande à un autre moment de la session. |
+| Distinguer deux types d’appui | “Which text reports how many people used the library late? Which text reports a preference?” Fais distinguer une fréquentation observée d’une préférence déclarée. |
+| Vérifier la portée d’un chiffre | “Someone says that 80% of all students want later hours. Does the survey support that statement? Explain.” Fais identifier les 50 répondants comme groupe de référence et le recrutement limité aux personnes qui fréquentaient la bibliothèque. |
+| Réagir en citant un détail | “Would you extend the trial? Support your recommendation with one detail from each text and suggest one thing to measure next.” Accepte des choix différents si les appuis sont exacts et la mesure proposée répond à une limite des données. |
 
 ## Éducation physique
 
