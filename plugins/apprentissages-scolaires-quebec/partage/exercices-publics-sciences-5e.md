@@ -228,6 +228,21 @@ idéalisés sur papier. [Série de réflexion et de réfraction](https://www.let
 | 9 | Entrée par une face verticale suivie d’une incidence sur un fond horizontal. Trouver le régime et l’intervalle d’entrée associé. | Dessine deux interfaces perpendiculaires. Fais convertir l’angle à la première normale en angle à la seconde avant d’appliquer le seuil. |
 | 10 | Surface liquide et miroir incliné. Enchaîner réflexion, réfraction, changement de normale et test de sortie. | Donne une coupe à angles modifiés. Fais suivre chaque rayon étape par étape et comparer l’incidence finale à l’angle critique. |
 
+## 5e secondaire, mesurer un angle critique
+
+Les fiches d’Alloprof sur la
+[réflexion totale interne](https://www.alloprof.qc.ca/fr/eleves/bv/physique/physique-la-reflexion-totale-interne-p1074)
+et la [mesure de l’angle critique](https://www.alloprof.qc.ca/fr/eleves/bv/physique/la-methode-pour-trouver-l-angle-critique-p1107)
+servent de repères. Donne les situations originales comme exercices sur
+papier à partir de relevés simulés. Liens vérifiés le 15 décembre 2026.
+
+| Notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Normale et incidence | Un rayon dans un plastique d’indice $1{,}50$ fait un angle de $35^\circ$ avec la surface en contact avec l’air d’indice $1{,}00$. Donne son angle d’incidence et détermine s’il subit une réflexion totale interne. | L’incidence est de $55^\circ$ par rapport à la normale. Le seuil vaut environ $41{,}8^\circ$. Fais situer les deux angles sur un croquis et vérifier le sens de propagation. |
+| Encadrer le seuil | Lors d’un essai simulé, on voit un rayon transmis à $46^\circ$ d’incidence et une réflexion totale à $48^\circ$. La valeur calculée avec les indices du modèle est de $47{,}3^\circ$. Les observations sont-elles compatibles avec le modèle? | Le seuil est supérieur à $46^\circ$ dans ce scénario où le rayon transmis traverse la surface, et inférieur à $48^\circ$. Fais placer $47{,}3^\circ$ dans l’intervalle et expliquer pourquoi les observations ne donnent pas le seuil exact. |
+| Déduire un indice | À l’interface entre un liquide et l’air d’indice $1{,}00$, le rayon atteint l’angle critique à $45{,}0^\circ$ en partant du liquide. Estime l’indice du liquide. | L’indice vaut environ $1{,}41$. Fais partir de $n_{\mathrm{liq}}\sin(45{,}0^\circ)=n_{\mathrm{air}}\sin(90^\circ)$ et vérifier que le liquide a l’indice le plus élevé. |
+| Interpréter une absence de signal | On ne distingue plus le rayon transmis à un certain angle. Une deuxième lecture montre que l’écran utilisé ne couvre pas la zone où la lumière devrait sortir. Peut-on conclure à une réflexion totale? | Fais distinguer l’absence de rayon transmis et l’absence de détection. Propose de comparer les trajets attendus et de couvrir la zone près de la surface lors du relevé. |
+
 ## 5e secondaire, démarche expérimentale en physique
 
 Dix tâches sur papier, sur 10 points chacune. Les corrections donnent

@@ -274,6 +274,22 @@ Les gabarits ci-dessous n’ont pas de barème publié.
 | [Consanguinité et populations insulaires, HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/inbreeding-island-wolves) | 0B02. Donne trois graphiques fictifs pour des plantes d’une île et du continent, avec fréquences d’allèles, proportions d’homozygotes et points individuels. | Comparer les groupes et expliquer comment le nombre d’homozygotes peut augmenter sans hausse mesurable de la fréquence d’un allèle. Vérifie qu’une différence non significative ne prouve pas une égalité. |
 | Consanguinité et populations insulaires, volet conservation | 0B02. Donne deux scénarios fictifs de restauration de l’habitat et des données simplifiées sur la diversité et les effectifs. | Choisir un scénario et justifier la décision avec deux indices et un suivi mesurable. Exiger une limite liée aux données disponibles. |
 
+### Cycle cellulaire et lecture de schémas (0B01)
+
+La [fiche sur la mitose](https://cellule.ccdmd.qc.ca/?nh=27%2C40%2C37)
+de [La cellule animale](https://ccdmd.qc.ca/ressources/la-cellule-animale/),
+du CCDMD et du Collège de Maisonneuve, situe la division par rapport à
+l’interphase et décrit sa succession d’étapes. Les données ci-dessous
+portent sur un modèle de cellule animale fictive. Liens vérifiés le
+15 décembre 2026.
+
+| Notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Réplication et dénombrement | Une cellule somatique fictive compte huit chromosomes en G1. Compare le nombre de chromosomes et de molécules d’ADN nucléaire en G1 et en G2. | En G1, huit chromosomes correspondent à huit molécules d’ADN. En G2, les huit chromosomes dupliqués portent seize molécules d’ADN. Demande où se trouvent ces seize molécules sur un schéma. |
+| Reconnaître une étape | Deux schémas décrits montrent, l’un, huit chromosomes dupliqués alignés au milieu du fuseau et, l’autre, deux groupes qui s’éloignent l’un de l’autre. Associe les étapes et nomme la structure qui se sépare. | Associe le premier schéma à la métaphase et le second à l’anaphase. Vérifie que l’étudiant nomme la séparation des chromatides sœurs. |
+| Préciser ce qui est compté | À l’anaphase du même modèle, compte les chromosomes dans la cellule entière avant sa division, puis ceux destinés à chacun des pôles. | Il y en a seize dans la cellule à ce moment et huit se dirigent vers chaque pôle. Fais expliquer pourquoi chaque chromatide séparée est alors comptée comme un chromosome. |
+| Interpréter une image fixe | Sur 200 cellules repérées dans une image de tissu, 18 sont en mitose. Calcule la proportion visible et dis ce qu’il faudrait supposer pour s’en servir afin d’estimer la part du cycle occupée par la mitose. | La proportion est de $9\ \%$. Fais nommer les hypothèses d’un relevé représentatif, de cellules en cycle asynchrone et de durées comparables entre les cellules observées. |
+
 ### Formatifs de biologie cellulaire déposés sur Studocu (101-SN1-RE)
 
 Documents déposés sur Studocu par des étudiants. Seule la première page

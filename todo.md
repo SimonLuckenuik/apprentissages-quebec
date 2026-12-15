@@ -367,6 +367,10 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
    28. [x] Ajouter le 15 décembre 2026 quatre tâches de français en 4e
        et 5e secondaire, quatre exercices de concentration et de dilution
        en 0C02 (CCDMD) et quatre tâches d’Éthique et politique (ATOPOS).
+   29. [x] Ajouter quatre tâches par volet le 15 décembre 2026.
+       Gouvernement responsable en histoire de 4e (Assemblée nationale),
+       angle critique en physique de 5e (Alloprof), cycle cellulaire en
+       0B01 et exposé informatif en 4EFP (CCDMD).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

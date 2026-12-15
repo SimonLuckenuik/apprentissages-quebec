@@ -112,6 +112,11 @@ suivent les pages, les opérations et le barème du cahier papier.
 | [Épreuve de révision de 1840 à nos jours](https://documents.recitus.qc.ca/2e-cycle/dossier/epreuve-secondaire-4) | RÉCITUS | Sans date confirmée | É, C | Questions à réponse courte avec rétroaction interactive. La version papier est disponible en [PDF](https://docs.google.com/document/d/1QUg2Lf2k_Hq-ibdFMAgnWbx_LblIix8vlYeNVU-ua4E/export?format=pdf). Vérifie le format de l'épreuve actuelle dans le guide du Ministère. |
 | [Exercices sur les opérations intellectuelles](https://www.alloprof.qc.ca/fr/eleves/bv/histoire/reviser-et-se-preparer-pour-l-examen-du-ministere-d-histoire-secondaire-4-h0012) | Alloprof | Sans date confirmée | L | La fiche donne accès à des exercices par opération, à des méthodes d'analyse et à des outils pour les quatre périodes. |
 
+La [Bibliothèque de l’Assemblée nationale, guide sur la province du Canada](https://www.bibliotheque.assnat.qc.ca/guides/fr/documents-politiques-et-parlementaires-du-quebec/146-province-du-canada-1840-1867-)
+et sa [fiche sur le gouvernement responsable](https://premierelecture.bibliotheque.assnat.qc.ca/2026/12/09/les-premiers-pas-dune-legislature-le-gouvernement-responsable-et-les-votes-de-confiance/)
+documentent quatre [tâches originales sur l’Union et la confiance de la chambre élue](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-union-et-gouvernement-responsable).
+Liens vérifiés le 15 décembre 2026.
+
 ### 2.4 Autres matières de 4e secondaire
 
 | Source | Auteur | Année | Contenu | Remarques |
@@ -396,6 +401,12 @@ Les [quatre tâches sur papier](../plugins/apprentissages-collegiaux-quebec/part
 utilisent des relevés fictifs pour interpréter des proportions et examiner
 les limites d’une comparaison entre stations. Lien vérifié le 15 décembre
 2026.
+
+La [fiche sur la mitose de La cellule animale](https://cellule.ccdmd.qc.ca/?nh=27%2C40%2C37),
+du CCDMD et du Collège de Maisonneuve, sert de repère pour les
+[quatre pratiques originales sur le cycle cellulaire](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#cycle-cellulaire-et-lecture-de-schémas-0b01).
+Les exercices utilisent des schémas décrits et des effectifs fictifs. Lien
+vérifié le 15 décembre 2026.
 
 ### 3.5 Laboratoire
 
@@ -920,6 +931,12 @@ s’appuient sur la [progression de français, langue d’enseignement](https://
 (p. 72 et 73). Les quatre tâches utilisent des textes courts et des
 sources fictives. Lien vérifié le 15 décembre 2026.
 
+Les fiches d’Alloprof sur la
+[réflexion totale interne](https://www.alloprof.qc.ca/fr/eleves/bv/physique/physique-la-reflexion-totale-interne-p1074)
+et la [mesure de l’angle critique](https://www.alloprof.qc.ca/fr/eleves/bv/physique/la-methode-pour-trouver-l-angle-critique-p1107)
+servent de repères à [quatre exercices avec relevés simulés](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-sciences-5e.md#5e-secondaire-mesurer-un-angle-critique).
+Liens vérifiés le 15 décembre 2026.
+
 ### 5.8 Mathématique, fonction tangente en TS et SN
 
 Les répertoires [TS](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-5e-sec-m1007)
@@ -969,6 +986,11 @@ de compréhension pour Éthique et politique. Les
 [quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#éthique-et-politique-perspectives-écoféministes)
 font examiner une décision municipale fictive. Lien vérifié le
 15 décembre 2026.
+
+L’article de [Correspondance du CCDMD sur la communication orale](https://correspo.ccdmd.qc.ca/document/developper-la-competence-a-communiquer-oralement-au-collegial-les-caracteristiques-de-la-langue-parlee/)
+sert de repère pour [quatre tâches d’exposé informatif](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#exposé-informatif-lié-au-programme-4efp).
+Elles visent le 4EFP, objectif de français de la formation générale
+propre au programme. Lien vérifié le 15 décembre 2026.
 
 ## 7. De la 1re à la 3e secondaire
 

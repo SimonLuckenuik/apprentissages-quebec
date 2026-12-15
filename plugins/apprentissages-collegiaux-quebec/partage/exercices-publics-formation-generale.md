@@ -52,6 +52,28 @@ vérifié le 14 décembre 2026.
 | Citation et explication, p. 8 et 12 à 14 | Donne un bref extrait original et une phrase d’analyse à compléter. Fais choisir le passage minimal qui soutient l’idée et expliquer le procédé après l’avoir intégré à la phrase. |
 | Cohérence du paragraphe, p. 16 et 17 | Propose un paragraphe fictif qui change d’idée après sa première preuve. Fais repérer la rupture, puis demander à l’étudiant de décider où déplacer la phrase ou comment la relier à l’idée principale. |
 
+### Exposé informatif lié au programme (4EFP)
+
+Le [devis de Sciences de la nature](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf)
+rattache les discours oraux à la formation générale propre au programme.
+La revue [Correspondance du CCDMD](https://correspo.ccdmd.qc.ca/document/developper-la-competence-a-communiquer-oralement-au-collegial-les-caracteristiques-de-la-langue-parlee/)
+explique comment la situation, la référence aux objets, les pauses et
+l’accentuation influencent la compréhension. Liens vérifiés le
+15 décembre 2026.
+
+Dans un exemple fictif, la personne étudiante présente pendant deux
+minutes le résultat d’un projet de réduction des déchets au cégep.
+Un inventaire mesure 40 objets jetés par jour avant le projet et 30
+après, pendant deux semaines distinctes. Donne une tâche à la fois et
+adapte le public ou le sujet à son champ d’études.
+
+| Opération | Consigne et rétroaction |
+| --- | --- |
+| Délimiter le sujet | Formule l’idée à transmettre à de nouveaux étudiants qui ne connaissent pas le projet. Vérifie que le but de l’exposé et le terme « inventaire » sont clairs dès l’ouverture. |
+| Annoncer un résultat et sa portée | Explique la baisse en nommant l’unité et les deux périodes. Fais distinguer la baisse de 10 objets par jour, soit 25 % par rapport au relevé initial, d’un effet causal établi. |
+| Ajuster les repères à l’oral | La personne dit « ça descend ici, comme on l’a vu tantôt », puis le graphique est retiré. Fais reformuler le passage pour que l’auditoire puisse suivre sans l’image, avec l’indicateur, les périodes et les deux valeurs. |
+| Préparer une reprise ou une réponse | Répète l’explication en marquant une pause après le résultat. Si l’auditoire demande si la baisse se maintient, réponds avec les données disponibles puis nomme une mesure de suivi. Appuie la rétroaction sur les passages transmis par l’étudiant. |
+
 ## Philosophie
 
 Le [complément sur le raisonnement de Philo-aide](https://philo-aide.ccdmd.qc.ca/complements/philo-aide-complement-06_final.pdf)

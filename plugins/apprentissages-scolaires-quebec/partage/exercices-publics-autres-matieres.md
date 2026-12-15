@@ -507,6 +507,33 @@ de l’export PDF. Liens vérifiés le 10 décembre 2026.
 | 21, p. 21 | Cartes, vidéo et tableau. Associer des stratégies fédérales d’expansion et d’assimilation à leurs conséquences pour les Premières Nations. | Propose des documents historiques complémentaires. Fais distinguer la mesure adoptée, son objectif et un effet documenté sur les communautés. |
 | 22, p. 22 | Caractériser et comparer deux soulèvements métis dans un tableau. | Donne deux dossiers brefs. Fais relever séparément acteurs, lieu, époque et revendications, puis formuler une similitude et une différence sur un même aspect. |
 
+### 4e secondaire, Union et gouvernement responsable
+
+Le [guide sur la province du Canada](https://www.bibliotheque.assnat.qc.ca/guides/fr/documents-politiques-et-parlementaires-du-quebec/146-province-du-canada-1840-1867-)
+et la [fiche sur le gouvernement responsable](https://premierelecture.bibliotheque.assnat.qc.ca/2026/12/09/les-premiers-pas-dune-legislature-le-gouvernement-responsable-et-les-votes-de-confiance/),
+de la Bibliothèque de l’Assemblée nationale, permettent de distinguer
+l’organisation du Parlement et la responsabilité des ministres. Liens
+vérifiés le 15 décembre 2026.
+
+Donne les trois repères reformulés avant de poser une question.
+
+1. Sous le régime du Bas-Canada issu de l’Acte constitutionnel de 1791,
+   les députés de la Chambre d’assemblée sont élus. Le gouverneur nomme
+   les membres du Conseil exécutif.
+2. En 1841, l’Union réunit le Bas-Canada et le Haut-Canada dans la province
+   du Canada. Les élus du Canada-Est et ceux du Canada-Ouest siègent à la
+   même assemblée. À l’ouverture de la première législature, les membres
+   du Conseil exécutif appartiennent au Parlement de la province.
+3. Dans un régime de gouvernement responsable, le ministère doit
+   conserver l’appui de la majorité de la chambre élue pour gouverner.
+
+| Opération | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Situer dans le temps | Associe chaque année, 1791 et 1841, au régime correspondant. Dans quel ordre ces deux régimes apparaissent-ils? | Fais associer le Bas-Canada à 1791 et la mise en application de l’Union à 1841. Fais justifier l’ordre avec les repères. |
+| Déterminer une continuité et un changement | Compare les deux régimes selon la présence d’une chambre élue et la composition du Conseil exécutif. | Les deux régimes ont une chambre élue. En 1841, les membres du Conseil exécutif appartiennent au Parlement. Fais distinguer la composition du Conseil du mode de désignation. |
+| Mettre en relation des faits | Dans une province fictive, un ministre est député et son gouvernement vient de perdre l’appui de la chambre élue. Quel fait se rapporte directement à la capacité du ministère de se maintenir selon le troisième repère? | La perte de l’appui de la chambre concerne la confiance. Le fait d’être député concerne la composition du ministère. |
+| Établir un lien de causalité | Dans la province fictive, un ministère veut faire adopter un projet de loi. Explique comment l’appui d’une majorité de députés facilite l’adoption du projet et pourquoi le ministère cherche à garder cet appui. | Fais relier l’appui aux votes nécessaires pour adopter le projet, puis à la capacité du ministère de réaliser son programme. |
+
 ### 4e secondaire, cahiers de synthèse de 1896 à nos jours
 
 Suis l’ordre des tâches dans chaque cahier. Les numéros sont des repères
