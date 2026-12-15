@@ -226,6 +226,22 @@ conditions standard ou la thermodynamique. Lien vérifié le 14 décembre 2026.
 | D11, a à e | Traitement théorique de l’eau par précipitation et neutralisation. Trouver un seuil, estimer la fraction éliminée, établir un bilan thermique et discuter une hausse additionnelle du pH. | Donne un échantillon fictif et impose les conditions du modèle. Fais séparer la neutralisation de l’acide du calcul de solubilité et préciser quelles données permettraient de prévoir l’effet d’une variation de température. |
 | D12, a à e | Cinq affirmations à discuter sur la catalyse, la dilution, le pH neutre, la comparaison de solubilités et le lien entre chaleur de réaction et vitesse. | Rédige cinq affirmations originales et fournis les données nécessaires. Fais corriger chaque généralisation par un calcul ou un contre-exemple. Utilise $K_w$ à la température donnée et compare des solubilités molaires en tenant compte des coefficients. |
 
+## Chimie des solutions, concentrations et dilutions (0C02)
+
+Le manuel [Chimie du milieu aqueux](https://ccdmd.qc.ca/ressources/chimie-du-milieu-aqueux/),
+de Mireille Guay du Cégep de Sherbrooke, traite des concentrations
+et des dilutions dans son premier chapitre. Son aperçu est public.
+Les exercices ci-dessous utilisent des données originales sur papier.
+Ils servent à pratiquer les notions de 202-SN2-RE lorsqu’elles figurent
+au plan de cours. Lien vérifié le 15 décembre 2026.
+
+| Notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Rapport de dilution | Un tableau simulé indique $0{,}180\ \mathrm{mol/L}$ pour une solution mère. Le volume prélevé est de $15{,}0\ \mathrm{mL}$ et le volume final de $75{,}0\ \mathrm{mL}$. Trouve la concentration finale et explique quelle grandeur est conservée. | La concentration est de $0{,}0360\ \mathrm{mol/L}$. La quantité de soluté du prélèvement est conservée. Fais distinguer le volume final et le volume de solvant ajouté. |
+| Distinguer deux unités de concentration | Deux étiquettes simulées indiquent $12{,}0\ \mathrm{g/L}$ et $0{,}200\ \mathrm{mol/L}$ pour le même soluté, de masse molaire $60{,}0\ \mathrm{g/mol}$. Les valeurs sont-elles compatibles? | Les deux valeurs sont équivalentes. Fais écrire les unités du facteur de conversion et vérifier l’annulation de la mole ou du gramme. |
+| Combiner les facteurs de dilution | Dans un dossier fictif, deux dilutions successives divisent la concentration d’abord par 4, puis par 5. La concentration finale est de $2{,}5\ \mathrm{mmol/L}$. Retrouve la concentration initiale. | La concentration initiale est de $50\ \mathrm{mmol/L}$. Fais expliquer pourquoi les rapports se multiplient et vérifier le résultat en refaisant les deux étapes. |
+| Vérifier la cohérence d’un relevé | Une aliquote de $10{,}0\ \mathrm{mL}$ à $0{,}240\ \mathrm{mol/L}$ est portée à $60{,}0\ \mathrm{mL}$ dans une simulation. Le journal annonce $0{,}0480\ \mathrm{mol/L}$. Quel volume final correspondrait à cette concentration si les autres données sont exactes? | La concentration calculée pour $60{,}0\ \mathrm{mL}$ est de $0{,}0400\ \mathrm{mol/L}$. La valeur annoncée correspond à un volume final de $50{,}0\ \mathrm{mL}$. Fais proposer une vérification du volume réellement consigné. |
+
 ## Chimie 30 de l'Alberta, examen de novembre 2018 (équilibres, acides et bases)
 
 Examen de diplôme de 12e année d'Alberta Education, en français, avec la

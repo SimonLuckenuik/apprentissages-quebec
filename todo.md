@@ -104,6 +104,9 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
          Le 15 décembre 2026, compléter les repères de 4e secondaire
          pour les techniques de dessin, de fabrication et de laboratoire
          en ST et STE (p. 44 à 47).
+         Le 15 décembre 2026, ajouter les renvois d’index de français des
+         p. 72 et 73 pour la 4e et la 5e secondaire, dont la reprise
+         de l’information, la crédibilité et les discours rapportés.
    10. [x] Résumer les documents d’information et guides des épreuves de
        5e secondaire du réseau anglophone et de l’épreuve de français,
        langue d’enseignement, de 2e secondaire.
@@ -356,6 +359,14 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Arrimer les activités de chimie de 5e secondaire à Alloprof, et
        celles en évolution au cours 101-SN2-RE et aux repères sur les
        habitats du Québec.
+   27. [x] Ajouter quatre pratiques par volet le 15 décembre 2026.
+       Culture et citoyenneté québécoise en 4e secondaire (RÉCIT),
+       fonction tangente en 5e secondaire (Alloprof), analyse de relevés
+       de rivière en 0B02 (G3E) et suivi d’une habileté en éducation
+       physique au cégep (Collège Ahuntsic).
+   28. [x] Ajouter le 15 décembre 2026 quatre tâches de français en 4e
+       et 5e secondaire, quatre exercices de concentration et de dilution
+       en 0C02 (CCDMD) et quatre tâches d’Éthique et politique (ATOPOS).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

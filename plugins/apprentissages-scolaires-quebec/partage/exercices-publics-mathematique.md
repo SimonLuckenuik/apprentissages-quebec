@@ -644,6 +644,22 @@ demande des valeurs exactes. [Pratique SN](https://mathcanada.com/exercices/seco
 | 5 | 10 | Trouver le troisième côté d’un triangle avec deux longueurs et l’angle compris. | Propose un triangle oblique et un angle dont le cosinus est connu. Fais écrire la loi des cosinus et conserver le radical exact. |
 | 6 | 6 | Calculer la somme de deux logarithmes de même base et la vérifier par la propriété du produit. | Choisis deux arguments positifs qui sont des puissances de la base. Fais comparer les deux calculs. |
 
+## 5e secondaire, interpréter la fonction tangente en TS et SN
+
+Les répertoires de [TS](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-5e-sec-m1007)
+et de [SN](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-5e-secondaire-sn-m1008)
+d’Alloprof présentent l’étude du graphique, de la règle et de la
+réciproque de la tangente. Valide les conventions de notation et les
+notions vues dans le cours avant de proposer ces exercices originaux.
+Liens vérifiés le 15 décembre 2026.
+
+| Notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| Période et asymptotes | On donne $f(x)=2\tan(3x)+1$, où $x$ est en radians. Donne la période et les deux asymptotes qui encadrent $x=0$. | Vérifie que la période est $\pi/3$ et que les asymptotes sont $x=-\pi/6$ et $x=\pi/6$. Fais expliquer l’effet de $3x$ sur l’axe horizontal et le rôle du $+1$ dans l’image de $0$. |
+| Règle à partir de repères | Une branche croissante a pour asymptotes $x=-1$ et $x=3$. Son centre est $(1,-2)$ et elle passe par $(2,1)$. Trouve une règle $g(x)=a\tan(b(x-h))+k$ avec $b>0$. | Les deux asymptotes consécutives donnent une période de 4, donc $b=\pi/4$. Le centre fixe $h=1$ et $k=-2$. Le point $(2,1)$ donne $a=3$. Fais vérifier la règle avec un point et une asymptote. |
+| Angle et contexte | Dans un modèle de pente, $\tan(\theta)=3/8$, où $\theta$ est compris entre $0$ et $\pi/2$. Trouve $\theta$ en degrés et explique pourquoi un autre angle qui donne la même tangente est rejeté. | L’angle vaut environ $20{,}6^\circ$. Fais relier l’intervalle au contexte et vérifier le mode de la calculatrice. |
+| Solution sur un intervalle | Résous $\tan(x)=1$ pour $0\leq x<2\pi$. Explique le rôle de la réponse de la calculatrice. | Les solutions sont $\pi/4$ et $5\pi/4$. La valeur principale donne $\pi/4$ et la période $\pi$ permet de trouver l’autre solution dans l’intervalle. |
+
 ## 5e secondaire, situations-problèmes de compétence 1 en CST, TS et SN
 
 Chaque série présente dix situations-problèmes et des exemples de

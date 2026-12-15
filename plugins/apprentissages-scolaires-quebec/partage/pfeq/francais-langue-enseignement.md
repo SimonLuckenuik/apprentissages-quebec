@@ -25,6 +25,10 @@ obligatoires à la rentrée 2027-2028. [Calendrier d’implantation du Ministèr
 - [Programme d'études (Programme d'études du 2e cycle)](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-francais-langue-enseignement-deuxieme-cycle-secondaire.pdf)
 - [Programme d'études (Programme d’études actualisé)](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-Programme-francais-langue-enseignement-secondaire.pdf)
 - [Progression des apprentissages](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-francais-langue-enseignement-secondaire.pdf)
+  Aux p. 72 et 73, l’index renvoie notamment à la reprise de l’information,
+  à la crédibilité des sources et aux discours rapportés. Consulte la
+  colonne de l’année et la rubrique indiquée avant de proposer une tâche.
+  Lien du PDF vérifié le 15 décembre 2026.
 - [Cadre d'évaluation des apprentissages](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/cadres-evaluation/secondaire/francais/PFEQ-cadre-evaluation-francais-langue-enseigement-secondaire.pdf)
 - [Document complémentaire sur les erreurs de langue les plus fréquentes à l’épreuve de 5e secondaire](https://cdn-contenu.quebec.ca/cdn-contenu/education/evaluation-epreuves-ministerielles/Feuillet-liste-erreurs-frequentes-5e.pdf). Il décrit un échantillon de juin 2024. Utilise ses exemples pour cibler une relecture et vérifie les modalités de la session dans le document d’information.
 

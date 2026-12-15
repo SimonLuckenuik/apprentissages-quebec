@@ -225,6 +225,21 @@ Pour chaque fiche, fais repérer le procédé, expliquer son effet et évaluer l
 | p. 34 et 35 | Adresse directe, passage des décisions publiques à l'action des individus et reprise de la question directrice pour conclure. | Propose une lettre sur la réduction du bruit urbain. Fais articuler règlement public et comportements individuels, puis répondre à la question initiale en conclusion. |
 | p. 36 et 37 | Métaphore de la menace en ouverture, interrogation sur l'efficacité de la science et exemples concrets menant à une question sur la décision publique. | Fais comparer deux innovations qui réduisent le gaspillage alimentaire. Demande une image originale, une limite documentée et une question politique découlant des exemples. |
 
+### 4e et 5e secondaire, sources et paroles rapportées
+
+Choisis l’exercice selon le genre travaillé en classe. Les p. 72 et 73
+de la [progression ministérielle de français](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-francais-langue-enseignement-secondaire.pdf)
+renvoient aux apprentissages sur la crédibilité, la citation et le
+discours rapporté. Les cas ci-dessous sont fictifs. Lien vérifié le
+15 décembre 2026.
+
+| Niveau et notion | Situation de pratique | Rétroaction après la réponse |
+| --- | --- | --- |
+| 4e, parole rapportée dans un récit | Dans un récit au passé, Loïc dit à Nina « Je te rapporterai le livre demain. » Reformule cette promesse au discours indirect dans la narration, en gardant Loïc comme personne qui parle. | Fais vérifier la personne du pronom, le futur dans le passé et le changement de repère temporel. On peut écrire que Loïc a dit à Nina qu’il lui rapporterait le livre le lendemain. |
+| 4e, crédibilité dans une argumentation | Pour soutenir que des heures d’ouverture ont augmenté, on a un dépliant qui annonce un essai et un relevé qui compare les heures réellement offertes avant et après. Choisis une preuve et justifie ton choix. | Le relevé documente les heures offertes. Le dépliant annonce une intention. Fais préciser les dates qui encadrent la comparaison et la portée de la conclusion. |
+| 5e, attribution d’une parole | Une élève écrit « Le comité confirme que toutes les classes ont participé. » La note fictive dit « Nous estimons qu’environ la moitié des classes ont participé. » Repère deux écarts et propose une attribution fidèle. | Fais rétablir le caractère estimatif et l’ordre de grandeur. Fais conserver l’origine du propos même si l’élève le reformule. |
+| 5e, synthèse de deux sources | Un bilan d’école fictif compte 120 inscriptions à des ateliers. Une responsable précise que chaque personne pouvait s’inscrire deux fois. Formule une phrase qui utilise les deux renseignements sans attribuer le même statut au nombre d’inscriptions et au nombre de personnes. | Fais distinguer la mesure et son unité du commentaire qui permet de l’interpréter. Une formulation fidèle ne déduit pas le nombre de personnes inscrites. |
+
 ### 5e secondaire, lettre ouverte avec dossier fictif
 
 Utilise le [repère public de l’épreuve d’écriture](reperes/secondaire/document-information/di-fle-5e-sec.md)
@@ -656,6 +671,27 @@ les cahiers. Les pages sont celles de l’export PDF. Liens vérifiés le
 | --- | --- | --- |
 | [Établir son budget personnel, RÉCIT univers social](https://www.recitus.qc.ca/ressources/secondaire/publication/budget), 5e secondaire | Classer des revenus et des dépenses, calculer le solde et ajuster un budget. | Donne un revenu net irrégulier, des dépenses à fréquences différentes et un objectif fictif. Fais tout ramener au mois, produire un solde, puis justifier un ajustement sans supposer les revenus de l’élève. |
 | [Enseigner Culture et citoyenneté québécoise, Alloprof](https://www.alloprof.qc.ca/fr/enseignants/ressources-pour-enseigner/enseigner-le-cours-de-culture-et-citoyennete-quebecoise-au-secondaire-z0227), 2e cycle | Observer des perspectives et examiner un enjeu dans le dialogue. | Utilise un règlement fictif de partage d’un espace collectif. Fais nommer les valeurs en tension, construire une question ouverte et comparer deux options avec le même critère. Évalue la justification et la qualité des reformulations. |
+
+### 4e secondaire, sous-cultures et vie collective
+
+La [communauté de pratique de Culture et citoyenneté québécoise du RÉCIT](https://ccq.recitdp.qc.ca/communaut%C3%A9s-de-pratique/cop-ccq-secondaire)
+présente une séquence de 4e secondaire sur les sous-cultures et les
+contre-cultures. Utilise le scénario original ci-dessous pour faire
+interpréter des pratiques et examiner une tension. Lien vérifié le
+15 décembre 2026.
+
+Dans une école fictive, un club de création de jeux se réunit à la
+bibliothèque. Ses membres emploient un vocabulaire propre au club et
+testent leurs jeux à voix haute. Des élèves veulent y étudier dans le
+calme. Un autre groupe propose de tenir un atelier ouvert une fois par
+semaine pour faire connaître les jeux créés.
+
+| Opération | Consigne et rétroaction |
+| --- | --- |
+| Reconnaître une pratique culturelle | Relève deux indices montrant ce que le club partage. Explique ce qu’il faudrait savoir pour parler aussi de contre-culture. Fais distinguer les pratiques communes d’une contestation de normes dominantes. |
+| Examiner la dimension éthique | Formule une question qui tient compte du besoin de calme et de l’accès à un lieu de création. Vérifie que la formulation permet de discuter de plusieurs options et laisse place aux personnes concernées. |
+| Évaluer une affirmation | Un commentaire affirme que « tous les élèves veulent une bibliothèque silencieuse ». Propose une façon de documenter les points de vue. Fais repérer la généralisation et inclure des élèves qui fréquentent la bibliothèque à des moments différents. |
+| Comparer des actions | Compare l’atelier hebdomadaire dans une salle voisine et la réservation d’une zone de la bibliothèque à certaines heures. Fais juger les deux options selon le calme, l’accès et la faisabilité, puis nommer une limite de l’option retenue. |
 
 ### 5e secondaire, activités d’éducation financière de l’Office
 

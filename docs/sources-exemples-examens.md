@@ -124,6 +124,13 @@ suivent les pages, les opérations et le barème du cahier papier.
 La recherche du 10 décembre 2026 n'a pas repéré d'examen complet et
 corrigé en français ou en anglais, langue seconde, pour la 4e secondaire.
 
+La [communauté de pratique de Culture et citoyenneté québécoise du RÉCIT](https://ccq.recitdp.qc.ca/communaut%C3%A9s-de-pratique/cop-ccq-secondaire)
+décrit une séquence de 4e secondaire sur les sous-cultures et les
+contre-cultures. Les
+[quatre tâches originales](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-sous-cultures-et-vie-collective)
+utilisent une situation fictive de cohabitation à la bibliothèque.
+Lien vérifié le 15 décembre 2026.
+
 ### 2.5 Pistes à explorer
 
 1. En histoire, chercher une simulation publique qui couvre aussi les
@@ -332,6 +339,13 @@ portant le code 202-NYB. Les
 font préciser les thèmes avec le plan de cours. Lien vérifié le 14 décembre
 2026.
 
+Le [manuel Chimie du milieu aqueux](https://ccdmd.qc.ca/ressources/chimie-du-milieu-aqueux/)
+de Mireille Guay (Cégep de Sherbrooke, CCDMD) comprend un aperçu public
+sur la chimie quantitative. Les
+[quatre exercices originaux de concentration et de dilution](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-chimie-complements.md#chimie-des-solutions-concentrations-et-dilutions-0c02)
+servent de pratique sur papier pour le 0C02 selon le plan de cours.
+Lien vérifié le 15 décembre 2026.
+
 ### 3.4 Biologie et programme
 
 Les [fiches de pratique](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#biologie-cellulaire-évolution-et-écologie-0b01-et-0b02)
@@ -375,6 +389,13 @@ situe les caractéristiques du milieu. Liens vérifiés le 15 décembre 2026.
 Pour approfondir le choix de graphiques et l’effet de la taille sur les
 comparaisons, l’[activité sur les anoles de HHMI BioInteractive](https://www.biointeractive.org/classroom-resources/graphing-body-traits-lizards-different-habitats)
 est un complément méthodologique en anglais provenant des États-Unis.
+
+Le [programme SurVol Benthos du G3E](https://rivieres-surveillees.g3e-ewag.ca/je-suis/enseignant/)
+décrit une démarche de terrain et de laboratoire pour les cégeps.
+Les [quatre tâches sur papier](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#comparer-deux-stations-de-rivière-0b02)
+utilisent des relevés fictifs pour interpréter des proportions et examiner
+les limites d’une comparaison entre stations. Lien vérifié le 15 décembre
+2026.
 
 ### 3.5 Laboratoire
 
@@ -894,6 +915,20 @@ résultats simulés. Le [répertoire de révision de 5e secondaire d’Alloprof]
 permet de choisir les fiches et les exercices sur la cinétique et l’équilibre
 selon la notion. Lien vérifié le 15 décembre 2026.
 
+Les [situations de 4e et 5e sur les sources et les paroles rapportées](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-et-5e-secondaire-sources-et-paroles-rapportées)
+s’appuient sur la [progression de français, langue d’enseignement](https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/progressions-apprentissages/PFEQ-progression-apprentissages-francais-langue-enseignement-secondaire.pdf)
+(p. 72 et 73). Les quatre tâches utilisent des textes courts et des
+sources fictives. Lien vérifié le 15 décembre 2026.
+
+### 5.8 Mathématique, fonction tangente en TS et SN
+
+Les répertoires [TS](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-5e-sec-m1007)
+et [SN](https://www.alloprof.qc.ca/fr/eleves/bv/mathematiques/repertoire-de-revision-mathematiques-5e-secondaire-sn-m1008)
+d’Alloprof présentent des fiches sur la tangente et sa réciproque. Les
+[quatre exercices originaux](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-mathematique.md#5e-secondaire-interpréter-la-fonction-tangente-en-ts-et-sn)
+portent sur la lecture d’une règle, le tracé et le choix des solutions
+sur un intervalle. Liens vérifiés le 15 décembre 2026.
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -921,6 +956,19 @@ Recherche du 6 décembre 2026 : aucun examen public de philosophie, de
 littérature ni d’anglais, langue seconde, publié par un cégep. Les
 documents trouvés sur Scribd sont exclus (règle 5). Ceux de Studocu et de
 Course Hero sont permis depuis le 9 décembre 2026 (règle 5.1).
+
+Le [répertoire de cours d’éducation physique du Collège Ahuntsic](https://www.collegeahuntsic.qc.ca/documents/aefb5299-bc63-415d-a8df-f2eadc13422c.pdf)
+présente le cadre du cours 109-102-MQ (p. 2). Les
+[quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#activité-physique-et-efficacité-109-102-mq)
+exploitent un journal fictif pour évaluer une habileté et ajuster une
+démarche. Lien vérifié le 15 décembre 2026.
+
+Le [module sur les perspectives écoféministes du Projet ATOPOS](https://atopos.ccdmd.qc.ca/module-7-perspectives-ecofeministes/)
+du CCDMD présente un texte d’introduction, un entretien et des questions
+de compréhension pour Éthique et politique. Les
+[quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#éthique-et-politique-perspectives-écoféministes)
+font examiner une décision municipale fictive. Lien vérifié le
+15 décembre 2026.
 
 ## 7. De la 1re à la 3e secondaire
 

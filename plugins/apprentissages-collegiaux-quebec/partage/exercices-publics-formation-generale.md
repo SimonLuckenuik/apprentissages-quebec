@@ -102,6 +102,27 @@ Présente les conceptions selon les textes du cours. Lien vérifié le
 | Exercice 4, sélection Q18 à Q26, p. 4 et 5 | Examiner le rapport entre connaissance anticipée, causes et responsabilité. Donne un cas fictif où un observateur prédit une décision. Fais distinguer le fait de prévoir un choix du fait de le causer et rattacher la distinction à la conception étudiée. |
 | Exercice 7, Q42 à Q47, p. 6 | Défendre une position sur la liberté à l’aide d’une conception philosophique. Propose un choix fait sous une forte contrainte sociale. Fais formuler une thèse, un argument rattaché à un texte du cours et une objection fondée sur le cas. |
 
+### Éthique et politique, perspectives écoféministes
+
+Le [module 7 du Projet ATOPOS du CCDMD](https://atopos.ccdmd.qc.ca/module-7-perspectives-ecofeministes/)
+propose un texte et un entretien sur les liens entre domination sociale,
+dégradation des milieux et responsabilités de soin. Adapte ces tâches
+originales au cadre théorique retenu dans le cours. Lien vérifié le
+15 décembre 2026.
+
+Dans une municipalité québécoise fictive, le conseil doit décider de
+l’avenir d’une cour bordée d’arbres. Un projet ajoute des places de
+stationnement. L’autre conserve l’ombre et aménage un espace commun dont
+l’entretien pourrait être confié à des bénévoles. Les deux projets ont
+le même coût de construction dans le scénario.
+
+| Opération | Consigne et rétroaction |
+| --- | --- |
+| Définir un concept | Explique le sens de l’interdépendance à partir du cas. Fais identifier une relation précise, par exemple entre l’ombre, l’usage de l’espace et le travail d’entretien. |
+| Formuler un problème éthique | Explique qui profiterait de chaque choix, qui en assumerait les coûts à long terme et quelles informations manquent. Fais distinguer le coût de construction, l’entretien et la répartition du travail. |
+| Appliquer une perspective | Évalue l’idée de confier tout l’entretien à des bénévoles en mobilisant le soin. Demande d’expliciter la prémisse normative qui relie le travail d’entretien à la responsabilité publique ou collective. |
+| Discuter une objection | Présente l’objection selon laquelle le stationnement répond à un besoin d’accès pour certains usagers. Fais proposer une réponse qui reconnaît ce besoin et explique comment il pèse dans le jugement final. |
+
 ## Anglais, langue seconde
 
 [A Listening Companion, description du CCDMD](https://ccdmd.qc.ca/ressources/a-listening-companion/)
@@ -180,3 +201,18 @@ fictives suivantes et reprends les consignes du cours pour une pratique réelle.
 | --- | --- |
 | 4EP0, activité physique et santé | Présente deux options d’activité pour une personne fictive, avec des horaires, des préférences et du matériel différents. Fais justifier un choix réalisable en distinguant les besoins, les motivations et les contraintes. |
 | 4EP1, activité physique et efficacité | Donne trois observations fictives sur la précision et la régularité d’un geste. Fais choisir une habileté à travailler, fixer un indicateur mesurable et comparer les tentatives dans les mêmes conditions. |
+
+### Activité physique et efficacité (109-102-MQ)
+
+Le [répertoire du Collège Ahuntsic](https://www.collegeahuntsic.qc.ca/documents/aefb5299-bc63-415d-a8df-f2eadc13422c.pdf)
+présente à la p. 2 la démarche du cours par objectifs, du relevé initial
+à l’ajustement des moyens. Les tâches originales ci-dessous portent sur
+un journal fictif de précision au badminton. Lien vérifié le
+15 décembre 2026.
+
+| Étape | Situation de pratique et rétroaction |
+| --- | --- |
+| Définir le point de départ | Le journal indique 5 services sur 10 dans la zone visée. La personne note que son point de départ change d’un essai à l’autre. Fais nommer un résultat mesuré et une observation à suivre pour comprendre ce résultat. |
+| Formuler un objectif | Fais transformer « améliorer mon service » en objectif observable. Accepte diverses cibles réalistes si l’échéance, le nombre d’essais, la zone et les conditions du relevé sont précisés. |
+| Vérifier si les essais sont comparables | Au deuxième relevé, 8 services sur 12 atteignent une zone plus grande. Fais comparer les proportions ($50\ \%$ et environ $67\ \%$), puis faire expliquer pourquoi le changement de zone limite la comparaison. |
+| Ajuster la démarche | Fais choisir un ajustement pour le prochain relevé et en justifier le lien avec les notes du journal. Attends une comparaison dans des conditions stables et un indice observable, comme la constance du point de départ. |

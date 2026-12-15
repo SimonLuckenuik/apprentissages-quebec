@@ -466,6 +466,34 @@ donne la moyenne de plusieurs individus d’une espèce fictive.
 | Vérifier une hypothèse du modèle | Fais expliquer pourquoi la division par la longueur du corps peut laisser un effet de taille si les deux longueurs ne sont pas proportionnelles. Propose d’ajouter des espèces de tailles comparables dans les deux milieux et de vérifier comment le rapport varie avec la taille. |
 | Délimiter l’interprétation évolutive | Fais formuler une conclusion limitée aux espèces observées et proposer une explication à vérifier. Demande quelles données sur la parenté, l’hérédité du caractère ou le succès reproducteur permettraient d’étayer une hypothèse de sélection naturelle. |
 
+### Comparer deux stations de rivière (0B02)
+
+Le [programme SurVol Benthos du Groupe d’éducation et d’écosurveillance de l’eau](https://rivieres-surveillees.g3e-ewag.ca/je-suis/enseignant/)
+propose aux groupes collégiaux de Sciences de la nature une collecte de
+terrain, une identification en laboratoire et une interprétation des
+observations. Utilise cette pratique originale sur papier. Lien vérifié
+le 15 décembre 2026.
+
+Deux équipes ont étudié le même cours d’eau fictif du Québec le même jour.
+Chaque équipe a consacré 20 minutes à son relevé. La station A se trouve
+en amont d’un quartier urbanisé et la station B en aval. Les notes de
+terrain indiquent un fond surtout rocheux en A et surtout sableux en B.
+Les effectifs ci-dessous sont répartis entre quatre catégories.
+
+| Groupe | Station A | Station B |
+| --- | ---: | ---: |
+| Éphéméroptères | 12 | 6 |
+| Plécoptères | 6 | 0 |
+| Trichoptères | 12 | 9 |
+| Autres groupes regroupés pour l’exercice | 10 | 45 |
+
+| Opération | Situation de pratique et rétroaction |
+| --- | --- |
+| Distinguer effectif et proportion | Compare l’effectif total et la proportion que représentent ensemble les trois groupes nommés. La station A compte 40 individus, dont 30 dans ces groupes ($75\ \%$). La station B en compte 60, dont 15 dans ces groupes ($25\ \%$). |
+| Traiter une valeur nulle | Explique ce que le zéro de la station B permet d’affirmer sur les plécoptères. Fais distinguer leur absence dans le relevé et une absence dans le milieu. |
+| Interpréter une comparaison | Examine l’affirmation selon laquelle le quartier explique à lui seul l’écart. Fais relever le substrat et la position comme facteurs qui varient ensemble. Demande de proposer plusieurs stations de substrat comparable et des relevés répétés. |
+| Vérifier la portée des catégories | Explique pourquoi le tableau ne permet pas de comparer le nombre d’espèces. Fais repérer le regroupement des autres individus et distinguer les catégories observées, les ordres et les espèces. |
+
 ## Programmation scientifique et projet de fin d'études (0F01 et 0NTC)
 
 Le [cahier du programme du cégep Édouard-Montpetit, septembre 2025](https://mareussite.cegepmontpetit.ca/wp-content/uploads/sites/179/2025/09/LON_200.B1_ScNature_2025-09-05.pdf)

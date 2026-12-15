@@ -280,6 +280,38 @@ réinvestie. Reviens à sa ligne dans le tableau de progression.
 | Attribut du complément direct (p. 71) | Nommer et caractériser 4.2b, situer dans le temps 2.4b | Aucun renvoi à l’index |
 | Cohérence des temps (p. 71) | Argumentation 3.1b, narration 2.2f et 3.1b | Argumentation 3.1b, narration 2.2f |
 
+Pour lire les renvois des p. 72 et 73, les majuscules désignent un mode de
+discours. `A` désigne l’argumentation, `D` la description, `E`
+l’explication, `J` la justification, `N` la narration et `T` le
+théâtre. Les minuscules désignent des ressources de la langue. `dr`
+renvoie aux discours rapportés, `m` à la modalisation, `nc` à la
+nomination et à la caractérisation, et `s` au repérage dans le temps.
+Le point médian indique une cellule sans renvoi à cet endroit de l’index.
+
+| Notion repérée à l’index | 4e secondaire | 5e secondaire |
+| --- | --- | --- |
+| Non-contradiction (p. 72) | `A 3.1c` et `N 3.1d` | `A 3.1c` et `N 3.1d` |
+| Reprise de l’information (p. 72) | `A 3.1a` et `D 3.1a` et `nc 5.1bc` et `nc 5.2` | `A 3.1a` et `nc 5.2` et `nc 5.3` |
+| Complément de l’adjectif (p. 72) | · | `nc 6.2b` |
+| Complément de phrase (p. 72) | `E 2.3b` et `nc 6.2b` et `s 2.3a` | `nc 6.2b` |
+| Complément du nom (p. 72) | `E 2.3b` et `nc 4.1de` | `nc 4.1ef` |
+| Compléments direct et indirect du verbe (p. 72) | Direct `s 2.4d`. Indirect `s 2.3a` et `s 2.4d` | · |
+| Concision (p. 72) | `A 2.4d` et `D 2.3d` et `D 2.5` et `E 2.3b` et `J 2.4` et `s 2.3a` et `s 2.4d` | `A 2.4d` et `D 2.3d` et `D 2.5` et `J 2.4` |
+| Concordance des temps (p. 72) | `s 2.4f` | · |
+| Modes verbaux (p. 72) | `A 2.4d` et `dr 1.3b` et `dr 3.2a` et `s 4.1` | `A 2.4d` et `dr 1.3b` et `m 2.3` |
+| Radical et terminaison (p. 72) | `s 4.2a` et `s 4.4b` | · |
+| Temps simples et composés, valeurs (p. 72) | `dr 1.3b` et `s 4.2a` et `s 4.3` | `dr 1.3b` et `m 2.3` et `s 3.1c` et `s 3.2c` |
+| Coordination (p. 73) | `J 2.3b` et `nc 4.4d` | `A 2.5d` et `nc 4.4a` |
+| Crédibilité de la source ou de la personne qui s’exprime (p. 73) | `A 1.3c` et `E 2.3d` | `E 2.3d` et `dr 4.2` |
+| Description, marqueurs de relation (p. 73) | `D 2.5b` | · |
+| Séquence descriptive, dont l’insertion dans un autre texte (p. 73) | `D 2` et `D 4.3` et `nc` | `D 2` et `D 4.3` et `nc` |
+| Déterminant (p. 73) | `nc 2.1b` et `nc 5.1c` | · |
+| Dictionnaires (p. 73) | `nc 8.2d` et `nc 8.3` | `nc 8.4` |
+| Dialogue et monologue (p. 73) | `N 2.2a` et `T 2.2` et `T 2.3a` et `dr 2.1b` et `dr 2.3c` | · |
+| Discours direct, indirect et indirect libre (p. 73) | `A 2.5b` et `E 2.3d` et `J 2.2d` et `T 2.2` et `dr 2.1b` et `dr 2.4e` et `dr 3.2a` et `dr 4.1ab` et `m 2.4` | `A 2.5b` et `E 2.3d` et `N 2.3c` et `dr 3.3` et `dr 4.1cde` et `m 2.4` |
+| Citation et référence (p. 73) | `A 1.3c` et `E 2.3d` et `J 2.2d` et `dr 2.4e` et `dr 4.1b` | `E 2.3d` et `dr 4.1cd` et `dr 4.2` |
+| Contexte de l’énoncé rapporté (p. 73) | `dr 1.1ac` et `dr 1.3` | `dr 1.1c` et `dr 1.3` |
+
 Consulte l’index par phénomène pour associer la notion à son enseignement dans les divers discours. En révision d’une lettre, traite séparément le plan et les liens, les reprises, le registre, le choix lexical, les constructions, la ponctuation et les accords. Pour une interprétation, demande une trace du texte, une mise en relation et une justification. Avant une lecture ou une écoute, définis l’intention et active les repères. Pendant, note les idées et vérifie le sens, puis reviens sur les problèmes. En production, fais planifier, mettre en texte, revoir le contenu et corriger la langue. À l’oral, fais choisir les ressources selon la tâche et apprécier le déroulement de l’interaction.
 
 ### Processus et stratégies du deuxième cycle
