@@ -271,6 +271,28 @@ fictives suivantes et reprends les consignes du cours pour une pratique réelle.
 | 4EP0, activité physique et santé | Présente deux options d’activité pour une personne fictive, avec des horaires, des préférences et du matériel différents. Fais justifier un choix réalisable en distinguant les besoins, les motivations et les contraintes. |
 | 4EP1, activité physique et efficacité | Donne trois observations fictives sur la précision et la régularité d’un geste. Fais choisir une habileté à travailler, fixer un indicateur mesurable et comparer les tentatives dans les mêmes conditions. |
 
+### Activité physique et santé (109-101-MQ)
+
+Le [répertoire du Cégep de Sherbrooke](https://cegepsherbrooke.qc.ca/vie-etudiante/renseignements-pratiques/information-scolaire/repertoire-des-cours-deducation-physique/)
+présente l’ensemble 1 comme une démarche pour justifier un choix
+d’activité en tenant compte de ses besoins, de ses capacités, de sa
+motivation et de ses habitudes. Les situations sont fictives. Lien
+vérifié le 15 décembre 2026.
+
+Une personne veut bouger pendant ses pauses et préfère les activités de
+groupe. La salle d’activités est libre le lundi midi, mais ses pauses
+les plus longues sont le mardi et le jeudi. Un circuit de marche est
+accessible à ces deux moments. Dans un journal de deux semaines, elle
+note deux marches effectuées sur quatre prévues et une séance de groupe
+annulée à cause d’un conflit d’horaire.
+
+| Point travaillé | Situation de pratique et rétroaction |
+| --- | --- |
+| Distinguer besoin et préférence | Fais nommer le besoin exprimé, la préférence et la contrainte d’horaire. Vérifie que le choix d’un groupe est présenté comme une motivation et que la recherche d’occasions de bouger est liée au besoin. |
+| Comparer deux options | Demande d’examiner la marche et la séance en groupe selon la disponibilité et la motivation. Fais justifier le choix avec un fait pour chaque critère et signaler la condition qui pourrait le faire changer. |
+| Lire le journal | Demande combien de marches prévues ont été effectuées et quel obstacle est documenté pour la séance de groupe. Fais distinguer un obstacle observé d’une raison supposée pour les marches manquées. |
+| Choisir un indice de suivi | Fais proposer un renseignement à consigner lors des prochaines occasions. Attends un indice lié à la décision, par exemple le motif d’une annulation ou l’appréciation de l’activité. |
+
 ### Activité physique et efficacité (109-102-MQ)
 
 Le [répertoire du Collège Ahuntsic](https://www.collegeahuntsic.qc.ca/documents/aefb5299-bc63-415d-a8df-f2eadc13422c.pdf)

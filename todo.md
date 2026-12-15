@@ -380,6 +380,10 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Corrélation et droite de Mayer en CST de 4e, chemin critique
        en CST de 5e (Alloprof), révision d’un rapport de physique et
        introduction et conclusion pour l’EUF (CCDMD).
+   32. [x] Ajouter le 15 décembre 2026 quatre tâches par volet.
+       Circuits en ST et ATS de 4e et réfutation en français de 5e
+       (Alloprof), démarche de projet intégrateur (0NTC) et analyse
+       d’un choix d’activité physique (109-101-MQ).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

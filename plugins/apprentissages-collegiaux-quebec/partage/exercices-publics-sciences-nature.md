@@ -547,6 +547,28 @@ nouvelles données. Liens vérifiés le 14 décembre 2026.
 | Agrégation par groupe | Fournis des mesures provenant de deux appareils qui n’ont pas le même nombre de relevés. Fais produire une moyenne et un effectif pour chaque appareil. | Fais expliquer le regroupement, la portée de chaque moyenne et l’intérêt d’afficher les effectifs à côté des résultats. |
 | Données absentes et doublons | Fournis des lignes identiques et des répétitions légitimes distinguées par leur identifiant d’essai. Fais proposer une règle de traitement pour les valeurs absentes et les doublons. | Fais documenter quelles lignes comptent et pourquoi. Vérifie les effectifs avant et après traitement, puis l’effet du choix sur le résumé. |
 
+### Examiner la démarche d’un projet intégrateur (0NTC)
+
+Le [devis ministériel de Sciences de la nature](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf#page=48)
+demande une problématique qui mobilise au moins deux disciplines
+scientifiques. Le [cours de projet d’intégration du Cégep de Saint-Hyacinthe](https://www.cegepsth.qc.ca/cours_2024/360-sn1-hy/)
+situe la démarche dans le cheminement. Adapte ces tâches au plan de cours
+et utilise le dossier fictif pour pratiquer. Liens vérifiés le
+15 décembre 2026.
+
+Une équipe compare la lumière détectée derrière des couches de papier
+identiques. Son relevé simulé indique $100$, $76$, $57$ et $43\ \mathrm{lx}$
+pour zéro, une, deux et trois couches. L’équipe a pris une lecture par
+configuration. Elle souhaite vérifier un modèle dans lequel chaque
+couche transmet la même fraction du signal incident.
+
+| Étape | Situation de pratique et rétroaction |
+| --- | --- |
+| Délimiter la question | Fais formuler une question qui relie le nombre de couches au signal mesuré. Demande ce qu’apportent la physique pour interpréter le signal et les mathématiques pour comparer les rapports successifs. |
+| Examiner la méthode | Fais relever deux conditions qui rendent les lectures comparables, comme la distance entre la source et le capteur et la lumière ambiante. Demande comment les répétitions aideraient à apprécier la dispersion. |
+| Vérifier le modèle | Fais calculer les trois rapports, arrondis au centième. Ils valent $0{,}76$, $0{,}75$ et $0{,}75$. Fais les comparer aux écarts absolus de $24$, $19$ et $14\ \mathrm{lx}$ et expliquer lequel des deux résumés correspond à l’hypothèse. |
+| Délimiter la conclusion | Une équipe écrit que le papier absorbe toute la lumière qui manque à la mesure. Fais préciser que le capteur mesure la lumière reçue à un endroit. Invite à envisager la lumière déviée ou réfléchie et à proposer un indice qui éclairerait cette distinction. |
+
 ## Rédaction d'un rapport de laboratoire
 
 [Le rapport de laboratoire, CCDMD](https://ameliofrancais.ccdmd.qc.ca/ressources/107/le-rapport-de-laboratoire).

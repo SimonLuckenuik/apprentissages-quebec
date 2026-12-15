@@ -88,6 +88,25 @@ $60\ \mathrm{mm}$. Suppose une courroie sans glissement.
 | Dessine le circuit avec la pile, l’interrupteur et le moteur. Indique ce qui arrive quand l’interrupteur s’ouvre. | Les trois composants appartiennent à une seule boucle. Quand elle s’ouvre, le courant cesse de circuler et le moteur n’est plus alimenté. |
 | Le moteur continue de tourner, le tapis s’arrête et le rouleau ne tourne plus. La courroie est détendue. Quelle partie du système le relevé invite-t-il à examiner? | Fais localiser la rupture de la transmission entre le moteur qui tourne et le rouleau arrêté. La courroie peut glisser. Demande quelle observation permettrait de confirmer ce diagnostic. |
 
+## 4e secondaire, vérifier des mesures électriques en ST et ATS
+
+Le [répertoire ATS d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/repertoire-revision-science-quatrieme-secondaire-ats-s1563)
+regroupe les pratiques sur la loi d’Ohm et les circuits en série et en
+parallèle. L’[exercice sur la loi d’Ohm](https://exercices.alloprof.qc.ca/app/client.php?evaluation=16&projet=16&questionnaire=44)
+est aussi indiqué pour la 4e secondaire en ST. Liens vérifiés le
+15 décembre 2026.
+
+Dans cette pratique sur papier, une source idéale de $12\ \mathrm{V}$
+alimente deux résistances de $60\ \Omega$ et de $120\ \Omega$. Le modèle
+A les place en série et le modèle B les place en parallèle.
+
+| Notion | Consigne et rétroaction |
+| --- | --- |
+| Reconnaître le montage | Fais dessiner les deux modèles et marquer le trajet du courant. Vérifie que le modèle A comporte une seule boucle et que chaque résistance du modèle B relie les mêmes bornes. |
+| Vérifier un relevé en série | Une fiche du modèle A attribue $4\ \mathrm{V}$ à la résistance de $60\ \Omega$ et $8\ \mathrm{V}$ à celle de $120\ \Omega$. Fais vérifier chaque lecture. Le même courant de $12/180\ \mathrm{A}$ traverse les deux résistances. |
+| Vérifier un relevé en parallèle | La fiche du modèle B donne un courant total de $0{,}30\ \mathrm{A}$. Fais calculer le courant dans chaque branche. Les valeurs $0{,}20$ et $0{,}10\ \mathrm{A}$ s’additionnent. |
+| Interpréter une branche ouverte | Dans le modèle B, l’interrupteur de la branche de $120\ \Omega$ s’ouvre. Fais prévoir la lecture sur la source, puis expliquer pourquoi la branche de $60\ \Omega$ garde le même courant de $0{,}20\ \mathrm{A}$ dans ce modèle idéal. |
+
 ## 4e secondaire, tableau périodique dans la trousse du 1er juin 2020
 
 Sélection de onze exercices de révision ST et STE, p. 28 et 29,

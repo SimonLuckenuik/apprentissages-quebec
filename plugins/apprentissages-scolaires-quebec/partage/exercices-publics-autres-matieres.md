@@ -271,6 +271,27 @@ une difficulté de langue à corriger dans le brouillon. Un commentaire sur
 les données doit distinguer les entrées du nombre de personnes et tenir
 compte du recrutement des participants à la rencontre.
 
+### 5e secondaire, concession et réfutation dans une lettre ouverte
+
+La [fiche d’Alloprof sur le texte argumentatif de 5e secondaire](https://www.alloprof.qc.ca/fr/eleves/bv/francais/le-texte-argumentatif-secondaire-5-f1110s5)
+explique comment organiser les raisons et répondre à une position adverse.
+Utilise les données fictives ci-dessous pour travailler un seul paragraphe.
+Lien vérifié le 15 décembre 2026.
+
+Une équipe propose de prêter des calculatrices pendant les ateliers
+parascolaires. Elle a prêté 20 appareils durant un essai d’un mois. Deux
+retours ont dépassé la date prévue, et tous les appareils ont été
+rendus. Une personne soutient que l’école devrait mettre fin au prêt
+parce que les retards alourdissent le suivi. Le destinataire de la lettre
+est la direction de l’école.
+
+| Point travaillé | Consigne et rétroaction |
+| --- | --- |
+| Reformuler l’objection | Fais résumer la raison donnée pour mettre fin au prêt. Vérifie que l’élève conserve l’enjeu du suivi et la distinction entre un retard et une perte. |
+| Accorder un point précis | Fais nommer une partie de l’objection qui peut être concédée, même si l’élève appuie le prêt. Une concession crédible reconnaît que deux retards entraînent un suivi. |
+| Répondre à l’objection | Demande un appui tiré du relevé et une réponse qui traite le suivi. Fais vérifier la différence entre les faits de l’essai et la proposition d’une mesure, par exemple un rappel avant l’échéance. |
+| Relire le paragraphe | Après un premier jet, fais repérer l’objection, la concession et la raison de maintenir le prêt. Demande à l’élève de renforcer un lien entre ces parties et de limiter sa conclusion au contexte de l’essai. |
+
 ### 5e secondaire, pratiques originales d’anglais, langue seconde
 
 Vérifie le programme et la tâche visée. Consulte les repères

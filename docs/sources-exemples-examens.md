@@ -108,6 +108,12 @@ Liens vérifiés le 15 décembre 2026.
 | [CourseGen, questions de science de 4e secondaire](https://github.com/JoMeloche/cours_cegep_physique/tree/main/questions/MAN-SEC4) | Dépôt d'un enseignant | 2026 | É, C | En français. Plus de 500 fichiers : propriétés de la matière, chimie, biologie, en questions à développement et conceptuelles. Licence MIT. Vérifie l'exactitude et l'arrimage à la PDA de ST et d'ATS. Lien vérifié le 6 décembre 2026. |
 | [Campus RÉCIT](https://campus.recit.qc.ca/) | Service national du RÉCIT | À jour | É | Situations d'apprentissage et d'évaluation, tests diagnostiques. Licence à vérifier pour chaque ressource. |
 
+Le [répertoire ATS d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/repertoire-revision-science-quatrieme-secondaire-ats-s1563)
+donne accès aux exercices d’électricité. Les
+[quatre tâches originales de vérification de mesures](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#4e-secondaire-vérifier-des-mesures-électriques-en-st-et-ats)
+comparent deux montages fictifs en ST et ATS. Lien vérifié le
+15 décembre 2026.
+
 ### 2.3 Histoire du Québec et du Canada
 
 Les [20 fiches de révision du RÉCITUS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-révision-dhistoire-du-récitus)
@@ -730,6 +736,15 @@ avec des pistes de correction. Les
 portent sur les traces, la réutilisation de fonctions, le contrôle des
 données et les résumés par groupe. Liens vérifiés le 14 décembre 2026.
 
+### 3.9 Projet intégrateur en sciences
+
+Le [cours de projet d’intégration du Cégep de Saint-Hyacinthe](https://www.cegepsth.qc.ca/cours_2024/360-sn1-hy/)
+et le [devis ministériel](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/cegeps/services-administratifs/programmes-etudes-preuniversitaires/principaux-programmes/200-B1-science-nature.pdf#page=48)
+situent la démarche du 0NTC. Les
+[quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-sciences-nature.md#examiner-la-démarche-dun-projet-intégrateur-0ntc)
+mobilisent la physique et les mathématiques à partir d’un relevé simulé.
+Liens vérifiés le 15 décembre 2026.
+
 ## 4. Collégial, épreuve uniforme de français
 
 La [page d’exemples du Ministère](https://www.quebec.ca/education/cegeps-colleges-prives/epreuve-langue/francais/exemples-sujets-redaction)
@@ -994,6 +1009,14 @@ présente la planification de tâches parallèles. Les
 font comparer la durée d’un projet et ses chemins critiques selon
 différentes durées de tâche. Lien vérifié le 15 décembre 2026.
 
+### 5.11 Français, concession et réfutation
+
+La [fiche d’Alloprof sur le texte argumentatif de 5e secondaire](https://www.alloprof.qc.ca/fr/eleves/bv/francais/le-texte-argumentatif-secondaire-5-f1110s5)
+présente l’explication argumentative et la réfutation. Les
+[quatre tâches originales](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-concession-et-réfutation-dans-une-lettre-ouverte)
+font travailler la réponse à une objection dans une lettre ouverte.
+Lien vérifié le 15 décembre 2026.
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -1048,6 +1071,13 @@ est public et corrigé. Les
 [cinq tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#anglais-du-bloc-b-lire-une-commande-en-arts-visuels)
 portent sur une courte commande et une réponse en anglais. Liens
 vérifiés le 15 décembre 2026.
+
+Le [répertoire d’éducation physique du Cégep de Sherbrooke](https://cegepsherbrooke.qc.ca/vie-etudiante/renseignements-pratiques/information-scolaire/repertoire-des-cours-deducation-physique/)
+décrit le cours 109-101-MQ. Les
+[quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#activité-physique-et-santé-109-101-mq)
+utilisent un journal fictif pour analyser les besoins, les préférences
+et les contraintes avant de justifier un choix. Lien vérifié le
+15 décembre 2026.
 
 ## 7. De la 1re à la 3e secondaire
 
