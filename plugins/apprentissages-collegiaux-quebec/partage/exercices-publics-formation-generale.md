@@ -168,6 +168,26 @@ le même coût de construction dans le scénario.
 | Appliquer une perspective | Évalue l’idée de confier tout l’entretien à des bénévoles en mobilisant le soin. Demande d’expliciter la prémisse normative qui relie le travail d’entretien à la responsabilité publique ou collective. |
 | Discuter une objection | Présente l’objection selon laquelle le stationnement répond à un besoin d’accès pour certains usagers. Fais proposer une réponse qui reconnaît ce besoin et explique comment il pèse dans le jugement final. |
 
+### Éthique et politique, devoirs et conséquences
+
+La [fiche de Cinéphilo du CCDMD sur la déontologie et l’utilitarisme](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/les_derniers_rayons_du_soleil_0.pdf#page=1)
+amène à examiner une même décision à partir de plusieurs perspectives.
+Utilise le cas original ci-dessous et les concepts vus dans le cours.
+Lien vérifié le 15 décembre 2026.
+
+Un comité étudiant prépare une exposition. Des personnes lui ont transmis
+des témoignages nominatifs pour une consultation interne. Le comité
+envisage de publier les témoignages pour mieux expliquer les difficultés
+signalées. La publication de résumés anonymisés demanderait quelques jours
+de plus. La date de l’exposition est flexible.
+
+| Opération | Consigne et rétroaction |
+| --- | --- |
+| Formuler le problème | Fais poser une question qui fait ressortir à la fois la visibilité des témoignages et le respect de l’usage annoncé. Vérifie que la question permet de discuter des options disponibles. |
+| Examiner les conséquences | Demande de comparer les deux modes de publication pour les personnes qui témoignent et pour le public. Fais préciser un effet incertain et ce qui aiderait à l’estimer. |
+| Examiner un devoir | Fais formuler un principe qui explique le rôle du consentement donné pour la consultation. Demande comment l’analyse évoluerait si le comité demandait une nouvelle autorisation. |
+| Justifier une décision | Fais recommander une option, présenter une objection portant sur la même décision et y répondre. Vérifie que la justification emploie correctement un critère de l’approche choisie. |
+
 ## Anglais, langue seconde
 
 [A Listening Companion, description du CCDMD](https://ccdmd.qc.ca/ressources/a-listening-companion/)

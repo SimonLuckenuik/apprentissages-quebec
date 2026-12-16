@@ -384,6 +384,10 @@ et un texte extrait. Il reste 7 sommaires à rédiger au primaire.
        Circuits en ST et ATS de 4e et réfutation en français de 5e
        (Alloprof), démarche de projet intégrateur (0NTC) et analyse
        d’un choix d’activité physique (109-101-MQ).
+   33. [x] Ajouter le 15 décembre 2026 quatre tâches par volet.
+       Circulation de l’air en ST et interaction orale en anglais
+       de base (Alloprof), droites et plans en 0M04 (Cégep de
+       Saint-Laurent) et devoirs et conséquences en philosophie (CCDMD).
 4. [ ] Faire passer les faits des sommaires dans les fichiers `partage/` et
    corriger les écarts trouvés.
    1. [x] Reporter les repères de la PDA en mathématique, chimie et physique,

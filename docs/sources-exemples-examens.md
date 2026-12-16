@@ -114,6 +114,12 @@ donne accès aux exercices d’électricité. Les
 comparent deux montages fictifs en ST et ATS. Lien vérifié le
 15 décembre 2026.
 
+Le [répertoire ST d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/repertoire-revision-science-quatrieme-secondaire-st-s1012)
+comprend des fiches sur l’atmosphère. Les
+[quatre tâches sur la circulation de l’air](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-st.md#4e-secondaire-circulation-de-lair-en-st)
+font interpréter des températures fictives et comparer le modèle avec
+une observation. Lien vérifié le 15 décembre 2026.
+
 ### 2.3 Histoire du Québec et du Canada
 
 Les [20 fiches de révision du RÉCITUS](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#4e-secondaire-révision-dhistoire-du-récitus)
@@ -280,6 +286,12 @@ vérifié le 15 décembre 2026.
 | [Examen final 201-NYB, hiver 2001](https://www.math.mcgill.ca/rags/jacarc/exam01/NYB-01-1.pdf) | Collège John Abbott | 2001 | É, C | Calcul intégral. Réponses sur la même page. |
 | [Calcul I, automne 2021 : tests et solutions](https://euclid.vaniercollege.qc.ca/~iti/2021/cal1A21/) | Collège Vanier, page d'un enseignant | 2021 | É, C | En anglais. Test 1 et examen final de 201-NYA-05, chacun avec des solutions manuscrites. Détail à la section 3.6.3. Lien vérifié le 7 décembre 2026. |
 | [Examen intra MTH1101 avec solutions](https://www.quiz.aep.polymtl.ca/fichiers_quiz/MTH1101_Intra1_A2014_QS.pdf) | Association des étudiants de Polytechnique | 2014 | É, C | Niveau universitaire de 1re année, en français. Suites et séries. Utile comme modèle de rédaction en français. |
+
+Le [plan-cadre 201-SN4-RE du Cégep de Saint-Laurent](https://www.mathsl.org/wp-content/uploads/2024/05/Plan-cadre-201-SN4-RE_Algebre_v20240418.pdf)
+situe l’étude des droites et des plans. Les
+[quatre tâches de géométrie vectorielle](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-mathematique.md#droites-plans-et-domaine-dun-trajet)
+distinguent une intersection avec une droite et une rencontre sur un
+segment. Lien vérifié le 15 décembre 2026.
 
 ### 3.2 Physique
 
@@ -1017,6 +1029,14 @@ présente l’explication argumentative et la réfutation. Les
 font travailler la réponse à une objection dans une lettre ouverte.
 Lien vérifié le 15 décembre 2026.
 
+### 5.12 Anglais langue seconde, interaction orale au programme de base
+
+La [fiche d’Alloprof sur l’anglais langue seconde au programme de base](https://www.alloprof.qc.ca/fr/parents/articles/reussir-examens/examen-ministere-anglais-regulier-5e-secondaire-k1607)
+présente des stratégies d’interaction. Les
+[quatre tâches originales](../plugins/apprentissages-scolaires-quebec/partage/exercices-publics-autres-matieres.md#5e-secondaire-relancer-une-discussion-en-anglais-de-base)
+travaillent la prise de position, la clarification, la réaction à un
+exemple et le résumé en anglais. Lien vérifié le 15 décembre 2026.
+
 ## 6. Collégial, autres exercices de formation générale
 
 Les [gabarits de formation générale](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md)
@@ -1078,6 +1098,12 @@ décrit le cours 109-101-MQ. Les
 utilisent un journal fictif pour analyser les besoins, les préférences
 et les contraintes avant de justifier un choix. Lien vérifié le
 15 décembre 2026.
+
+Une [fiche de Cinéphilo du CCDMD](https://cinephilo.ccdmd.qc.ca/wp-content/uploads/2023/03/les_derniers_rayons_du_soleil_0.pdf#page=1)
+propose d’examiner un dilemme avec la déontologie et l’utilitarisme.
+Les [quatre tâches originales](../plugins/apprentissages-collegiaux-quebec/partage/exercices-publics-formation-generale.md#éthique-et-politique-devoirs-et-conséquences)
+mettent ces approches en pratique dans un scénario sur le consentement à
+la publication de témoignages. Lien vérifié le 15 décembre 2026.
 
 ## 7. De la 1re à la 3e secondaire
 

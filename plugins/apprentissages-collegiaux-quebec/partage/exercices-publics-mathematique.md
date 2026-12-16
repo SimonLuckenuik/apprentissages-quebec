@@ -410,6 +410,23 @@ avant de t'en servir. Liens vérifiés le 10 décembre 2026.
 
 ## Algèbre linéaire et géométrie vectorielle (0M04)
 
+### Droites, plans et domaine d’un trajet
+
+Le [plan-cadre 201-SN4-RE du Cégep de Saint-Laurent](https://www.mathsl.org/wp-content/uploads/2024/05/Plan-cadre-201-SN4-RE_Algebre_v20240418.pdf)
+situe l’étude des droites et des plans dans le cours de géométrie
+vectorielle. Utilise la convention du plan de cours pour les équations.
+Les coordonnées ci-dessous modélisent une cloison et des trajets fictifs.
+Lien vérifié le 15 décembre 2026.
+
+| Notion | Consigne et rétroaction |
+| --- | --- |
+| Construire le plan | La cloison passe par $(6,0,0)$, $(0,3,0)$ et $(0,0,6)$. Fais trouver deux vecteurs du plan et un vecteur normal. Une équation est $x+2y+z=6$. Fais vérifier les trois points. |
+| Trouver l’intersection | Un trajet suit $(x,y,z)=(0,1,0)+t(1,1,1)$. Fais calculer sa rencontre avec le plan. La substitution donne $2+4t=6$, donc $t=1$ et le point $(1,2,1)$. |
+| Respecter une borne | Le trajet réalisé correspond seulement à $0\leq t\leq 1/2$. Fais déterminer si le segment atteint la cloison. Le point appartient à la droite, tandis que $t=1$ dépasse la portion parcourue. |
+| Séparer parallélisme et appartenance | Un second trajet part de $(0,1,0)$ dans la direction $(2,-1,0)$. Son vecteur directeur est orthogonal à la normale $(1,2,1)$. Fais utiliser le point de départ pour établir que la droite est parallèle au plan et à l’extérieur de celui-ci. |
+
+### Examen du Collège Dawson, hiver 2026
+
 [Examen 201-SN4-RE du Collège Dawson, hiver 2026](https://www.dawsoncollege.qc.ca/mathematics/wp-content/uploads/sites/113/201-SN4-RE-Winter2026-1.pdf),
 lien vérifié le 6 décembre 2026. Seize questions de calcul, de
 raisonnement et de démonstration. Le document publié donne les réponses

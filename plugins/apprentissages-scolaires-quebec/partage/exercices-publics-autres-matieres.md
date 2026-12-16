@@ -343,6 +343,26 @@ Dans le premier volet, vérifie l’angle, la reformulation, le lien entre les
 sources et la distinction entre visites, personnes et intentions. Dans
 le second, vérifie l’organisation, l’adaptation au public et la formulation.
 
+### 5e secondaire, relancer une discussion en anglais de base
+
+La [fiche d’Alloprof sur l’anglais langue seconde au programme de base](https://www.alloprof.qc.ca/fr/parents/articles/reussir-examens/examen-ministere-anglais-regulier-5e-secondaire-k1607)
+décrit les échanges, la justification d’une opinion et l’écoute des
+partenaires. Travaille un échange à la fois avec la situation fictive
+ci-dessous. Donne les consignes et joue le rôle du partenaire en anglais.
+Lien vérifié le 15 décembre 2026.
+
+> Your school can run one lunchtime club next month. A board game club
+> would use the library twice a week. A music club would meet in the
+> auditorium once a week. Some students want an activity they can join
+> on either day.
+
+| Action | Consigne et rétroaction |
+| --- | --- |
+| Prendre position | “Which club would you choose? Give one reason based on the schedule or the space.” Vérifie que le choix et la raison sont reliés. |
+| Clarifier | Dis “The auditorium would be better for everyone.” Puis demande “Ask one question to find out why I think that.” Vérifie que la question aide à préciser un critère. |
+| Réagir à un exemple | Dis “Some students already use the library to study at lunch.” Puis demande “Respond to this concern and suggest one change.” Vérifie que la réponse reprend le besoin soulevé. |
+| Résumer l’échange | “Name one thing we agree on and one detail we still need to check before deciding.” Vérifie que le résumé s’appuie sur l’échange et identifie un renseignement concret à vérifier. |
+
 ## Géographie, histoire et monde contemporain
 
 | Source et niveau | Données et tâche | Variante originale et rétroaction |

@@ -107,6 +107,24 @@ A les place en série et le modèle B les place en parallèle.
 | Vérifier un relevé en parallèle | La fiche du modèle B donne un courant total de $0{,}30\ \mathrm{A}$. Fais calculer le courant dans chaque branche. Les valeurs $0{,}20$ et $0{,}10\ \mathrm{A}$ s’additionnent. |
 | Interpréter une branche ouverte | Dans le modèle B, l’interrupteur de la branche de $120\ \Omega$ s’ouvre. Fais prévoir la lecture sur la source, puis expliquer pourquoi la branche de $60\ \Omega$ garde le même courant de $0{,}20\ \mathrm{A}$ dans ce modèle idéal. |
 
+## 4e secondaire, circulation de l’air en ST
+
+Le [répertoire ST d’Alloprof](https://www.alloprof.qc.ca/fr/eleves/bv/sciences/repertoire-revision-science-quatrieme-secondaire-st-s1012)
+regroupe les fiches sur les masses d’air et la circulation atmosphérique.
+Utilise ce scénario fictif pour relier des indices à un modèle de
+convection. Lien vérifié le 15 décembre 2026.
+
+Sur une rive fictive, l’air près du sol est à $25\,^\circ\mathrm{C}$ au-dessus
+de la terre et à $17\,^\circ\mathrm{C}$ au-dessus de l’eau en après-midi.
+Le modèle suppose une humidité comparable et un vent régional faible.
+
+| Notion | Consigne et rétroaction |
+| --- | --- |
+| Réchauffement inégal | Fais comparer l’air au-dessus de la terre et de l’eau. À pression comparable, l’air plus chaud est moins dense. Fais relier cette différence à une tendance à monter au-dessus de la terre. |
+| Déplacement près de la surface | Demande de tracer la montée de l’air du côté le plus chaud, puis la direction attendue près de la surface. Dans le modèle, l’air se déplace de l’eau vers la terre à basse altitude. Vérifie le sens des flèches. |
+| Changement des conditions | En soirée, les températures près du sol deviennent $12\,^\circ\mathrm{C}$ au-dessus de la terre et $16\,^\circ\mathrm{C}$ au-dessus de l’eau. Fais reprendre le raisonnement. Le modèle prévoit cette fois un déplacement de la terre vers l’eau à basse altitude. |
+| Confronter le modèle à une observation | Une mesure indique un vent le long de la rive en après-midi. Demande quelle hypothèse mérite une vérification. Fais proposer une mesure du vent régional et une comparaison à plusieurs moments, puisque le modèle décrit seulement un effet local. |
+
 ## 4e secondaire, tableau périodique dans la trousse du 1er juin 2020
 
 Sélection de onze exercices de révision ST et STE, p. 28 et 29,
